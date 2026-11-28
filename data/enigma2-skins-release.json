@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "KhaledAli65/skins@Enigma2",
  "releaseUrl": "https://github.com/online4tech/online4Tech/releases/tag/o4t-enigma2-skins-20261121",
- "generatedAt": "2026-11-22",
- "count": 133,
+ "generatedAt": "2026-11-28",
+ "count": 134,
  "items": [
   {
    "id": "o4t-skin-1",
@@ -3988,6 +3988,34 @@
     "resolution": "FHD",
     "researchStatus": "preview-only",
     "researchNote": "ملف السكين مرفوع على Release الخاص بنا (Novalar Skins Collection)."
+   }
+  },
+  {
+   "id": "o4t-skin-luka-v2",
+   "name": "enigma2-plugin-skins-luka_2.0_all.ipk",
+   "title": "Luka v2.0",
+   "format": "ipk",
+   "size": 22474008,
+   "url": "https://raw.githubusercontent.com/popking159/luka/main/enigma2-plugin-skins-luka_2.0_all.ipk",
+   "command": "wget -qO - https://raw.githubusercontent.com/popking159/luka/main/myinstaller.sh | /bin/sh",
+   "commandLabel": "أمر تثبيت من متجر Online4Tech",
+   "description": "سكين Luka v2.0 الشامل — واجهة عصرية لرسيفرات Enigma2 على صور OpenATV وEGAMI وOpenBH وOpenViX وOpenPLi، بدقتي FHD وWQHD، مع دعم راديو DAB+. التثبيت بالسكربت الرسمي للمطوّر، وبيحافظ على مفتاح TMDB لو موجود.",
+   "tags": [
+    "IPK",
+    "FHD"
+   ],
+   "research": {
+    "sourceLinks": [
+     {
+      "label": "GitHub — popking159/luka",
+      "url": "https://github.com/popking159/luka"
+     }
+    ],
+    "galleryUrl": "https://github.com/popking159/luka",
+    "resolution": "FHD + WQHD",
+    "sourceVersion": "Luka v2.0",
+    "researchStatus": "source-confirmed",
+    "researchNote": "سكين شامل يدعم OpenATV وEGAMI وOpenBH وOpenViX وOpenPLi؛ التثبيت بالسكربت الرسمي وبيحافظ على مفتاح TMDB. تم التحقق من الرابط مباشرة 2026-11-28 (الحزمة 22,474,008 بايت). النسخة الأقدم Luka-FHD v1.x موجودة في القايمة بإدخال منفصل."
    }
   }
  ],
