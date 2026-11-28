@@ -414,7 +414,7 @@
     },
     {
       "id": "ipaudio-pro",
-      "name": "IPAudio Pro",
+      "name": "IPAudio",
       "slug": "ipaudio-pro",
       "description": "أدوات صوت إضافية لأجهزة Enigma2؛ راجع صفحة الشرح للتفاصيل والتوافق.",
       "version": "غير محدد",
@@ -452,7 +452,7 @@
       "tutorialUrl": "",
       "changelog": [],
       "tags": [
-        "IPAudio Pro",
+        "IPAudio",
         "Media",
         "Enigma2",
         "بلجن",
@@ -4317,7 +4317,7 @@
     },
     {
       "id": "ipaudio",
-      "name": "IPAudio Pro",
+      "name": "IPAudioPro",
       "slug": "ipaudio",
       "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
       "version": "غير محدد",
@@ -4471,7 +4471,7 @@
         }
       ],
       "tags": [
-        "IPAudio Pro",
+        "IPAudioPro",
         "Media Players",
         "Enigma2",
         "بلجن",

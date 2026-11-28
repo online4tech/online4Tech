@@ -991,24 +991,7 @@
     "status": "من مستودع Emil Nabil"
   },
   {
-    "title": "IP Audio Pro للصوتيات | Online4Tech",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
-    "category": "إضافات",
-    "brand": "Online4Tech",
-    "type": "Plugin"
-  },
-  {
-    "title": "IPAudio Pro",
-    "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ipaudio",
-    "category": "إضافات",
-    "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
-  },
-  {
-    "title": "IPAudio Pro",
+    "title": "IPAudio",
     "description": "أدوات صوت إضافية لأجهزة Enigma2؛ راجع صفحة الشرح للتفاصيل والتوافق.",
     "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ipaudio-pro",
     "category": "إضافات",
@@ -1017,12 +1000,29 @@
     "status": "غير محدد"
   },
   {
-    "title": "IPAudio Pro — مشغل الصوتيات والبث",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "title": "IPAudio للصوتيات | Online4Tech",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"
+  },
+  {
+    "title": "IPAudio — مشغل الصوتيات والبث",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "IPAudioPro",
+    "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ipaudio",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin",
+    "status": "غير محدد"
   },
   {
     "title": "Jedi Maker Xtream",
@@ -1995,7 +1995,7 @@
   },
   {
     "title": "⌨️ أمر التثبيت عبر Telnet / SSH",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
@@ -2219,7 +2219,7 @@
   },
   {
     "title": "⭐ المميزات حسب المستودع",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
@@ -2315,7 +2315,7 @@
   },
   {
     "title": "📌 وظيفة البلجن",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
@@ -2411,7 +2411,7 @@
   },
   {
     "title": "🔗 المصادر",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
@@ -2507,7 +2507,7 @@
   },
   {
     "title": "🖼️ صور حقيقية من مستودع المشروع",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
@@ -2579,7 +2579,7 @@
   },
   {
     "title": "🛠️ ملاحظات قبل التثبيت",
-    "description": "IP Audio Pro للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
+    "description": "IPAudio للصوتيات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
