@@ -321,6 +321,10 @@
       "bytes": 45
     },
     {
+      "file": "downloads/online4tech/plugins/community/E2BissKeysEditor/E2BissKeysEditor.tar.gz",
+      "bytes": 77530
+    },
+    {
       "file": "downloads/online4tech/plugins/community/E2IplayerUpdater/E2IplayerUpdater.tar.gz",
       "bytes": 31140
     },
@@ -385,6 +389,10 @@
       "bytes": 2431332
     },
     {
+      "file": "downloads/online4tech/plugins/community/GT-IPTV-PlayerPro/GT-IPTV-PlayerPro.tar.gz",
+      "bytes": 3546902
+    },
+    {
       "file": "downloads/online4tech/plugins/community/hardwareinfo_5.2_all.ipk",
       "bytes": 14589736
     },
@@ -439,6 +447,30 @@
     {
       "file": "downloads/online4tech/plugins/community/MetrixPoster-By_MNASR/MetrixPoster-By_MNASR.tar.gz",
       "bytes": 595379
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiCamAdder/MultiCamAdder_Dreambox.tar.gz",
+      "bytes": 56032
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiCamAdder/MultiCamAdder_py2.tar.gz",
+      "bytes": 55158
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiCamAdder/MultiCamAdder_py3.tar.gz",
+      "bytes": 60206
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiIptvAdder/MultiIptvAdder_Drembox.tar.gz",
+      "bytes": 76227
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiIptvAdder/MultiIptvAdder_py2.tar.gz",
+      "bytes": 76557
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/MultiIptvAdder/MultiIptvAdder_py3.tar.gz",
+      "bytes": 77508
     },
     {
       "file": "downloads/online4tech/plugins/community/netusagepro/dreamos/netusagepro.tar.gz",
@@ -571,6 +603,18 @@
     {
       "file": "downloads/online4tech/plugins/community/SimplySports/SimplySports.tar.gz",
       "bytes": 1283183
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/Skin-MX_Maestra_Black_weather/Skin-MX_Maestra_Black-weather_py3.12.tar.gz",
+      "bytes": 5574072
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/Skin-MX_Maestra_Black_weather/Skin-MX_Maestra_Black-weather_py3.13.tar.gz",
+      "bytes": 5582059
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/Skin-MX_Maestra_Black_weather/Skin-MX_Maestra_Black_weather_py3.14.tar.gz",
+      "bytes": 5381681
     },
     {
       "file": "downloads/online4tech/plugins/community/softwaremanager.ipk",
@@ -783,6 +827,14 @@
     {
       "file": "downloads/online4tech/plugins/community/xtraevent_all.tar.gz",
       "bytes": 235989
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/Xtream2Audio/Xtream2Audio-dreamos.tar.gz",
+      "bytes": 503897
+    },
+    {
+      "file": "downloads/online4tech/plugins/community/Xtream2Audio/Xtream2Audio.tar.gz",
+      "bytes": 503571
     },
     {
       "file": "downloads/online4tech/plugins/community/YoureWatching/YoureWatching.tar.gz",
@@ -1287,6 +1339,6 @@
   ],
   "summary": {
     "pluginPages": 16,
-    "packages": 278
+    "packages": 291
   }
 }
