@@ -8,7 +8,7 @@
 # (no f-strings) so a DreamOS port stays easy.
 import os
 
-from enigma import eTimer, getDesktop, loadPNG
+from enigma import eTimer, getDesktop, loadPNG, addFont
 from Components.ActionMap import ActionMap
 from Components.config import (
     ConfigSubsection, ConfigSelection, ConfigYesNo, ConfigClock,
@@ -34,7 +34,16 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.3.0"
+VERSION = "1.3.1"
+
+FONT = "Regular"
+try:
+    _fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Tajawal-Medium.ttf")
+    if os.path.isfile(_fp):
+        addFont(_fp, "O4TE", 100, False)
+        FONT = "O4TE"
+except Exception:
+    FONT = "Regular"
 
 config.plugins.Online4TechEPG = ConfigSubsection()
 config.plugins.Online4TechEPG.epg_lang = ConfigSelection(
@@ -61,29 +70,29 @@ class Online4TechEPGScreen(Screen):
     # Four round buttons, no Listbox: only Pixmap + Label widgets, so it renders on every skin.
     # Button centres (RTL order, first item on the right): x = 1580, 1190, 800, 410.
     skin = """<screen name="Online4TechEPGScreen" position="0,0" size="1920,1080" title="Online4Tech EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#FF081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#FFF7B500" zPosition="1" />
+        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
+        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
         <widget name="icon" position="60,30" size="110,66" alphatest="blend" />
-        <eLabel text="Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="ملف القنوات + دليل البرامج للقنوات العربية على النايل سات" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
+        <eLabel text="Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="ملف القنوات + دليل البرامج للقنوات العربية على النايل سات" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
         <widget name="b0" position="1450,270" size="260,260" alphatest="blend" />
         <widget name="b1" position="1060,270" size="260,260" alphatest="blend" />
         <widget name="b2" position="670,270" size="260,260" alphatest="blend" />
         <widget name="b3" position="280,270" size="260,260" alphatest="blend" />
-        <widget name="t0" position="1400,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
-        <widget name="t1" position="1010,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
-        <widget name="t2" position="620,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
-        <widget name="t3" position="230,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
-        <eLabel position="120,730" size="1680,150" backgroundColor="#FF0E2238" zPosition="-5" />
-        <widget name="hint" position="150,750" size="1620,110" font="Regular;28" foregroundColor="#FFCBD5E1" backgroundColor="#FF0E2238" halign="center" valign="center" transparent="1" />
-        <eLabel position="120,900" size="1680,56" backgroundColor="#FF0E2238" zPosition="-5" />
-        <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.3.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
-        <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="أخضر / OK: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="أزرق: الحالة" position="450,986" size="300,30" font="Regular;22" foregroundColor="#FF0284C7" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <widget name="t0" position="1400,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
+        <widget name="t1" position="1010,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
+        <widget name="t2" position="620,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
+        <widget name="t3" position="230,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
+        <eLabel position="120,730" size="1680,150" backgroundColor="#000E2238" zPosition="-5" />
+        <widget name="hint" position="150,750" size="1620,110" font="Regular;28" foregroundColor="#00CBD5E1" backgroundColor="#000E2238" halign="center" valign="center" transparent="1" />
+        <eLabel position="120,900" size="1680,56" backgroundColor="#000E2238" zPosition="-5" />
+        <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
+        <eLabel text="الإصدار 1.3.1" position="120,986" size="200,30" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
+        <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="أخضر / OK: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#0016A34A" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="أزرق: الحالة" position="450,986" size="300,30" font="Regular;22" foregroundColor="#000284C7" backgroundColor="#00081826" halign="right" transparent="1" />
     </screen>"""
 
     # (key, button png, title, hint)
@@ -343,17 +352,17 @@ class Online4TechEPGScreen(Screen):
 
 class EPGSettingsScreen(Screen, ConfigListScreen):
     skin = """<screen name="EPGSettingsScreen" position="0,0" size="1920,1080" title="إعدادات EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#FF081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#FFF7B500" zPosition="1" />
-        <eLabel text="إعدادات Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="لغة الدليل ونطاقه والتحديث التلقائي اليومي" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
-        <widget name="config" position="120,180" size="1680,470" font="Regular;30" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" backgroundColorSelected="#FF0284C7" foregroundColorSelected="#FFFFFFFF" transparent="1" itemHeight="90" scrollbarMode="showOnDemand" />
-        <eLabel position="120,670" size="1680,140" backgroundColor="#FF0E2238" zPosition="-5" />
-        <eLabel text="يتم حفظ الإعدادات عند الضغط على الزر الأخضر." position="140,690" size="1640,40" font="Regular;24" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="التحديث التلقائي بيجيب أحدث مصادر الدليل من GitHub يوميًا في الوقت المحدد، واستيراد الدليل نفسه من EPGImport." position="140,740" size="1640,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="أخضر: حفظ" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="أحمر: إغلاق بدون حفظ" position="1150,1010" size="300,40" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
+        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
+        <eLabel text="إعدادات Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="لغة الدليل ونطاقه والتحديث التلقائي اليومي" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
+        <widget name="config" position="120,180" size="1680,470" font="Regular;30" foregroundColor="#00FFFFFF" backgroundColor="#00081826" backgroundColorSelected="#000284C7" foregroundColorSelected="#00FFFFFF" transparent="1" itemHeight="90" scrollbarMode="showOnDemand" />
+        <eLabel position="120,670" size="1680,140" backgroundColor="#000E2238" zPosition="-5" />
+        <eLabel text="يتم حفظ الإعدادات عند الضغط على الزر الأخضر." position="140,690" size="1640,40" font="Regular;24" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
+        <eLabel text="التحديث التلقائي بيجيب أحدث مصادر الدليل من GitHub يوميًا في الوقت المحدد، واستيراد الدليل نفسه من EPGImport." position="140,740" size="1640,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#000E2238" halign="right" transparent="1" />
+        <eLabel text="أخضر: حفظ" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#0016A34A" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="أحمر: إغلاق بدون حفظ" position="1150,1010" size="300,40" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
     </screen>"""
 
     def __init__(self, session):
@@ -396,15 +405,15 @@ class EPGSettingsScreen(Screen, ConfigListScreen):
 
 class EPGStatusScreen(Screen):
     skin = """<screen name="EPGStatusScreen" position="0,0" size="1920,1080" title="حالة EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#FF081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#FFF7B500" zPosition="1" />
-        <eLabel text="حالة Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="آخر تحديث للقنوات ولدليل البرامج" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
-        <eLabel position="120,180" size="1680,700" backgroundColor="#FF0E2238" zPosition="-5" />
-        <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.3.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
-        <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
+        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
+        <eLabel text="حالة Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel text="آخر تحديث للقنوات ولدليل البرامج" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
+        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
+        <eLabel position="120,180" size="1680,700" backgroundColor="#000E2238" zPosition="-5" />
+        <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
+        <eLabel text="الإصدار 1.3.1" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
+        <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
     </screen>"""
 
     def __init__(self, session):
@@ -529,6 +538,10 @@ def autostart(reason, **kwargs):
     if reason == 0 and _auto is None:
         _auto = _AutoRefresh()
         _auto.start()
+
+
+for _cls in (Online4TechEPGScreen, EPGSettingsScreen, EPGStatusScreen):
+    _cls.skin = _cls.skin.replace('font="Regular;', 'font="%s;' % FONT)
 
 
 def main(session, **kwargs):
