@@ -75,6 +75,8 @@ def download(url, dest, timeout=120):
         return False, "Download failed: %s" % e
     except (IOError, OSError) as e:
         return False, "File error: %s" % e
+    except Exception as e:   # http.client errors, ValueError, ssl... never let a thread die silently
+        return False, "Download failed: %s" % e
 
 
 def download_in_thread(url, dest, callback):
@@ -372,3 +374,63 @@ def load_cached_coverage():
             return json.load(fh)
     except Exception:
         return None
+
+
+# ---------------------------------------------------------------- plugin self-update
+VERSION_URL = REPO_RAW + "Online4TechEPG/version.txt"
+IPK_URL = REPO_RAW + "Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_%s_all.ipk"
+IPK_PATH = "/tmp/o4t-epg-update.ipk"
+
+
+def version_tuple(text):
+    parts = []
+    for p in str(text).strip().split("."):
+        try:
+            parts.append(int("".join(ch for ch in p if ch.isdigit()) or 0))
+        except ValueError:
+            parts.append(0)
+    return tuple(parts)
+
+
+def latest_version(timeout=15):
+    """Newest released plugin version string from GitHub, or None."""
+    text = _fetch_text(VERSION_URL, timeout)
+    if not text:
+        return None
+    text = text.strip().splitlines()[0].strip()
+    return text if text and text[0].isdigit() else None
+
+
+def update_available(current, timeout=15):
+    """Returns the newer version string, or None when up to date / offline."""
+    latest = latest_version(timeout)
+    if latest and version_tuple(latest) > version_tuple(current):
+        return latest
+    return None
+
+
+def install_update(version, ipk_path=IPK_PATH):
+    """Download the IPK for `version` and install it with opkg. Returns (ok, message)."""
+    ok, msg = download(IPK_URL % version, ipk_path, timeout=120)
+    if not ok:
+        return False, msg
+    try:
+        if os.path.getsize(ipk_path) < 10000:
+            return False, "Downloaded update looks too small; nothing was changed."
+    except OSError:
+        return False, "Update file missing."
+    try:
+        import subprocess
+        p = subprocess.Popen(["opkg", "install", "--force-reinstall", ipk_path],
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        out = p.communicate()[0]
+        if p.returncode != 0:
+            return False, "opkg failed: %s" % out.decode("utf-8", "replace")[-300:]
+    except Exception as e:
+        return False, "opkg failed: %s" % e
+    finally:
+        try:
+            os.remove(ipk_path)
+        except OSError:
+            pass
+    return True, "Updated to %s." % version

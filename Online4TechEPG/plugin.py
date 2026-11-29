@@ -7,6 +7,7 @@
 # Target: OpenATV 8.x, Python 3. Code avoids Python 3-only syntax
 # (no f-strings) so a DreamOS port stays easy.
 import os
+import threading
 
 from enigma import eTimer, getDesktop, loadPNG, addFont
 from Components.ActionMap import ActionMap
@@ -34,7 +35,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.3.1"
+VERSION = "1.4.0"
 
 FONT = "Regular"
 try:
@@ -88,7 +89,7 @@ class Online4TechEPGScreen(Screen):
         <widget name="hint" position="150,750" size="1620,110" font="Regular;28" foregroundColor="#00CBD5E1" backgroundColor="#000E2238" halign="center" valign="center" transparent="1" />
         <eLabel position="120,900" size="1680,56" backgroundColor="#000E2238" zPosition="-5" />
         <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.3.1" position="120,986" size="200,30" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.4.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
         <eLabel text="أخضر / OK: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#0016A34A" backgroundColor="#00081826" halign="right" transparent="1" />
         <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
@@ -126,9 +127,15 @@ class Online4TechEPGScreen(Screen):
         # Pixmap.setPixmap needs the widget instance, which exists only after layout.
         self.onLayoutFinish.append(self._apply_icon)
         self.onLayoutFinish.append(self._paint)
-        self._timer = None
-        self._download_result = None
         self._variant = "motor"
+        self._job_box = None
+        self._job_done = None
+        self._new_version = ""
+        self._poll = eTimer()
+        self._poll.callback.append(self._poll_tick)
+        self._first = eTimer()
+        self._first.callback.append(self._check_update)
+        self.onLayoutFinish.append(self._schedule_update_check)
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions", "DirectionActions"],
             {
@@ -143,6 +150,9 @@ class Online4TechEPGScreen(Screen):
                 "up": self.key_prev,
                 "down": self.key_next,
             }, -1)
+
+    def _schedule_update_check(self):
+        self._first.start(1500, True)
 
     def _apply_icon(self):
         widget = self["icon"]
@@ -210,36 +220,53 @@ class Online4TechEPGScreen(Screen):
         self._refresh_status()
         self._install_epg()
 
-    def _install_epg(self, then_open_epgimport=False):
-        # Reading the newest files from GitHub can take a few seconds; do it in a thread and poll.
-        cfg = config.plugins.Online4TechEPG
-        self._job = None
-        self._then_open = then_open_epgimport
-        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
+    # ---- background jobs: one persistent timer (never deleted inside its own callback)
+    def _start_job(self, func, done, busy_text):
+        """Run func() in a thread; call done(result) on the GUI thread. Progress shows in the status line."""
+        if self._job_box is not None:
+            return
+        box = {"result": None, "finished": False}
 
         def _run():
-            self._job = engine.install_epg_sources(lang, scope)
-        import threading
+            try:
+                box["result"] = func()
+            except Exception as e:
+                box["result"] = e
+            box["finished"] = True
         t = threading.Thread(target=_run)
         t.daemon = True
         t.start()
-        self._wait_box = self.session.open(
-            MessageBox, "جاري تنزيل أحدث مصادر الدليل من GitHub...",
-            MessageBox.TYPE_INFO, timeout=60)
-        self._timer = eTimer()
-        self._timer.callback.append(self._check_install)
-        self._timer.start(500)
+        self._job_box = box
+        self._job_done = done
+        self["status"].setText(busy_text)
+        self._poll.start(500, False)
 
-    def _check_install(self):
-        if self._job is None:
+    def _poll_tick(self):
+        box = self._job_box
+        if box is None or not box["finished"]:
             return
-        self._timer.stop()
-        self._timer = None
+        self._poll.stop()
+        done, result = self._job_done, box["result"]
+        self._job_box = None
+        self._job_done = None
+        self._refresh_status()
         try:
-            self._wait_box.close()
-        except Exception:
-            pass
-        ok, msg, _installed = self._job
+            done(result)
+        except Exception as e:
+            self.session.open(MessageBox, "حصل خطأ: %s" % e, MessageBox.TYPE_ERROR, timeout=10)
+
+    def _install_epg(self, then_open_epgimport=False):
+        cfg = config.plugins.Online4TechEPG
+        self._then_open = then_open_epgimport
+        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
+        self._start_job(lambda: engine.install_epg_sources(lang, scope), self._install_done,
+                        "جاري تنزيل أحدث مصادر الدليل من GitHub...")
+
+    def _install_done(self, result):
+        if isinstance(result, Exception):
+            self.session.open(MessageBox, "تعذر تحديث الدليل: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            return
+        ok, msg, _installed = result
         cfg = config.plugins.Online4TechEPG
         if ok:
             cfg.last_epg_update.value = self._now_text()
@@ -254,6 +281,42 @@ class Online4TechEPGScreen(Screen):
             self.session.open(MessageBox, msg, MessageBox.TYPE_INFO, timeout=12)
         else:
             self.session.open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
+
+    # ---- plugin self-update (checked when the screen opens)
+    def _check_update(self):
+        self._start_job(lambda: engine.update_available(VERSION), self._update_found,
+                        "بشوف لو فيه نسخة جديدة من البلجن...")
+
+    def _update_found(self, result):
+        if isinstance(result, Exception) or not result:
+            return
+        self._new_version = result
+        self.session.openWithCallback(
+            self._update_confirmed, MessageBox,
+            "فيه نسخة جديدة من البلجن: %s (عندك %s).\nتحدّث دلوقتي؟ الواجهة هتعمل ريستارت بعد التحديث." % (result, VERSION),
+            MessageBox.TYPE_YESNO)
+
+    def _update_confirmed(self, answer):
+        if not answer:
+            return
+        version = self._new_version
+        self._start_job(lambda: engine.install_update(version), self._update_done, "جاري تحديث البلجن...")
+
+    def _update_done(self, result):
+        if isinstance(result, Exception):
+            self.session.open(MessageBox, "فشل التحديث: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            return
+        ok, msg = result
+        if ok:
+            self.session.openWithCallback(self._restart_gui, MessageBox,
+                                          "تم تحديث البلجن. اعمل ريستارت للواجهة دلوقتي؟", MessageBox.TYPE_YESNO)
+        else:
+            self.session.open(MessageBox, "فشل التحديث. مفيش حاجة اتغيرت.\n%s" % msg, MessageBox.TYPE_ERROR, timeout=12)
+
+    def _restart_gui(self, answer):
+        if answer:
+            from Screens.Standby import TryQuitMainloop
+            self.session.open(TryQuitMainloop, 3)
 
     def _update_all(self):
         self._install_epg(then_open_epgimport=True)
@@ -302,48 +365,32 @@ class Online4TechEPGScreen(Screen):
     def _channels_confirmed(self, answer):
         if not answer:
             return
-        self._download_result = None
-        engine.download_in_thread(engine.CHANNEL_ARCHIVE_URL, engine.CHANNEL_ARCHIVE_PATH, self._on_download_done)
-        self._timer = eTimer()
-        self._timer.callback.append(self._check_download)
-        self._timer.start(500)
-        self._wait_box = self.session.open(
-            MessageBox, "جاري تحميل قايمة القنوات... انتظر.",
-            MessageBox.TYPE_INFO, timeout=180)
+        variant = self._variant
 
-    def _on_download_done(self, ok, message):
-        self._download_result = (ok, message)
+        def _work():
+            ok, msg = engine.download(engine.CHANNEL_ARCHIVE_URL, engine.CHANNEL_ARCHIVE_PATH, timeout=120)
+            if not ok:
+                return (False, msg, "")
+            return engine.install_channel_archive(variant=variant)
+        self._start_job(_work, self._channels_done, "جاري تحميل قايمة القنوات وتثبيتها...")
 
-    def _check_download(self):
-        if self._download_result is None:
+    def _channels_done(self, result):
+        if isinstance(result, Exception):
+            self.session.open(MessageBox, "تعذر تحميل القنوات: %s" % result, MessageBox.TYPE_ERROR, timeout=12)
             return
-        if self._timer is not None:
-            self._timer.stop()
-            self._timer = None
-        try:
-            self._wait_box.close()
-        except Exception:
-            pass
-        ok, message = self._download_result
-        if not ok:
-            self.session.open(
-                MessageBox,
-                "تعذر تحميل قايمة القنوات.\n%s\n\nتأكد أن النت شغال وجرب تاني." % message,
-                MessageBox.TYPE_ERROR, timeout=15)
-            return
-        ok2, message2, backup = engine.install_channel_archive(variant=self._variant)
+        ok, message, backup = result
         cfg = config.plugins.Online4TechEPG
-        if ok2:
+        if ok:
             cfg.last_channels_update.value = self._now_text()
             cfg.last_channels_update.save()
             self._refresh_status()
             self.session.open(
                 MessageBox,
-                "تم تثبيت قايمة القنوات.\n%s\nالنسخة القديمة: %s\n\nلو القنوات ما ظهرتش اعمل ريستارت للواجهة." % (message2, backup),
+                "تم تثبيت قايمة القنوات.\n%s\nالنسخة القديمة: %s\n\nلو القنوات ما ظهرتش اعمل ريستارت للواجهة." % (message, backup),
                 MessageBox.TYPE_INFO, timeout=20)
         else:
-            self.session.open(MessageBox, message2 + "\nمفيش حاجة اتغيرت.",
-                              MessageBox.TYPE_ERROR, timeout=12)
+            self.session.open(MessageBox, "تعذر تحميل/تثبيت القنوات.\n%s\nمفيش حاجة اتغيرت." % message,
+                              MessageBox.TYPE_ERROR, timeout=15)
 
     def _now_text(self):
         import time
@@ -412,7 +459,7 @@ class EPGStatusScreen(Screen):
         <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
         <eLabel position="120,180" size="1680,700" backgroundColor="#000E2238" zPosition="-5" />
         <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.3.1" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.4.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
     </screen>"""
 
@@ -496,35 +543,41 @@ def _refresh_due(cfg, now=None):
 
 
 class _AutoRefresh(object):
-    """Background daily refresh: re-installs the newest EPG sources and the coverage report."""
+    """Background daily refresh: re-installs the newest EPG sources and the coverage report.
+    The worker thread only downloads; config is written here on the GUI thread."""
     def __init__(self):
         self.timer = eTimer()
         self.timer.callback.append(self.tick)
-        self.busy = False
+        self.box = None
 
     def start(self):
-        self.timer.start(30 * 60 * 1000, False)
-        self.tick()
+        self.timer.start(60 * 1000, False)
 
     def tick(self):
         cfg = config.plugins.Online4TechEPG
-        if self.busy or not _refresh_due(cfg):
-            return
-        self.busy = True
-        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
-        import threading
-
-        def _run():
-            try:
-                ok = engine.install_epg_sources(lang, scope)[0]
-                engine.fetch_coverage()
-                if ok:
+        if self.box is not None:
+            if self.box["finished"]:
+                if self.box["ok"]:
                     import time
                     cfg.last_refresh.value = str(int(time.time()))
                     cfg.last_refresh.save()
+                    cfg.last_epg_update.value = time.strftime("%Y-%m-%d %H:%M")
+                    cfg.last_epg_update.save()
+                self.box = None
+            return
+        if not _refresh_due(cfg):
+            return
+        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
+        box = {"finished": False, "ok": False}
+
+        def _run():
+            try:
+                box["ok"] = bool(engine.install_epg_sources(lang, scope)[0])
+                engine.fetch_coverage()
             except Exception:
-                pass
-            self.busy = False
+                box["ok"] = False
+            box["finished"] = True
+        self.box = box
         t = threading.Thread(target=_run)
         t.daemon = True
         t.start()
