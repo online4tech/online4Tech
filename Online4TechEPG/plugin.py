@@ -35,16 +35,41 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.4.0"
+VERSION = "1.5.0"
 
-FONT = "Regular"
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONT = BOLD = "Regular"
 try:
-    _fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Tajawal-Medium.ttf")
-    if os.path.isfile(_fp):
-        addFont(_fp, "O4TE", 100, False)
-        FONT = "O4TE"
+    for _n, _f in (("O4TE", "Tajawal-Medium.ttf"), ("O4TEB", "Tajawal-Bold.ttf")):
+        _fp = os.path.join(HERE, "fonts", _f)
+        if os.path.isfile(_fp):
+            addFont(_fp, _n, 100, False)
+            if _n == "O4TE":
+                FONT = _n
+            else:
+                BOLD = _n
 except Exception:
-    FONT = "Regular"
+    FONT = BOLD = "Regular"
+if BOLD == "Regular":
+    BOLD = FONT
+
+
+def _skin(text):
+    """@F = body font, @B = bold font, @I = image folder."""
+    return text.replace("@F", FONT).replace("@B", BOLD).replace("@I", os.path.join(HERE, "img"))
+
+
+def _lbl(name, x, y, w, h, size, color="#EAF0FF", bold=False, align="center", valign="center", z=3):
+    return ('<widget name="%s" position="%d,%d" size="%d,%d" font="%s;%d" foregroundColor="%s" halign="%s" valign="%s" '
+            'transparent="1" zPosition="%d" />' % (name, x, y, w, h, "@B" if bold else "@F", size, color, align, valign, z))
+
+
+def _header(pill_w=300):
+    # brand: logo + "Online4Tech" + accent word "EPG" (position derived from the bold font width)
+    return ('<ePixmap position="48,24" size="84,84" pixmap="@I/logo.png" alphatest="blend" zPosition="2" />'
+            + _lbl("brand1", 150, 28, 330, 70, 52, "#EAF0FF", True, "left")
+            + _lbl("brand2", 454, 28, 130, 70, 52, "#2DD4BF", True, "left")
+            + _lbl("pill", 1152, 38, 300, 48, 22, "#C9D6F2"))
 
 config.plugins.Online4TechEPG = ConfigSubsection()
 config.plugins.Online4TechEPG.epg_lang = ConfigSelection(
@@ -68,33 +93,26 @@ def _is_fhd():
 
 
 class Online4TechEPGScreen(Screen):
-    # Four round buttons, no Listbox: only Pixmap + Label widgets, so it renders on every skin.
-    # Button centres (RTL order, first item on the right): x = 1580, 1190, 800, 410.
-    skin = """<screen name="Online4TechEPGScreen" position="0,0" size="1920,1080" title="Online4Tech EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
-        <widget name="icon" position="60,30" size="110,66" alphatest="blend" />
-        <eLabel text="Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="ملف القنوات + دليل البرامج للقنوات العربية على النايل سات" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
-        <widget name="b0" position="1450,270" size="260,260" alphatest="blend" />
-        <widget name="b1" position="1060,270" size="260,260" alphatest="blend" />
-        <widget name="b2" position="670,270" size="260,260" alphatest="blend" />
-        <widget name="b3" position="280,270" size="260,260" alphatest="blend" />
-        <widget name="t0" position="1400,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
-        <widget name="t1" position="1010,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
-        <widget name="t2" position="620,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
-        <widget name="t3" position="230,550" size="360,110" font="Regular;32" foregroundColor="#00FFFFFF" backgroundColor="#00081826" halign="center" valign="top" transparent="1" />
-        <eLabel position="120,730" size="1680,150" backgroundColor="#000E2238" zPosition="-5" />
-        <widget name="hint" position="150,750" size="1620,110" font="Regular;28" foregroundColor="#00CBD5E1" backgroundColor="#000E2238" halign="center" valign="center" transparent="1" />
-        <eLabel position="120,900" size="1680,56" backgroundColor="#000E2238" zPosition="-5" />
-        <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.4.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
-        <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="أخضر / OK: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#0016A34A" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="أزرق: الحالة" position="450,986" size="300,30" font="Regular;22" foregroundColor="#000284C7" backgroundColor="#00081826" halign="right" transparent="1" />
-    </screen>"""
+    # Card layout (1500x820, centred) in the style of a modern glass UI; every text is a Label widget and
+    # every shape is a pre-rendered PNG, so it renders the same on any skin.
+    skin = _skin("""<screen name="Online4TechEPGScreen" position="center,center" size="1500,820" title="Online4Tech EPG" flags="wfNoBorder" backgroundColor="#000000">
+        <ePixmap position="0,0" size="1500,820" pixmap="@I/bg_main.png" alphatest="blend" zPosition="-10" />"""
+        + _header()
+        + _lbl("hero", 60, 150, 780, 100, 58, "#EAF0FF", True, "center")
+        + _lbl("hint", 60, 262, 780, 120, 26, "#8FA0C8", False, "center", "top")
+        + _lbl("dcap", 860, 142, 596, 36, 22, "#8FA0C8")
+        + _lbl("dd", 900, 198, 120, 64, 36, "#FFFFFF", True)
+        + _lbl("dm", 1040, 198, 120, 64, 36, "#FFFFFF", True)
+        + _lbl("dy", 1180, 198, 150, 64, 36, "#FFFFFF", True)
+        + _lbl("dpill", 1068, 284, 180, 44, 22, "#D7FFF8")
+        + "".join(_lbl("c%dc" % i, x, 424, w, 32, 20, "#8FA0C8") + _lbl("c%dv" % i, x, 462, w, 48, 32, "#FFFFFF", True)
+                  for i, (x, w) in enumerate(((44, 454), (522, 454), (1000, 456))))
+        + "".join('<widget name="pb%d" position="%d,600" size="330,64" pixmap="@I/btn_%s.png" alphatest="blend" zPosition="2" />'
+                  % (i, 60 + i * 350, k) + _lbl("bt%d" % i, 60 + i * 350 + 16, 608, 256, 48, 26, "#EAF0FF", True, "right")
+                  for i, k in enumerate(("channels", "epg", "language", "update")))
+        + _lbl("status", 60, 696, 1380, 44, 24, "#8FA0C8")
+        + _lbl("keys", 60, 758, 1380, 36, 20, "#64748B")
+        + "</screen>")
 
     # (key, button png, title, hint)
     MENU_ITEMS = [
@@ -110,22 +128,20 @@ class Online4TechEPGScreen(Screen):
 
     def __init__(self, session):
         Screen.__init__(self, session)
-        base = os.path.dirname(os.path.abspath(__file__))
-        self._icon_pixmap = loadPNG(os.path.join(base, "icon.png"))
-        self["icon"] = Pixmap()
         self._pix = []
         for key, png, title, hint in self.MENU_ITEMS:
-            off = loadPNG(os.path.join(base, "buttons", png + ".png"))
-            on = loadPNG(os.path.join(base, "buttons", png + "_on.png"))
+            off = loadPNG(os.path.join(HERE, "img", "btn_%s.png" % self._btn(png)))
+            on = loadPNG(os.path.join(HERE, "img", "btn_%s_on.png" % self._btn(png)))
             self._pix.append((off, on))
         for i, item in enumerate(self.MENU_ITEMS):
-            self["b%d" % i] = Pixmap()
-            self["t%d" % i] = Label(item[2])
-        self["hint"] = Label("")
-        self["status"] = Label(self._status_text())
+            self["pb%d" % i] = Pixmap()
+            self["bt%d" % i] = Label(item[2])
+        for name in ("brand1", "brand2", "pill", "hero", "hint", "dcap", "dd", "dm", "dy", "dpill",
+                     "c0c", "c0v", "c1c", "c1v", "c2c", "c2v", "status", "keys"):
+            self[name] = Label("")
+        self["brand1"].setText("Online4Tech")
+        self["brand2"].setText("EPG")
         self._index = 0
-        # Pixmap.setPixmap needs the widget instance, which exists only after layout.
-        self.onLayoutFinish.append(self._apply_icon)
         self.onLayoutFinish.append(self._paint)
         self._variant = "motor"
         self._job_box = None
@@ -136,6 +152,7 @@ class Online4TechEPGScreen(Screen):
         self._first = eTimer()
         self._first.callback.append(self._check_update)
         self.onLayoutFinish.append(self._schedule_update_check)
+        self._fill()
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions", "DirectionActions"],
             {
@@ -151,34 +168,55 @@ class Online4TechEPGScreen(Screen):
                 "down": self.key_next,
             }, -1)
 
+    @staticmethod
+    def _btn(png):
+        return {"channels": "channels", "epg": "epg", "lang": "language", "refresh": "update"}[png]
+
     def _schedule_update_check(self):
         self._first.start(1500, True)
 
-    def _apply_icon(self):
-        widget = self["icon"]
-        if self._icon_pixmap is not None and getattr(widget, "instance", None) is not None:
-            widget.setPixmap(self._icon_pixmap)
-
     def _paint(self):
+        # setPixmap needs the widget instance, which exists only after layout.
         for i, (off, on) in enumerate(self._pix):
-            widget = self["b%d" % i]
+            widget = self["pb%d" % i]
             png = on if i == self._index else off
             if png is not None and getattr(widget, "instance", None) is not None:
                 widget.setPixmap(png)
+        self["hero"].setText(self.MENU_ITEMS[self._index][2])
         self["hint"].setText(self.MENU_ITEMS[self._index][3])
 
-    def _status_text(self):
+    @staticmethod
+    def _parse_date(text):
+        import time
+        try:
+            t = time.strptime(text[:10], "%Y-%m-%d")
+            days = int((time.time() - time.mktime(t)) // 86400)
+            return "%02d" % t.tm_mday, "%02d" % t.tm_mon, "%04d" % t.tm_year, max(days, 0)
+        except Exception:
+            return None
+
+    def _fill(self):
         cfg = config.plugins.Online4TechEPG
-        lang = "عربي" if cfg.epg_lang.value == "ar" else "English"
-        scope = "نايل سات فقط" if cfg.epg_scope.value == "nilesat" else "كل الأقمار"
-        last_ch = cfg.last_channels_update.value or "لم يتم بعد"
-        last_epg = cfg.last_epg_update.value or "لم يتم بعد"
-        auto = "يعمل" if cfg.auto_update.value else "متوقف"
-        return "لغة الـ EPG: %s | نطاقه: %s | التحديث التلقائي: %s | آخر قنوات: %s | آخر EPG: %s" % (
-            lang, scope, auto, last_ch, last_epg)
+        self["pill"].setText("التحديث التلقائي: %s" % ("يعمل" if cfg.auto_update.value else "متوقف"))
+        self["dcap"].setText("آخر تحديث لدليل البرامج")
+        d = self._parse_date(cfg.last_epg_update.value or "")
+        if d:
+            self["dd"].setText(d[0]); self["dm"].setText(d[1]); self["dy"].setText(d[2])
+            self["dpill"].setText("النهارده" if d[3] == 0 else "من %d يوم" % d[3])
+        else:
+            self["dd"].setText("--"); self["dm"].setText("--"); self["dy"].setText("----")
+            self["dpill"].setText("لم يتم بعد")
+        self["c0c"].setText("لغة الدليل")
+        self["c0v"].setText("عربي" if cfg.epg_lang.value == "ar" else "English")
+        self["c1c"].setText("نطاق الدليل")
+        self["c1v"].setText("نايل سات فقط" if cfg.epg_scope.value == "nilesat" else "كل الأقمار")
+        self["c2c"].setText("آخر تحديث للقنوات")
+        self["c2v"].setText(cfg.last_channels_update.value[:10] or "لم يتم بعد")
+        self["keys"].setText("أحمر: إغلاق   •   أخضر / OK: تنفيذ   •   أصفر: الإعدادات   •   أزرق: الحالة   •   v%s" % VERSION)
+        self["status"].setText("جاهز")
 
     def _refresh_status(self):
-        self["status"].setText(self._status_text())
+        self._fill()
 
     def key_next(self):
         self._index = (self._index + 1) % len(self.MENU_ITEMS)
@@ -398,22 +436,18 @@ class Online4TechEPGScreen(Screen):
 
 
 class EPGSettingsScreen(Screen, ConfigListScreen):
-    skin = """<screen name="EPGSettingsScreen" position="0,0" size="1920,1080" title="إعدادات EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
-        <eLabel text="إعدادات Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="لغة الدليل ونطاقه والتحديث التلقائي اليومي" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
-        <widget name="config" position="120,180" size="1680,470" font="Regular;30" foregroundColor="#00FFFFFF" backgroundColor="#00081826" backgroundColorSelected="#000284C7" foregroundColorSelected="#00FFFFFF" transparent="1" itemHeight="90" scrollbarMode="showOnDemand" />
-        <eLabel position="120,670" size="1680,140" backgroundColor="#000E2238" zPosition="-5" />
-        <eLabel text="يتم حفظ الإعدادات عند الضغط على الزر الأخضر." position="140,690" size="1640,40" font="Regular;24" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="التحديث التلقائي بيجيب أحدث مصادر الدليل من GitHub يوميًا في الوقت المحدد، واستيراد الدليل نفسه من EPGImport." position="140,740" size="1640,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="أخضر: حفظ" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#0016A34A" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="أحمر: إغلاق بدون حفظ" position="1150,1010" size="300,40" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
-    </screen>"""
+    skin = _skin("""<screen name="EPGSettingsScreen" position="center,center" size="1500,820" title="إعدادات EPG" flags="wfNoBorder" backgroundColor="#000000">
+        <ePixmap position="0,0" size="1500,820" pixmap="@I/bg_settings.png" alphatest="blend" zPosition="-10" />"""
+        + _header()
+        + '<widget name="config" position="70,160" size="1360,520" font="@F;30" foregroundColor="#EAF0FF" foregroundColorSelected="#FFFFFF" backgroundColorSelected="#16414A" transparent="1" itemHeight="74" scrollbarMode="showOnDemand" zPosition="3" />'
+        + _lbl("keys", 60, 730, 1380, 36, 22, "#8FA0C8")
+        + "</screen>")
 
     def __init__(self, session):
         Screen.__init__(self, session)
+        for name, text in (("brand1", "Online4Tech"), ("brand2", "EPG"), ("pill", "الإعدادات"),
+                           ("keys", "أخضر: حفظ   •   أحمر: إغلاق بدون حفظ   •   التحديث التلقائي يجيب أحدث المصادر يوميًا من GitHub")):
+            self[name] = Label(text)
         try:
             ConfigListScreen.__init__(self, self._get_config_list(), session=session)
         except TypeError:
@@ -451,20 +485,18 @@ class EPGSettingsScreen(Screen, ConfigListScreen):
 
 
 class EPGStatusScreen(Screen):
-    skin = """<screen name="EPGStatusScreen" position="0,0" size="1920,1080" title="حالة EPG" flags="wfNoBorder">
-        <eLabel position="0,0" size="1920,1080" backgroundColor="#00081826" zPosition="-10" />
-        <eLabel position="0,0" size="1920,4" backgroundColor="#00F7B500" zPosition="1" />
-        <eLabel text="حالة Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#00FFD21F" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel text="آخر تحديث للقنوات ولدليل البرامج" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#00CBD5E1" backgroundColor="#00081826" halign="right" transparent="1" />
-        <eLabel position="120,158" size="1680,3" backgroundColor="#00F7B500" zPosition="1" />
-        <eLabel position="120,180" size="1680,700" backgroundColor="#000E2238" zPosition="-5" />
-        <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#00FFFFFF" backgroundColor="#000E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.4.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#0064748B" backgroundColor="#00081826" halign="left" transparent="1" />
-        <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#00FF5252" backgroundColor="#00081826" halign="right" transparent="1" />
-    </screen>"""
+    skin = _skin("""<screen name="EPGStatusScreen" position="center,center" size="1500,820" title="حالة EPG" flags="wfNoBorder" backgroundColor="#000000">
+        <ePixmap position="0,0" size="1500,820" pixmap="@I/bg_status.png" alphatest="blend" zPosition="-10" />"""
+        + _header()
+        + _lbl("info", 90, 160, 1320, 540, 24, "#EAF0FF", False, "right", "top")
+        + _lbl("keys", 60, 730, 1380, 36, 22, "#8FA0C8")
+        + "</screen>")
 
     def __init__(self, session):
         Screen.__init__(self, session)
+        for name, text in (("brand1", "Online4Tech"), ("brand2", "EPG"), ("pill", "الحالة"),
+                           ("keys", "أحمر: إغلاق   •   v%s" % VERSION)):
+            self[name] = Label(text)
         self["info"] = Label(self._info_text())
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions"],
@@ -513,7 +545,7 @@ class EPGStatusScreen(Screen):
                 for pack, d in sorted(cov.get("packs", {}).items()):
                     lines.append("%s: %s من %s قناة ليها برامج" % (
                         pack, d.get("with_epg", 0), d.get("channels", 0)))
-                    for grp, g in sorted(d.get("groups", {}).items()):
+                    for grp, g in (sorted(d.get("groups", {}).items()) if pack == "nilesat-ar" else []):
                         lines.append("   %s: %s/%s" % (grp, g.get("with_epg", 0), g.get("channels", 0)))
             except Exception:
                 pass
@@ -591,10 +623,6 @@ def autostart(reason, **kwargs):
     if reason == 0 and _auto is None:
         _auto = _AutoRefresh()
         _auto.start()
-
-
-for _cls in (Online4TechEPGScreen, EPGSettingsScreen, EPGStatusScreen):
-    _cls.skin = _cls.skin.replace('font="Regular;', 'font="%s;' % FONT)
 
 
 def main(session, **kwargs):
