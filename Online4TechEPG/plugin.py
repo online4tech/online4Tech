@@ -19,6 +19,7 @@ from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Sources.List import List
 from Plugins.Plugin import PluginDescriptor
+from Screens.ChoiceBox import ChoiceBox
 from Screens.MessageBox import MessageBox
 from Screens.Screen import Screen
 
@@ -33,7 +34,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 config.plugins.Online4TechEPG = ConfigSubsection()
 config.plugins.Online4TechEPG.epg_lang = ConfigSelection(
@@ -57,65 +58,68 @@ def _is_fhd():
 
 
 class Online4TechEPGScreen(Screen):
+    # Four round buttons, no Listbox: only Pixmap + Label widgets, so it renders on every skin.
+    # Button centres (RTL order, first item on the right): x = 1580, 1190, 800, 410.
     skin = """<screen name="Online4TechEPGScreen" position="0,0" size="1920,1080" title="Online4Tech EPG" flags="wfNoBorder">
         <eLabel position="0,0" size="1920,1080" backgroundColor="#FF081826" zPosition="-10" />
         <eLabel position="0,0" size="1920,4" backgroundColor="#FFF7B500" zPosition="1" />
-        <widget name="icon" position="60,30" size="110,66" />
+        <widget name="icon" position="60,30" size="110,66" alphatest="blend" />
         <eLabel text="Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="ملف القنوات + دليل البرامج - نايل سات، آموس، بلغاريا سات، هوتبيرد، يوتلسات 16، أسترا 19، عرب سات" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <eLabel text="ملف القنوات + دليل البرامج للقنوات العربية على النايل سات" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
-        <widget source="menu" render="Listbox" position="120,180" size="1680,700" backgroundColor="#FF081826" backgroundColorSelected="#FF0284C7" foregroundColorSelected="#FFFFFFFF" transparent="1" scrollbarMode="showOnDemand">
-            <convert type="TemplatedMultiContent">{"template": [MultiContentEntryPixmapAlphaTest(pos=(1664, 0), size=(16, 100), png=4), MultiContentEntryText(pos=(1020, 8), size=(630, 44), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=0, color=0xFFFFD21F), MultiContentEntryText(pos=(1020, 56), size=(630, 36), font=1, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=1, color=0xFFCBD5E1), MultiContentEntryText(pos=(850, 30), size=(140, 40), font=1, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=2, color=0xFFFFFFFF, backColor=0xFF0284C7), MultiContentEntryPixmapAlphaTest(pos=(40, 21), size=(96, 58), png=3)], "fonts": [gFont("Regular", 28), gFont("Regular", 22)], "itemHeight": 100}</convert>
-        </widget>
+        <widget name="b0" position="1450,270" size="260,260" alphatest="blend" />
+        <widget name="b1" position="1060,270" size="260,260" alphatest="blend" />
+        <widget name="b2" position="670,270" size="260,260" alphatest="blend" />
+        <widget name="b3" position="280,270" size="260,260" alphatest="blend" />
+        <widget name="t0" position="1400,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
+        <widget name="t1" position="1010,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
+        <widget name="t2" position="620,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
+        <widget name="t3" position="230,550" size="360,110" font="Regular;32" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" halign="center" valign="top" transparent="1" />
+        <eLabel position="120,730" size="1680,150" backgroundColor="#FF0E2238" zPosition="-5" />
+        <widget name="hint" position="150,750" size="1620,110" font="Regular;28" foregroundColor="#FFCBD5E1" backgroundColor="#FF0E2238" halign="center" valign="center" transparent="1" />
         <eLabel position="120,900" size="1680,56" backgroundColor="#FF0E2238" zPosition="-5" />
         <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.2.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.3.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="أخضر: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <eLabel text="أخضر / OK: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel text="أزرق: الحالة" position="450,986" size="300,30" font="Regular;22" foregroundColor="#FF0284C7" backgroundColor="#FF081826" halign="right" transparent="1" />
     </screen>"""
 
-    # (key, title, description, pill, accent png) — keys and order are
-    # identical to v1.0; only the display text gained descriptions.
+    # (key, button png, title, hint)
     MENU_ITEMS = [
-        ("update_all", "حدّث كل حاجة (مصادر الدليل + EPGImport)",
-         "ينزّل أحدث مصادر الدليل من GitHub ويفتح EPGImport للاستيراد", "EPG",
-         "accent_green.png"),
-        ("channels", "تحديث قائمة القنوات (Online4Tech)",
-         "ينزّل قايمة القنوات ويحفظ نسخة احتياطية من قنواتك الأول", "قنوات",
-         "accent_blue.png"),
-        ("install_epg", "تثبيت مصادر الـ EPG فقط",
-         "حسب اللغة والنطاق اللي اخترتهم في الإعدادات", "EPG",
-         "accent_purple.png"),
-        ("settings", "الإعدادات",
-         "اللغة والنطاق والتحديث التلقائي اليومي", "إعدادات",
-         "accent_amber.png"),
-        ("status", "الحالة وتغطية الدليل",
-         "كام قناة ليها دليل (MBC وبين وأوسن وروتانا) وآخر تحديث", "حالة",
-         "accent_red.png"),
+        ("channels", "channels", "تحميل ملف القنوات",
+         "اختار: نايل سات فقط، أو الـ 7 أقمار، أو المتحرك. بيتحفظ نسخة من قنواتك الأول."),
+        ("install_epg", "epg", "تحميل الـ EPG",
+         "بينزّل مصادر دليل البرامج حسب اللغة والنطاق، وبعدها استورد من EPGImport."),
+        ("language", "lang", "عربي / English",
+         "اختار لغة الدليل: عربي أو إنجليزي، وبيتثبّت على طول."),
+        ("update_all", "refresh", "تحديث الـ EPG",
+         "بينزّل أحدث المصادر من GitHub ويفتح EPGImport عشان يستورد البرامج."),
     ]
 
     def __init__(self, session):
         Screen.__init__(self, session)
         base = os.path.dirname(os.path.abspath(__file__))
-        # v1.1.2 fix (EGAMI crash 2026-11-28 09:44): a Pixmap widget has
-        # no .instance until the screen is laid out, so setPixmap() in
-        # __init__ crashes with "'NoneType' object has no attribute
-        # 'setPixmap'" (Components/Pixmap.py line 26). Store the pixmap
-        # and apply it in onLayoutFinish, when the instance exists.
         self._icon_pixmap = loadPNG(os.path.join(base, "icon.png"))
         self["icon"] = Pixmap()
-        self.onLayoutFinish.append(self._apply_icon)
-        self._menu_data = []
-        for key, title, desc, pill, accent in self.MENU_ITEMS:
-            accent_png = loadPNG(os.path.join(base, "accents", accent))
-            self._menu_data.append((title, desc, pill, self._icon_pixmap, accent_png))
-        self["menu"] = List(self._menu_data)
+        self._pix = []
+        for key, png, title, hint in self.MENU_ITEMS:
+            off = loadPNG(os.path.join(base, "buttons", png + ".png"))
+            on = loadPNG(os.path.join(base, "buttons", png + "_on.png"))
+            self._pix.append((off, on))
+        for i, item in enumerate(self.MENU_ITEMS):
+            self["b%d" % i] = Pixmap()
+            self["t%d" % i] = Label(item[2])
+        self["hint"] = Label("")
         self["status"] = Label(self._status_text())
+        self._index = 0
+        # Pixmap.setPixmap needs the widget instance, which exists only after layout.
+        self.onLayoutFinish.append(self._apply_icon)
+        self.onLayoutFinish.append(self._paint)
         self._timer = None
         self._download_result = None
-        self._download_kind = ""
+        self._variant = "motor"
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions", "DirectionActions"],
             {
@@ -125,15 +129,24 @@ class Online4TechEPGScreen(Screen):
                 "yellow": self.key_settings,
                 "blue": self.key_status,
                 "red": self.close,
-                "up": self.key_up,
-                "down": self.key_down,
+                "left": self.key_next,
+                "right": self.key_prev,
+                "up": self.key_prev,
+                "down": self.key_next,
             }, -1)
 
     def _apply_icon(self):
-        # Runs after layout, when self["icon"].instance exists.
-        icon_widget = self["icon"]
-        if self._icon_pixmap is not None and getattr(icon_widget, "instance", None) is not None:
-            icon_widget.setPixmap(self._icon_pixmap)
+        widget = self["icon"]
+        if self._icon_pixmap is not None and getattr(widget, "instance", None) is not None:
+            widget.setPixmap(self._icon_pixmap)
+
+    def _paint(self):
+        for i, (off, on) in enumerate(self._pix):
+            widget = self["b%d" % i]
+            png = on if i == self._index else off
+            if png is not None and getattr(widget, "instance", None) is not None:
+                widget.setPixmap(png)
+        self["hint"].setText(self.MENU_ITEMS[self._index][3])
 
     def _status_text(self):
         cfg = config.plugins.Online4TechEPG
@@ -148,39 +161,45 @@ class Online4TechEPGScreen(Screen):
     def _refresh_status(self):
         self["status"].setText(self._status_text())
 
-    def key_up(self):
-        # Sources.List has no up()/down() on the receiver — move .index.
-        menu = self["menu"]
-        if menu.index > 0:
-            menu.index = menu.index - 1
+    def key_next(self):
+        self._index = (self._index + 1) % len(self.MENU_ITEMS)
+        self._paint()
 
-    def key_down(self):
-        menu = self["menu"]
-        if menu.index < len(self._menu_data) - 1:
-            menu.index = menu.index + 1
-
-    def _selected_key(self):
-        index = self["menu"].index
-        return self.MENU_ITEMS[index][0]
+    def key_prev(self):
+        self._index = (self._index - 1) % len(self.MENU_ITEMS)
+        self._paint()
 
     def key_ok(self):
-        key = self._selected_key()
-        if key == "settings":
-            self.key_settings()
-        elif key == "status":
-            self.key_status()
+        key = self.MENU_ITEMS[self._index][0]
+        if key == "channels":
+            self._choose_channels()
         elif key == "install_epg":
             self._install_epg()
+        elif key == "language":
+            self._choose_language()
         elif key == "update_all":
             self._update_all()
-        elif key == "channels":
-            self._confirm_channels()
 
     def key_settings(self):
         self.session.open(EPGSettingsScreen)
 
     def key_status(self):
         self.session.open(EPGStatusScreen)
+
+    # ---- language choice
+    def _choose_language(self):
+        self.session.openWithCallback(
+            self._language_chosen, ChoiceBox, title="لغة دليل البرامج",
+            list=[("عربي", "ar"), ("English", "en")])
+
+    def _language_chosen(self, choice):
+        if not choice:
+            return
+        cfg = config.plugins.Online4TechEPG
+        cfg.epg_lang.value = choice[1]
+        cfg.epg_lang.save()
+        self._refresh_status()
+        self._install_epg()
 
     def _install_epg(self, then_open_epgimport=False):
         # Reading the newest files from GitHub can take a few seconds; do it in a thread and poll.
@@ -254,10 +273,21 @@ class Online4TechEPGScreen(Screen):
             pass
         return None
 
-    def _confirm_channels(self):
+    # ---- channel list choice (3 files)
+    def _choose_channels(self):
+        self.session.openWithCallback(
+            self._channels_chosen, ChoiceBox, title="اختار ملف القنوات",
+            list=[("نايل سات فقط", "nilesat"),
+                  ("الـ 7 أقمار (نايل سات، بلغاريا سات، يوتلسات 7، هوتبيرد، يوتلسات 16، أسترا 19، بدر)", "sats7"),
+                  ("المتحرك - كل الأقمار", "motor")])
+
+    def _channels_chosen(self, choice):
+        if not choice:
+            return
+        self._variant = choice[1]
         self.session.openWithCallback(
             self._channels_confirmed, MessageBox,
-            "هيتم استبدال بوكيهات القنوات بقايمة Online4Tech.\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟",
+            "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split(" (")[0],
             MessageBox.TYPE_YESNO)
 
     def _channels_confirmed(self, answer):
@@ -292,7 +322,7 @@ class Online4TechEPGScreen(Screen):
                 "تعذر تحميل قايمة القنوات.\n%s\n\nتأكد أن النت شغال وجرب تاني." % message,
                 MessageBox.TYPE_ERROR, timeout=15)
             return
-        ok2, message2, backup = engine.install_channel_archive()
+        ok2, message2, backup = engine.install_channel_archive(variant=self._variant)
         cfg = config.plugins.Online4TechEPG
         if ok2:
             cfg.last_channels_update.value = self._now_text()
@@ -373,7 +403,7 @@ class EPGStatusScreen(Screen):
         <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
         <eLabel position="120,180" size="1680,700" backgroundColor="#FF0E2238" zPosition="-5" />
         <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.2.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.3.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
     </screen>"""
 
