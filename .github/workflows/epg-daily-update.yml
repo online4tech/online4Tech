@@ -46,12 +46,26 @@ jobs:
             --output=/tmp/guides/{site}.xml \
             --maxConnections=3
 
+      - name: Grab fresh guides (Shahid/MBC group, Rotana)
+        # a failing site must not stop the other guides from being published
+        continue-on-error: true
+        working-directory: /tmp/epg-tool
+        run: |
+          npm run grab --- \
+            --sites=shahid.mbc.net,rotana.net \
+            --lang=ar \
+            --output=/tmp/guides/{site}.xml \
+            --maxConnections=5
+
       - name: Remap channel ids to Online4Tech ids
         run: |
           python3 epg/scripts/remap-epg-ids.py \
             --mapping epg/scripts/id-mapping.json \
             --input-dir /tmp/guides \
-            --output-dir epg/guides
+            --output-dir epg/guides \
+            --pack epg/o4t-epg-nilesat-ar.channels.xml \
+            --pack epg/o4t-epg-allsats.channels.xml \
+            --pack epg/o4t-epg-nilesat-en.channels.xml
 
       - name: Commit updated guides
         run: |
