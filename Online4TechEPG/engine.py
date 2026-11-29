@@ -2,9 +2,13 @@
 # Online4Tech EPG - engine (downloads + installs)
 # Pure logic, no Enigma2 UI imports at module level so it can be
 # tested on a plain Python interpreter.
+import json
 import os
 import shutil
+import tarfile
+import tempfile
 import threading
+import time
 import zipfile
 
 try:
@@ -20,14 +24,18 @@ EPGIMPORT_DIR = "/etc/epgimport"
 ENIGMA2_DIR = "/etc/enigma2"
 TMP_DIR = "/tmp"
 
-# Channel files are published by Online4Tech on GitHub. They do not
-# exist yet (Liam is preparing the channel file) - the plugin shows a
-# clear error until they are published at these paths.
-CHANNEL_URLS = {
-    "nilesat": "https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/channels-nilesat.zip",
-    "sats7": "https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/channels-7sats.zip",
-    "motor": "https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/channels-motor.zip",
-}
+# Everything below is read from the Online4Tech repository on GitHub, so
+# new EPG sources and a new channel list reach the receiver without a new
+# plugin release. The bundled copies are only the offline fallback.
+REPO_RAW = "https://raw.githubusercontent.com/online4tech/online4Tech/main/"
+EPG_REMOTE_DIR = REPO_RAW + "epg/"
+COVERAGE_URL = EPG_REMOTE_DIR + "coverage.json"
+COVERAGE_CACHE = "/tmp/o4t-epg-coverage.json"
+# The Online4Tech channel list (same archive install_channels.sh uses).
+CHANNEL_ARCHIVE_URL = ("https://github.com/online4tech/Enigma2-Chanal-List-BYRomeh/raw/refs/heads/main/"
+                       "channels_backup_openATV_Enigma2-Chanal-List-BYRomeh.tar.gz")
+CHANNEL_ARCHIVE_PATH = "/tmp/o4t-channels.tar.gz"
+BACKUP_PREFIX = "/etc/enigma2-backup-online4tech-"
 
 # Which bundled EPG files to install, per language and scope choice.
 # Scope "nilesat" installs the Nilesat-only files; scope "allsats"
@@ -107,44 +115,6 @@ def install_channels_zip(zip_path):
     return True, "Installed %d files." % len(names)
 
 
-def install_epg_sources(language, scope="allsats"):
-    """Copy the bundled EPGImport sources/channels XMLs for the chosen
-    language and scope to /etc/epgimport. Removes our other o4t-epg-*
-    files first, so one scope/language cannot double-import Nilesat.
-    Returns (ok, message, installed_list)."""
-    lang_files = EPG_FILES.get(language, EPG_FILES["ar"])
-    files = lang_files.get(scope)
-    if files is None:
-        scope = "allsats"
-        files = lang_files["allsats"]
-    try:
-        if not os.path.isdir(EPGIMPORT_DIR):
-            os.makedirs(EPGIMPORT_DIR)
-    except (IOError, OSError) as e:
-        return False, "Cannot create /etc/epgimport: %s" % e, []
-    for name in os.listdir(EPGIMPORT_DIR):
-        if name.startswith("o4t-epg-") and name not in files:
-            try:
-                os.remove(os.path.join(EPGIMPORT_DIR, name))
-            except (IOError, OSError):
-                pass
-    installed = []
-    missing = []
-    for name in files:
-        src = os.path.join(EPG_BUNDLED_DIR, name)
-        if not os.path.isfile(src):
-            missing.append(name)
-            continue
-        try:
-            shutil.copyfile(src, os.path.join(EPGIMPORT_DIR, name))
-            installed.append(name)
-        except (IOError, OSError) as e:
-            return False, "Copy failed (%s): %s" % (name, e), installed
-    if missing:
-        return False, "Missing bundled files: %s" % ", ".join(missing), installed
-    return True, "Installed %d EPG files." % len(installed), installed
-
-
 def count_channels(xml_path):
     """Count <channel> entries in an EPGImport channels XML file."""
     try:
@@ -176,3 +146,186 @@ def epg_status(language, scope="allsats"):
         elif name.endswith(".channels.xml"):
             status["channels"] += count_channels(path)
     return status
+
+
+# ---------------------------------------------------------------- channel list
+def _safe_member(member):
+    name = member.name
+    if name.startswith("/") or ".." in name.split("/"):
+        return False
+    return member.isfile() or member.isdir()
+
+
+def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, backup_prefix=BACKUP_PREFIX):
+    """Install the channel list from a .tar.gz backup (bouquets only, like install_channels.sh):
+    bouquets.tv, bouquets.radio and userbouquet.* are copied; lamedb and the receiver settings are NOT
+    touched. The current /etc/enigma2 is copied to a backup folder first.
+    Returns (ok, message, backup_dir)."""
+    if not os.path.isfile(path) or not tarfile.is_tarfile(path):
+        return False, "Channel list file is missing or not a valid archive.", ""
+    tmp = tempfile.mkdtemp(prefix="o4t-ch-")
+    try:
+        tf = tarfile.open(path, "r:*")
+        members = tf.getmembers()
+        for m in members:
+            if not _safe_member(m):
+                return False, "Unsafe entry in channel list: %s" % m.name, ""
+        tf.extractall(tmp, members=[m for m in members if m.isfile() or m.isdir()])
+        tf.close()
+        src = None
+        for root, _dirs, files in os.walk(tmp):
+            if "bouquets.tv" in files:
+                src = root
+                break
+        if src is None:
+            return False, "bouquets.tv not found in the archive. Nothing was changed.", ""
+        bouquets = [f for f in os.listdir(src) if f.startswith("userbouquet.")]
+        if not bouquets:
+            return False, "No userbouquet files in the archive. Nothing was changed.", ""
+        backup = backup_prefix + time.strftime("%Y%m%d-%H%M%S")
+        try:
+            if os.path.isdir(enigma2_dir):
+                shutil.copytree(enigma2_dir, backup)
+        except (IOError, OSError, shutil.Error) as e:
+            return False, "Could not back up the current channels (%s). Nothing was changed." % e, ""
+        count = 0
+        for name in ["bouquets.tv", "bouquets.radio"] + bouquets:
+            f = os.path.join(src, name)
+            if os.path.isfile(f):
+                shutil.copyfile(f, os.path.join(enigma2_dir, name))
+                count += 1
+        try:
+            from enigma import eDVBDB
+            eDVBDB.getInstance().reloadBouquets()
+        except Exception:
+            pass
+        return True, "Installed %d bouquet files." % count, backup
+    except (tarfile.TarError, IOError, OSError) as e:
+        return False, "Install failed: %s" % e, ""
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+# ---------------------------------------------------------------- EPG files from GitHub
+def _valid_epg_xml(text, kind):
+    """kind: 'sources' or 'channels'. True when text parses and has entries."""
+    try:
+        import xml.etree.ElementTree as ET
+        root = ET.fromstring(text)
+    except Exception:
+        return False
+    if kind == "sources":
+        return root.tag == "sources" and len(root.findall(".//source")) > 0
+    return root.tag == "channels" and len(root.findall("channel")) > 0
+
+
+def filter_local_sources(text):
+    """Drop <source> entries that read a local file which does not exist on this receiver
+    (e.g. /etc/epgimport/ziko_epg/*.xml when that package is not installed): they would only
+    produce import errors. Returns (new_text, skipped_count)."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(text)
+    skipped = 0
+    for cat in root.findall("sourcecat"):
+        for src in list(cat.findall("source")):
+            url = (src.findtext("url") or "").strip()
+            if url.startswith("/") and not os.path.isfile(url):
+                cat.remove(src)
+                skipped += 1
+    out = ET.tostring(root, encoding="utf-8")
+    if not isinstance(out, str):
+        out = out.decode("utf-8")
+    return "<?xml version='1.0' encoding='utf-8'?>\n" + out + "\n", skipped
+
+
+def _fetch_text(url, timeout=40):
+    try:
+        req = Request(url, headers={"User-Agent": "Online4TechEPG/1.2"})
+        response = urlopen(req, timeout=timeout)
+        data = response.read()
+        response.close()
+        return data.decode("utf-8") if not isinstance(data, str) else data
+    except Exception:
+        return None
+
+
+def install_epg_sources(language, scope="allsats", remote=True, epgimport_dir=None):
+    """Install the EPGImport sources/channels files for the chosen language and scope into
+    /etc/epgimport. With remote=True the newest files are read from GitHub; any file that cannot
+    be fetched (or is invalid) falls back to the copy bundled in the plugin. Sources that read a
+    missing local file are left out. Removes our other o4t-epg-* files first, so one scope/language
+    cannot double-import Nilesat.
+    Returns (ok, message, installed_list); the message says where the files came from."""
+    target = epgimport_dir or EPGIMPORT_DIR
+    lang_files = EPG_FILES.get(language, EPG_FILES["ar"])
+    files = lang_files.get(scope)
+    if files is None:
+        scope = "allsats"
+        files = lang_files["allsats"]
+    try:
+        if not os.path.isdir(target):
+            os.makedirs(target)
+    except (IOError, OSError) as e:
+        return False, "Cannot create %s: %s" % (target, e), []
+    for name in os.listdir(target):
+        if name.startswith("o4t-epg-") and name not in files:
+            try:
+                os.remove(os.path.join(target, name))
+            except (IOError, OSError):
+                pass
+    installed, from_web, skipped_total = [], 0, 0
+    for name in files:
+        kind = "sources" if name.endswith(".sources.xml") else "channels"
+        text = None
+        if remote:
+            text = _fetch_text(EPG_REMOTE_DIR + name)
+            if text is not None and _valid_epg_xml(text, kind):
+                from_web += 1
+            else:
+                text = None
+        if text is None:
+            src = os.path.join(EPG_BUNDLED_DIR, name)
+            try:
+                with open(src, "rb") as fh:
+                    text = fh.read().decode("utf-8")
+            except (IOError, OSError):
+                return False, "Missing file: %s" % name, installed
+        if kind == "sources":
+            try:
+                text, skipped = filter_local_sources(text)
+                skipped_total += skipped
+            except Exception:
+                pass
+        try:
+            with open(os.path.join(target, name), "wb") as out:
+                out.write(text.encode("utf-8"))
+            installed.append(name)
+        except (IOError, OSError) as e:
+            return False, "Write failed (%s): %s" % (name, e), installed
+    msg = "Installed %d EPG files (%d from GitHub, %d bundled)." % (len(installed), from_web, len(installed) - from_web)
+    if skipped_total:
+        msg += " %d local source(s) left out (not on this receiver)." % skipped_total
+    return True, msg, installed
+
+
+# ---------------------------------------------------------------- coverage report
+def fetch_coverage(timeout=25):
+    """Download coverage.json (generated daily on GitHub) to the cache. Returns the dict or None."""
+    text = _fetch_text(COVERAGE_URL, timeout)
+    if text is None:
+        return load_cached_coverage()
+    try:
+        data = json.loads(text)
+        with open(COVERAGE_CACHE, "w") as fh:
+            fh.write(text)
+        return data
+    except Exception:
+        return load_cached_coverage()
+
+
+def load_cached_coverage():
+    try:
+        with open(COVERAGE_CACHE) as fh:
+            return json.load(fh)
+    except Exception:
+        return None

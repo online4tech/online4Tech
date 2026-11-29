@@ -10,6 +10,14 @@
 			<url>https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/guides/elcinema.com.xml</url>
 		</source>
 		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-nilesat-ar.channels.xml">
+			<description>Online4Tech shahid.mbc.net (Shahid / MBC group) — generated daily</description>
+			<url>https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/guides/shahid.mbc.net.xml</url>
+		</source>
+		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-nilesat-ar.channels.xml">
+			<description>Online4Tech rotana.net (Rotana) — generated daily</description>
+			<url>https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/guides/rotana.net.xml</url>
+		</source>
+		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-nilesat-ar.channels.xml">
 			<description>Jawwy TV (AR) — Nilesat</description>
 			<url>https://raw.githubusercontent.com/MOHAMED19OS/XMLTV/main/jawwytv.xml</url>
 		</source>

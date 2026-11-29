@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.1"
+VERSION = "1.2.0"
 
 config.plugins.Online4TechEPG = ConfigSubsection()
 config.plugins.Online4TechEPG.epg_lang = ConfigSelection(
@@ -42,15 +42,11 @@ config.plugins.Online4TechEPG.epg_scope = ConfigSelection(
     choices=[("nilesat", "نايل سات فقط"),
              ("allsats", "كل الأقمار")],
     default="allsats")
-config.plugins.Online4TechEPG.channel_variant = ConfigSelection(
-    choices=[("nilesat", "نايل سات فقط"),
-             ("sats7", "الأقمار السبعة"),
-             ("motor", "متحرك - كل الأقمار")],
-    default="sats7")
 config.plugins.Online4TechEPG.auto_update = ConfigYesNo(default=True)
 config.plugins.Online4TechEPG.update_time = ConfigClock(default=6 * 3600)
 config.plugins.Online4TechEPG.last_channels_update = ConfigText(default="")
 config.plugins.Online4TechEPG.last_epg_update = ConfigText(default="")
+config.plugins.Online4TechEPG.last_refresh = ConfigText(default="")   # epoch seconds of the last background refresh
 
 
 def _is_fhd():
@@ -73,7 +69,7 @@ class Online4TechEPGScreen(Screen):
         </widget>
         <eLabel position="120,900" size="1680,56" backgroundColor="#FF0E2238" zPosition="-5" />
         <widget name="status" position="140,912" size="1640,36" font="Regular;24" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.1" position="120,986" size="200,30" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.2.0" position="120,986" size="200,30" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,986" size="300,30" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel text="أخضر: تنفيذ" position="1150,986" size="300,30" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel text="أصفر: الإعدادات" position="800,986" size="300,30" font="Regular;22" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
@@ -83,39 +79,38 @@ class Online4TechEPGScreen(Screen):
     # (key, title, description, pill, accent png) — keys and order are
     # identical to v1.0; only the display text gained descriptions.
     MENU_ITEMS = [
-        ("channels_nilesat", "تحميل ملف القنوات - نايل سات فقط",
-         "174 تردد - 2,853 قناة - نايل سات 7W و 8W", "قنوات",
-         "accent_blue.png"),
-        ("channels_sats7", "تحميل ملف القنوات - الأقمار السبعة",
-         "682 تردد - 12,225 قناة - 7 أقمار", "قنوات",
-         "accent_gold.png"),
-        ("channels_motor", "تحميل ملف القنوات - متحرك (كل الأقمار)",
-         "1,771 تردد - 27,956 قناة - كل الأقمار", "قنوات",
-         "accent_cyan.png"),
-        ("install_epg", "تثبيت مصادر الـ EPG",
-         "حسب اللغة والنطاق اللي اخترتهم في الإعدادات", "EPG",
+        ("update_all", "حدّث كل حاجة (مصادر الدليل + EPGImport)",
+         "ينزّل أحدث مصادر الدليل من GitHub ويفتح EPGImport للاستيراد", "EPG",
          "accent_green.png"),
-        ("update_epg", "تحديث الـ EPG الآن",
-         "افتح EPGImport واستورد أحدث دليل", "EPG",
+        ("channels", "تحديث قائمة القنوات (Online4Tech)",
+         "ينزّل قايمة القنوات ويحفظ نسخة احتياطية من قنواتك الأول", "قنوات",
+         "accent_blue.png"),
+        ("install_epg", "تثبيت مصادر الـ EPG فقط",
+         "حسب اللغة والنطاق اللي اخترتهم في الإعدادات", "EPG",
          "accent_purple.png"),
         ("settings", "الإعدادات",
-         "اللغة ونسخة القنوات والتحديث التلقائي", "إعدادات",
+         "اللغة والنطاق والتحديث التلقائي اليومي", "إعدادات",
          "accent_amber.png"),
-        ("status", "حالة آخر تحديث",
-         "آخر تحميل للقنوات ولدليل البرامج", "حالة",
+        ("status", "الحالة وتغطية الدليل",
+         "كام قناة ليها دليل (MBC وبين وأوسن وروتانا) وآخر تحديث", "حالة",
          "accent_red.png"),
     ]
 
     def __init__(self, session):
         Screen.__init__(self, session)
         base = os.path.dirname(os.path.abspath(__file__))
-        icon = loadPNG(os.path.join(base, "icon.png"))
+        # v1.1.2 fix (EGAMI crash 2026-11-28 09:44): a Pixmap widget has
+        # no .instance until the screen is laid out, so setPixmap() in
+        # __init__ crashes with "'NoneType' object has no attribute
+        # 'setPixmap'" (Components/Pixmap.py line 26). Store the pixmap
+        # and apply it in onLayoutFinish, when the instance exists.
+        self._icon_pixmap = loadPNG(os.path.join(base, "icon.png"))
         self["icon"] = Pixmap()
-        self["icon"].setPixmapFromFile(os.path.join(base, "icon.png"))
+        self.onLayoutFinish.append(self._apply_icon)
         self._menu_data = []
         for key, title, desc, pill, accent in self.MENU_ITEMS:
             accent_png = loadPNG(os.path.join(base, "accents", accent))
-            self._menu_data.append((title, desc, pill, icon, accent_png))
+            self._menu_data.append((title, desc, pill, self._icon_pixmap, accent_png))
         self["menu"] = List(self._menu_data)
         self["status"] = Label(self._status_text())
         self._timer = None
@@ -133,6 +128,12 @@ class Online4TechEPGScreen(Screen):
                 "up": self.key_up,
                 "down": self.key_down,
             }, -1)
+
+    def _apply_icon(self):
+        # Runs after layout, when self["icon"].instance exists.
+        icon_widget = self["icon"]
+        if self._icon_pixmap is not None and getattr(icon_widget, "instance", None) is not None:
+            icon_widget.setPixmap(self._icon_pixmap)
 
     def _status_text(self):
         cfg = config.plugins.Online4TechEPG
@@ -170,11 +171,10 @@ class Online4TechEPGScreen(Screen):
             self.key_status()
         elif key == "install_epg":
             self._install_epg()
-        elif key == "update_epg":
-            self._update_epg_now()
-        elif key.startswith("channels_"):
-            variant = key.split("_", 1)[1]
-            self._download_channels(variant)
+        elif key == "update_all":
+            self._update_all()
+        elif key == "channels":
+            self._confirm_channels()
 
     def key_settings(self):
         self.session.open(EPGSettingsScreen)
@@ -182,36 +182,65 @@ class Online4TechEPGScreen(Screen):
     def key_status(self):
         self.session.open(EPGStatusScreen)
 
-    def _install_epg(self):
+    def _install_epg(self, then_open_epgimport=False):
+        # Reading the newest files from GitHub can take a few seconds; do it in a thread and poll.
         cfg = config.plugins.Online4TechEPG
-        ok, msg, _installed = engine.install_epg_sources(
-            cfg.epg_lang.value, cfg.epg_scope.value)
+        self._job = None
+        self._then_open = then_open_epgimport
+        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
+
+        def _run():
+            self._job = engine.install_epg_sources(lang, scope)
+        import threading
+        t = threading.Thread(target=_run)
+        t.daemon = True
+        t.start()
+        self._wait_box = self.session.open(
+            MessageBox, "جاري تنزيل أحدث مصادر الدليل من GitHub...",
+            MessageBox.TYPE_INFO, timeout=60)
+        self._timer = eTimer()
+        self._timer.callback.append(self._check_install)
+        self._timer.start(500)
+
+    def _check_install(self):
+        if self._job is None:
+            return
+        self._timer.stop()
+        self._timer = None
+        try:
+            self._wait_box.close()
+        except Exception:
+            pass
+        ok, msg, _installed = self._job
+        cfg = config.plugins.Online4TechEPG
         if ok:
             cfg.last_epg_update.value = self._now_text()
             cfg.last_epg_update.save()
             self._refresh_status()
-            self.session.open(
-                MessageBox,
-                msg + "\n\nافتح بلجن EPGImport واختر مصادر Online4Tech ثم اضغط استيراد.",
-                MessageBox.TYPE_INFO, timeout=10)
+            if self._then_open:
+                if self._open_epgimport():
+                    return
+                msg += "\n\nبلجن EPGImport مش متثبت: ثبته من الفيد (opkg install enigma2-plugin-extensions-epgimport)."
+            else:
+                msg += "\n\nافتح EPGImport واختر مصادر Online4Tech ثم استورد."
+            self.session.open(MessageBox, msg, MessageBox.TYPE_INFO, timeout=12)
         else:
             self.session.open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
 
-    def _update_epg_now(self):
-        # Open EPGImport itself (found by plugin descriptor name) so
-        # the import runs through the real importer, never a home-made
-        # one. If EPGImport is not installed, explain how to get it.
+    def _update_all(self):
+        self._install_epg(then_open_epgimport=True)
+
+    def _open_epgimport(self):
+        # Open EPGImport itself (found by plugin descriptor name) so the import runs through the
+        # real importer, never a home-made one.
         descriptor = self._find_plugin("EPGImport")
         if descriptor is not None and descriptor.fnc is not None:
             try:
                 descriptor.fnc(self.session)
-                return
+                return True
             except Exception:
                 pass
-        self.session.open(
-            MessageBox,
-            "بلجن EPGImport مش متثبت عندك.\nثبته الأول من الفيد (opkg install enigma2-plugin-extensions-epgimport) وبعدها حدّث الـ EPG من جواه.",
-            MessageBox.TYPE_INFO, timeout=15)
+        return False
 
     def _find_plugin(self, name):
         # Imported lazily: not every image (and not the test harness)
@@ -225,22 +254,23 @@ class Online4TechEPGScreen(Screen):
             pass
         return None
 
-    def _download_channels(self, variant):
-        url = engine.CHANNEL_URLS.get(variant)
-        if not url:
-            self.session.open(MessageBox, "نسخة غير معروفة.",
-                              MessageBox.TYPE_ERROR, timeout=5)
+    def _confirm_channels(self):
+        self.session.openWithCallback(
+            self._channels_confirmed, MessageBox,
+            "هيتم استبدال بوكيهات القنوات بقايمة Online4Tech.\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟",
+            MessageBox.TYPE_YESNO)
+
+    def _channels_confirmed(self, answer):
+        if not answer:
             return
-        self._download_kind = variant
         self._download_result = None
-        dest = "/tmp/o4t-channels.zip"
-        engine.download_in_thread(url, dest, self._on_download_done)
+        engine.download_in_thread(engine.CHANNEL_ARCHIVE_URL, engine.CHANNEL_ARCHIVE_PATH, self._on_download_done)
         self._timer = eTimer()
         self._timer.callback.append(self._check_download)
         self._timer.start(500)
-        self.session.open(
-            MessageBox, "جاري تحميل ملف القنوات... انتظر.",
-            MessageBox.TYPE_INFO, timeout=120)
+        self._wait_box = self.session.open(
+            MessageBox, "جاري تحميل قايمة القنوات... انتظر.",
+            MessageBox.TYPE_INFO, timeout=180)
 
     def _on_download_done(self, ok, message):
         self._download_result = (ok, message)
@@ -251,25 +281,30 @@ class Online4TechEPGScreen(Screen):
         if self._timer is not None:
             self._timer.stop()
             self._timer = None
+        try:
+            self._wait_box.close()
+        except Exception:
+            pass
         ok, message = self._download_result
         if not ok:
             self.session.open(
                 MessageBox,
-                "تعذر تحميل ملف القنوات.\n%s\n\nتأكد أن الملف منشور على جيتهاب وأن النت شغال." % message,
+                "تعذر تحميل قايمة القنوات.\n%s\n\nتأكد أن النت شغال وجرب تاني." % message,
                 MessageBox.TYPE_ERROR, timeout=15)
             return
-        ok2, message2 = engine.install_channels_zip("/tmp/o4t-channels.zip")
+        ok2, message2, backup = engine.install_channel_archive()
         cfg = config.plugins.Online4TechEPG
         if ok2:
             cfg.last_channels_update.value = self._now_text()
             cfg.last_channels_update.save()
             self._refresh_status()
             self.session.open(
-                MessageBox, "تم تثبيت ملف القنوات.\n%s" % message2,
-                MessageBox.TYPE_INFO, timeout=10)
+                MessageBox,
+                "تم تثبيت قايمة القنوات.\n%s\nالنسخة القديمة: %s\n\nلو القنوات ما ظهرتش اعمل ريستارت للواجهة." % (message2, backup),
+                MessageBox.TYPE_INFO, timeout=20)
         else:
-            self.session.open(MessageBox, message2,
-                              MessageBox.TYPE_ERROR, timeout=10)
+            self.session.open(MessageBox, message2 + "\nمفيش حاجة اتغيرت.",
+                              MessageBox.TYPE_ERROR, timeout=12)
 
     def _now_text(self):
         import time
@@ -281,12 +316,12 @@ class EPGSettingsScreen(Screen, ConfigListScreen):
         <eLabel position="0,0" size="1920,1080" backgroundColor="#FF081826" zPosition="-10" />
         <eLabel position="0,0" size="1920,4" backgroundColor="#FFF7B500" zPosition="1" />
         <eLabel text="إعدادات Online4Tech EPG" position="1180,30" size="680,64" font="Regular;44" foregroundColor="#FFFFD21F" backgroundColor="#FF081826" halign="right" transparent="1" />
-        <eLabel text="لغة الدليل ونطاقه ونسخة القنوات والتحديث التلقائي اليومي" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
+        <eLabel text="لغة الدليل ونطاقه والتحديث التلقائي اليومي" position="300,104" size="1580,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
         <widget name="config" position="120,180" size="1680,470" font="Regular;30" foregroundColor="#FFFFFFFF" backgroundColor="#FF081826" backgroundColorSelected="#FF0284C7" foregroundColorSelected="#FFFFFFFF" transparent="1" itemHeight="90" scrollbarMode="showOnDemand" />
         <eLabel position="120,670" size="1680,140" backgroundColor="#FF0E2238" zPosition="-5" />
         <eLabel text="يتم حفظ الإعدادات عند الضغط على الزر الأخضر." position="140,690" size="1640,40" font="Regular;24" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="التحديث التلقائي يجلب دليلاً جديداً كل يوم في الوقت المحدد أعلاه." position="140,740" size="1640,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF0E2238" halign="right" transparent="1" />
+        <eLabel text="التحديث التلقائي بيجيب أحدث مصادر الدليل من GitHub يوميًا في الوقت المحدد، واستيراد الدليل نفسه من EPGImport." position="140,740" size="1640,40" font="Regular;24" foregroundColor="#FFCBD5E1" backgroundColor="#FF0E2238" halign="right" transparent="1" />
         <eLabel text="أخضر: حفظ" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#FF16A34A" backgroundColor="#FF081826" halign="right" transparent="1" />
         <eLabel text="أحمر: إغلاق بدون حفظ" position="1150,1010" size="300,40" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
     </screen>"""
@@ -314,7 +349,6 @@ class EPGSettingsScreen(Screen, ConfigListScreen):
         return [
             getConfigListEntry("لغة الـ EPG (نايل سات)", cfg.epg_lang),
             getConfigListEntry("نطاق الـ EPG (قمر واحد / كل الأقمار)", cfg.epg_scope),
-            getConfigListEntry("نسخة ملف القنوات الافتراضية", cfg.channel_variant),
             getConfigListEntry("التحديث التلقائي اليومي", cfg.auto_update),
             getConfigListEntry("وقت التحديث التلقائي", cfg.update_time),
         ]
@@ -339,7 +373,7 @@ class EPGStatusScreen(Screen):
         <eLabel position="120,158" size="1680,3" backgroundColor="#FFF7B500" zPosition="1" />
         <eLabel position="120,180" size="1680,700" backgroundColor="#FF0E2238" zPosition="-5" />
         <widget name="info" position="160,200" size="1600,660" font="Regular;28" foregroundColor="#FFFFFFFF" backgroundColor="#FF0E2238" halign="right" transparent="1" />
-        <eLabel text="الإصدار 1.1" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
+        <eLabel text="الإصدار 1.2.0" position="120,1010" size="200,40" font="Regular;20" foregroundColor="#FF64748B" backgroundColor="#FF081826" halign="left" transparent="1" />
         <eLabel text="أحمر: إغلاق" position="1500,1010" size="300,40" font="Regular;22" foregroundColor="#FFFF5252" backgroundColor="#FF081826" halign="right" transparent="1" />
     </screen>"""
 
@@ -349,6 +383,21 @@ class EPGStatusScreen(Screen):
         self["actions"] = ActionMap(
             ["OkCancelActions", "ColorActions"],
             {"cancel": self.close, "red": self.close}, -1)
+        self.onLayoutFinish.append(self._load_coverage)
+
+    def _load_coverage(self):
+        import threading
+        def _run():
+            engine.fetch_coverage()
+        t = threading.Thread(target=_run)
+        t.daemon = True
+        t.start()
+        self._cov_timer = eTimer()
+        self._cov_timer.callback.append(self._cov_done)
+        self._cov_timer.start(4000, True)
+
+    def _cov_done(self):
+        self["info"].setText(self._info_text())
 
     def _info_text(self):
         cfg = config.plugins.Online4TechEPG
@@ -370,7 +419,86 @@ class EPGStatusScreen(Screen):
             "آخر تثبيت لمصادر EPG: %s" % (
                 cfg.last_epg_update.value or "لم يتم بعد"),
         ]
+        cov = engine.load_cached_coverage()
+        if cov:
+            lines.append("")
+            lines.append("تغطية الدليل (آخر تقرير من GitHub):")
+            try:
+                for pack, d in sorted(cov.get("packs", {}).items()):
+                    lines.append("%s: %s من %s قناة ليها برامج" % (
+                        pack, d.get("with_epg", 0), d.get("channels", 0)))
+                    for grp, g in sorted(d.get("groups", {}).items()):
+                        lines.append("   %s: %s/%s" % (grp, g.get("with_epg", 0), g.get("channels", 0)))
+            except Exception:
+                pass
+        else:
+            lines.append("")
+            lines.append("تقرير التغطية: بيتحمل أول ما تعمل تحديث")
         return "\n".join(lines)
+
+
+def _refresh_due(cfg, now=None):
+    import time
+    now = now if now is not None else time.time()
+    if not cfg.auto_update.value:
+        return False
+    try:
+        last = float(cfg.last_refresh.value or 0)
+    except ValueError:
+        last = 0
+    if now - last < 20 * 3600:
+        return False
+    try:
+        hh, mm = cfg.update_time.value[0], cfg.update_time.value[1]
+    except Exception:
+        hh, mm = 6, 0
+    lt = time.localtime(now)
+    return (lt.tm_hour, lt.tm_min) >= (hh, mm)
+
+
+class _AutoRefresh(object):
+    """Background daily refresh: re-installs the newest EPG sources and the coverage report."""
+    def __init__(self):
+        self.timer = eTimer()
+        self.timer.callback.append(self.tick)
+        self.busy = False
+
+    def start(self):
+        self.timer.start(30 * 60 * 1000, False)
+        self.tick()
+
+    def tick(self):
+        cfg = config.plugins.Online4TechEPG
+        if self.busy or not _refresh_due(cfg):
+            return
+        self.busy = True
+        lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
+        import threading
+
+        def _run():
+            try:
+                ok = engine.install_epg_sources(lang, scope)[0]
+                engine.fetch_coverage()
+                if ok:
+                    import time
+                    cfg.last_refresh.value = str(int(time.time()))
+                    cfg.last_refresh.save()
+            except Exception:
+                pass
+            self.busy = False
+        t = threading.Thread(target=_run)
+        t.daemon = True
+        t.start()
+
+
+_auto = None
+
+
+def autostart(reason, **kwargs):
+    global _auto
+    if reason == 0 and _auto is None:
+        _auto = _AutoRefresh()
+        _auto.start()
 
 
 def main(session, **kwargs):
@@ -383,4 +511,5 @@ def Plugins(**kwargs):
         description="ملف القنوات + دليل البرامج EPG - نايل سات و 7 أقمار",
         where=PluginDescriptor.WHERE_PLUGINMENU,
         icon="icon.png",
-        fnc=main)]
+        fnc=main),
+        PluginDescriptor(where=PluginDescriptor.WHERE_AUTOSTART, fnc=autostart)]
