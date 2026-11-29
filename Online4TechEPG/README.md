@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.3.1_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.3.1_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.3.1_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.3.0)
+- `plugin.py` — الواجهة والقوائم (v1.3.1)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -38,3 +38,7 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 
 - واجهة جديدة: 4 أزرار دائرية (تحميل ملف القنوات، تحميل الـ EPG، عربي/English، تحديث الـ EPG) بدل القايمة اللي كانت بتظهر فاضية.
 - تحميل ملف القنوات بيفتح قايمة اختيار: نايل سات فقط / الـ 7 أقمار / المتحرك (كل الأقمار). الاختيار بيتم بفلترة بوكيهات الأرشيف الموجود، وبيحمّل البوكيهات بس (مش lamedb).
+
+## 1.3.1
+
+- إصلاح: الشاشة كانت بتظهر أزرار بس من غير خلفية ولا كتابة، لأن ألوان السكن كانت شفافة (في Enigma2 القيمة FF شفافة تمامًا). اتصلحت وأضفنا خط Tajawal.
