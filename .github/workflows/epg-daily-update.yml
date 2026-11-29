@@ -67,10 +67,13 @@ jobs:
             --pack epg/o4t-epg-allsats.channels.xml \
             --pack epg/o4t-epg-nilesat-en.channels.xml
 
+      - name: Write the coverage report (shown inside the plugin)
+        run: python3 epg/scripts/coverage.py --epg-dir epg --out epg/coverage.json
+
       - name: Commit updated guides
         run: |
           git config user.name "Online4Tech EPG"
           git config user.email "epg@online4tech"
-          git add epg/guides
+          git add epg/guides epg/coverage.json
           git diff --cached --quiet || git commit -m "EPG daily update $(date -u +%Y-%m-%d)"
           git push
