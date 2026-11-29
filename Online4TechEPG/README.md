@@ -8,7 +8,7 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk https://github.com/online4tech/online4Tech/releases/download/online4tech-epg-v1.2.0/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
