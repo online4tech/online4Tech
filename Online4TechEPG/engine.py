@@ -156,7 +156,42 @@ def _safe_member(member):
     return member.isfile() or member.isdir()
 
 
-def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, backup_prefix=BACKUP_PREFIX):
+# Which satellite bouquets each channel-list choice installs. The archive has one ciefp_* bouquet per
+# satellite, so the three choices are made by filtering it (None = everything).
+CHANNEL_VARIANTS = {
+    "nilesat": ["userbouquet.ciefp_7w.tv"],
+    "sats7": ["userbouquet.ciefp_7w.tv", "userbouquet.ciefp_2e_bulgariasat1.tv",
+              "userbouquet.ciefp_7e_eutelsat.tv", "userbouquet.ciefp_13e_hotbird.tv",
+              "userbouquet.ciefp_16e_eutelsat.tv", "userbouquet.ciefp_19e_astra.tv",
+              "userbouquet.ciefp_26e_badr.tv"],
+    "motor": None,
+}
+_ALWAYS_KEEP = ("userbouquet.LastScanned.tv", "userbouquet.favourites.tv")
+
+
+def filter_bouquets_tv(text, keep):
+    """Return bouquets.tv text with only the bouquets in `keep` (plus Last Scanned / Favourites).
+    A #DESCRIPTION line stays with the #SERVICE line before it. keep=None returns text unchanged."""
+    if keep is None:
+        return text
+    allowed = set(keep) | set(_ALWAYS_KEEP)
+    out, skip_desc = [], False
+    for line in text.splitlines():
+        if line.startswith("#SERVICE") and "FROM BOUQUET" in line:
+            name = line.split('"')[1] if '"' in line else ""
+            skip_desc = name not in allowed
+            if not skip_desc:
+                out.append(line)
+        elif line.startswith("#DESCRIPTION") and skip_desc:
+            skip_desc = False
+        else:
+            skip_desc = False
+            out.append(line)
+    return "\n".join(out) + "\n"
+
+
+def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, backup_prefix=BACKUP_PREFIX,
+                            variant="motor"):
     """Install the channel list from a .tar.gz backup (bouquets only, like install_channels.sh):
     bouquets.tv, bouquets.radio and userbouquet.* are copied; lamedb and the receiver settings are NOT
     touched. The current /etc/enigma2 is copied to a backup folder first.
@@ -179,7 +214,9 @@ def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, 
                 break
         if src is None:
             return False, "bouquets.tv not found in the archive. Nothing was changed.", ""
-        bouquets = [f for f in os.listdir(src) if f.startswith("userbouquet.")]
+        keep = CHANNEL_VARIANTS.get(variant)
+        bouquets = [f for f in os.listdir(src) if f.startswith("userbouquet.")
+                    and (keep is None or f in keep or f in _ALWAYS_KEEP)]
         if not bouquets:
             return False, "No userbouquet files in the archive. Nothing was changed.", ""
         backup = backup_prefix + time.strftime("%Y%m%d-%H%M%S")
@@ -192,7 +229,13 @@ def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, 
         for name in ["bouquets.tv", "bouquets.radio"] + bouquets:
             f = os.path.join(src, name)
             if os.path.isfile(f):
-                shutil.copyfile(f, os.path.join(enigma2_dir, name))
+                if name == "bouquets.tv":
+                    with open(f, "rb") as fh:
+                        raw = fh.read().decode("utf-8", "replace")
+                    with open(os.path.join(enigma2_dir, name), "wb") as fh:
+                        fh.write(filter_bouquets_tv(raw, keep).encode("utf-8"))
+                else:
+                    shutil.copyfile(f, os.path.join(enigma2_dir, name))
                 count += 1
         try:
             from enigma import eDVBDB

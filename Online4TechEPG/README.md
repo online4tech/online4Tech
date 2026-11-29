@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.2.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.3.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.2.0)
+- `plugin.py` — الواجهة والقوائم (v1.3.0)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -25,10 +25,16 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 من قايمة البلجنات افتح "Online4Tech EPG": حدّث القنوات أو اضغط «حدّث كل حاجة»، وثبّت مصادر الـ EPG حسب اللغة والنطاق من الإعدادات، وحدّث الدليل من EPGImport. الدليل بيتحدث يومياً من جيتهاب.
 
 
-## الجديد في 1.2.0
+## الجديد في 1.3.0
 
 - زر «حدّث كل حاجة»: ينزّل أحدث مصادر الدليل من GitHub ويفتح EPGImport.
 - تحديث القنوات بنسخة احتياطية وتأكيد قبل الاستبدال.
 - تحديث تلقائي يومي في الخلفية.
 - شاشة الحالة بتعرض تقرير تغطية الدليل (MBC وbeIN وOSN وروتانا).
 - حدود: مفيش مصدر مجاني يغطي beIN وOSN كاملين، والدليل من 2 لـ 4 أيام.
+
+
+## 1.3.0
+
+- واجهة جديدة: 4 أزرار دائرية (تحميل ملف القنوات، تحميل الـ EPG، عربي/English، تحديث الـ EPG) بدل القايمة اللي كانت بتظهر فاضية.
+- تحميل ملف القنوات بيفتح قايمة اختيار: نايل سات فقط / الـ 7 أقمار / المتحرك (كل الأقمار). الاختيار بيتم بفلترة بوكيهات الأرشيف الموجود، وبيحمّل البوكيهات بس (مش lamedb).
