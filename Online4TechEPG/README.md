@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.4.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.4.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.4.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.4.0)
+- `plugin.py` — الواجهة والقوائم (v1.5.0)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -48,3 +48,7 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 - إصلاح كراش تحديث الـ EPG (RuntimeError: Modal open are allowed only from a screen): مفيش رسالة انتظار بتتقفل من التايمر، والتقدم بيظهر في شريط الحالة.
 - تحديث تلقائي للبلجن نفسه: بيفحص GitHub لما تفتحه وبيعرض التحديث، وبعد التثبيت بيعرض ريستارت الواجهة.
 - التحديث اليومي للـ EPG في الخلفية بقى مش بيكتب الإعدادات من خيط جانبي.
+
+## 1.5.0
+
+- تصميم جديد FHD: كارت بخلفية متدرجة وإضاءة هادية، كروت زجاجية، أزرار بنقطة ملونة، وخط Tajawal. الشاشات التلاتة (الرئيسية والإعدادات والحالة) بنفس الأسلوب.
