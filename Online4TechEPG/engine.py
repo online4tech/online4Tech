@@ -58,6 +58,31 @@ def is_epgimport_installed():
     return os.path.isdir(EPGIMPORT_PLUGIN_DIR)
 
 
+EPGIMPORT_PACKAGE = "enigma2-plugin-extensions-epgimport"
+
+
+def ensure_epgimport(run=None):
+    """Make sure the EPGImport plugin is installed; install it from the feed when missing.
+    Returns (installed, newly_installed, message). `run` is injectable for tests."""
+    if is_epgimport_installed():
+        return True, False, ""
+    import subprocess
+
+    def _run(cmd):
+        p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        out = p.communicate()[0]
+        return p.returncode, out.decode("utf-8", "replace")
+    runner = run or _run
+    try:
+        runner(["opkg", "update"])          # a stale feed index is the usual reason an install fails
+        code, out = runner(["opkg", "install", EPGIMPORT_PACKAGE])
+    except Exception as exc:
+        return False, False, "opkg failed: %s" % exc
+    if is_epgimport_installed():
+        return True, True, ""
+    return False, False, ("opkg install %s failed (code %s): %s" % (EPGIMPORT_PACKAGE, code, out[-200:])).strip()
+
+
 def download(url, dest, timeout=120):
     """Download url to dest. Returns (True, '') or (False, reason)."""
     try:
