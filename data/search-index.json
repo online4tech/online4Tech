@@ -3554,6 +3554,14 @@
     "type": "Page"
   },
   {
+    "title": "data deletion page",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "DreamArabia",
     "description": "تحميل وتثبيت DreamArabia لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/dreamarabia/index.html",
@@ -3917,6 +3925,14 @@
     "title": "OrangeAudio | Online4Tech",
     "description": "تحميل وتثبيت OrangeAudio لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/orangeaudio/index.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "Privacy Policy (English summary)",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -4618,6 +4634,14 @@
     "type": "Page"
   },
   {
+    "title": "الاحتفاظ بالبيانات وحذفها",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "الباقة الأساسية",
     "description": "تفاصيل باقات Ninja IPTV السنوية وطرق التواصل والدفع عبر Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/ninja-iptv.html#plans",
@@ -4637,14 +4661,6 @@
     "title": "الباقة المميزة",
     "description": "تفاصيل باقات Ninja IPTV السنوية وطرق التواصل والدفع عبر Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/ninja-iptv.html#plans",
-    "category": "معلومات",
-    "brand": "Online4Tech",
-    "type": "Page"
-  },
-  {
-    "title": "البيانات التي يقدمها الزائر",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/privacy.html",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -4962,27 +4978,11 @@
     "type": "Page"
   },
   {
-    "title": "التحديثات",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/privacy.html",
-    "category": "معلومات",
-    "brand": "Online4Tech",
-    "type": "Page"
-  },
-  {
     "title": "الرئيسية",
     "description": "Online4Tech Enigma2 Manager — لوحة مساعدة لإدارة أجهزة Enigma2، وتجهيز أوامر SSH وTelnet وفحص التوافق.",
     "url": "https://online4tech.github.io/online4Tech/",
     "category": "معلومات",
     "brand": "Enigma2",
-    "type": "Page"
-  },
-  {
-    "title": "الروابط الخارجية",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/privacy.html",
-    "category": "معلومات",
-    "brand": "Online4Tech",
     "type": "Page"
   },
   {
@@ -5274,6 +5274,22 @@
     "type": "Page"
   },
   {
+    "title": "تواصل معنا",
+    "description": "حذف البيانات — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "تواصل معنا",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "جاري تحويلك إلى مركز الشروحات | Online4Tech",
     "description": "جاري تحويلك إلى مركز الشروحات | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/guides.html",
@@ -5314,6 +5330,22 @@
     "type": "Page"
   },
   {
+    "title": "حذف البيانات",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "حذف البيانات — Online4Tech",
+    "description": "حذف البيانات — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "خارج مصر",
     "description": "تفاصيل باقات Ninja IPTV السنوية وطرق التواصل والدفع عبر Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/ninja-iptv.html#plans",
@@ -5346,16 +5378,8 @@
     "type": "Page"
   },
   {
-    "title": "سياسة الخصوصية",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/privacy.html",
-    "category": "معلومات",
-    "brand": "Online4Tech",
-    "type": "Page"
-  },
-  {
-    "title": "سياسة الخصوصية | Online4Tech",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
+    "title": "سياسة الخصوصية — Online4Tech",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/privacy.html",
     "category": "معلومات",
     "brand": "Online4Tech",
@@ -5418,6 +5442,22 @@
     "type": "Page"
   },
   {
+    "title": "كيف تطلب حذف بياناتك",
+    "description": "حذف البيانات — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "كيف نستخدم بياناتك؟",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "كيف يعمل؟",
     "description": "ثبت جميع إضافات Enigma2 من خلال Online4Tech Installer بأمر واحد فقط.",
     "url": "https://online4tech.github.io/online4Tech/downloads/installer-center/index.html",
@@ -5437,6 +5477,22 @@
     "title": "لوحة إدارة المحتوى | Online4Tech",
     "description": "لوحة إدارة المحتوى | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/content-control/index.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "ما البيانات التي نجمعها؟",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "ماذا يحدث بعد طلبك",
+    "description": "حذف البيانات — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -5479,6 +5535,14 @@
     "url": "https://online4tech.github.io/online4Tech/index.html",
     "category": "معلومات",
     "brand": "Enigma2",
+    "type": "Page"
+  },
+  {
+    "title": "مشاركة البيانات",
+    "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
+    "url": "https://online4tech.github.io/online4Tech/privacy.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
     "type": "Page"
   },
   {
@@ -6336,14 +6400,6 @@
     "category": "ملفات",
     "brand": "Online4Tech",
     "type": "Channels"
-  },
-  {
-    "title": "ملفات تعريف الارتباط والتحليلات",
-    "description": "سياسة الخصوصية لموقع Online4Tech.",
-    "url": "https://online4tech.github.io/online4Tech/privacy.html",
-    "category": "ملفات",
-    "brand": "Online4Tech",
-    "type": "Page"
   },
   {
     "title": "نسخ الباك أب",
