@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-29 11:37 UTC",
+ "generated": "2026-11-30 13:02 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 362,
+   "with_epg": 316,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     72,
+     71,
      117
     ],
     "OSN": [
-     25,
+     18,
      47
     ],
     "Rotana": [
@@ -25,18 +25,18 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 353,
+   "with_epg": 305,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     65,
+     64,
      116
     ],
     "OSN": [
-     25,
+     18,
      61
     ],
     "Rotana": [
@@ -47,7 +47,7 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 127,
+   "with_epg": 111,
    "groups": {
     "MBC": [
      20,
@@ -58,7 +58,7 @@
      18
     ],
     "OSN": [
-     15,
+     10,
      33
     ],
     "Rotana": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8584,
-   "from": "20261127",
-   "to": "20261130"
+   "programmes": 8430,
+   "from": "20261128",
+   "to": "20261201"
   },
   "beinsports.com": {
    "channels": 54,
-   "programmes": 4628,
-   "from": "20261129",
-   "to": "20261201"
+   "programmes": 4735,
+   "from": "20261130",
+   "to": "20261202"
   },
   "elcinema.com": {
-   "channels": 185,
-   "programmes": 4011,
-   "from": "20261129",
-   "to": "20261130"
+   "channels": 212,
+   "programmes": 8442,
+   "from": "20261130",
+   "to": "20261201"
   },
   "osn.com": {
-   "channels": 137,
-   "programmes": 18228,
-   "from": "20261128",
-   "to": "20261130"
+   "channels": 22,
+   "programmes": 1434,
+   "from": "20261129",
+   "to": "20261201"
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 1009,
-   "from": "20261128",
-   "to": "20261130"
+   "programmes": 1033,
+   "from": "20261129",
+   "to": "20261201"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 5757,
-   "from": "20261128",
-   "to": "20261201"
+   "programmes": 6049,
+   "from": "20261129",
+   "to": "20261202"
   }
  }
 }
