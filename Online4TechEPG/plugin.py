@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.6.0"
+VERSION = "1.6.1"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -283,6 +283,9 @@ class Online4TechEPGScreen(Screen):
         self._job_box = None
         self._job_done = None
         self._new_version = ""
+        self._queue = []
+        self._qtimer = eTimer()
+        self._qtimer.callback.append(self._drain)
         self._poll = eTimer()
         self._poll.callback.append(self._poll_tick)
         self._first = eTimer()
@@ -307,6 +310,35 @@ class Online4TechEPGScreen(Screen):
     @staticmethod
     def _btn(png):
         return {"channels": "channels", "epg": "epg", "lang": "language", "refresh": "update"}[png]
+
+    # ---- deferred, retried window opening: a window must never be opened from inside a timer callback
+    # while Enigma2 is switching dialogs ("Modal open are allowed only from a screen" crash).
+    def _later(self, fn):
+        self._queue.append([fn, 0])
+        if not self._qtimer.isActive():
+            self._qtimer.start(250, True)
+
+    def _later_open(self, cls, *args, **kw):
+        self._later(lambda: self.session.open(cls, *args, **kw))
+
+    def _later_cb(self, callback, cls, *args, **kw):
+        self._later(lambda: self.session.openWithCallback(callback, cls, *args, **kw))
+
+    def _drain(self):
+        if not self._queue:
+            return
+        item = self._queue[0]
+        try:
+            item[0]()
+            self._queue.pop(0)
+        except RuntimeError:
+            item[1] += 1
+            if item[1] >= 6:
+                self._queue.pop(0)
+        except Exception:
+            self._queue.pop(0)
+        if self._queue:
+            self._qtimer.start(500, True)
 
     def _schedule_update_check(self):
         self._first.start(1500, True)
@@ -381,7 +413,7 @@ class Online4TechEPGScreen(Screen):
 
     # ---- language choice
     def _choose_language(self):
-        self.session.openWithCallback(
+        self._later_cb(
             self._language_chosen, ChoiceBox, title="لغة دليل البرامج",
             list=[("عربي", "ar"), ("English", "en")])
 
@@ -427,7 +459,7 @@ class Online4TechEPGScreen(Screen):
         try:
             done(result)
         except Exception as e:
-            self.session.open(MessageBox, "حصل خطأ: %s" % e, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(MessageBox, "حصل خطأ: %s" % e, MessageBox.TYPE_ERROR, timeout=10)
 
     def _install_epg(self, then_open_epgimport=True):
         cfg = config.plugins.Online4TechEPG
@@ -440,18 +472,18 @@ class Online4TechEPGScreen(Screen):
 
     def _install_done(self, result):
         if isinstance(result, Exception):
-            self.session.open(MessageBox, "تعذر تحديث الدليل: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(MessageBox, "تعذر تحديث الدليل: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
             return
         (ei_ok, ei_new, ei_msg), (ok, msg, _installed) = result
         if not ok:
-            self.session.open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
             return
         cfg = config.plugins.Online4TechEPG
         cfg.last_epg_update.value = self._now_text()
         cfg.last_epg_update.save()
         self._refresh_status()
         if not ei_ok:
-            self.session.open(
+            self._later_open(
                 MessageBox,
                 "المصادر اتحدّثت، بس بلجن EPGImport مش متثبت ومقدرتش أثبته تلقائي.\n%s\n\nثبّته من الفيد وافتحه للاستيراد." % ei_msg,
                 MessageBox.TYPE_ERROR, timeout=20)
@@ -461,7 +493,7 @@ class Online4TechEPGScreen(Screen):
         if self._open_epgimport():
             self["status"].setText("تم تحديث المصادر - افتح الاستيراد من EPGImport")
             return
-        self.session.openWithCallback(
+        self._later_cb(
             self._restart_gui, MessageBox,
             "المصادر اتحدّثت وEPGImport متثبت، بس محتاج ريستارت للواجهة عشان يظهر.\nتعمل ريستارت دلوقتي؟",
             MessageBox.TYPE_YESNO)
@@ -485,7 +517,7 @@ class Online4TechEPGScreen(Screen):
         if isinstance(result, Exception) or not result:
             return
         self._new_version = result
-        self.session.openWithCallback(
+        self._later_cb(
             self._update_confirmed, MessageBox,
             "فيه نسخة جديدة من البلجن: %s (عندك %s).\nتحدّث دلوقتي؟ الواجهة هتعمل ريستارت بعد التحديث." % (result, VERSION),
             MessageBox.TYPE_YESNO)
@@ -498,19 +530,19 @@ class Online4TechEPGScreen(Screen):
 
     def _update_done(self, result):
         if isinstance(result, Exception):
-            self.session.open(MessageBox, "فشل التحديث: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(MessageBox, "فشل التحديث: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
             return
         ok, msg = result
         if ok:
-            self.session.openWithCallback(self._restart_gui, MessageBox,
+            self._later_cb(self._restart_gui, MessageBox,
                                           "تم تحديث البلجن. اعمل ريستارت للواجهة دلوقتي؟", MessageBox.TYPE_YESNO)
         else:
-            self.session.open(MessageBox, "فشل التحديث. مفيش حاجة اتغيرت.\n%s" % msg, MessageBox.TYPE_ERROR, timeout=12)
+            self._later_open(MessageBox, "فشل التحديث. مفيش حاجة اتغيرت.\n%s" % msg, MessageBox.TYPE_ERROR, timeout=12)
 
     def _restart_gui(self, answer):
         if answer:
             from Screens.Standby import TryQuitMainloop
-            self.session.open(TryQuitMainloop, 3)
+            self._later(lambda: self.session.open(TryQuitMainloop, 3))
 
     def _update_all(self):
         self._install_epg()
@@ -521,7 +553,7 @@ class Online4TechEPGScreen(Screen):
         descriptor = self._find_plugin("EPGImport")
         if descriptor is not None and descriptor.fnc is not None:
             try:
-                descriptor.fnc(self.session)
+                self._later(lambda: descriptor.fnc(self.session))
                 return True
             except Exception:
                 pass
@@ -541,7 +573,7 @@ class Online4TechEPGScreen(Screen):
 
     # ---- channel list choice (3 files)
     def _choose_channels(self):
-        self.session.openWithCallback(
+        self._later_cb(
             self._channels_chosen, ChoiceBox, title="اختار ملف القنوات",
             list=[("نايل سات فقط", "nilesat"),
                   ("الـ 7 أقمار  (7W • 1.9E • 7E • 13E • 16E • 19E • 26E)", "sats7"),
@@ -551,7 +583,7 @@ class Online4TechEPGScreen(Screen):
         if not choice:
             return
         self._variant = choice[1]
-        self.session.openWithCallback(
+        self._later_cb(
             self._channels_confirmed, MessageBox,
             "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split("  (")[0],
             MessageBox.TYPE_YESNO)
@@ -570,7 +602,7 @@ class Online4TechEPGScreen(Screen):
 
     def _channels_done(self, result):
         if isinstance(result, Exception):
-            self.session.open(MessageBox, "تعذر تحميل القنوات: %s" % result, MessageBox.TYPE_ERROR, timeout=12)
+            self._later_open(MessageBox, "تعذر تحميل القنوات: %s" % result, MessageBox.TYPE_ERROR, timeout=12)
             return
         ok, message, backup = result
         cfg = config.plugins.Online4TechEPG
@@ -578,12 +610,12 @@ class Online4TechEPGScreen(Screen):
             cfg.last_channels_update.value = self._now_text()
             cfg.last_channels_update.save()
             self._refresh_status()
-            self.session.open(
+            self._later_open(
                 MessageBox,
                 "تم تثبيت قايمة القنوات.\n%s\nالنسخة القديمة: %s\n\nلو القنوات ما ظهرتش اعمل ريستارت للواجهة." % (message, backup),
                 MessageBox.TYPE_INFO, timeout=20)
         else:
-            self.session.open(MessageBox, "تعذر تحميل/تثبيت القنوات.\n%s\nمفيش حاجة اتغيرت." % message,
+            self._later_open(MessageBox, "تعذر تحميل/تثبيت القنوات.\n%s\nمفيش حاجة اتغيرت." % message,
                               MessageBox.TYPE_ERROR, timeout=15)
 
     def _now_text(self):
