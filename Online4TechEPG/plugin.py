@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.7.0"
+VERSION = "1.8.0"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -293,13 +293,15 @@ class Online4TechEPGScreen(Screen):
         self.onLayoutFinish.append(self._schedule_update_check)
         self._fill()
         self["actions"] = ActionMap(
-            ["OkCancelActions", "ColorActions", "DirectionActions"],
+            ["OkCancelActions", "ColorActions", "DirectionActions", "MenuActions", "NumberActions"],
             {
                 "ok": self.key_ok,
                 "cancel": self.close,
                 "green": self.key_ok,
                 "yellow": self.key_settings,
                 "blue": self.key_status,
+                "menu": self.key_update,
+                "0": self.key_update,
                 "red": self.close,
                 "left": self.key_prev,
                 "right": self.key_next,
@@ -380,7 +382,7 @@ class Online4TechEPGScreen(Screen):
         self["c1v"].setText("نايل سات فقط" if cfg.epg_scope.value == "nilesat" else "كل الأقمار")
         self["c2c"].setText("آخر تحديث للقنوات")
         self["c2v"].setText(cfg.last_channels_update.value[:10] or "لم يتم بعد")
-        self["keys"].setText("أحمر: إغلاق   •   أخضر / OK: تنفيذ   •   أصفر: الإعدادات   •   أزرق: الحالة   •   v%s" % VERSION)
+        self["keys"].setText("أحمر: إغلاق   •   أخضر / OK: تنفيذ   •   أصفر: الإعدادات   •   أزرق: الحالة   •   MENU: تحديث البلجن   •   v%s" % VERSION)
         self["status"].setText("جاهز")
 
     def _refresh_status(self):
@@ -512,6 +514,19 @@ class Online4TechEPGScreen(Screen):
     def _check_update(self):
         self._start_job(lambda: engine.update_available(VERSION), self._update_found,
                         "بشوف لو فيه نسخة جديدة من البلجن...")
+
+    def key_update(self):
+        """MENU key: check for a new plugin version right now and say what was found."""
+        self._start_job(engine.latest_version, self._manual_done, "بشوف لو فيه نسخة جديدة من البلجن...")
+
+    def _manual_done(self, latest):
+        if isinstance(latest, Exception) or not latest:
+            self._later_open(O4TMessageBox, "تعذر الاتصال بـ GitHub عشان أشوف التحديثات.\nتأكد إن النت شغال وجرب تاني.",
+                             O4TMessageBox.TYPE_ERROR)
+        elif engine.version_tuple(latest) > engine.version_tuple(VERSION):
+            self._update_found(latest)
+        else:
+            self._later_open(O4TMessageBox, "أنت على أحدث نسخة (%s)." % VERSION, O4TMessageBox.TYPE_INFO, timeout=6)
 
     def _update_found(self, result):
         if isinstance(result, Exception) or not result:
