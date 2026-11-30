@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.5.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.6.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.6.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.6.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.5.0)
+- `plugin.py` — الواجهة والقوائم (v1.6.0)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -52,3 +52,9 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 ## 1.5.0
 
 - تصميم جديد FHD: كارت بخلفية متدرجة وإضاءة هادية، كروت زجاجية، أزرار بنقطة ملونة، وخط Tajawal. الشاشات التلاتة (الرئيسية والإعدادات والحالة) بنفس الأسلوب.
+
+## 1.6.0
+
+- إصلاح اتجاه الأسهم: اليمين بيروح يمين والشمال شمال.
+- كل الرسايل وقوائم الاختيار بنفس تصميم البلجن.
+- «تحميل الـ EPG» و«تحديث الـ EPG» بيتأكدوا إن EPGImport متثبت (ولو مش موجود بيثبّتوه من الفيد)، وبعد تحديث المصادر بيفتحوا EPGImport للاستيراد الفعلي.

@@ -20,8 +20,6 @@ from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Sources.List import List
 from Plugins.Plugin import PluginDescriptor
-from Screens.ChoiceBox import ChoiceBox
-from Screens.MessageBox import MessageBox
 from Screens.Screen import Screen
 
 try:
@@ -35,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.5.0"
+VERSION = "1.6.0"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -92,6 +90,144 @@ def _is_fhd():
         return True
 
 
+class MessageBox(Screen):
+    """Message / confirmation dialog in the plugin's design (same call shape as Screens.MessageBox)."""
+    TYPE_YESNO, TYPE_INFO, TYPE_ERROR = 0, 1, 2
+    skin = _skin("""<screen name="O4TMessage" position="center,center" size="1100,620" flags="wfNoBorder" backgroundColor="#000000">
+        <ePixmap position="0,0" size="1100,620" pixmap="@I/bg_msg.png" alphatest="blend" zPosition="-10" />
+        <ePixmap position="48,24" size="84,84" pixmap="@I/logo.png" alphatest="blend" zPosition="2" />"""
+        + _lbl("brand1", 150, 28, 330, 70, 52, "#EAF0FF", True, "left")
+        + _lbl("brand2", 454, 28, 130, 70, 52, "#2DD4BF", True, "left")
+        + _lbl("pill", 812, 38, 240, 48, 22, "#C9D6F2")
+        + _lbl("text", 74, 150, 952, 270, 28, "#EAF0FF", False, "center")
+        + '<widget name="pb0" position="200,490" size="330,64" pixmap="@I/btn_channels.png" alphatest="blend" zPosition="2" />'
+        + '<widget name="pb1" position="570,490" size="330,64" pixmap="@I/btn_no.png" alphatest="blend" zPosition="2" />'
+        + _lbl("bt0", 216, 498, 256, 48, 26, "#EAF0FF", True, "right")
+        + _lbl("bt1", 586, 498, 256, 48, 26, "#EAF0FF", True, "right")
+        + "</screen>")
+
+    def __init__(self, session, text="", type=0, timeout=0, **kwargs):
+        Screen.__init__(self, session)
+        self._type = type
+        self._index = 0
+        self["brand1"] = Label("Online4Tech")
+        self["brand2"] = Label("EPG")
+        self["pill"] = Label({0: "تأكيد", 1: "تم", 2: "تنبيه"}.get(type, ""))
+        self["text"] = Label(text)
+        self["pb0"] = Pixmap()
+        self["pb1"] = Pixmap()
+        self["bt0"] = Label("نعم" if type == 0 else "موافق")
+        self["bt1"] = Label("لا" if type == 0 else "")
+        base = lambda n: loadPNG(os.path.join(HERE, "img", n + ".png"))
+        self._pix = [(base("btn_channels"), base("btn_channels_on")), (base("btn_no"), base("btn_no_on"))]
+        self.onLayoutFinish.append(self._paint)
+        self._timer = eTimer()
+        self._timer.callback.append(self._expire)
+        if timeout:
+            self.onLayoutFinish.append(lambda: self._timer.start(int(timeout) * 1000, True))
+        self["actions"] = ActionMap(
+            ["OkCancelActions", "ColorActions", "DirectionActions"],
+            {"ok": self.key_ok, "cancel": self.key_cancel, "green": self.key_yes, "red": self.key_cancel,
+             "left": self.key_prev, "right": self.key_next, "up": self.key_prev, "down": self.key_next}, -1)
+
+    def _paint(self):
+        for i, (off, on) in enumerate(self._pix):
+            widget = self["pb%d" % i]
+            if i == 1 and self._type != 0:
+                if getattr(widget, "instance", None) is not None:
+                    widget.instance.hide()
+                continue
+            png = on if i == self._index else off
+            if png is not None and getattr(widget, "instance", None) is not None:
+                widget.setPixmap(png)
+
+    def key_next(self):
+        if self._type == 0:
+            self._index = (self._index + 1) % 2
+            self._paint()
+
+    key_prev = key_next
+
+    def key_ok(self):
+        self.close(self._index == 0)
+
+    def key_yes(self):
+        self.close(True)
+
+    def key_cancel(self):
+        self.close(False if self._type == 0 else True)
+
+    def _expire(self):
+        self.close(False if self._type == 0 else True)
+
+
+class ChoiceBox(Screen):
+    """Choice dialog in the plugin's design: list of (text, key); closes with the chosen tuple or None."""
+    ROWS = 4
+    skin = _skin("""<screen name="O4TChoice" position="center,center" size="1100,620" flags="wfNoBorder" backgroundColor="#000000">
+        <ePixmap position="0,0" size="1100,620" pixmap="@I/bg_choice.png" alphatest="blend" zPosition="-10" />
+        <ePixmap position="48,24" size="84,84" pixmap="@I/logo.png" alphatest="blend" zPosition="2" />"""
+        + _lbl("brand1", 150, 28, 330, 70, 52, "#EAF0FF", True, "left")
+        + _lbl("brand2", 454, 28, 130, 70, 52, "#2DD4BF", True, "left")
+        + _lbl("pill", 812, 38, 240, 48, 22, "#C9D6F2")
+        + _lbl("title", 44, 126, 1012, 44, 26, "#8FA0C8")
+        + "".join('<widget name="pb%d" position="44,%d" size="1012,76" pixmap="@I/row.png" alphatest="blend" zPosition="2" />' % (i, 180 + i * 92)
+                  + _lbl("bt%d" % i, 70, 180 + i * 92 + 8, 920, 60, 26, "#EAF0FF", True, "right")
+                  for i in range(4))
+        + _lbl("keys", 44, 570, 1012, 30, 20, "#64748B")
+        + "</screen>")
+
+    def __init__(self, session, title="", list=None, **kwargs):
+        Screen.__init__(self, session)
+        self._items = (list or [])[:self.ROWS]
+        self._index = 0
+        self["brand1"] = Label("Online4Tech")
+        self["brand2"] = Label("EPG")
+        self["pill"] = Label("اختيار")
+        self["title"] = Label(title)
+        self["keys"] = Label("OK: اختيار   •   أحمر: رجوع")
+        base = lambda n: loadPNG(os.path.join(HERE, "img", n + ".png"))
+        self._off, self._on = base("row"), base("row_on")
+        for i in range(self.ROWS):
+            self["pb%d" % i] = Pixmap()
+            self["bt%d" % i] = Label(self._items[i][0] if i < len(self._items) else "")
+        self.onLayoutFinish.append(self._paint)
+        self["actions"] = ActionMap(
+            ["OkCancelActions", "ColorActions", "DirectionActions"],
+            {"ok": self.key_ok, "cancel": self.key_cancel, "red": self.key_cancel,
+             "up": self.key_prev, "left": self.key_prev, "down": self.key_next, "right": self.key_next}, -1)
+
+    def _paint(self):
+        for i in range(self.ROWS):
+            widget = self["pb%d" % i]
+            inst = getattr(widget, "instance", None)
+            if inst is None:
+                continue
+            if i >= len(self._items):
+                inst.hide()
+                continue
+            png = self._on if i == self._index else self._off
+            if png is not None:
+                widget.setPixmap(png)
+
+    def key_next(self):
+        if self._items:
+            self._index = (self._index + 1) % len(self._items)
+            self._paint()
+
+    def key_prev(self):
+        if self._items:
+            self._index = (self._index - 1) % len(self._items)
+            self._paint()
+
+    def key_ok(self):
+        self.close(self._items[self._index] if self._items else None)
+
+    def key_cancel(self):
+        self.close(None)
+
+
+
 class Online4TechEPGScreen(Screen):
     # Card layout (1500x820, centred) in the style of a modern glass UI; every text is a Label widget and
     # every shape is a pre-rendered PNG, so it renders the same on any skin.
@@ -119,11 +255,11 @@ class Online4TechEPGScreen(Screen):
         ("channels", "channels", "تحميل ملف القنوات",
          "اختار: نايل سات فقط، أو الـ 7 أقمار، أو المتحرك. بيتحفظ نسخة من قنواتك الأول."),
         ("install_epg", "epg", "تحميل الـ EPG",
-         "بينزّل مصادر دليل البرامج حسب اللغة والنطاق، وبعدها استورد من EPGImport."),
+         "بيتأكد إن EPGImport متثبت (ولو مش موجود بيثبّته)، بينزّل المصادر وبعدها بيفتح EPGImport للاستيراد."),
         ("language", "lang", "عربي / English",
          "اختار لغة الدليل: عربي أو إنجليزي، وبيتثبّت على طول."),
         ("update_all", "refresh", "تحديث الـ EPG",
-         "بينزّل أحدث المصادر من GitHub ويفتح EPGImport عشان يستورد البرامج."),
+         "بينزّل أحدث المصادر من GitHub ويفتح EPGImport عشان تستورد البرامج فعليًا."),
     ]
 
     def __init__(self, session):
@@ -162,8 +298,8 @@ class Online4TechEPGScreen(Screen):
                 "yellow": self.key_settings,
                 "blue": self.key_status,
                 "red": self.close,
-                "left": self.key_next,
-                "right": self.key_prev,
+                "left": self.key_prev,
+                "right": self.key_next,
                 "up": self.key_prev,
                 "down": self.key_next,
             }, -1)
@@ -293,32 +429,52 @@ class Online4TechEPGScreen(Screen):
         except Exception as e:
             self.session.open(MessageBox, "حصل خطأ: %s" % e, MessageBox.TYPE_ERROR, timeout=10)
 
-    def _install_epg(self, then_open_epgimport=False):
+    def _install_epg(self, then_open_epgimport=True):
         cfg = config.plugins.Online4TechEPG
-        self._then_open = then_open_epgimport
         lang, scope = cfg.epg_lang.value, cfg.epg_scope.value
-        self._start_job(lambda: engine.install_epg_sources(lang, scope), self._install_done,
-                        "جاري تنزيل أحدث مصادر الدليل من GitHub...")
+
+        def _work():
+            ei = engine.ensure_epgimport()          # install EPGImport first when it is missing
+            return ei, engine.install_epg_sources(lang, scope)
+        self._start_job(_work, self._install_done, "بتأكد إن EPGImport متثبت وبنزّل أحدث مصادر الدليل...")
 
     def _install_done(self, result):
         if isinstance(result, Exception):
             self.session.open(MessageBox, "تعذر تحديث الدليل: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
             return
-        ok, msg, _installed = result
-        cfg = config.plugins.Online4TechEPG
-        if ok:
-            cfg.last_epg_update.value = self._now_text()
-            cfg.last_epg_update.save()
-            self._refresh_status()
-            if self._then_open:
-                if self._open_epgimport():
-                    return
-                msg += "\n\nبلجن EPGImport مش متثبت: ثبته من الفيد (opkg install enigma2-plugin-extensions-epgimport)."
-            else:
-                msg += "\n\nافتح EPGImport واختر مصادر Online4Tech ثم استورد."
-            self.session.open(MessageBox, msg, MessageBox.TYPE_INFO, timeout=12)
-        else:
+        (ei_ok, ei_new, ei_msg), (ok, msg, _installed) = result
+        if not ok:
             self.session.open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
+            return
+        cfg = config.plugins.Online4TechEPG
+        cfg.last_epg_update.value = self._now_text()
+        cfg.last_epg_update.save()
+        self._refresh_status()
+        if not ei_ok:
+            self.session.open(
+                MessageBox,
+                "المصادر اتحدّثت، بس بلجن EPGImport مش متثبت ومقدرتش أثبته تلقائي.\n%s\n\nثبّته من الفيد وافتحه للاستيراد." % ei_msg,
+                MessageBox.TYPE_ERROR, timeout=20)
+            return
+        if ei_new:
+            self._reload_plugins()          # make the freshly installed plugin visible without a restart
+        if self._open_epgimport():
+            self["status"].setText("تم تحديث المصادر - افتح الاستيراد من EPGImport")
+            return
+        self.session.openWithCallback(
+            self._restart_gui, MessageBox,
+            "المصادر اتحدّثت وEPGImport متثبت، بس محتاج ريستارت للواجهة عشان يظهر.\nتعمل ريستارت دلوقتي؟",
+            MessageBox.TYPE_YESNO)
+
+    @staticmethod
+    def _reload_plugins():
+        try:
+            from Components.PluginComponent import plugins
+            from Tools.Directories import resolveFilename, SCOPE_PLUGINS
+            plugins.clearPluginList()
+            plugins.readPluginList(resolveFilename(SCOPE_PLUGINS))
+        except Exception:
+            pass
 
     # ---- plugin self-update (checked when the screen opens)
     def _check_update(self):
@@ -357,7 +513,7 @@ class Online4TechEPGScreen(Screen):
             self.session.open(TryQuitMainloop, 3)
 
     def _update_all(self):
-        self._install_epg(then_open_epgimport=True)
+        self._install_epg()
 
     def _open_epgimport(self):
         # Open EPGImport itself (found by plugin descriptor name) so the import runs through the
@@ -388,7 +544,7 @@ class Online4TechEPGScreen(Screen):
         self.session.openWithCallback(
             self._channels_chosen, ChoiceBox, title="اختار ملف القنوات",
             list=[("نايل سات فقط", "nilesat"),
-                  ("الـ 7 أقمار (نايل سات، بلغاريا سات، يوتلسات 7، هوتبيرد، يوتلسات 16، أسترا 19، بدر)", "sats7"),
+                  ("الـ 7 أقمار  (7W • 1.9E • 7E • 13E • 16E • 19E • 26E)", "sats7"),
                   ("المتحرك - كل الأقمار", "motor")])
 
     def _channels_chosen(self, choice):
@@ -397,7 +553,7 @@ class Online4TechEPGScreen(Screen):
         self._variant = choice[1]
         self.session.openWithCallback(
             self._channels_confirmed, MessageBox,
-            "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split(" (")[0],
+            "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split("  (")[0],
             MessageBox.TYPE_YESNO)
 
     def _channels_confirmed(self, answer):
