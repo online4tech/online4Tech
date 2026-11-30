@@ -18,10 +18,6 @@
 			<url>https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/guides/rotana.net.xml</url>
 		</source>
 		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-nilesat-ar.channels.xml">
-			<description>Jawwy TV (AR) — Nilesat</description>
-			<url>https://raw.githubusercontent.com/MOHAMED19OS/XMLTV/main/jawwytv.xml</url>
-		</source>
-		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-nilesat-ar.channels.xml">
 			<description>OSN Arabic — MOHAMED19OS (AR)</description>
 			<url>https://raw.githubusercontent.com/MOHAMED19OS/DZ_EPG/main/osnara.xml.xz</url>
 		</source>

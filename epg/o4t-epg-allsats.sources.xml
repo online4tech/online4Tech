@@ -22,10 +22,6 @@
 			<url>https://iptv-org.github.io/epg/guides/en/osn.com.epg.xml</url>
 		</source>
 		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-allsats.channels.xml">
-			<description>Jawwy TV (AR) — Nilesat</description>
-			<url>https://raw.githubusercontent.com/MOHAMED19OS/XMLTV/main/jawwytv.xml</url>
-		</source>
-		<source type="gen_xmltv" nocheck="1" channels="o4t-epg-allsats.channels.xml">
 			<description>Online4Tech bein.com — generated daily</description>
 			<url>https://raw.githubusercontent.com/online4tech/online4Tech/main/epg/guides/bein.com.xml</url>
 		</source>
