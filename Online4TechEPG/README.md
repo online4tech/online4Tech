@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.6.1_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.6.1_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.6.1_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.7.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.7.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.7.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.6.1)
+- `plugin.py` — الواجهة والقوائم (v1.7.0)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -62,3 +62,9 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 ## 1.6.1
 
 - فتح أي نافذة بعد انتهاء التحميل بقى مؤجَّل ومعاد المحاولة، عشان كراش «Modal open are allowed only from a screen» ما يحصلش.
+
+## 1.7.0
+
+- إصلاح النوافذ الفاضية (قايمة اختيار القنوات واللغة والرسايل): Enigma2 كان بيحمّل سكن النظام لأن اسم الكلاس زي اسم شاشة النظام. اتغيّرت الأسماء.
+- فتح EPGImport بعد تحديث المصادر بقى بيدوّر على البلجن بالاسم أو الموديول، ولو ملقاش بيعرض رسالة واضحة.
+- اتشال مصدر Jawwy الميت (404) من قوايم المصادر.

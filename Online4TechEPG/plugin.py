@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.6.1"
+VERSION = "1.7.0"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -90,8 +90,8 @@ def _is_fhd():
         return True
 
 
-class MessageBox(Screen):
-    """Message / confirmation dialog in the plugin's design (same call shape as Screens.MessageBox)."""
+class O4TMessageBox(Screen):
+    """Message / confirmation dialog in the plugin's design."""
     TYPE_YESNO, TYPE_INFO, TYPE_ERROR = 0, 1, 2
     skin = _skin("""<screen name="O4TMessage" position="center,center" size="1100,620" flags="wfNoBorder" backgroundColor="#000000">
         <ePixmap position="0,0" size="1100,620" pixmap="@I/bg_msg.png" alphatest="blend" zPosition="-10" />
@@ -161,7 +161,7 @@ class MessageBox(Screen):
         self.close(False if self._type == 0 else True)
 
 
-class ChoiceBox(Screen):
+class O4TChoiceBox(Screen):
     """Choice dialog in the plugin's design: list of (text, key); closes with the chosen tuple or None."""
     ROWS = 4
     skin = _skin("""<screen name="O4TChoice" position="center,center" size="1100,620" flags="wfNoBorder" backgroundColor="#000000">
@@ -414,7 +414,7 @@ class Online4TechEPGScreen(Screen):
     # ---- language choice
     def _choose_language(self):
         self._later_cb(
-            self._language_chosen, ChoiceBox, title="لغة دليل البرامج",
+            self._language_chosen, O4TChoiceBox, title="لغة دليل البرامج",
             list=[("عربي", "ar"), ("English", "en")])
 
     def _language_chosen(self, choice):
@@ -459,7 +459,7 @@ class Online4TechEPGScreen(Screen):
         try:
             done(result)
         except Exception as e:
-            self._later_open(MessageBox, "حصل خطأ: %s" % e, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(O4TMessageBox, "حصل خطأ: %s" % e, O4TMessageBox.TYPE_ERROR, timeout=10)
 
     def _install_epg(self, then_open_epgimport=True):
         cfg = config.plugins.Online4TechEPG
@@ -472,11 +472,11 @@ class Online4TechEPGScreen(Screen):
 
     def _install_done(self, result):
         if isinstance(result, Exception):
-            self._later_open(MessageBox, "تعذر تحديث الدليل: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(O4TMessageBox, "تعذر تحديث الدليل: %s" % result, O4TMessageBox.TYPE_ERROR, timeout=10)
             return
         (ei_ok, ei_new, ei_msg), (ok, msg, _installed) = result
         if not ok:
-            self._later_open(MessageBox, msg, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(O4TMessageBox, msg, O4TMessageBox.TYPE_ERROR, timeout=10)
             return
         cfg = config.plugins.Online4TechEPG
         cfg.last_epg_update.value = self._now_text()
@@ -484,9 +484,9 @@ class Online4TechEPGScreen(Screen):
         self._refresh_status()
         if not ei_ok:
             self._later_open(
-                MessageBox,
+                O4TMessageBox,
                 "المصادر اتحدّثت، بس بلجن EPGImport مش متثبت ومقدرتش أثبته تلقائي.\n%s\n\nثبّته من الفيد وافتحه للاستيراد." % ei_msg,
-                MessageBox.TYPE_ERROR, timeout=20)
+                O4TMessageBox.TYPE_ERROR, timeout=20)
             return
         if ei_new:
             self._reload_plugins()          # make the freshly installed plugin visible without a restart
@@ -494,9 +494,9 @@ class Online4TechEPGScreen(Screen):
             self["status"].setText("تم تحديث المصادر - افتح الاستيراد من EPGImport")
             return
         self._later_cb(
-            self._restart_gui, MessageBox,
+            self._restart_gui, O4TMessageBox,
             "المصادر اتحدّثت وEPGImport متثبت، بس محتاج ريستارت للواجهة عشان يظهر.\nتعمل ريستارت دلوقتي؟",
-            MessageBox.TYPE_YESNO)
+            O4TMessageBox.TYPE_YESNO)
 
     @staticmethod
     def _reload_plugins():
@@ -518,9 +518,9 @@ class Online4TechEPGScreen(Screen):
             return
         self._new_version = result
         self._later_cb(
-            self._update_confirmed, MessageBox,
+            self._update_confirmed, O4TMessageBox,
             "فيه نسخة جديدة من البلجن: %s (عندك %s).\nتحدّث دلوقتي؟ الواجهة هتعمل ريستارت بعد التحديث." % (result, VERSION),
-            MessageBox.TYPE_YESNO)
+            O4TMessageBox.TYPE_YESNO)
 
     def _update_confirmed(self, answer):
         if not answer:
@@ -530,14 +530,14 @@ class Online4TechEPGScreen(Screen):
 
     def _update_done(self, result):
         if isinstance(result, Exception):
-            self._later_open(MessageBox, "فشل التحديث: %s" % result, MessageBox.TYPE_ERROR, timeout=10)
+            self._later_open(O4TMessageBox, "فشل التحديث: %s" % result, O4TMessageBox.TYPE_ERROR, timeout=10)
             return
         ok, msg = result
         if ok:
-            self._later_cb(self._restart_gui, MessageBox,
-                                          "تم تحديث البلجن. اعمل ريستارت للواجهة دلوقتي؟", MessageBox.TYPE_YESNO)
+            self._later_cb(self._restart_gui, O4TMessageBox,
+                                          "تم تحديث البلجن. اعمل ريستارت للواجهة دلوقتي؟", O4TMessageBox.TYPE_YESNO)
         else:
-            self._later_open(MessageBox, "فشل التحديث. مفيش حاجة اتغيرت.\n%s" % msg, MessageBox.TYPE_ERROR, timeout=12)
+            self._later_open(O4TMessageBox, "فشل التحديث. مفيش حاجة اتغيرت.\n%s" % msg, O4TMessageBox.TYPE_ERROR, timeout=12)
 
     def _restart_gui(self, answer):
         if answer:
@@ -548,33 +548,35 @@ class Online4TechEPGScreen(Screen):
         self._install_epg()
 
     def _open_epgimport(self):
-        # Open EPGImport itself (found by plugin descriptor name) so the import runs through the
-        # real importer, never a home-made one.
-        descriptor = self._find_plugin("EPGImport")
-        if descriptor is not None and descriptor.fnc is not None:
-            try:
-                self._later(lambda: descriptor.fnc(self.session))
-                return True
-            except Exception:
-                pass
-        return False
+        """Open the real EPGImport plugin (so the import runs through the real importer).
+        Looks the plugin up by name (spaces/case ignored) or by module, then falls back to importing it."""
+        fnc = self._epgimport_entry()
+        if fnc is None:
+            return False
+        self._later(lambda: fnc(self.session))
+        return True
 
-    def _find_plugin(self, name):
-        # Imported lazily: not every image (and not the test harness)
-        # provides Components.PluginComponent at module import time.
+    def _epgimport_entry(self):
         try:
             from Components.PluginComponent import plugins
-            for descriptor in plugins.getPlugins(PluginDescriptor.WHERE_PLUGINMENU):
-                if descriptor.name == name:
-                    return descriptor
+            for where in (PluginDescriptor.WHERE_PLUGINMENU, PluginDescriptor.WHERE_EXTENSIONSMENU):
+                for d in plugins.getPlugins(where):
+                    name = str(getattr(d, "name", "")).replace(" ", "").lower()
+                    mod = str(getattr(getattr(d, "fnc", None), "__module__", ""))
+                    if d.fnc is not None and (name == "epgimport" or "EPGImport" in mod):
+                        return d.fnc
         except Exception:
             pass
-        return None
+        try:
+            from Plugins.Extensions.EPGImport import plugin as ep
+            return getattr(ep, "main", None) or getattr(ep, "start_import", None)
+        except Exception:
+            return None
 
     # ---- channel list choice (3 files)
     def _choose_channels(self):
         self._later_cb(
-            self._channels_chosen, ChoiceBox, title="اختار ملف القنوات",
+            self._channels_chosen, O4TChoiceBox, title="اختار ملف القنوات",
             list=[("نايل سات فقط", "nilesat"),
                   ("الـ 7 أقمار  (7W • 1.9E • 7E • 13E • 16E • 19E • 26E)", "sats7"),
                   ("المتحرك - كل الأقمار", "motor")])
@@ -584,9 +586,9 @@ class Online4TechEPGScreen(Screen):
             return
         self._variant = choice[1]
         self._later_cb(
-            self._channels_confirmed, MessageBox,
+            self._channels_confirmed, O4TMessageBox,
             "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split("  (")[0],
-            MessageBox.TYPE_YESNO)
+            O4TMessageBox.TYPE_YESNO)
 
     def _channels_confirmed(self, answer):
         if not answer:
@@ -602,7 +604,7 @@ class Online4TechEPGScreen(Screen):
 
     def _channels_done(self, result):
         if isinstance(result, Exception):
-            self._later_open(MessageBox, "تعذر تحميل القنوات: %s" % result, MessageBox.TYPE_ERROR, timeout=12)
+            self._later_open(O4TMessageBox, "تعذر تحميل القنوات: %s" % result, O4TMessageBox.TYPE_ERROR, timeout=12)
             return
         ok, message, backup = result
         cfg = config.plugins.Online4TechEPG
@@ -611,12 +613,12 @@ class Online4TechEPGScreen(Screen):
             cfg.last_channels_update.save()
             self._refresh_status()
             self._later_open(
-                MessageBox,
+                O4TMessageBox,
                 "تم تثبيت قايمة القنوات.\n%s\nالنسخة القديمة: %s\n\nلو القنوات ما ظهرتش اعمل ريستارت للواجهة." % (message, backup),
-                MessageBox.TYPE_INFO, timeout=20)
+                O4TMessageBox.TYPE_INFO, timeout=20)
         else:
-            self._later_open(MessageBox, "تعذر تحميل/تثبيت القنوات.\n%s\nمفيش حاجة اتغيرت." % message,
-                              MessageBox.TYPE_ERROR, timeout=15)
+            self._later_open(O4TMessageBox, "تعذر تحميل/تثبيت القنوات.\n%s\nمفيش حاجة اتغيرت." % message,
+                              O4TMessageBox.TYPE_ERROR, timeout=15)
 
     def _now_text(self):
         import time
