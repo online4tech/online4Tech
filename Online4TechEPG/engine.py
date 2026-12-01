@@ -183,15 +183,22 @@ def _safe_member(member):
     return member.isfile() or member.isdir()
 
 
-# Which satellite bouquets each channel-list choice installs. The archive has one ciefp_* bouquet per
-# satellite, so the three choices are made by filtering it (None = everything).
+# Channel list: the live bouquet files of the Online4Tech channel repo (one userbouquet per satellite).
+CHANNEL_RAW = "https://raw.githubusercontent.com/online4tech/Enigma2-Chanal-List-BYRomeh/main/"
+_NILESAT = ["userbouquet.nilesat.tv", "userbouquet.dbe01.tv", "userbouquet.dbe081_1_1_1_1_1.tv",
+            "userbouquet.ec_eutelsat_7w.tv", "userbouquet.osn__tv_.tv"]
 CHANNEL_VARIANTS = {
-    "nilesat": ["userbouquet.ciefp_7w.tv"],
-    "sats7": ["userbouquet.ciefp_7w.tv", "userbouquet.ciefp_2e_bulgariasat1.tv",
-              "userbouquet.ciefp_7e_eutelsat.tv", "userbouquet.ciefp_13e_hotbird.tv",
-              "userbouquet.ciefp_16e_eutelsat.tv", "userbouquet.ciefp_19e_astra.tv",
-              "userbouquet.ciefp_26e_badr.tv"],
-    "motor": None,
+    "nilesat": list(_NILESAT),
+    # the 7 fixed satellites: Nilesat 7W, Amos 4W, BulgariaSat 1.9E, Hotbird 13E, Eutelsat 16E,
+    # Astra 23.5E, Arabsat/Badr 26E
+    "sats7": _NILESAT + [
+        "userbouquet.4_0w_amos_3___dror_1___services__tv_.tv",
+        "userbouquet.1_9e_bulgariasat_1___services__tv_.tv",
+        "userbouquet.13_0e_hotbird_13f_13g___services__tv_.tv",
+        "userbouquet.16_0e_ku_band_eutelsat_16a___services__tv_.tv",
+        "userbouquet.23_5e_astra_3b_3c___services__tv_.tv",
+        "userbouquet.26_0e_ku_band_badr_5_7_8___eshail_2___services__tv_.tv"],
+    "motor": None,       # everything listed in the repo's bouquets.tv
 }
 _ALWAYS_KEEP = ("userbouquet.LastScanned.tv", "userbouquet.favourites.tv")
 
@@ -274,6 +281,88 @@ def install_channel_archive(path=CHANNEL_ARCHIVE_PATH, enigma2_dir=ENIGMA2_DIR, 
         return False, "Install failed: %s" % e, ""
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _fetch_bytes(name, timeout=30):
+    from urllib.parse import quote
+    req = Request(CHANNEL_RAW + quote(name), headers={"User-Agent": "Online4TechEPG/1.0"})
+    resp = urlopen(req, timeout=timeout)
+    try:
+        return resp.read()
+    finally:
+        resp.close()
+
+
+def install_channel_set(variant="motor", enigma2_dir=ENIGMA2_DIR, backup_prefix=BACKUP_PREFIX, fetch=None):
+    """Download the chosen channel list (bouquet files) from GitHub and install it. Only bouquets.tv and
+    userbouquet.* are written; lamedb and the receiver settings are not touched, and the current
+    /etc/enigma2 is copied to a backup folder first. Nothing is changed unless every file arrived.
+    Returns (ok, message, backup_dir)."""
+    fetch = fetch or _fetch_bytes
+    try:
+        index = fetch("bouquets.tv")
+    except Exception as exc:
+        return False, "Could not download the channel index: %s" % exc, ""
+    text = index.decode("utf-8", "replace")
+    listed = []
+    for line in text.splitlines():
+        if line.startswith("#SERVICE") and "FROM BOUQUET" in line and '"' in line:
+            name = line.split('"')[1]
+            if name not in listed:
+                listed.append(name)
+    wanted = CHANNEL_VARIANTS.get(variant)
+    names = listed if wanted is None else list(wanted)
+    files, failed = {}, []
+
+    def _one(name):
+        try:
+            data = fetch(name)
+            if data[:5] != b"#NAME" and data[:3] != b"\xef\xbb\xbf":
+                raise ValueError("not a bouquet file")
+            files[name] = data
+        except Exception:
+            failed.append(name)
+    try:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(_one, names))
+    except ImportError:
+        for n in names:
+            _one(n)
+    if wanted is not None and failed:
+        return False, "Could not download: %s. Nothing was changed." % ", ".join(sorted(failed)[:3]), ""
+    if wanted is None and (not files or len(failed) > max(2, len(names) // 10)):
+        return False, "Too many channel files failed to download (%d of %d). Nothing was changed." % (len(failed), len(names)), ""
+    if wanted is None:
+        index_text = text
+    else:
+        index_text = "#NAME User - Bouquets (tv)\n" + "".join(
+            '#SERVICE 1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "%s" ORDER BY bouquet\n' % n for n in names)
+    backup = backup_prefix + time.strftime("%Y%m%d-%H%M%S")
+    n = 1
+    while os.path.exists(backup):
+        n += 1
+        backup = "%s%s-%d" % (backup_prefix, time.strftime("%Y%m%d-%H%M%S"), n)
+    try:
+        if os.path.isdir(enigma2_dir):
+            shutil.copytree(enigma2_dir, backup)
+    except (IOError, OSError, shutil.Error) as exc:
+        return False, "Could not back up the current channels (%s). Nothing was changed." % exc, ""
+    try:
+        for name, data in files.items():
+            with open(os.path.join(enigma2_dir, name), "wb") as fh:
+                fh.write(data)
+        with open(os.path.join(enigma2_dir, "bouquets.tv"), "wb") as fh:
+            fh.write(index_text.encode("utf-8"))
+    except (IOError, OSError) as exc:
+        return False, "Install failed: %s" % exc, backup
+    try:
+        from enigma import eDVBDB
+        eDVBDB.getInstance().reloadBouquets()
+    except Exception:
+        pass
+    note = "" if not failed else " (%d file(s) skipped)" % len(failed)
+    return True, "Installed %d bouquet files%s." % (len(files), note), backup
 
 
 # ---------------------------------------------------------------- EPG files from GitHub
