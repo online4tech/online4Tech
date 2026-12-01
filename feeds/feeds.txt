@@ -1,3 +1,10 @@
+20 12633 V 9599 = 21 4C 1A 87 23 C1 A2 86 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-01 20:23
+130 11611 V 9600 = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G55 Via 1 =  =  = 2026-12-01 21:06
+20 12508 H 9599 = 11 A5 C1 77 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-01 21:10
+130 11187 V 9600 = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 =  =  = 2026-12-01 21:11
+130 12590 V 9600 = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi02 ACB =  =  = 2026-12-01 22:41
+130 11075 V 9600 = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01 ACB =  =  = 2026-12-01 22:44
+130 11642 H 9600 = C1 34 11 06 5A 58 A1 53 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G21 Via1 =  =  = 2026-12-01 23:01
 130 11212 V 7199 = AB BA 20 85 26 12 01 39 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-01 20:58
 160 12512 V 7198 = 22 F6 1A 32 C7 EB 19 CB = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-01 21:42
 130 10829 H 7199 = 94 6A 9C 9A 58 6F 30 F7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BUK-KAD =  =  = 2026-12-01 18:21
@@ -16,15 +23,11 @@
 130 12525 H 7200 = 4D E9 15 4B 5A 05 DF 3E = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BHC-PRE = EHF European League - =  = 2026-12-01 21:24
 130 10839 H 7199 = FE AF AB 58 8C 12 5D FB = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF ELM AGH HCB =  =  = 2026-12-01 21:25
 130 10847 V 7199 = 53 6D F2 B2 51 02 3C 8F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-IRU-CSM =  =  = 2026-12-01 21:33
-20 12633 V 9599 = 21 4C 1A 87 23 C1 A2 86 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-01 20:23
-130 11611 V 9600 = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G55 Via 1 =  =  = 2026-12-01 21:06
-20 12508 H 9599 = 11 A5 C1 77 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-01 21:10
-130 11187 V 9600 = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 =  =  = 2026-12-01 21:11
 160 11140 H 9874 = E9 FC F9 DE F7 D5 9A 66 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main =  =  = 2026-12-01 20:14
 130 11063 V 9874 = AE 95 10 53 CD 67 64 98 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:2 = uki 1983 SCO-SWE Main =  =  = 2026-12-01 20:19
 100 11247 H 7199 = 08 75 72 EF 54 4E 4C EE = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4:2:0 = SLO-008 Tx 1 =  =  = 2026-12-01 20:20
 130 12606 V 14400 = A4 1D CB 8C 29 65 AE 3C = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-385 ITV MAIN = FIFA Women's World Cup 2027, Qualifiers - Ukraine vs England =  = 2026-12-01 20:28
-130 11686 H 7199 = BC BC 11 89 55 DE DE 11 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-01 21:01
+130 11686 H 7199 = 88 81 AA B3 CC 65 43 74 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-01 21:01
 130 12687 H 7200 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = DFB-Pokal - Holstein Kiel vs Colonia =  = 2026-12-01 19:08
 130 11592 H 9874 = A9 E9 21 B3 F2 32 58 7C = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:2 = LK ENC 11 =  =  = 2026-12-01 19:19
 160 10977 H 7200 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 9MHz =  =  = 2026-12-01 20:08
