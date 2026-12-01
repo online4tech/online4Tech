@@ -191,13 +191,50 @@ rm -f "$INSTALL_LOG"
 success "Temporary files cleaned."
 echo ""
 
-# 7. Restart Enigma2
+# 7. Post-install success banner
+FILES_COUNT=$(find "$PLUGIN_DIR" -type f 2>/dev/null | wc -l)
 divider
-echo -e "${GREEN}         Online4Tech Channels ${PLUGIN_VERSION} installed successfully!         ${NC}"
-echo -e "${CYAN}               Restarting Enigma2, please wait...               ${NC}"
+echo -e "${GREEN}[OK] Online4Tech Channels installed successfully!${NC}"
+echo "Version: ${PLUGIN_VERSION}"
+echo "Path: ${PLUGIN_DIR}"
+echo "Files: ${FILES_COUNT}"
+echo ""
+echo "    #####          ##  ##                  ###  #######             #"
+echo "   ##  ###         ##                      ###    ##                #"
+echo "  ##    ##  #####  ##  ## ######  #####   # ##    ##   ####   ####  #####"
+echo "  ##    ##  ## ##  ##  ## ### ##  ##  ## ## ##    ##  ##  ## ##     ## ##"
+echo "  ##    ##  #   #  ##  ## ##  ##  ###### #  ##    ##  ###### ##     #   #"
+echo "   ##  ###  #   #  ##  ## ##  ##  ##     ######   ##  ##     ##     #   #"
+echo "    #####   #   #  ##  ## ##  ##  #####     ##    ##   #####  ####  #   #"
+echo ""
+echo "╔══════════════════════════════════════════════════════╗"
+echo "║                                                      ║"
+echo "║              JOIN US ON TELEGRAM                     ║"
+echo "║                                                      ║"
+echo "╠══════════════════════════════════════════════════════╣"
+echo "║                                                      ║"
+echo "║   Main Channel:      @Online4tech                    ║"
+echo "║                      https://t.me/Online4tech       ║"
+echo "║                                                      ║"
+echo "║   Support:           @O4TSUPPORT_BOT                 ║"
+echo "║                      https://t.me/O4TSUPPORT_BOT    ║"
+echo "║                                                      ║"
+echo "║   Developer:         @ARomeh                         ║"
+echo "║                      https://t.me/ARomeh             ║"
+echo "║                                                      ║"
+echo "╚══════════════════════════════════════════════════════╝"
+echo ""
 divider
 
-sleep 3
+# 8. Restart Enigma2 (10-second countdown)
+echo ">>> Restarting Enigma2 in 10 seconds:"
+for i in 10 9 8 7 6 5 4 3 2 1; do
+    echo "   $i..."
+    sleep 1
+done
+echo "   Restarting now!"
+echo ""
+
 if command -v systemctl >/dev/null 2>&1; then
     systemctl restart enigma2
 else
