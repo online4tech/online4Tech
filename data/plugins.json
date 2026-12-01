@@ -46,7 +46,8 @@
       ],
       "rating": 0,
       "downloads": {
-        "repository": "https://github.com/online4tech/online4Tech"
+        "repository": "https://github.com/online4tech/online4Tech",
+        "githubRelease": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-channels-1.0"
       },
       "featured": true,
       "thumbnail": "images/plugins/online4tech-channels/thumbnail.webp",
