@@ -1,25 +1,25 @@
-130 11083 H 9700 = FF DB D1 AB 20 1E 84 C2 = CHL-SUI-FRI-SKE = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-FRI-SKE =  =  = 2026-12-01 22:44
-130 11686 H 7200 = 88 81 AA B3 CC 65 43 74 = MRC003-MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-01 22:44
-130 10830 V 7200 = 6A CB 22 57 53 73 C7 8D = EHF-ELM-LIM-HAF = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-LIM-HAF =  =  = 2026-12-01 22:44
-130 12526 H 7200 = 4D E9 15 4B 5A 05 DF 3E = EHF-ELM-BHC-PRE = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BHC-PRE =  =  = 2026-12-01 22:44
-130 10848 V 7200 = 53 6D F2 B2 51 02 3C 8F = EHF-ELM-IRU-CSM = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-IRU-CSM =  =  = 2026-12-01 22:44
-130 10839 H 7200 = FE AF AB 58 8C 12 5D FB = EHF ELM AGU HCB = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF ELM AGU HCB =  =  = 2026-12-01 22:44
-130 12591 V 9600 = 54 C1 23 38 A1 64 1A 1F = FI02 ACB = HotBird 13F/13G ( 13E ) = 4:2:0 = FI02 ACB =  =  = 2026-12-01 22:44
-70 11778 H 30000 = CA 11 FE D9 0C 01 1A 27 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-01 22:44
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-01 22:44
-130 10811 H 7200 = 35 6F A3 47 5E 05 20 83 = EHF-ELM-SES-SAV = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-SES-SAV =  =  = 2026-12-01 22:44
-130 10820 V 7200 = 64 1F 12 95 D3 AD 58 D8 = EHF-ELM-KAR-TOR = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-KAR-TOR =  =  = 2026-12-01 22:44
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-01 22:44
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-01 22:44
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-01 22:44
-130 11063 V 9875 = AE 95 10 53 CD 67 64 98 = uki 1983 SCO-SWE Main = HotBird 13F/13G ( 13E ) = 4:2:2 = uki 1983 SCO-SWE Main =  =  = 2026-12-01 22:44
-130 11068 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-01 22:44
-130 11108 H 9700 = FF FB D1 CB 20 1E 84 C2 = CHL GER MAN HCD = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL GER MAN HCD =  =  = 2026-12-01 22:44
-130 11592 H 9875 = A9 E9 21 B3 F2 32 58 7C = LK ENC 11 = HotBird 13F/13G ( 13E ) = 4:2:2 = LK ENC 11 =  =  = 2026-12-01 22:44
-160 10978 H 7200 = 20 25 AE F3 EA 52 02 3E = F6-2 9MHz = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 9MHz =  =  = 2026-12-01 22:44
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-01 22:44
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-01 22:44
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-01 22:44
+130 11083 H 9700 = FF DB D1 AB 20 1E 84 C2 = CHL-SUI-FRI-SKE = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-FRI-SKE =  =  = 2026-12-01 23:14
+130 10830 V 7200 = 6A CB 22 57 53 73 C7 8D = EHF-ELM-LIM-HAF = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-LIM-HAF =  =  = 2026-12-01 23:14
+130 12526 H 7200 = 4D E9 15 4B 5A 05 DF 3E = EHF-ELM-BHC-PRE = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BHC-PRE =  =  = 2026-12-01 23:14
+130 10848 V 7200 = 53 6D F2 B2 51 02 3C 8F = EHF-ELM-IRU-CSM = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-IRU-CSM =  =  = 2026-12-01 23:14
+130 10839 H 7200 = FE AF AB 58 8C 12 5D FB = EHF ELM AGU HCB = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF ELM AGU HCB =  =  = 2026-12-01 23:14
+160 12630 V 7200 = 20 26 AB F1 CD 20 27 14 = Medialink CRO-025/1 = Eutelsat 16D ( 16E ) = 4:2:0 = Medialink CRO-025/1 =  =  = 2026-12-01 23:14
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-01 23:14
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-01 23:14
+130 10811 H 7200 = 35 6F A3 47 5E 05 20 83 = EHF-ELM-SES-SAV = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-SES-SAV =  =  = 2026-12-01 23:14
+130 10820 V 7200 = 64 1F 12 95 D3 AD 58 D8 = EHF-ELM-KAR-TOR = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-KAR-TOR =  =  = 2026-12-01 23:14
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-01 23:14
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-01 23:14
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-01 23:14
+130 11063 V 9875 = AE 95 10 53 CD 67 64 98 = uki 1983 SCO-SWE Main = HotBird 13F/13G ( 13E ) = 4:2:2 = uki 1983 SCO-SWE Main =  =  = 2026-12-01 23:14
+130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-01 23:14
+130 11592 H 9875 = A9 E9 21 B3 F2 32 58 7C = LK ENC 11 = HotBird 13F/13G ( 13E ) = 4:2:2 = LK ENC 11 =  =  = 2026-12-01 23:14
+130 11686 H 7200 = 88 81 AA B3 CC 65 43 74 = MRC003-MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-01 23:14
+160 10978 H 7200 = 20 25 AE F3 EA 52 02 3E = F6-2 9MHz = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 9MHz =  =  = 2026-12-01 23:14
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-01 23:14
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-01 23:14
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-01 23:14
+130 12591 V 9600 = 54 C1 23 38 A1 64 1A 1F = 📡⚽️فید کوپا دل ری اسپانیا🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = FI02 ACB = اتلتیکو بیلبائو🆚️نومانسیا =  = 2026-12-01 22:50
 282 12637 H 9599 = 44 23 A2 09 13 23 32 68 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = M3SATCOM FEED A | Service Provider = COPA DEL REY =  = 2026-12-01 21:44
 130 11200 V 9600 = 44 23 A2 09 13 23 32 68 = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = E115- G65 VIA 2 = CE Europa vs Rayo Vallecano =  = 2026-12-01 21:42
 130 11642 H 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = G21 Via1 = FC Cartagena vs Elche =  = 2026-12-01 21:31
@@ -49,7 +49,6 @@
 130 11187 V 9600 = 54 C1 23 38 A1 64 1A 1F = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = Antequera vs Levante =  = 2026-12-01 19:41
 282 12508 H 9599 = 11 A5 C1 77 34 58 A1 2D = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = E366 Via1 Main | VIPER 40 2024 = COPA DEL REY =  = 2026-12-01 19:40
 130 11611 V 9600 = 11 5A C1 2C 34 58 A1 2D = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = G55 Via 1 = Reus FCR vs Racing Santander =  = 2026-12-01 19:36
-160 10974 V 9600 = AB BA 26 8B DC AE 12 9C = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:2 = POL - 054 Kielce = 📊 4:2:2 ⚠️ | 20.33 Mb/s =  = 2026-12-01 19:34
 130 10848 H 7200 = 58 EA 26 68 5C 72 7D 4B = EHF European League, Round 6,SL Benfica vs TTH Holstebro = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-SLB-TTH = Hot Bird 13.0E =  = 2026-12-01 19:33
 130 11212 V 7199 = AB BA 20 85 26 12 01 39 = Liga Una Seguros Portugal = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN = Vitória vs Sporting Clube de Espinho =  = 2026-12-01 19:28
 130 11592 H 9874 = A9 E9 21 B3 F2 32 58 7C = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:2 = LK ENC 11 =  =  = 2026-12-01 19:19
@@ -88,7 +87,7 @@
 765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = 🏏🏏 = Apstar 7 ( 76.5E ) = 4:2:0 = BT_SES_2_SDI (SES) = SOUTH AFRICA VS BANGLADESH =  = 2026-12-01 12:14
 160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = MYASTRKL-M = ⚽️🌟جوهر دارالتعظیم - دائجون سیتیزن =  = 2026-12-01 11:35
 1005 4173 V 7200 = 6C 00 9D 09 9C 8A E1 07 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M = ⚽️🌟جوهر دارالتعظیم - دائجون سیتیزن =  = 2026-12-01 11:35
-160 11189 H 7200 = E7 B7 FF 9D 9A B1 A8 F3 = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-2 = ⚽️🌟بوریرام یونایتد - کیوتو سانگا =  = 2026-12-01 11:34
+160 11189 H 7200 = E7 B7 FF 9D 9A B1 A8 F3 = AFC Champions League Elite Round 6,Buriram United vs Kyoto Sanga FC = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-2 = ⚽️ =  = 2026-12-01 11:27
 160 11142 H 7200 = 8B F9 87 0B CF 26 77 6C = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = Fi02_NE2 = ⚽️ =  = 2026-12-01 09:09
 160 11153 H 7200 = 2C 24 BF 0F 91 7A FB 06 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = FI03_NE3 = ⚽️ =  = 2026-12-01 09:08
 1005 4160 H 14498 = AB CD 20 98 26 AB CD 9E = CTA Tour SJM Professional Final (Macao) and National Tennis Championships 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = CTA Tour_M = 🎾 =  = 2026-12-01 09:06
