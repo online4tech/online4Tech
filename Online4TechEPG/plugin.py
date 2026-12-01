@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.9.0"
+VERSION = "1.10.0"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -179,13 +179,14 @@ class O4TChoiceBox(Screen):
 
     def __init__(self, session, title="", list=None, **kwargs):
         Screen.__init__(self, session)
-        self._items = (list or [])[:self.ROWS]
+        self._items = list or []
         self._index = 0
+        self._top = 0       # first visible card; the box shows ROWS cards at a time and scrolls
         self["brand1"] = Label("Online4Tech")
         self["brand2"] = Label("EPG")
         self["pill"] = Label("اختيار")
         self["title"] = Label(title)
-        self["keys"] = Label("OK: اختيار   •   أحمر: رجوع")
+        self["keys"] = Label(self._keys_text())
         base = lambda n: loadPNG(os.path.join(HERE, "img", n + ".png"))
         self._off, self._on = base("row"), base("row_on")
         for i in range(self.ROWS):
@@ -197,16 +198,30 @@ class O4TChoiceBox(Screen):
             {"ok": self.key_ok, "cancel": self.key_cancel, "red": self.key_cancel,
              "up": self.key_prev, "left": self.key_prev, "down": self.key_next, "right": self.key_next}, -1)
 
+    def _keys_text(self):
+        text = "OK: اختيار   •   أحمر: رجوع"
+        if len(self._items) > self.ROWS:
+            text += "   •   %d / %d" % (self._index + 1, len(self._items))
+        return text
+
     def _paint(self):
+        # keep the highlighted card inside the visible window
+        if self._index < self._top:
+            self._top = self._index
+        elif self._index >= self._top + self.ROWS:
+            self._top = self._index - self.ROWS + 1
+        self["keys"].setText(self._keys_text())
         for i in range(self.ROWS):
+            pos = self._top + i
+            self["bt%d" % i].setText(self._items[pos][0] if pos < len(self._items) else "")
             widget = self["pb%d" % i]
             inst = getattr(widget, "instance", None)
             if inst is None:
                 continue
-            if i >= len(self._items):
+            if pos >= len(self._items):
                 inst.hide()
                 continue
-            png = self._on if i == self._index else self._off
+            png = self._on if pos == self._index else self._off
             if png is not None:
                 widget.setPixmap(png)
 
@@ -253,7 +268,7 @@ class Online4TechEPGScreen(Screen):
     # (key, button png, title, hint)
     MENU_ITEMS = [
         ("channels", "channels", "تحميل ملف القنوات",
-         "اختار: نايل سات فقط، أو الـ 7 أقمار، أو المتحرك. بيتحفظ نسخة من قنواتك الأول."),
+         "اختار: نايل سات فقط، أو الـ 7 أقمار، أو المتحرك، أو قايمة كاملة من قوائم Online4Tech. بيتحفظ نسخة من قنواتك الأول."),
         ("install_epg", "epg", "تحميل الـ EPG",
          "بيتأكد إن EPGImport متثبت (ولو مش موجود بيثبّته)، بينزّل المصادر وبعدها بيفتح EPGImport للاستيراد."),
         ("language", "lang", "عربي / English",
@@ -588,18 +603,25 @@ class Online4TechEPGScreen(Screen):
         except Exception:
             return None
 
-    # ---- channel list choice (3 files)
+    # ---- channel list choice: the 3 bouquet-only choices, then one card per full list from the repo
     def _choose_channels(self):
-        self._later_cb(
-            self._channels_chosen, O4TChoiceBox, title="اختار ملف القنوات",
-            list=[("نايل سات فقط", "nilesat"),
-                  ("الـ 7 أقمار: نايل • أموس • بلغاريا • هوتبيرد • يوتلسات 16 • أسترا 23 • عرب سات 26", "sats7"),
-                  ("المتحرك - كل الأقمار", "motor")])
+        items = [("نايل سات فقط", "nilesat"),
+                 ("الـ 7 أقمار: نايل • أموس • بلغاريا • هوتبيرد • يوتلسات 16 • أسترا 23 • عرب سات 26", "sats7"),
+                 ("المتحرك - كل الأقمار", "motor")]
+        for key, name, size, _url in engine.CHANNEL_PACKS:
+            items.append(("قايمة %s  (%s)" % (name, size), "pack:" + key))
+        self._later_cb(self._channels_chosen, O4TChoiceBox, title="اختار ملف القنوات", list=items)
 
     def _channels_chosen(self, choice):
         if not choice:
             return
         self._variant = choice[1]
+        if self._variant.startswith("pack:"):
+            self._later_cb(
+                self._channels_confirmed, O4TMessageBox,
+                "هيتم استبدال قايمة القنوات كلها (lamedb + البوكيهات) بقايمة «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول.\nإعدادات الجهاز مش هتتغير.\n\nتكمل؟" % choice[0].split("  (")[0].replace("قايمة ", "", 1),
+                O4TMessageBox.TYPE_YESNO)
+            return
         self._later_cb(
             self._channels_confirmed, O4TMessageBox,
             "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split(":")[0],
@@ -611,6 +633,8 @@ class Online4TechEPGScreen(Screen):
         variant = self._variant
 
         def _work():
+            if variant.startswith("pack:"):
+                return engine.install_channel_pack(variant[5:])
             return engine.install_channel_set(variant)
         self._start_job(_work, self._channels_done, "جاري تحميل ملفات القنوات من GitHub وتثبيتها...")
 

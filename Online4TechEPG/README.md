@@ -77,3 +77,9 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 
 - ملف القنوات بقى بيتحمّل مباشرة من GitHub (ملفات الأقمار منفصلة) مع نسخة احتياطية قبل التثبيت.
 - الـ 7 أقمار الثابتة: نايل سات • أموس 4W • بلغاريا سات 1.9E • هوتبيرد 13E • يوتلسات 16E • أسترا 23.5E • عرب سات/بدر 26E.
+
+## 1.10.0
+
+- قايمة «تحميل ملف القنوات» بقت فيها 11 قايمة كاملة (Emil Nabil) تحت الاختيارات الـ 3: Ahmed Romeh و Abo Naser و Ahmed Mosaad و Ahmed Tharwt و Emil Motor و Hazem Wahba و Khaled Ali و Mohammed Goda و Mohammed Nasr و Sayed Refaey و Tarek Ashry. نفس شكل الكروت، والقايمة بتسكرول.
+- القوائم الجديدة بتستبدل قايمة القنوات كلها (lamedb + البوكيهات + satellites.xml) بعد نسخة احتياطية، وبتتأكد من الحزمة قبل ما تمسح أي حاجة، ولو النسخ فشل بترجّع القنوات القديمة. الـ 3 اختيارات الأولى لسه بوكيهات بس.
+

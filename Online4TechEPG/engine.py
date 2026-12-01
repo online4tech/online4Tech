@@ -365,6 +365,136 @@ def install_channel_set(variant="motor", enigma2_dir=ENIGMA2_DIR, backup_prefix=
     return True, "Installed %d bouquet files%s." % (len(files), note), backup
 
 
+# Full channel lists (lamedb + bouquets), one per list author. Same packages as
+# https://github.com/online4tech/online4Tech/tree/main/channels (install-*.sh); the lists are
+# Emil Nabil's. Unlike the three bouquet-only choices above, installing one of these REPLACES the
+# whole channel list (lamedb, lamedb5, bouquets, satellites.xml), exactly like those scripts.
+TUXBOX_DIR = "/etc/tuxbox"
+CHANNEL_PACK_PATH = "/tmp/o4t-channel-pack.tar.gz"
+CHANNEL_PACKS = [
+    # (key, name, size, url)
+    ("romeh", "Ahmed Romeh", "1.14 MB",
+     "https://github.com/emilnabil/channel-romeh/raw/refs/heads/main/channels_backup_by-romeh.tar.gz"),
+    ("abo-naser", "Abo Naser", "252 KB",
+     "https://github.com/emilnabil/channel-abo-naser/raw/refs/heads/main/channels_backup_by_abo-naser.tar.gz"),
+    ("mosaad", "Ahmed Mosaad", "1.06 MB",
+     "https://github.com/emilnabil/Channel-Omar2025/raw/refs/heads/main/channels_backup_Omar2025.tar.gz"),
+    ("tharwt", "Ahmed Tharwt", "629 KB",
+     "https://github.com/emilnabil/channel-ahmed-tharwat/raw/refs/heads/main/channels_backup_by-Ahmed-Tharwat-Aelnily.tar.gz"),
+    ("emil-motor", "Emil Motor", "2.75 MB",
+     "https://github.com/emilnabil/channel-emil-nabil/raw/refs/heads/main/channels_backup_by_Emil-Nabil.tar.gz"),
+    ("hazem-wahba", "Hazem Wahba", "1.46 MB",
+     "https://github.com/emilnabil/channel-hazem-wahba/raw/refs/heads/main/channels_hazem-wahba.tar.gz"),
+    ("khaled-ali", "Khaled Ali", "676 KB",
+     "https://github.com/emilnabil/channel-khaled/raw/refs/heads/main/channels_backup-by-khaled.tar.gz"),
+    ("mohammed-goda", "Mohammed Goda", "955 KB",
+     "https://github.com/emilnabil/channel-mohamed-goda/raw/refs/heads/main/channels_backup_by-mohamed-goda.tar.gz"),
+    ("mohammed-nasr", "Mohammed Nasr", "663 KB",
+     "https://github.com/emilnabil/channel-mnasr/raw/refs/heads/main/channels_backup_mnasr.tar.gz"),
+    ("sayed-refaey", "Sayed Refaey", "372 KB",
+     "https://github.com/emilnabil/channels-sayed-refaey/raw/refs/heads/main/channels_backup_by-sayed-refaey.tar.gz"),
+    ("tarek-ashry", "Tarek Ashry", "531 KB",
+     "https://github.com/emilnabil/channel-tarek-ashry/raw/refs/heads/main/channels_backup_by_tarek-ashry.tar.gz"),
+]
+
+
+def channel_pack(key):
+    """Return (key, name, size, url) for a pack key, or None."""
+    for pack in CHANNEL_PACKS:
+        if pack[0] == key:
+            return pack
+    return None
+
+
+def _is_channel_file(name):
+    return (name in ("lamedb", "lamedb5", "blacklist", "whitelist", "whitelist_streamrelay")
+            or name.startswith("userbouquet.") or name.startswith("bouquets.")
+            or name.endswith((".tv", ".radio", ".del")))
+
+
+def install_channel_pack(key, enigma2_dir=ENIGMA2_DIR, tuxbox_dir=TUXBOX_DIR, backup_prefix=BACKUP_PREFIX,
+                         archive_path=CHANNEL_PACK_PATH, download_fn=None):
+    """Download one full channel list and replace the receiver's whole list with it (lamedb, lamedb5,
+    bouquets, satellites.xml if the package has one). The package is downloaded and validated (must
+    contain lamedb) BEFORE anything is deleted, and /etc/enigma2 is copied to a backup folder first.
+    If copying the new files fails, the backed-up channel files are put back.
+    Returns (ok, message, backup_dir)."""
+    pack = channel_pack(key)
+    if pack is None:
+        return False, "Unknown channel list: %s" % key, ""
+    download_fn = download_fn or download
+    ok, reason = download_fn(pack[3], archive_path)
+    if not ok:
+        return False, reason, ""
+    tmp = tempfile.mkdtemp(prefix="o4t-pack-")
+    try:
+        if not tarfile.is_tarfile(archive_path):
+            return False, "The downloaded file is not a valid archive. Nothing was changed.", ""
+        tf = tarfile.open(archive_path, "r:*")
+        try:
+            members = tf.getmembers()
+            for m in members:
+                if not _safe_member(m):
+                    return False, "Unsafe entry in channel list: %s. Nothing was changed." % m.name, ""
+            tf.extractall(tmp, members=[m for m in members if m.isfile() or m.isdir()])
+        finally:
+            tf.close()
+        src = None
+        for root, _dirs, files in os.walk(tmp):
+            if "lamedb" in files:
+                src = root
+                break
+        if src is None:
+            return False, "lamedb not found in the package. Nothing was changed.", ""
+        new_files = [f for f in os.listdir(src) if os.path.isfile(os.path.join(src, f)) and _is_channel_file(f)]
+        backup = backup_prefix + time.strftime("%Y%m%d-%H%M%S")
+        n = 1
+        while os.path.exists(backup):
+            n += 1
+            backup = "%s%s-%d" % (backup_prefix, time.strftime("%Y%m%d-%H%M%S"), n)
+        try:
+            if os.path.isdir(enigma2_dir):
+                shutil.copytree(enigma2_dir, backup)
+        except (IOError, OSError, shutil.Error) as exc:
+            return False, "Could not back up the current channels (%s). Nothing was changed." % exc, ""
+        try:
+            for f in os.listdir(enigma2_dir):
+                if _is_channel_file(f) and os.path.isfile(os.path.join(enigma2_dir, f)):
+                    os.remove(os.path.join(enigma2_dir, f))
+            for f in new_files:
+                shutil.copyfile(os.path.join(src, f), os.path.join(enigma2_dir, f))
+            sat = os.path.join(tmp, "etc", "tuxbox", "satellites.xml")
+            if os.path.isfile(sat) and os.path.isdir(tuxbox_dir):
+                shutil.copyfile(sat, os.path.join(tuxbox_dir, "satellites.xml"))
+        except (IOError, OSError, shutil.Error) as exc:
+            try:   # put the old channel files back
+                for f in os.listdir(enigma2_dir):
+                    if _is_channel_file(f):
+                        os.remove(os.path.join(enigma2_dir, f))
+                for f in os.listdir(backup):
+                    if _is_channel_file(f) and os.path.isfile(os.path.join(backup, f)):
+                        shutil.copyfile(os.path.join(backup, f), os.path.join(enigma2_dir, f))
+            except (IOError, OSError, shutil.Error):
+                pass
+            return False, "Install failed: %s. The old list was restored from the backup." % exc, backup
+        try:
+            from enigma import eDVBDB
+            db = eDVBDB.getInstance()
+            db.reloadServicelist()
+            db.reloadBouquets()
+        except Exception:
+            pass
+        return True, "Installed the %s list (%d files)." % (pack[1], len(new_files)), backup
+    except (tarfile.TarError, IOError, OSError) as exc:
+        return False, "Install failed: %s" % exc, ""
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+        try:
+            os.remove(archive_path)
+        except OSError:
+            pass
+
+
 # ---------------------------------------------------------------- EPG files from GitHub
 def _valid_epg_xml(text, kind):
     """kind: 'sources' or 'channels'. True when text parses and has entries."""
