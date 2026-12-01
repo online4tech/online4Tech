@@ -50,8 +50,17 @@
         "githubRelease": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz"
       },
       "featured": false,
-      "thumbnail": "images/plugins/skybluescan/icon.png",
-      "screenshots": [],
+      "thumbnail": "images/plugins/skybluescan/thumbnail.webp",
+      "screenshots": [
+        "images/plugins/skybluescan/screenshot-1.webp",
+        "images/plugins/skybluescan/screenshot-2.webp",
+        "images/plugins/skybluescan/screenshot-3.webp",
+        "images/plugins/skybluescan/screenshot-4.webp",
+        "images/plugins/skybluescan/screenshot-5.webp",
+        "images/plugins/skybluescan/screenshot-6.webp",
+        "images/plugins/skybluescan/screenshot-7.webp",
+        "images/plugins/skybluescan/screenshot-8.webp"
+      ],
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz",
       "directDownloadUrl": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz",
       "tutorialUrl": "",
@@ -82,9 +91,10 @@
           "command": "wget https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz -O /tmp/SkyBlueScan.tar.gz && tar -xzf /tmp/SkyBlueScan.tar.gz -C / && rm -f /tmp/SkyBlueScan.tar.gz && init 4 && sleep 2 && init 3"
         }
       ],
-      "icon": "images/plugins/skybluescan/icon.png",
+      "icon": "images/plugins/skybluescan/icon.webp",
       "logoFound": true,
-      "officialWebsite": ""
+      "officialWebsite": "",
+      "githubStars": 1
     },
     {
       "id": "ajpanel",
@@ -3549,7 +3559,8 @@
         "images/plugins/tmbd/screenshot-3.webp",
         "images/plugins/tmbd/screenshot-4.webp",
         "images/plugins/tmbd/screenshot-5.webp",
-        "images/plugins/tmbd/screenshot-6.webp"
+        "images/plugins/tmbd/screenshot-6.webp",
+        "images/plugins/tmbd/screenshot-7.webp"
       ],
       "changelog": [],
       "tags": [
