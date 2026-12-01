@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -9,9 +9,9 @@
     "\"E2 plugin\" in:name,description,readme"
   ],
   "plugins_found": 128,
-  "valid_repositories": 16,
+  "valid_repositories": 17,
   "plugins_added": 0,
-  "plugins_updated": 16,
+  "plugins_updated": 17,
   "duplicates_skipped": 5,
   "failed_sources": [
     {
@@ -73,6 +73,7 @@
   ],
   "added": [],
   "updated": [
+    "skybluescan",
     "ajpanel",
     "arabicsavior",
     "enigmaplay",
@@ -90,7 +91,7 @@
     "enigma2-plugin-blurayplayer",
     "footonsat"
   ],
-  "catalog_total": 82,
+  "catalog_total": 84,
   "limits": {
     "max_candidates_checked": 90,
     "max_new_per_run": 25,
