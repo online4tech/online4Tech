@@ -33,7 +33,7 @@ except (ImportError, ValueError):
         _sys.path.insert(0, _dir)
     import engine
 
-VERSION = "1.8.0"
+VERSION = "1.9.0"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = BOLD = "Regular"
@@ -593,7 +593,7 @@ class Online4TechEPGScreen(Screen):
         self._later_cb(
             self._channels_chosen, O4TChoiceBox, title="اختار ملف القنوات",
             list=[("نايل سات فقط", "nilesat"),
-                  ("الـ 7 أقمار  (7W • 1.9E • 7E • 13E • 16E • 19E • 26E)", "sats7"),
+                  ("الـ 7 أقمار: نايل • أموس • بلغاريا • هوتبيرد • يوتلسات 16 • أسترا 23 • عرب سات 26", "sats7"),
                   ("المتحرك - كل الأقمار", "motor")])
 
     def _channels_chosen(self, choice):
@@ -602,7 +602,7 @@ class Online4TechEPGScreen(Screen):
         self._variant = choice[1]
         self._later_cb(
             self._channels_confirmed, O4TMessageBox,
-            "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split("  (")[0],
+            "هيتم استبدال بوكيهات القنوات بـ «%s».\nهتتحفظ نسخة من قنواتك الحالية الأول، ومش هيتغير lamedb ولا إعدادات الجهاز.\n\nتكمل؟" % choice[0].split(":")[0],
             O4TMessageBox.TYPE_YESNO)
 
     def _channels_confirmed(self, answer):
@@ -611,11 +611,8 @@ class Online4TechEPGScreen(Screen):
         variant = self._variant
 
         def _work():
-            ok, msg = engine.download(engine.CHANNEL_ARCHIVE_URL, engine.CHANNEL_ARCHIVE_PATH, timeout=120)
-            if not ok:
-                return (False, msg, "")
-            return engine.install_channel_archive(variant=variant)
-        self._start_job(_work, self._channels_done, "جاري تحميل قايمة القنوات وتثبيتها...")
+            return engine.install_channel_set(variant)
+        self._start_job(_work, self._channels_done, "جاري تحميل ملفات القنوات من GitHub وتثبيتها...")
 
     def _channels_done(self, result):
         if isinstance(result, Exception):

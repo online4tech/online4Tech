@@ -8,12 +8,12 @@
 من التلنت على الرسيفر:
 
 ```
-wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.8.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.8.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.8.0_all.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_1.9.0_all.ipk https://raw.githubusercontent.com/online4tech/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.9.0_all.ipk && opkg install /tmp/enigma2-plugin-extensions-online4techepg_1.9.0_all.ipk && init 4 && sleep 2 && init 3
 ```
 
 ## الملفات
 
-- `plugin.py` — الواجهة والقوائم (v1.8.0)
+- `plugin.py` — الواجهة والقوائم (v1.9.0)
 - `engine.py` — التحميل والتثبيت
 - `epg/` — ملفات مصادر وقنوات EPGImport (نايل سات عربي/إنجليزي + كل الأقمار)
 - `version.txt` — رقم الإصدار
@@ -69,6 +69,11 @@ wget -q --no-check-certificate -O /tmp/enigma2-plugin-extensions-online4techepg_
 - فتح EPGImport بعد تحديث المصادر بقى بيدوّر على البلجن بالاسم أو الموديول، ولو ملقاش بيعرض رسالة واضحة.
 - اتشال مصدر Jawwy الميت (404) من قوايم المصادر.
 
-## 1.8.0
+## 1.9.0
 
 - زر MENU (أو 0) في الشاشة الرئيسية: يفحص تحديث البلجن فورًا، ويقولك لو أنت على أحدث نسخة أو لو GitHub مش متاح، ولو فيه نسخة جديدة يعرض التحديث.
+
+## الجديد في 1.9.0
+
+- ملف القنوات بقى بيتحمّل مباشرة من GitHub (ملفات الأقمار منفصلة) مع نسخة احتياطية قبل التثبيت.
+- الـ 7 أقمار الثابتة: نايل سات • أموس 4W • بلغاريا سات 1.9E • هوتبيرد 13E • يوتلسات 16E • أسترا 23.5E • عرب سات/بدر 26E.
