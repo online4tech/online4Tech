@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-01T14:54:16Z
+- وقت التنفيذ: 2026-12-01T19:18:01Z
 - النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 126
+- إجمالي النسخ المنشورة بروابط Online4Tech: 131
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -137,3 +137,8 @@
 | 05_OpenSPA-8.7-multiboxpro_20112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/33e04c550aaa-05_OpenSPA-8.7-multiboxpro_20112026.zip) | Novaler Pro فقط |
 | 06_EGAMI-11.0-multiboxpro_10112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/35590dba2f77-06_EGAMI-11.0-multiboxpro_10112026.zip) | Novaler Pro فقط |
 | 07_openHDF-8.0-multiboxpro_09112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/162c73ea7a94-07_openHDF-8.0-multiboxpro_09112026.zip) | Novaler Pro فقط |
+| egami-11.0-r23-vuzero4k-25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/egami-11.0-r23-vuzero4k-25112026.zip) | Vu+ Zero 4K فقط |
+| openatv-8.0.1-vuzero4k-25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-25112026.zip) | Vu+ Zero 4K فقط |
+| openbh-6.0.005-vuzero4k-25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openbh-6.0.005-vuzero4k-25112026.zip) | Vu+ Zero 4K فقط |
+| openvix-6.9.007-vuzero4k_25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.007-vuzero4k_25112026.zip) | Vu+ Zero 4K فقط |
+| PurE2-7.6-vuzero4k_25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/PurE2-7.6-vuzero4k_25112026.zip) | Vu+ Zero 4K فقط |
