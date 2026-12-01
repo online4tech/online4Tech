@@ -1202,6 +1202,15 @@
     "status": "من مستودع Emil Nabil"
   },
   {
+    "title": "Online4Tech Channels",
+    "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=online4tech-channels",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin",
+    "status": "1.0"
+  },
+  {
     "title": "ONLINE4TECH | مركز البلجنات والأدوات",
     "description": "مركز ONLINE4TECH للبلجنات والأدوات الخاصة بأجهزة Enigma2: استكشف الإضافات والتصنيفات وأوامر النظام والشبكة والنسخ الاحتياطية بسهولة.",
     "url": "https://online4tech.github.io/online4Tech/AllBlugin.html",
