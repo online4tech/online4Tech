@@ -14,11 +14,11 @@ Each script first backs up the current list to `/etc/enigma2/backup_emil_<timest
 
 | # | القايمة / Source | الحجم / Size | أمر التثبيت (تلنت) / Telnet one-liner |
 |---|---|---|---|
-| 1 | Emil Motor | 2.75 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-emil-motor.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
+| 1 | Ahmed Romeh | 1.14 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-romeh.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
 | 2 | Abo Naser | 252 KB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-abo-naser.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
 | 3 | Ahmed Mosaad | 1.06 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-mosaad.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
-| 4 | Ahmed Romeh | 1.14 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-romeh.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
-| 5 | Ahmed Tharwt | 629 KB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-tharwt.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
+| 4 | Ahmed Tharwt | 629 KB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-tharwt.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
+| 5 | Emil Motor | 2.75 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-emil-motor.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
 | 6 | Hazem Wahba | 1.46 MB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-hazem-wahba.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
 | 7 | Khaled Ali | 676 KB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-khaled-ali.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
 | 8 | Mohammed Goda | 955 KB | `wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-mohammed-goda.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh` |
