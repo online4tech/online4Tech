@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# Online4Tech Feeds - Smart Installer v1.0.0
+# Online4Tech Feeds - Smart Installer v1.0.1
 # Installs Online4Tech Feeds (live satellite feeds with BISS keys) on any
 # Enigma2 receiver. Detects DreamOS vs open-source image, CPU architecture
 # and Python version, then downloads and installs the matching package.
@@ -18,7 +18,7 @@ CYAN='\033[1;36m'
 NC='\033[0m'
 
 REPO_BASE_URL="https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads"
-PLUGIN_VERSION="1.0.0"
+PLUGIN_VERSION="1.0.1"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/Online4TechFeeds"
 
 info()    { echo -e "${BLUE}[ INFO ]${NC} $1"; }
