@@ -48,7 +48,7 @@
       "downloads": {
         "repository": "https://github.com/online4tech/online4Tech"
       },
-      "featured": false,
+      "featured": true,
       "thumbnail": "images/plugins/online4tech-channels/thumbnail.webp",
       "screenshots": [
         "images/plugins/online4tech-channels/screenshot-1.webp",
