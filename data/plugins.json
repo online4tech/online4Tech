@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "schemaVersion": 4,
   "categories": [
     "Developer Tools",
@@ -23,6 +23,69 @@
     "Picons"
   ],
   "plugins": [
+    {
+      "id": "skybluescan",
+      "name": "SkyBlueScan",
+      "slug": "skybluescan",
+      "description": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
+      "version": "غير محدد",
+      "releaseDate": "",
+      "author": "SkyBlue",
+      "category": "System Tools",
+      "platform": "Enigma2",
+      "supportedDevices": [
+        "VU+",
+        "Dreambox",
+        "Octagon",
+        "Other Enigma2"
+      ],
+      "supportedImages": [
+        "Enigma2",
+        "OpenATV",
+        "OpenViX"
+      ],
+      "rating": 0,
+      "downloads": {
+        "repository": "https://github.com/online4tech/online4Tech",
+        "githubRelease": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz"
+      },
+      "featured": false,
+      "thumbnail": "images/plugins/skybluescan/icon.png",
+      "screenshots": [],
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz",
+      "directDownloadUrl": "https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz",
+      "tutorialUrl": "",
+      "changelog": [],
+      "tags": [
+        "SkyBlueScan",
+        "skyblue",
+        "أقمار",
+        "مفضلات",
+        "قوائم القنوات",
+        "System Tools",
+        "Enigma2",
+        "بلجن",
+        "إضافة"
+      ],
+      "arabicDescription": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
+      "latest": true,
+      "downloadsCount": 0,
+      "installationMethod": "يُثبَّت عبر أمر Telnet/SSH: نزّل الملف وفك ضغطه في مجلد الإضافات ثم أعد تشغيل الواجهة.",
+      "requirements": "يتطلب اتصال إنترنت. راجع توافق إصدار Enigma2 وPython قبل التثبيت.",
+      "youtubeVideo": "",
+      "githubUrl": "",
+      "relatedPlugins": [],
+      "features": [],
+      "telnetCommands": [
+        {
+          "label": "تثبيت SkyBlueScan",
+          "command": "wget https://github.com/online4tech/online4Tech/releases/download/skybluescan-1.0/SkyBlueScan.tar.gz -O /tmp/SkyBlueScan.tar.gz && tar -xzf /tmp/SkyBlueScan.tar.gz -C / && rm -f /tmp/SkyBlueScan.tar.gz && init 4 && sleep 2 && init 3"
+        }
+      ],
+      "icon": "images/plugins/skybluescan/icon.png",
+      "logoFound": true,
+      "officialWebsite": ""
+    },
     {
       "id": "ajpanel",
       "name": "AjPanel",
