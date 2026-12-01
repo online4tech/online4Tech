@@ -101,11 +101,11 @@ jobs:
           dest_base = f"https://github.com/online4tech/online4Tech/releases/download/{dest_tag}/"
 
           systems = [
-              ("egami-11.0-r23-vuzero4k-03112026.zip", "EGAMI 11.0 R23"),
-              ("openatv-8.0.1-vuzero4k-03112026.zip", "OpenATV 8.0.1"),
-              ("openbh-6.0.005-vuzero4k-03112026.zip", "OpenBH 6.0.005"),
-              ("openvix-6.9.003-vuzero4k_03112026.zip", "OpenViX 6.9.003"),
-              ("PurE2-7.6-vuzero4k_03112026.zip", "PurE2 7.6"),
+              ("egami-11.0-r23-vuzero4k-25112026.zip", "EGAMI 11.0 R23"),
+              ("openatv-8.0.1-vuzero4k-25112026.zip", "OpenATV 8.0.1"),
+              ("openbh-6.0.005-vuzero4k-25112026.zip", "OpenBH 6.0.005"),
+              ("openvix-6.9.007-vuzero4k_25112026.zip", "OpenViX 6.9.007"),
+              ("PurE2-7.6-vuzero4k_25112026.zip", "PurE2 7.6"),
           ]
           by_name = {a["name"]: a for a in assets}
           missing = [name for name, _ in systems if name not in by_name]
@@ -132,7 +132,7 @@ jobs:
                   "group": "Vu+",
                   "description": f"صورة نظام {version} بملف {filename}، مخصصة لجهاز Vu+ Zero 4K فقط. تأكد من تطابق الموديل قبل التفليش.",
                   "version": version,
-                  "date": "2026-11-03",
+                  "date": "2026-11-25",
                   "downloads": 0,
                   "keywords": f"Vu+ Zero 4K {version} {source_repo} صور أنظمة النسخ الاحتياطية Enigma2",
                   "icon": "💾",
@@ -155,6 +155,12 @@ jobs:
               path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print(f"Added {added} new Vu+ Zero 4K backup entries; total catalog items: {len(items)}.")
           PY
+
+      - name: Switch to main branch for commits
+        shell: bash
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
 
       - name: Commit updated backup catalog
         shell: bash
