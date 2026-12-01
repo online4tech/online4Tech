@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T15:08:33.861Z",
+  "generatedAt": "2026-12-01T22:13:50.241Z",
   "pluginsScanned": 84,
-  "imagesDownloaded": 80,
+  "imagesDownloaded": 83,
   "imagesUpdated": 0,
   "placeholdersGenerated": 0,
   "totalStoredImages": 117,
@@ -383,6 +383,6 @@
       "error": "GitHub API 404 https://api.github.com/repos/digiteng/xtra"
     }
   ],
-  "cachedRepositories": 7,
-  "catalogChanged": false
+  "cachedRepositories": 6,
+  "catalogChanged": true
 }
