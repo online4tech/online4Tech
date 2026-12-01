@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:29:53.373Z",
+  "generatedAt": "2026-12-01T11:39:43.058Z",
   "pluginsScanned": 84,
   "imagesDownloaded": 80,
   "imagesUpdated": 0,
@@ -384,5 +384,5 @@
     }
   ],
   "cachedRepositories": 7,
-  "catalogChanged": true
+  "catalogChanged": false
 }

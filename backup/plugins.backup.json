@@ -48,9 +48,18 @@
       "downloads": {
         "repository": "https://github.com/online4tech/online4Tech"
       },
-      "featured": false,
-      "thumbnail": "images/plugins/online4tech-channels/icon.png",
-      "screenshots": [],
+      "featured": true,
+      "thumbnail": "images/plugins/online4tech-channels/thumbnail.webp",
+      "screenshots": [
+        "images/plugins/online4tech-channels/screenshot-1.webp",
+        "images/plugins/online4tech-channels/screenshot-2.webp",
+        "images/plugins/online4tech-channels/screenshot-3.webp",
+        "images/plugins/online4tech-channels/screenshot-4.webp",
+        "images/plugins/online4tech-channels/screenshot-5.webp",
+        "images/plugins/online4tech-channels/screenshot-6.webp",
+        "images/plugins/online4tech-channels/screenshot-7.webp",
+        "images/plugins/online4tech-channels/screenshot-8.webp"
+      ],
       "downloadUrl": "",
       "directDownloadUrl": "",
       "tutorialUrl": "",
@@ -81,10 +90,10 @@
           "command": "wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-romeh.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh"
         }
       ],
-      "icon": "images/plugins/online4tech-channels/icon.png",
+      "icon": "images/plugins/online4tech-channels/icon.webp",
       "logoFound": true,
       "officialWebsite": "",
-      "githubStars": 0
+      "githubStars": 1
     },
     {
       "id": "skybluescan",
@@ -3623,7 +3632,8 @@
         "images/plugins/tmbd/screenshot-4.webp",
         "images/plugins/tmbd/screenshot-5.webp",
         "images/plugins/tmbd/screenshot-6.webp",
-        "images/plugins/tmbd/screenshot-7.webp"
+        "images/plugins/tmbd/screenshot-7.webp",
+        "images/plugins/tmbd/screenshot-8.webp"
       ],
       "changelog": [],
       "tags": [
