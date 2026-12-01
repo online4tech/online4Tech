@@ -24,6 +24,69 @@
   ],
   "plugins": [
     {
+      "id": "online4tech-channels",
+      "name": "Online4Tech Channels",
+      "slug": "online4tech-channels",
+      "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+      "version": "1.0",
+      "releaseDate": "",
+      "author": "Online4Tech",
+      "category": "System Tools",
+      "platform": "Enigma2",
+      "supportedDevices": [
+        "VU+",
+        "Dreambox",
+        "Octagon",
+        "Other Enigma2"
+      ],
+      "supportedImages": [
+        "Enigma2",
+        "OpenATV",
+        "OpenViX"
+      ],
+      "rating": 0,
+      "downloads": {
+        "repository": "https://github.com/online4tech/online4Tech"
+      },
+      "featured": false,
+      "thumbnail": "images/plugins/online4tech-channels/icon.png",
+      "screenshots": [],
+      "downloadUrl": "",
+      "directDownloadUrl": "",
+      "tutorialUrl": "",
+      "changelog": [],
+      "tags": [
+        "Online4Tech Channels",
+        "online4tech-channels",
+        "قوائم قنوات",
+        "channels",
+        "أحمد رميح",
+        "System Tools",
+        "Enigma2",
+        "بلجن",
+        "إضافة"
+      ],
+      "arabicDescription": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+      "latest": true,
+      "downloadsCount": 0,
+      "installationMethod": "يُثبَّت عبر أمر Telnet/SSH: نزّل سكربت التثبيت وشغّله، وهو بينزّل قايمة القنوات ويثبّتها ثم يعيد تشغيل الواجهة.",
+      "requirements": "يتطلب اتصال إنترنت. التثبيت بيبدّل قايمة القنوات كلها — السكربت بيعمل نسخة احتياطية من القايمة الحالية الأول.",
+      "youtubeVideo": "",
+      "githubUrl": "",
+      "relatedPlugins": [],
+      "features": [],
+      "telnetCommands": [
+        {
+          "label": "تثبيت قايمة أحمد رميح",
+          "command": "wget https://raw.githubusercontent.com/online4tech/online4Tech/main/channels/install-ahmed-romeh.sh -O /tmp/install-channels.sh && sh /tmp/install-channels.sh"
+        }
+      ],
+      "icon": "images/plugins/online4tech-channels/icon.png",
+      "logoFound": true,
+      "officialWebsite": "",
+      "githubStars": 0
+    },
+    {
       "id": "skybluescan",
       "name": "SkyBlueScan",
       "slug": "skybluescan",
