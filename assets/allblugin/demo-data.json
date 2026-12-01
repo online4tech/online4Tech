@@ -12881,14 +12881,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/egami-11.0-r23-vuzero4k-25112026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/egami-11.0-r23-vuzero4k-25112026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/egami-11.0-r23-vuzero4k-25112026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "egami-11.0-r23-vuzero4k-25112026.zip",
       "sourceFileSize": 303366720,
       "sourceDigest": "sha256:40ccb49eb93643a3cd1c356fb3ba6fb2df68732517830d71bce5687d8c4f0e68",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     },
     {
       "id": 4503,
@@ -12904,14 +12906,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-25112026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-25112026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-25112026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "openatv-8.0.1-vuzero4k-25112026.zip",
       "sourceFileSize": 316225320,
       "sourceDigest": "sha256:080b8a6e42ba8af74600f8360ea47a0ca88531dee0805bfa9fd1c891fc8dbaa8",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     },
     {
       "id": 4504,
@@ -12927,14 +12931,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openbh-6.0.005-vuzero4k-25112026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openbh-6.0.005-vuzero4k-25112026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openbh-6.0.005-vuzero4k-25112026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "openbh-6.0.005-vuzero4k-25112026.zip",
       "sourceFileSize": 240550548,
       "sourceDigest": "sha256:a5b5086952bedb480bfa139158f8cf5a10988d767dc669d5b28126c865f24bd0",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     },
     {
       "id": 4505,
@@ -12950,14 +12956,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.007-vuzero4k_25112026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.007-vuzero4k_25112026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.007-vuzero4k_25112026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "openvix-6.9.007-vuzero4k_25112026.zip",
       "sourceFileSize": 250578039,
       "sourceDigest": "sha256:5c006bf9e2830208ddfffaa91130ebb982fea1a9197fbb63501889d03e7c3379",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     },
     {
       "id": 4506,
@@ -12973,14 +12981,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/PurE2-7.6-vuzero4k_25112026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/PurE2-7.6-vuzero4k_25112026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/PurE2-7.6-vuzero4k_25112026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "PurE2-7.6-vuzero4k_25112026.zip",
       "sourceFileSize": 299809969,
       "sourceDigest": "sha256:b8a84710428adec012b4f5a08d384cde50e12633ecbac130d43364708a9ed37f",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     }
   ]
 }
