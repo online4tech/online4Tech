@@ -49,18 +49,6 @@ wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/onl
 
 ---
 
-## 📡 مصدر الفيدات
-
-البلجن بيقرأ ملف الفيدات من مستودعنا (بيتحدّث كل ساعة):
-
-```
-https://raw.githubusercontent.com/online4tech/online4Tech/main/feeds/feeds.txt
-```
-
-الملف ده بيتجمّع من مصادر متعددة (ملف PomBissFeeds، قنوات تلجرام مخصصة للفيدات، ومواقع الفيدات) عن طريق بوت التجميع بتاعنا — فيدات أكتر من أي مصدر لوحده.
-
----
-
 ## 🗂️ الملفات
 
 | الملف | الوصف |
