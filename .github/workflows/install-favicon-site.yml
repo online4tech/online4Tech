@@ -37,5 +37,5 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: 'chore: install ONLINE4TECH favicon across pages'
-          branch: ${{ github.ref_name }}          
+          branch: main
           file_pattern: 'assets/icons/* *.html **/*.html scripts/generate-tutorial-pages.py'
