@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T14:54:23.569193+00:00",
-  "source_scan_at": "2026-12-01T14:53:42.253200+00:00",
-  "total_new_candidates": 560,
+  "generated_at": "2026-12-01T19:17:50.132015+00:00",
+  "source_scan_at": "2026-12-01T19:17:14.722131+00:00",
+  "total_new_candidates": 555,
   "summary": {
     "manual_model_review": 196,
-    "model_matched_needs_archive_validation": 26,
+    "model_matched_needs_archive_validation": 21,
     "metadata_and_architecture_review_required": 3,
     "manual_security_review_never_execute": 316,
     "manual_content_review_never_execute": 19
@@ -489,20 +489,6 @@
     },
     {
       "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "egami-11.0-r23-vuzero4k-25112026.zip",
-      "size": 303366720,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/egami-11.0-r23-vuzero4k-25112026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
       "release": "",
       "asset": "epg.tar.gz",
       "size": 69522,
@@ -599,62 +585,6 @@
       "published_at": "",
       "type": "backup",
       "status": "manual_model_review"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "openatv-8.0.1-vuzero4k-25112026.zip",
-      "size": 316225320,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/openatv-8.0.1-vuzero4k-25112026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "openbh-6.0.005-vuzero4k-25112026.zip",
-      "size": 240550548,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/openbh-6.0.005-vuzero4k-25112026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "openvix-6.9.007-vuzero4k_25112026.zip",
-      "size": 250578039,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/openvix-6.9.007-vuzero4k_25112026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "PurE2-7.6-vuzero4k_25112026.zip",
-      "size": 299809969,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/PurE2-7.6-vuzero4k_25112026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
     },
     {
       "repository": "KhaledAli65/novaler",
