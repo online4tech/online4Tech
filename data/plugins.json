@@ -28,7 +28,7 @@
       "name": "Online4Tech Channels",
       "slug": "online4tech-channels",
       "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
-      "version": "1.0",
+      "version": "1.1.0",
       "releaseDate": "",
       "author": "Online4Tech",
       "category": "System Tools",
@@ -47,7 +47,7 @@
       "rating": 0,
       "downloads": {
         "repository": "https://github.com/online4tech/online4Tech",
-        "githubRelease": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-channels-1.0"
+        "githubRelease": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-channels-1.1.0"
       },
       "featured": true,
       "thumbnail": "images/plugins/online4tech-channels/thumbnail.webp",
