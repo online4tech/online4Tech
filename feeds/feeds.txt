@@ -1,10 +1,17 @@
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 09:38
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 09:38
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 09:38
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 09:38
-160 11162 H 7200 = 95 1E A2 55 75 AA 96 B5 = AFC Champions League Two, Round 6, Thể Công - Viettel vs Persib Bandung = Eutelsat 16D ( 16E ) = 4:2:0 = VNMVTV-002 = ⚽️ =  = 2026-12-02 09:14
-160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = AFC Champions League Two, Round 6, FC Seoul vs Melbourne Victory = Eutelsat 16D ( 16E ) = 4:2:0 = Seoul VS Melbourne_M = ⚽️ =  = 2026-12-02 09:13
-160 11180 H 7200 = 42 28 BF 29 94 BB 1C 6B = AFC Champions League Elite Round 6, Jeonbuk Hyundai Motors vs Gamba Osaka = Eutelsat 16D ( 16E ) = 4:2:0 = Jeonbuk VS Osaka_M = ⚽️ =  = 2026-12-02 09:12
+130 11058 H 7200 = E7 A2 9C 25 5F 4B 81 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 11:29
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 10:39
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 10:39
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 10:39
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 10:39
+130 11059 H 7199 = E7 A2 9C 25 5F 4B 81 2B = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 10:19
+160 11190 H 7200 = 07 61 CC 34 78 1F EE 85 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-02 = Port FC vs Kashima Antlers =  = 2026-12-02 10:15
+1005 3840 H 30000 = 95 B4 B2 FB BB 9B 92 E8 = ⚽️ LaLiga = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Real Sociedad vs Real Madrid =  = 2026-12-02 10:13
+160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = لیگ قهرمانان آسیا/سطح۲ = Eutelsat 16D ( 16E ) = 4:2:0 = Seoul VS Melbourne_M = ⚽️🌟سئول  - ملبورن ویکتوری =  = 2026-12-02 10:12
+1005 4172 V 7200 = 4B 8B D4 AA B1 12 FC BF = لیگ قهرمانان آسیا/سطح۲ = AsiaSat 5 ( 100.5E ) = 4:2:0 = Seoul VS Melbourne_M = ⚽️🌟سئول  - ملبورن ویکتوری =  = 2026-12-02 10:11
+160 11162 H 7200 = 95 1E A2 55 75 AA 96 B5 = لیگ قهرمانان آسیا/سطح۲ = Eutelsat 16D ( 16E ) = 4:2:0 = VNMVTV-002 = ⚽️🌟د کونگ ویتل - پرسیب باندونگ =  = 2026-12-02 10:09
+1005 4145 V 7200 = 95 1E A2 55 75 AA 96 B5 = لیگ قهرمانان آسیا/سطح۲ = AsiaSat 5 ( 100.5E ) = 4:2:0 = VNMVTV-002 = ⚽️🌟د کونگ ویتل - پرسیب باندونگ =  = 2026-12-02 10:09
+160 11180 H 7200 = 42 28 BF 29 94 BB 1C 6B = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = Jeonbuk VS Osaka_M = ⚽️🌟چونبوک موتورز - گامبا اوزاکا =  = 2026-12-02 10:06
+1005 4164 V 7200 = 42 28 BF 29 94 BB 1C 6B = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = Jeonbuk VS Osaka_M = ⚽️🌟چونبوک موتورز - گامبا اوزاکا =  = 2026-12-02 10:05
 130 11685 H 7200 = CA 33 B1 AE C4 FA FF BD = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-02 08:13
 160 12630 V 7200 = 20 26 AB F1 CD 20 27 14 = 📊 4:2:0 | 15.10 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = Medialink CRO-025/1 =  =  = 2026-12-01 22:50
 130 12591 V 9600 = 54 C1 23 38 A1 64 1A 1F = 📡⚽️فید کوپا دل ری اسپانیا🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = FI02 ACB = اتلتیکو بیلبائو🆚️نومانسیا =  = 2026-12-01 22:50
@@ -42,26 +49,17 @@
 130 12534 H 7200 = 39 5E 28 BF 00 3B AB E6 = POL-058_ch1 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = EHF European League =  = 2026-12-01 17:46
 130 11667 H 7200 = 73 5D 68 38 DF 23 1E 20 = EDS807HD.1 = HotBird 13F/13G ( 13E ) = 4:2:0 = EDS807HD.1 = EHF European League =  = 2026-12-01 17:43
 130 11676 H 7200 = D5 9F 8C 00 7E 2E EC 98 = EHF = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF = EHF European League =  = 2026-12-01 17:36
-130 12689 H 7200 = 4D 9A 6F 56 1C 83 E7 86 = 📡⚽️فید جام DFB POKAL آلمان🏆🇩🇪 = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = یک هشتم نهائی =  = 2026-12-01 17:28
 130 12552 H 7200 = FE D1 98 67 4F 29 6C E4 = EHF-ELM-ELV-SRA = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-ELV-SRA = EHF European League =  = 2026-12-01 17:24
-130 12698 H 7200 = A7 C3 9F 09 2D 81 BE 6C = 📡⚽️فید جام DFB POKAL آلمان🏆🇩🇪 = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 = یک هشتم نهائی =  = 2026-12-01 17:22
 130 10829 H 7199 = 94 6A 9C 9A 58 6F 30 F7 = EHF European League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BUK-KAD = CSM București vs Kadetten Schaffhausen =  = 2026-12-01 16:51
-130 11695 H 7200 = 88 81 AA B3 CC 65 43 74 = 📡⚽️فید پلی آف جام جهانی زنان برزیل ۲۰۲۷🇧🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC006A Main = گینه نو🇵🇬🆚️🇨🇳چین تایپه =  = 2026-12-01 15:15
 130 11694 H 7199 = 88 81 AA B3 CC 65 43 74 = FIFA Women's World Cup Brazil 2027 – Play-Off Tournament = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC006A Main = Rabat, Morocco =  = 2026-12-01 14:32
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B 21.6E = 4:2:0 =  = ⚽️ =  = 2026-12-01 14:30
-160 11180 H 7199 = C6 4D 8E A1 8E B2 E8 28 = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = CNBRTV-001M = ⚽️🌟بیجینگ گوان − راتچابوری =  = 2026-12-01 14:25
-1005 4164 V 7200 = C6 4D 8E A1 8E B2 E8 28 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNBRTV-001M = ⚽️🌟بیجینگ گوان − راتچابوری =  = 2026-12-01 14:25
-130 11684 H 7199 = CC 3B A1 A8 23 4C 3B AA = فید..مسابقات شنا = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-01 14:22
+160 11180 H 7199 = C6 4D 8E A1 8E B2 E8 28 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = CNBRTV-001M = Beijing Guoan FC vs Ratchaburi =  = 2026-12-01 14:19
 1005 4115 H 7200 = CC 3B A1 A8 23 4C 3B AA = World Aquatics Swimming Championships - Beijing 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 = 🏊🏊 =  = 2026-12-01 13:51
 1005 3746 H 7200 = 20 26 CD 13 29 EF 06 1E = ITTF Mixed Team World Cup Chengdu, China 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2026 CD 1 = 29 November to 6 December 2026 =  = 2026-12-01 12:15
 765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = 🏏🏏 = Apstar 7 ( 76.5E ) = 4:2:0 = BT_SES_2_SDI (SES) = SOUTH AFRICA VS BANGLADESH =  = 2026-12-01 12:14
-160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = MYASTRKL-M = ⚽️🌟جوهر دارالتعظیم - دائجون سیتیزن =  = 2026-12-01 11:35
-1005 4173 V 7200 = 6C 00 9D 09 9C 8A E1 07 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M = ⚽️🌟جوهر دارالتعظیم - دائجون سیتیزن =  = 2026-12-01 11:35
 160 11189 H 7200 = E7 B7 FF 9D 9A B1 A8 F3 = AFC Champions League Elite Round 6,Buriram United vs Kyoto Sanga FC = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-2 = ⚽️ =  = 2026-12-01 11:27
+160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = MYASTRKL-M = ⚽️ =  = 2026-12-01 11:26
 160 11142 H 7200 = 8B F9 87 0B CF 26 77 6C = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = Fi02_NE2 = ⚽️ =  = 2026-12-01 09:09
-160 11153 H 7200 = 2C 24 BF 0F 91 7A FB 06 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = FI03_NE3 = ⚽️ =  = 2026-12-01 09:08
-1005 4160 H 14498 = AB CD 20 98 26 AB CD 9E = CTA Tour SJM Professional Final (Macao) and National Tennis Championships 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = CTA Tour_M = 🎾 =  = 2026-12-01 09:06
-1005 3840 H 30000 = B4 5E 34 46 FB D5 A2 72 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Real Sociedad vs Sevilla =  = 2026-11-29 21:07
 160 12527 H 7200 = 88 36 16 D4 51 88 B6 8F = Ferari3000 said: = Eutelsat 16D ( 16E ) =  = ITA 491 TP F1D9 MAIN = Provider: LIVESAT =  = 2026-11-29 16:49
 31 10970 H 7500 = 82 29 C6 71 5A D7 DF 10 = Spain, LaLiga - Round 14 = Eutelsat 3.1°E = 4:2:0 = Service-1 = Dep. A Coruna =  = 2026-11-29 16:29
 31 10960 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Spain, LaLiga - Round 14 = Eutelsat 3.1°E = 4:2:0 = BEIN SPORTS = Dep. A Coruna =  = 2026-11-29 16:27
