@@ -1,7 +1,7 @@
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 09:30
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 09:30
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 09:30
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 09:30
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 09:38
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 09:38
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 09:38
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 09:38
 160 11162 H 7200 = 95 1E A2 55 75 AA 96 B5 = AFC Champions League Two, Round 6, Thể Công - Viettel vs Persib Bandung = Eutelsat 16D ( 16E ) = 4:2:0 = VNMVTV-002 = ⚽️ =  = 2026-12-02 09:14
 160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = AFC Champions League Two, Round 6, FC Seoul vs Melbourne Victory = Eutelsat 16D ( 16E ) = 4:2:0 = Seoul VS Melbourne_M = ⚽️ =  = 2026-12-02 09:13
 160 11180 H 7200 = 42 28 BF 29 94 BB 1C 6B = AFC Champions League Elite Round 6, Jeonbuk Hyundai Motors vs Gamba Osaka = Eutelsat 16D ( 16E ) = 4:2:0 = Jeonbuk VS Osaka_M = ⚽️ =  = 2026-12-02 09:12
