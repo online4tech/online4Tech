@@ -1,11 +1,11 @@
 130 11058 H 7200 = E7 A2 9C 25 5F 4B 81 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 11:29
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-02 10:55
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-02 10:55
-130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-02 10:55
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 10:55
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 10:55
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 10:55
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 10:55
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-02 11:00
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-02 11:00
+130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-02 11:00
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 11:00
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 11:00
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 11:00
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 11:00
 130 11059 H 7199 = E7 A2 9C 25 5F 4B 81 2B = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 10:19
 160 11190 H 7200 = 07 61 CC 34 78 1F EE 85 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-02 = Port FC vs Kashima Antlers =  = 2026-12-02 10:15
 1005 3840 H 30000 = 95 B4 B2 FB BB 9B 92 E8 = ⚽️ LaLiga = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Real Sociedad vs Real Madrid =  = 2026-12-02 10:13
@@ -25,7 +25,6 @@
 130 12590 V 9600 = 54 C1 23 38 A1 64 1A 1F = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi02 ACB = Numancia vs Athletic Club =  = 2026-12-01 21:11
 130 10839 H 7200 = FE AF AB 58 8C 12 5D FB = 📊 4:2:0 | 13.69 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF ELM AGU HCB =  =  = 2026-12-01 21:01
 160 12512 V 7198 = 22 F6 1A 32 C7 EB 19 CB = C0001 = Eutelsat 16D ( 16E ) = 4:2:0 =  = Champions League Women - Round 2 =  = 2026-12-01 20:12
-130 10848 V 7200 = 53 6D F2 B2 51 02 3C 8F = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-IRU-CSM = 📊 4:2:0 | 14.32 Mb/s =  = 2026-12-01 20:09
 130 10847 V 7199 = 53 6D F2 B2 51 02 3C 8F = EHF European League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-IRU-CSM = IRUDEK Bidasoa Irun vs CSM București =  = 2026-12-01 20:03
 130 10839 H 7199 = FE AF AB 58 8C 12 5D FB = EHF European League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF ELM AGH HCB = HCB Karviná vs AGH Kraków =  = 2026-12-01 19:55
 130 12525 H 7200 = 4D E9 15 4B 5A 05 DF 3E = EHF-ELM-BHC-PRE = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BHC-PRE = EHF European League =  = 2026-12-01 19:54
