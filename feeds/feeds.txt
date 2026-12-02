@@ -1,9 +1,10 @@
-160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-02 09:43
-160 11180 H 7200 = 42 28 BF 29 94 BB 1C 6B = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-02 09:41
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 08:35
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 08:35
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 08:35
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 08:35
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 09:30
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 09:30
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 09:30
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 09:30
+160 11162 H 7200 = 95 1E A2 55 75 AA 96 B5 = AFC Champions League Two, Round 6, Thể Công - Viettel vs Persib Bandung = Eutelsat 16D ( 16E ) = 4:2:0 = VNMVTV-002 = ⚽️ =  = 2026-12-02 09:14
+160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = AFC Champions League Two, Round 6, FC Seoul vs Melbourne Victory = Eutelsat 16D ( 16E ) = 4:2:0 = Seoul VS Melbourne_M = ⚽️ =  = 2026-12-02 09:13
+160 11180 H 7200 = 42 28 BF 29 94 BB 1C 6B = AFC Champions League Elite Round 6, Jeonbuk Hyundai Motors vs Gamba Osaka = Eutelsat 16D ( 16E ) = 4:2:0 = Jeonbuk VS Osaka_M = ⚽️ =  = 2026-12-02 09:12
 130 11685 H 7200 = CA 33 B1 AE C4 FA FF BD = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-02 08:13
 160 12630 V 7200 = 20 26 AB F1 CD 20 27 14 = 📊 4:2:0 | 15.10 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = Medialink CRO-025/1 =  =  = 2026-12-01 22:50
 130 12591 V 9600 = 54 C1 23 38 A1 64 1A 1F = 📡⚽️فید کوپا دل ری اسپانیا🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = FI02 ACB = اتلتیکو بیلبائو🆚️نومانسیا =  = 2026-12-01 22:50
@@ -52,7 +53,6 @@
 1005 4164 V 7200 = C6 4D 8E A1 8E B2 E8 28 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNBRTV-001M = ⚽️🌟بیجینگ گوان − راتچابوری =  = 2026-12-01 14:25
 130 11684 H 7199 = CC 3B A1 A8 23 4C 3B AA = فید..مسابقات شنا = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-01 14:22
 1005 4115 H 7200 = CC 3B A1 A8 23 4C 3B AA = World Aquatics Swimming Championships - Beijing 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 = 🏊🏊 =  = 2026-12-01 13:51
-160 11162 H 7200 = 70 5A B0 7A D0 BE EC 7A = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = Pohang VS Shanghai_M = ⚽️🌟پوهانگ استیلرز - شانگهای پورت =  = 2026-12-01 12:18
 1005 3746 H 7200 = 20 26 CD 13 29 EF 06 1E = ITTF Mixed Team World Cup Chengdu, China 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2026 CD 1 = 29 November to 6 December 2026 =  = 2026-12-01 12:15
 765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = 🏏🏏 = Apstar 7 ( 76.5E ) = 4:2:0 = BT_SES_2_SDI (SES) = SOUTH AFRICA VS BANGLADESH =  = 2026-12-01 12:14
 160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = لیگ نخبگان آسیا = Eutelsat 16D ( 16E ) = 4:2:0 = MYASTRKL-M = ⚽️🌟جوهر دارالتعظیم - دائجون سیتیزن =  = 2026-12-01 11:35
@@ -68,8 +68,6 @@
 130 11667 H 7199 = D8 B5 A9 36 E2 F6 13 EB = Greek Women's Volleyball League = HotBird 13F/13G ( 13E ) = 4:2:0 = E394 MAIN = Panathinaikos vs Panionios =  = 2026-11-29 12:38
 100 3904 H 3749 = E4 F0 17 EB A6 17 9A 57 = Spanish La Liga (Primera) = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 (IKOMG) = Elche Vs Atlético Madrid =  = 2026-11-28 20:08
 255 11140 V 4400 = 66 C6 99 C5 79 81 19 13 = 25.5E = ( 25.5E ) = 4:2:0 = SNG 01 - Chain A = 4.2.0 =  = 2026-11-27 17:55
-305 11601 H 3500 = A3 15 DF 97 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB = 4.2.0 =  = 2026-11-27 17:52
-305 11596 H 3500 = A2 15 DF 96 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = Ghaz Al Shamal SC vs Al Karma SC =  = 2026-11-27 17:52
 160 12528 H 7200 = 0A E6 7D 6D C3 87 7E C8 = Ita 863 Main = Eutelsat 16D ( 16E ) = 4:2:0 = Ita 863 Main = SuperLega Volleyball - Perugia vs Civitanova =  = 2026-11-26 22:48
 130 12593 V 7200 = 5A FD 75 CC D9 98 D6 47 = 📊 4:2:0 | 14.26 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC-1 main INT =  =  = 2026-11-25 18:43
 160 12611 H 7199 = F0 E6 3C 12 F4 77 D1 3C = لیگ قهرمانان آسیا/سطح۲ = Eutelsat 16D ( 16E ) = 4:2:0 = Fi15_GNVE = ⚽️🌟نسف قرشی - الخالدیه =  = 2026-11-25 14:06
