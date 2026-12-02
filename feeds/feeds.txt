@@ -1,8 +1,8 @@
 130 11058 H 7200 = E7 A2 9C 25 5F 4B 81 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 11:29
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 10:39
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 10:39
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 10:39
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 10:39
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 10:40
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 10:40
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 10:40
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 10:40
 130 11059 H 7199 = E7 A2 9C 25 5F 4B 81 2B = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-02 10:19
 160 11190 H 7200 = 07 61 CC 34 78 1F EE 85 = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TLCAT-002-02 = Port FC vs Kashima Antlers =  = 2026-12-02 10:15
 1005 3840 H 30000 = 95 B4 B2 FB BB 9B 92 E8 = ⚽️ LaLiga = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Real Sociedad vs Real Madrid =  = 2026-12-02 10:13
@@ -70,4 +70,3 @@
 130 12593 V 7200 = 5A FD 75 CC D9 98 D6 47 = 📊 4:2:0 | 14.26 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC-1 main INT =  =  = 2026-11-25 18:43
 160 12611 H 7199 = F0 E6 3C 12 F4 77 D1 3C = لیگ قهرمانان آسیا/سطح۲ = Eutelsat 16D ( 16E ) = 4:2:0 = Fi15_GNVE = ⚽️🌟نسف قرشی - الخالدیه =  = 2026-11-25 14:06
 160 12656 H 7200 = 57 2E 5C E1 83 03 94 1A = لیگ نخبگان  آسیا = Eutelsat 16D ( 16E ) =  = FI03_NE3 = گامبا اوساکا _ پورت تایلند =  = 2026-11-25 12:27
-160 12537 H 7200 = 85 71 AB A1 B9 31 58 42 = AFC Champions League Two Round 5 = Eutelsat 16D ( 16E ) = 4:2:0 = TBS ADHOC ENC 4 = Melbourne Victory vs Thể Công - Viettel =  = 2026-11-25 10:40
