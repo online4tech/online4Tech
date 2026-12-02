@@ -1,7 +1,8 @@
-70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 07:28
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 07:28
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 07:28
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 07:28
+130 11685 H 7200 = CA 33 B1 AE C4 FA FF BD = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-02 08:13
+70 11778 H 30000 = CA 11 FE D9 0C 02 1A 28 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-02 07:57
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-02 07:57
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-02 07:57
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-02 07:57
 160 12630 V 7200 = 20 26 AB F1 CD 20 27 14 = 📊 4:2:0 | 15.10 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = Medialink CRO-025/1 =  =  = 2026-12-01 22:50
 130 12591 V 9600 = 54 C1 23 38 A1 64 1A 1F = 📡⚽️فید کوپا دل ری اسپانیا🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = FI02 ACB = اتلتیکو بیلبائو🆚️نومانسیا =  = 2026-12-01 22:50
 282 12637 H 9599 = 44 23 A2 09 13 23 32 68 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = M3SATCOM FEED A | Service Provider = COPA DEL REY =  = 2026-12-01 21:44
@@ -69,7 +70,6 @@
 305 11596 H 3500 = A2 15 DF 96 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = Ghaz Al Shamal SC vs Al Karma SC =  = 2026-11-27 17:52
 160 12528 H 7200 = 0A E6 7D 6D C3 87 7E C8 = Ita 863 Main = Eutelsat 16D ( 16E ) = 4:2:0 = Ita 863 Main = SuperLega Volleyball - Perugia vs Civitanova =  = 2026-11-26 22:48
 130 12593 V 7200 = 5A FD 75 CC D9 98 D6 47 = 📊 4:2:0 | 14.26 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC-1 main INT =  =  = 2026-11-25 18:43
-130 11685 H 7200 = F4 DE CB 9D 49 DE 63 8A = فیدلیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) =  = E342 FEED 1 = اسپورتینگ لیسبون 🆚 منچستر یونایتد =  = 2026-11-25 18:43
 160 12611 H 7199 = F0 E6 3C 12 F4 77 D1 3C = لیگ قهرمانان آسیا/سطح۲ = Eutelsat 16D ( 16E ) = 4:2:0 = Fi15_GNVE = ⚽️🌟نسف قرشی - الخالدیه =  = 2026-11-25 14:06
 160 12656 H 7200 = 57 2E 5C E1 83 03 94 1A = لیگ نخبگان  آسیا = Eutelsat 16D ( 16E ) =  = FI03_NE3 = گامبا اوساکا _ پورت تایلند =  = 2026-11-25 12:27
 160 12537 H 7200 = 85 71 AB A1 B9 31 58 42 = AFC Champions League Two Round 5 = Eutelsat 16D ( 16E ) = 4:2:0 = TBS ADHOC ENC 4 = Melbourne Victory vs Thể Công - Viettel =  = 2026-11-25 10:40
