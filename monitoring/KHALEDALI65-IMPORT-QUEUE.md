@@ -1,6 +1,6 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-01T19:17:50.132015+00:00
+- وقت الإنشاء: 2026-12-02T09:54:37.349028+00:00
 - الملفات الجديدة بعد منع التكرار: 555
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
@@ -321,13 +321,13 @@
 | script | manual_security_review_never_execute | [FREE-Free_Server.sh](https://github.com/KhaledAli65/Channels/releases/download/Freeserverscript/FREE-Free_Server.sh) | غير محدد | 34,184 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [FREE-Free_Servers.sh](https://github.com/KhaledAli65/Channels/releases/download/Freeserverscript/FREE-Free_Servers.sh) | غير محدد | 234 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [FREE-Free_Servers_levi45.sh](https://github.com/KhaledAli65/Channels/releases/download/Freeserverscript/FREE-Free_Servers_levi45.sh) | غير محدد | 210 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_ATV.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_ATV.sh) | غير محدد | 11,752 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_BH.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_BH.sh) | غير محدد | 11,860 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_EGAMI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_EGAMI.sh) | غير محدد | 11,993 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_PLI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PLI.sh) | غير محدد | 11,861 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_PUR.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PUR.sh) | غير محدد | 11,990 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_SPA.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_SPA.sh) | غير محدد | 11,873 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [full_image_VIX.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_VIX.sh) | غير محدد | 11,860 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_ATV.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_ATV.sh) | غير محدد | 12,221 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_BH.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_BH.sh) | غير محدد | 12,343 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_EGAMI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_EGAMI.sh) | غير محدد | 12,462 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_PLI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PLI.sh) | غير محدد | 12,331 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_PUR.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PUR.sh) | غير محدد | 12,458 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_SPA.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_SPA.sh) | غير محدد | 12,342 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_VIX.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_VIX.sh) | غير محدد | 12,342 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [Global_Channel_Restore.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Global_Channel_Restore.sh) | غير محدد | 2,261 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [Global_Channels_Backup.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Global_Channels_Backup.sh) | غير محدد | 8,645 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [install_khaled_manager.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/install_khaled_manager.sh) | غير محدد | 2,600 bytes | KhaledAli65/Channels |
