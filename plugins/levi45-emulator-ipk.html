@@ -1,0 +1,50 @@
+<!doctype html>
+<!-- generated:build_plugin_pages -->
+<html lang="ar" dir="rtl"><head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="/online4Tech/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="shortcut icon" href="/online4Tech/assets/icons/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/online4Tech/assets/icons/site.webmanifest">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B1728">
+<title>Levi45 Emulator (IPK) | بلجنات Enigma2 — Online4Tech</title>
+<meta name="description" content="حزمة IPK لإضافة Levi45 Emulator.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="Levi45 Emulator (IPK) | بلجنات Enigma2 — Online4Tech">
+<meta property="og:description" content="حزمة IPK لإضافة Levi45 Emulator.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Levi45 Emulator (IPK) | بلجنات Enigma2 — Online4Tech">
+<meta name="twitter:description" content="حزمة IPK لإضافة Levi45 Emulator.">
+<meta name="twitter:image" content="https://online4tech.github.io/online4Tech/assets/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Levi45 Emulator (IPK)", "description": "حزمة IPK لإضافة Levi45 Emulator.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Enigma2", "softwareVersion": "من المستودع المصدر", "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html", "inLanguage": "ar", "author": {"@type": "Person", "name": "Emil Nabil"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://online4tech.github.io/online4Tech/"}, {"@type": "ListItem", "position": 2, "name": "مركز إضافات Enigma2", "item": "https://online4tech.github.io/online4Tech/plugins/index.html"}, {"@type": "ListItem", "position": 3, "name": "Levi45 Emulator (IPK)", "item": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html"}]}</script>
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="stylesheet" href="../css/plugins.css?v=8">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script defer src="../js/plugins-search.js?v=2"></script>
+<script defer src="../js/plugin-detail.js?v=16"></script>
+</head><body>
+<header class="site-top"><div class="container topbar"><a href="../index.html" class="brand"><img src="../assets/site-logo.svg" alt="Online4Tech" width="210" height="55"><span>مركز إضافات Enigma2</span></a><nav><a href="index.html">كل البلجنز</a><a href="../tutorials.html">الشروحات</a></nav></div></header>
+<main class="container detail-main"><a class="back-link" href="index.html">← الرجوع لمركز البلجنز</a>
+<div id="pluginDetail" data-plugin-id="levi45-emulator-ipk"><article class="detail-panel"><h1>Levi45 Emulator (IPK)</h1><div class="badge-row"><span class="pill">Softcam</span><span class="pill">الإصدار: من المستودع المصدر</span><span class="pill">المطور: Emil Nabil</span></div><p>حزمة IPK لإضافة Levi45 Emulator.</p><p><strong>الأجهزة المدعومة:</strong> أجهزة Enigma2</p><div class="card-actions"><a class="btn btn-primary" href="https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/levi45emulator/enigma2-plugin-extensions-levi45emulator_all.ipk" target="_blank" rel="noopener noreferrer">تنزيل الإضافة ↗</a><a class="btn btn-secondary" href="https://github.com/emilnabil/download-plugins" target="_blank" rel="noopener noreferrer">صفحة GitHub ↗</a></div></article><section class="detail-panel"><h2>أمر التثبيت عبر Telnet</h2><pre dir="ltr"><code>set -e
+URL=&#x27;https://raw.githubusercontent.com/emilnabil/download-plugins/refs/heads/main/levi45emulator/enigma2-plugin-extensions-levi45emulator_all.ipk&#x27;
+PKG=&#x27;/tmp/levi45-emulator.ipk&#x27;
+if command -v wget &gt;/dev/null 2&gt;&amp;1; then wget -O &quot;$PKG&quot; &quot;$URL&quot;; elif command -v curl &gt;/dev/null 2&gt;&amp;1; then curl -fL &quot;$URL&quot; -o &quot;$PKG&quot;; else echo &#x27;wget أو curl غير متاح&#x27;; exit 1; fi
+if [ ! -s &quot;$PKG&quot; ]; then echo &#x27;فشل تنزيل ملف التثبيت&#x27;; exit 1; fi
+if [ &#x27;ipk&#x27; = &#x27;ipk&#x27; ]; then
+  if command -v opkg &gt;/dev/null 2&gt;&amp;1; then opkg install &quot;$PKG&quot;; else echo &#x27;الصورة لا تحتوي على opkg؛ ملف IPK غير مدعوم هنا&#x27;; exit 1; fi
+else
+  if command -v dpkg &gt;/dev/null 2&gt;&amp;1; then dpkg -i &quot;$PKG&quot;; else echo &#x27;الصورة لا تحتوي على dpkg؛ ملف DEB غير مدعوم هنا&#x27;; exit 1; fi
+fi
+rm -f &quot;$PKG&quot;
+echo &#x27;انتهى أمر التثبيت؛ راجع سجل الجهاز للتأكد من نجاح الحزمة.&#x27;</code></pre></section></div>
+<section id="relatedSection" class="related-section" hidden><div class="section-heading"><div><small>قد تهمك</small><h2>إضافات مشابهة</h2></div></div><div id="relatedPlugins" class="plugin-grid related-grid"></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© Online4Tech — Enigma2 Plugin Center</span><a href="index.html">مركز البلجنز</a></div></footer>
+</body></html>

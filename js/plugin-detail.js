@@ -29,14 +29,44 @@
   function asset(value) { const path=String(value||'').trim(); return path.startsWith('images/plugins/') ? '../'+path : (/^https:\/\//.test(path) ? path : ''); }
   function imageError() { return ' onerror="this.onerror=null;this.parentElement.remove()"'; }
   function visual(plugin, kind) { if (plugin.logoFound !== true) return ''; const raw=(kind==='icon'?plugin.icon:plugin.thumbnail)||plugin.icon||''; const src=asset(raw); if(!src)return ''; return '<img loading="lazy" decoding="async" src="'+esc(src)+'" alt="'+esc(plugin.name||'Plugin')+'">'; }
+  let slugMapCache = null;
+  function sanitizeSlug(v) { return String(v || '').trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, ''); }
+  function buildSlugMap(plugins) {
+    const raw = {};
+    const counts = {};
+    (plugins || []).forEach(p => {
+      const pid = String(p.id || '').trim();
+      if (!pid) return;
+      const base = sanitizeSlug(p.slug || pid) || sanitizeSlug(pid);
+      raw[pid] = base;
+      counts[base] = (counts[base] || 0) + 1;
+    });
+    const map = {};
+    const used = new Set();
+    (plugins || []).forEach(p => {
+      const pid = String(p.id || '').trim();
+      if (!pid) return;
+      const base = raw[pid];
+      let cand = counts[base] === 1 ? base : (base + '-' + sanitizeSlug(pid));
+      if (cand === 'index' || cand === 'plugin' || used.has(cand)) cand = cand + '-' + sanitizeSlug(pid);
+      used.add(cand);
+      map[pid] = cand;
+    });
+    return map;
+  }
+  function pluginHref(plugin) {
+    const slug = slugMapCache && slugMapCache[String(plugin.id || '').trim()];
+    return slug ? (slug + '.html') : ('plugin.html?id=' + encodeURIComponent(plugin.id));
+  }
   function card(plugin) {
     const logo=visual(plugin,'icon');
+    const href=pluginHref(plugin);
     return '<article class="plugin-card' + (plugin.featured ? ' is-featured' : '') + '">' +
       (plugin.featured ? '<span class="featured-ribbon">FEATURED</span>' : '') +
-      '<a class="card-top" href="plugin.html?id=' + encodeURIComponent(plugin.id) + '">' + (logo ? '<div class="plugin-thumb">' + logo + '</div>' : '') + '<div><h3>' + esc(plugin.name) + '</h3><div class="card-version">' + (hasValue(plugin.version) ? esc(plugin.version) : '') + '</div></div></a>' +
+      '<a class="card-top" href="' + esc(href) + '">' + (logo ? '<div class="plugin-thumb">' + logo + '</div>' : '') + '<div><h3>' + esc(plugin.name) + '</h3><div class="card-version">' + (hasValue(plugin.version) ? esc(plugin.version) : '') + '</div></div></a>' +
       '<div class="badge-row">' + (hasValue(plugin.category) ? '<span class="pill">' + esc(plugin.category) + '</span>' : '') + (Number(plugin.githubStars) > 0 ? '<span class="pill">GitHub ★ ' + Number(plugin.githubStars).toLocaleString('en-US') + '</span>' : '') + '</div>' +
       (hasValue(plugin.arabicDescription || plugin.description) ? '<p>' + esc(plugin.arabicDescription || plugin.description) + '</p>' : '') +
-      '<a class="btn btn-secondary" href="plugin.html?id=' + encodeURIComponent(plugin.id) + '">عرض التفاصيل</a></article>';
+      '<a class="btn btn-secondary" href="' + esc(href) + '">عرض التفاصيل</a></article>';
   }
   function link(href, text, cls) {
     if (!hasValue(href)) return '';
@@ -169,8 +199,10 @@
   });
 
   document.addEventListener('DOMContentLoaded', () => {
-    const id = new URLSearchParams(location.search).get('id');
+    const detailEl = $('pluginDetail');
+    const id = new URLSearchParams(location.search).get('id') || (detailEl && detailEl.dataset && detailEl.dataset.pluginId) || '';
     window.O4TPlugins.load().then(data => {
+      slugMapCache = buildSlugMap(data.plugins);
       const plugin = data.plugins.find(item => item.id === id || item.slug === id);
       if (!plugin) {
         $('pluginDetail').innerHTML = '<section class="detail-panel"><h1>الإضافة غير موجودة</h1><p>الإضافة دي مش موجودة في ملف الفهرس.</p><a class="btn btn-primary" href="index.html">الرجوع للمركز</a></section>';
@@ -180,20 +212,23 @@
 
       const title = plugin.name + ' | Online4Tech';
       const description = String(plugin.arabicDescription || plugin.description || '').slice(0, 155);
+      const canonicalUrl = 'https://online4tech.github.io/online4Tech/plugins/' + pluginHref(plugin);
       document.title = title;
       const metaDescription = document.querySelector('meta[name="description"]');
       if (metaDescription) metaDescription.content = description;
       const canonical = document.querySelector('link[rel="canonical"]');
-      if (canonical) canonical.href = 'https://online4tech.github.io/online4Tech/plugins/plugin.html?id=' + encodeURIComponent(plugin.id);
-      [['og:title',title],['og:description',description],['og:type','website'],['og:url',location.href],['twitter:title',title],['twitter:description',description]].forEach(([name,value]) => {
+      if (canonical) canonical.href = canonicalUrl;
+      [['og:title',title],['og:description',description],['og:type','article'],['og:url',canonicalUrl],['twitter:title',title],['twitter:description',description]].forEach(([name,value]) => {
         let meta = document.querySelector('meta[property="' + name + '"]') || document.querySelector('meta[name="' + name + '"]');
         if (!meta) { meta = document.createElement('meta'); if (name.startsWith('og:')) meta.setAttribute('property',name); else meta.name = name; document.head.append(meta); }
         meta.content = value;
       });
-      const schema = {'@context':'https://schema.org','@type':'SoftwareApplication',name:plugin.name,description,applicationCategory:plugin.category,operatingSystem:'Enigma2',author:{'@type':'Organization',name:hasValue(plugin.author)?plugin.author:'Online4Tech'},url:location.href};
-      if (hasValue(plugin.version)) schema.softwareVersion = plugin.version;
-      if (hasValue(plugin.thumbnail)) schema.image = new URL(plugin.thumbnail, location.href).href;
-      const structuredData = document.createElement('script'); structuredData.type = 'application/ld+json'; structuredData.textContent = JSON.stringify(schema); document.head.append(structuredData);
+      if (!document.querySelector('script[type="application/ld+json"]')) {
+        const schema = {'@context':'https://schema.org','@type':'SoftwareApplication',name:plugin.name,description,applicationCategory:plugin.category,operatingSystem:'Enigma2',author:{'@type':'Organization',name:hasValue(plugin.author)?plugin.author:'Online4Tech'},url:canonicalUrl};
+        if (hasValue(plugin.version)) schema.softwareVersion = plugin.version;
+        if (hasValue(plugin.thumbnail)) schema.image = new URL(plugin.thumbnail, location.href).href;
+        const structuredData = document.createElement('script'); structuredData.type = 'application/ld+json'; structuredData.textContent = JSON.stringify(schema); document.head.append(structuredData);
+      }
 
       const downloads = plugin.downloads || {};
       const githubOnly = value => { try { const u = new URL(String(value || '')); return u.protocol === 'https:' && ['github.com','www.github.com','raw.githubusercontent.com'].includes(u.hostname) ? u.href : ''; } catch (_) { return ''; } };

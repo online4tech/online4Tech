@@ -626,11 +626,18 @@
   {
     "title": "Advanced Screenshot",
     "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4164",
+    "url": "https://online4tech.github.io/online4Tech/plugins/advanced-screenshot.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Advanced Screenshot | بلجنات Enigma2 — Online4Tech",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/advanced-screenshot.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "AJPanel",
@@ -639,15 +646,6 @@
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"
-  },
-  {
-    "title": "AjPanel",
-    "description": "لوحة أدوات لإدارة وظائف متعددة على جهاز Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ajpanel",
-    "category": "إضافات",
-    "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "10.8.6"
   },
   {
     "title": "AJPanel | Online4Tech",
@@ -660,16 +658,23 @@
   {
     "title": "ajpanel_menu1",
     "description": "سكريبت تثبيت قائمة AjPanel من مستودع المطوّر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ajpanel-menu1",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ajpanel-menu1.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "ajpanel_menu1 | بلجنات Enigma2 — Online4Tech",
+    "description": "سكريبت تثبيت قائمة AjPanel من مستودع المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ajpanel-menu1.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Alkuds Audio",
     "description": "إضافة صوتية لأجهزة Enigma2 مع معلومات التثبيت المتاحة في صفحة التفاصيل.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=alkuds-audio",
+    "url": "https://online4tech.github.io/online4Tech/plugins/alkuds-audio.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -677,26 +682,40 @@
   },
   {
     "title": "AlMuaddhin",
-    "description": "إضافة مواقيت الصلاة والتنبيه لها على أجهزة Enigma2. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك النسخة الجديدة؛ خذ نسخة من إعداداتك وراجع توافق الصورة قبل التنفيذ.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4158",
+    "description": "إضافة مواقيت الصلاة والتنبيه لها على أجهزة Enigma2. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك النسخة الجديدة؛ خذ نسخة من إعداداتك وراجع توافق الصورة قبل ا…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/almuaddhin.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "AlMuaddhin | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة مواقيت الصلاة والتنبيه لها على أجهزة Enigma2. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك النسخة الجديدة؛ خذ نسخة من إعداداتك وراجع توافق الصورة قبل ا…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/almuaddhin.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "Alternative Softcam Manager",
     "description": "أرشيف Alternative Softcam Manager.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=alternative-softcam-manager",
+    "url": "https://online4tech.github.io/online4Tech/plugins/alternative-softcam-manager.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "Alternative Softcam Manager | بلجنات Enigma2 — Online4Tech",
+    "description": "أرشيف Alternative Softcam Manager.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/alternative-softcam-manager.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "ArabicSavior",
     "description": "أداة مساعدة عربية لـ Enigma2 من مستودع المطوّر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=arabicsavior",
+    "url": "https://online4tech.github.io/online4Tech/plugins/arabicsavior.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -721,83 +740,146 @@
   {
     "title": "AutoTimer",
     "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=autotimer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "AutoTimer | بلجنات Enigma2 — Online4Tech",
+    "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Brushedalu HD",
     "description": "Skin HD لأجهزة DreamOS. ملف تثبيت مباشر؛ راجع التوافق مع صورة جهازك قبل فك الملفات إلى النظام.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4179",
+    "url": "https://online4tech.github.io/online4Tech/plugins/brushedalu-hd.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Brushedalu HD | بلجنات Enigma2 — Online4Tech",
+    "description": "Skin HD لأجهزة DreamOS. ملف تثبيت مباشر؛ راجع التوافق مع صورة جهازك قبل فك الملفات إلى النظام.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/brushedalu-hd.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "CCcam",
     "description": "حزمة CCcam بصيغة TAR.GZ من المستودع المصدر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=cccam",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cccam.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "CCcam | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة CCcam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cccam.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Chromium",
     "description": "تثبيت حزمة Chromium من مستودعات صورة النظام؛ التوافق يعتمد على الصورة والمعمارية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=chromium",
+    "url": "https://online4tech.github.io/online4Tech/plugins/chromium.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "Chromium | بلجنات Enigma2 — Online4Tech",
+    "description": "تثبيت حزمة Chromium من مستودعات صورة النظام؛ التوافق يعتمد على الصورة والمعمارية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/chromium.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Ciefp TMDB Search",
     "description": "عرض بيانات وصفية للأفلام والمسلسلات من The Movie Database في البلجنز المتوافقة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=tmdb",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmdb.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "1.1"
+    "type": "Plugin"
+  },
+  {
+    "title": "Ciefp TMDB Search | بلجنات Enigma2 — Online4Tech",
+    "description": "عرض بيانات وصفية للأفلام والمسلسلات من The Movie Database في البلجنز المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmdb.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Ciefp — 6 أقمار",
     "description": "قائمة متعددة الأقمار تشمل 23°E و19.2°E و16°E و13°E و1.9°E و0.8°W. تأكد من إعدادات الـDiSEqC قبل التثبيت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4167",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-6.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Ciefp — 6 أقمار | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة متعددة الأقمار تشمل 23°E و19.2°E و16°E و13°E و1.9°E و0.8°W. تأكد من إعدادات الـDiSEqC قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-6.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Ciefp — قمر واحد 19°E",
     "description": "قائمة قنوات لقمر Astra 19.2°E. سكربت المصدر يحدّث ملفات إعدادات القنوات على الرسيفر؛ احتفظ بنسخة احتياطية قبل التنفيذ.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4165",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Ciefp — قمر واحد 19°E | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة قنوات لقمر Astra 19.2°E. سكربت المصدر يحدّث ملفات إعدادات القنوات على الرسيفر؛ احتفظ بنسخة احتياطية قبل التنفيذ.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Ciefp — قمران 19°E + 13°E",
     "description": "قائمة قنوات لتجميعة Astra 19.2°E وHot Bird 13°E. قد تستبدل إعدادات القنوات الحالية؛ راجع توافق الأقمار والتوصيلات وخذ نسخة احتياطية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4166",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e-13-e.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Ciefp — قمران 19°E + 13°E | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة قنوات لتجميعة Astra 19.2°E وHot Bird 13°E. قد تستبدل إعدادات القنوات الحالية؛ راجع توافق الأقمار والتوصيلات وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e-13-e.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "CineView FHD MLA",
-    "description": "ثيم FHD مع مثبت ذكي يحدد عائلة الصورة ويتحقق من إصدار Python وملف IPK ببصمة SHA256 قبل التثبيت. مدعوم حسب السكربت: OpenATV وEGAMI وPurE2 وOpenBH وOpenViX وOpenPLi مع Python 3 ضمن الإصدارات المذكورة في المثبت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4174",
+    "description": "ثيم FHD مع مثبت ذكي يحدد عائلة الصورة ويتحقق من إصدار Python وملف IPK ببصمة SHA256 قبل التثبيت. مدعوم حسب السكربت: OpenATV وEGAMI وPurE2 وOpenBH وOpenViX وOp…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cineview-fhd-mla.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "CineView FHD MLA | بلجنات Enigma2 — Online4Tech",
+    "description": "ثيم FHD مع مثبت ذكي يحدد عائلة الصورة ويتحقق من إصدار Python وملف IPK ببصمة SHA256 قبل التثبيت. مدعوم حسب السكربت: OpenATV وEGAMI وPurE2 وOpenBH وOpenViX وOp…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cineview-fhd-mla.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Connection refused",
@@ -818,56 +900,98 @@
   {
     "title": "DreamExplorer",
     "description": "استعراض الملفات والمجلدات على جهاز Enigma2 وإدارة الملفات المدعومة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=dreamexplorer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamexplorer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "DreamExplorer | بلجنات Enigma2 — Online4Tech",
+    "description": "استعراض الملفات والمجلدات على جهاز Enigma2 وإدارة الملفات المدعومة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamexplorer.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
   },
   {
     "title": "e2iplayer",
     "description": "مشغل وسائط وإضافات مضيفين؛ توجد طريقتان للتثبيت من المصادر المقدمة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=e2iplayer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "e2iplayer (Online Setup)",
     "description": "طريقة تثبيت بديلة لـ e2iplayer عبر سكريبت الإعداد المقدم.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=e2iplayer-online-setup",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer-online-setup.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "e2iplayer (Online Setup) | بلجنات Enigma2 — Online4Tech",
+    "description": "طريقة تثبيت بديلة لـ e2iplayer عبر سكريبت الإعداد المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer-online-setup.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
+  },
+  {
+    "title": "e2iplayer | بلجنات Enigma2 — Online4Tech",
+    "description": "مشغل وسائط وإضافات مضيفين؛ توجد طريقتان للتثبيت من المصادر المقدمة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Emil Panel Lite",
     "description": "نسخة خفيفة من لوحة أدوات Emil لأجهزة Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=emil-panel-lite",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emil-panel-lite.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Emil Panel Lite | بلجنات Enigma2 — Online4Tech",
+    "description": "نسخة خفيفة من لوحة أدوات Emil لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emil-panel-lite.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "EmilPanelPro",
     "description": "لوحة أدوات إضافية لأجهزة Enigma2 من مستودع EmilNabil.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=emilpanelpro",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emilpanelpro.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "EmilPanelPro | بلجنات Enigma2 — Online4Tech",
+    "description": "لوحة أدوات إضافية لأجهزة Enigma2 من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emilpanelpro.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "Emu Installer",
     "description": "أرشيف أداة Emu Installer.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=emu-installer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emu-installer.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "Emu Installer | بلجنات Enigma2 — Online4Tech",
+    "description": "أرشيف أداة Emu Installer.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emu-installer.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Enigma2 Plugins Library",
@@ -880,16 +1004,23 @@
   {
     "title": "enigma2-plugin-blurayplayer",
     "description": "Enigma2 plugin to play Blu-ray videos",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=enigma2-plugin-blurayplayer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-plugin-blurayplayer.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "Source"
+    "type": "Plugin"
+  },
+  {
+    "title": "enigma2-plugin-blurayplayer | بلجنات Enigma2 — Online4Tech",
+    "description": "Enigma2 plugin to play Blu-ray videos",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-plugin-blurayplayer.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "EnigmaPlay",
     "description": "مشغل ومركز محتوى لإضافات Enigma2 حسب مستودع المطوّر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=enigmaplay",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigmaplay.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -914,34 +1045,55 @@
   {
     "title": "EPG Import",
     "description": "استيراد بيانات دليل البرامج الإلكتروني EPG من مصادر قابلة للتهيئة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=epg-import",
+    "url": "https://online4tech.github.io/online4Tech/plugins/epg-import.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "EPG Import | بلجنات Enigma2 — Online4Tech",
+    "description": "استيراد بيانات دليل البرامج الإلكتروني EPG من مصادر قابلة للتهيئة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/epg-import.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "extra-plugins-python3",
     "description": "a collection of closed sourced e2 plugins",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=extra-plugins-python3",
+    "url": "https://online4tech.github.io/online4Tech/plugins/extra-plugins-python3.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "Source"
+    "type": "Plugin"
+  },
+  {
+    "title": "extra-plugins-python3 | بلجنات Enigma2 — Online4Tech",
+    "description": "a collection of closed sourced e2 plugins",
+    "url": "https://online4tech.github.io/online4Tech/plugins/extra-plugins-python3.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "FileCommander",
     "description": "مدير ملفات لأجهزة Enigma2 لتصفح الملفات وتنفيذ عمليات الإدارة المتاحة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=filecommander",
+    "url": "https://online4tech.github.io/online4Tech/plugins/filecommander.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "FileCommander | بلجنات Enigma2 — Online4Tech",
+    "description": "مدير ملفات لأجهزة Enigma2 لتصفح الملفات وتنفيذ عمليات الإدارة المتاحة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/filecommander.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
   },
   {
     "title": "FootOnSat",
     "description": "إضافة مرتبطة بمحتوى رياضي على أجهزة Enigma2؛ راجع صفحة التفاصيل والتوافق.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=footonsat",
+    "url": "https://online4tech.github.io/online4Tech/plugins/footonsat.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -966,34 +1118,55 @@
   {
     "title": "HoloFHD Black",
     "description": "Skin FHD لأجهزة DreamOS. مثبت المصدر يحاول تحديث الحزم ويثبت عدة مكونات Skin إضافية قبل فك الأرشيف؛ راجع الاعتماديات ومساحة التخزين.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4177",
+    "url": "https://online4tech.github.io/online4Tech/plugins/holofhd-black.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "HoloFHD Black | بلجنات Enigma2 — Online4Tech",
+    "description": "Skin FHD لأجهزة DreamOS. مثبت المصدر يحاول تحديث الحزم ويثبت عدة مكونات Skin إضافية قبل فك الأرشيف؛ راجع الاعتماديات ومساحة التخزين.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/holofhd-black.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "ImagesDownloader",
     "description": "أداة تنزيل الصور/الملفات المرتبطة ببيئة Enigma2. سكربت المصدر يحذف مجلد الإضافة القديم قبل التثبيت؛ لا تنفّذه أثناء وجود تحديث أو عملية أخرى.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4159",
+    "url": "https://online4tech.github.io/online4Tech/plugins/imagesdownloader.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "ImagesDownloader | بلجنات Enigma2 — Online4Tech",
+    "description": "أداة تنزيل الصور/الملفات المرتبطة ببيئة Enigma2. سكربت المصدر يحذف مجلد الإضافة القديم قبل التثبيت؛ لا تنفّذه أثناء وجود تحديث أو عملية أخرى.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/imagesdownloader.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "InfoBarWeather",
     "description": "إضافة عرض معلومات الطقس على شريط المعلومات. سكربت المصدر يزيل مجلد النسخة السابقة ويثبت curl عند الحاجة؛ التوافق يعتمد على صورة Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4160",
+    "url": "https://online4tech.github.io/online4Tech/plugins/infobarweather.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "InfoBarWeather | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة عرض معلومات الطقس على شريط المعلومات. سكربت المصدر يزيل مجلد النسخة السابقة ويثبت curl عند الحاجة؛ التوافق يعتمد على صورة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/infobarweather.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "IPAudio",
     "description": "أدوات صوت إضافية لأجهزة Enigma2؛ راجع صفحة الشرح للتفاصيل والتوافق.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ipaudio-pro",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio-pro.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -1018,47 +1191,82 @@
   {
     "title": "IPAudioPro",
     "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ipaudio",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "IPAudioPro | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "Jedi Maker Xtream",
     "description": "إدارة قوائم Xtream وتحويلها إلى قوائم IPTV مناسبة لبيئات Enigma2 المتوافقة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=jedi-maker-xtream",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedi-maker-xtream.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Jedi Maker Xtream | بلجنات Enigma2 — Online4Tech",
+    "description": "إدارة قوائم Xtream وتحويلها إلى قوائم IPTV مناسبة لبيئات Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedi-maker-xtream.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "JediMakerXtream",
     "description": "إنشاء باقات IPTV من بيانات Xtream على أجهزة Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=jedimakerxtream",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedimakerxtream.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "JediMakerXtream | بلجنات Enigma2 — Online4Tech",
+    "description": "إنشاء باقات IPTV من بيانات Xtream على أجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedimakerxtream.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "Levi45 Emulator (DEB)",
     "description": "حزمة DEB لإضافة Levi45 Emulator.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=levi45-emulator-deb",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-deb.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "Levi45 Emulator (DEB) | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة DEB لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-deb.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Levi45 Emulator (IPK)",
     "description": "حزمة IPK لإضافة Levi45 Emulator.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=levi45-emulator-ipk",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "Levi45 Emulator (IPK) | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة IPK لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Login incorrect أو Permission denied",
@@ -1071,97 +1279,167 @@
   {
     "title": "Mawaqit",
     "description": "إضافة Mawaqit لعرض مواقيت الصلاة. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك الأرشيف؛ راجع التوافق وخذ نسخة احتياطية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4161",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mawaqit.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Mawaqit | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة Mawaqit لعرض مواقيت الصلاة. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك الأرشيف؛ راجع التوافق وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mawaqit.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "MgCamd",
     "description": "حزمة MgCamd بصيغة TAR.GZ من المستودع المصدر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=mgcamd",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mgcamd.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "MgCamd | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة MgCamd بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mgcamd.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Morpheus883 — Hot Bird + Astra",
     "description": "قائمة قنوات متعددة الأقمار من Morpheus883 لتجميعة 13°E و19.2°E. السكربت ينشئ نسخة احتياطية من /etc/enigma2 قبل الاستبدال.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4168",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-hot-bird-astra.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Morpheus883 — Hot Bird + Astra | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة قنوات متعددة الأقمار من Morpheus883 لتجميعة 13°E و19.2°E. السكربت ينشئ نسخة احتياطية من /etc/enigma2 قبل الاستبدال.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-hot-bird-astra.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "Morpheus883 — Motor Settings",
     "description": "إعدادات قنوات للموتور من Morpheus883. السكربت ينشئ نسخة احتياطية مؤرخة من /etc/enigma2 قبل نسخ الإعدادات الجديدة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4169",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-motor-settings.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Morpheus883 — Motor Settings | بلجنات Enigma2 — Online4Tech",
+    "description": "إعدادات قنوات للموتور من Morpheus883. السكربت ينشئ نسخة احتياطية مؤرخة من /etc/enigma2 قبل نسخ الإعدادات الجديدة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-motor-settings.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "Morpheus883 — Settings",
     "description": "حزمة إعدادات قنوات عامة من Morpheus883. السكربت ينشئ نسخة احتياطية قبل تحديث ملفات /etc/enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4170",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-settings.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Morpheus883 — Settings | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة إعدادات قنوات عامة من Morpheus883. السكربت ينشئ نسخة احتياطية قبل تحديث ملفات /etc/enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-settings.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
   },
   {
     "title": "Multi-Stalker",
     "description": "إضافة مرتبطة بخدمات Stalker على Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=multi-stalker",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multi-stalker.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Multi-Stalker | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة مرتبطة بخدمات Stalker على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multi-stalker.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "MultiIptvAdder",
     "description": "إضافة للمساعدة في إضافة قوائم IPTV إلى Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=multiiptvadder",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multiiptvadder.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "MultiIptvAdder | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة للمساعدة في إضافة قوائم IPTV إلى Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multiiptvadder.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "MX Maestra Black Weather — Python 3.12",
     "description": "ملف السكين المخصص لبيئات Python 3.12 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4175",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-12.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "MX Maestra Black Weather — Python 3.12 | بلجنات Enigma2 — Online4Tech",
+    "description": "ملف السكين المخصص لبيئات Python 3.12 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-12.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "MX Maestra Black Weather — Python 3.13",
     "description": "ملف السكين المخصص لبيئات Python 3.13 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4176",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-13.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "MX Maestra Black Weather — Python 3.13 | بلجنات Enigma2 — Online4Tech",
+    "description": "ملف السكين المخصص لبيئات Python 3.13 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-13.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "My-tsiplayer",
     "description": "إضافة وسائط ومضيفين لـ Enigma2 من المستودع المقدم.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=my-tsiplayer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/my-tsiplayer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "My-tsiplayer | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة وسائط ومضيفين لـ Enigma2 من المستودع المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/my-tsiplayer.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "MyStreamer",
     "description": "يوفّر واجهة للوصول إلى مواقع عربية للأفلام والمسلسلات وبعض المحتوى الرياضي.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=mystreamer",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mystreamer.html",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin",
@@ -1186,29 +1464,50 @@
   {
     "title": "NCam",
     "description": "حزمة NCam بصيغة TAR.GZ من المستودع المصدر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ncam",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ncam.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "NCam | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة NCam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ncam.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "NumberZapExt",
     "description": "إضافة موسعة للتعامل مع التنقل بالأرقام بين القنوات. سكربت المصدر يحذف مجلد SystemPlugins السابق قبل التثبيت؛ لا تستخدمه إلا بعد التأكد من التوافق.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4162",
+    "url": "https://online4tech.github.io/online4Tech/plugins/numberzapext.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "NumberZapExt | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة موسعة للتعامل مع التنقل بالأرقام بين القنوات. سكربت المصدر يحذف مجلد SystemPlugins السابق قبل التثبيت؛ لا تستخدمه إلا بعد التأكد من التوافق.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/numberzapext.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Online4Tech Channels",
     "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=online4tech-channels",
+    "url": "https://online4tech.github.io/online4Tech/plugins/online4tech-channels.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "1.3.1"
+    "type": "Plugin"
+  },
+  {
+    "title": "Online4Tech Channels | بلجنات Enigma2 — Online4Tech",
+    "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/online4tech-channels.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "ONLINE4TECH | مركز البلجنات والأدوات",
@@ -1245,25 +1544,39 @@
   {
     "title": "OpenWebif",
     "description": "واجهة ويب لإدارة الرسيفر ومشاهدة معلوماته والتحكم في بعض وظائفه عبر الشبكة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=openwebif",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openwebif.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "OpenWebif | بلجنات Enigma2 — Online4Tech",
+    "description": "واجهة ويب لإدارة الرسيفر ومشاهدة معلوماته والتحكم في بعض وظائفه عبر الشبكة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openwebif.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "OScam",
     "description": "حزمة OScam بصيغة TAR.GZ من المستودع المصدر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=oscam",
+    "url": "https://online4tech.github.io/online4Tech/plugins/oscam.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من المستودع المصدر"
+    "type": "Plugin"
+  },
+  {
+    "title": "OScam | بلجنات Enigma2 — Online4Tech",
+    "description": "حزمة OScam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/oscam.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Picons",
     "description": "عرض شعارات القنوات داخل الواجهة أو قائمة القنوات حسب إعدادات الصورة والسكين.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=picons",
+    "url": "https://online4tech.github.io/online4Tech/plugins/picons.html",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin",
@@ -1272,11 +1585,18 @@
   {
     "title": "QuadPip",
     "description": "إضافة وظائف العرض متعدد النوافذ (Quad PiP) للأجهزة والصور المتوافقة. سكربت المصدر يزيل الحزمة ومجلد الإضافة القديمين قبل التثبيت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4163",
+    "url": "https://online4tech.github.io/online4Tech/plugins/quadpip.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "QuadPip | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة وظائف العرض متعدد النوافذ (Quad PiP) للأجهزة والصور المتوافقة. سكربت المصدر يزيل الحزمة ومجلد الإضافة القديمين قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/quadpip.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Quick Install | Enigma2 Plugins Library — Online4Tech",
@@ -1285,15 +1605,6 @@
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin"
-  },
-  {
-    "title": "Quran Kareem",
-    "description": "إضافة القرآن الكريم لأجهزة Enigma2؛ راجع صفحة الإضافة لمعرفة الخصائص وطريقة الاستخدام.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=quran-kareem",
-    "category": "إضافات",
-    "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
   },
   {
     "title": "Quran Kareem",
@@ -1310,15 +1621,6 @@
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"
-  },
-  {
-    "title": "RaedQuickSignal",
-    "description": "أداة للوصول السريع إلى معلومات إشارة الاستقبال.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=raedquicksignal",
-    "category": "إضافات",
-    "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
   },
   {
     "title": "RaedQuickSignal",
@@ -1339,16 +1641,23 @@
   {
     "title": "Satelliweb_e2",
     "description": "أداة مرتبطة ببيانات الأقمار/القنوات على Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=satelliweb-e2",
+    "url": "https://online4tech.github.io/online4Tech/plugins/satelliweb-e2.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Satelliweb_e2 | بلجنات Enigma2 — Online4Tech",
+    "description": "أداة مرتبطة ببيانات الأقمار/القنوات على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/satelliweb-e2.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "Scripts & Tools",
     "description": "مجموعة أدوات وسكربتات لإدارة وتشخيص بعض مهام Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=scripts-tools",
+    "url": "https://online4tech.github.io/online4Tech/plugins/scripts-tools.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -1357,52 +1666,87 @@
   {
     "title": "SeriesPlugin",
     "description": "مساعدة في التعرف على المسلسلات وربطها بمعلومات الحلقات حسب المصدر والإعدادات.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=seriesplugin",
+    "url": "https://online4tech.github.io/online4Tech/plugins/seriesplugin.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "SeriesPlugin | بلجنات Enigma2 — Online4Tech",
+    "description": "مساعدة في التعرف على المسلسلات وربطها بمعلومات الحلقات حسب المصدر والإعدادات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/seriesplugin.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "SkyBlueScan",
     "description": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=skybluescan",
+    "url": "https://online4tech.github.io/online4Tech/plugins/skybluescan.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "online4tech-channels-1.3.2"
+    "type": "Plugin"
+  },
+  {
+    "title": "SkyBlueScan | بلجنات Enigma2 — Online4Tech",
+    "description": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/skybluescan.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "SmartAddonspanel (Emil)",
     "description": "نسخة SmartAddonspanel من مستودع EmilNabil.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=smartaddonspanel-emil",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-emil.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "SmartAddonspanel (Emil) | بلجنات Enigma2 — Online4Tech",
+    "description": "نسخة SmartAddonspanel من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-emil.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "SmartAddonspanel (HAN)",
     "description": "نسخة SmartAddonspanel من مستودع HAN.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=smartaddonspanel-han",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-han.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "SmartAddonspanel (HAN) | بلجنات Enigma2 — Online4Tech",
+    "description": "نسخة SmartAddonspanel من مستودع HAN.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-han.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "SubsSupport",
     "description": "أداة لدعم الترجمة وملفاتها في Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ssupport",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ssupport.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "SubsSupport | بلجنات Enigma2 — Online4Tech",
+    "description": "أداة لدعم الترجمة وملفاتها في Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ssupport.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "SubsSupportPro",
     "description": "أدوات دعم الترجمة وإدارة ملفات الترجمة أثناء تشغيل الوسائط.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=subssupportpro",
+    "url": "https://online4tech.github.io/online4Tech/plugins/subssupportpro.html",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin",
@@ -1425,15 +1769,6 @@
     "type": "Plugin"
   },
   {
-    "title": "Timeshift Delay",
-    "description": "معلومات وأدوات مرتبطة بإعدادات الـ Timeshift وتقليل التأخير حسب الجهاز والصورة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=timeshift-delay",
-    "category": "إضافات",
-    "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
-  },
-  {
     "title": "TimeShift Delay",
     "description": "TimeShift Delay | Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/timeshift-delay.html",
@@ -1452,25 +1787,39 @@
   {
     "title": "TMBD",
     "description": "إضافة مرتبطة ببيانات الأفلام والمعلومات الوصفية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=tmbd",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmbd.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "TMBD | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة مرتبطة ببيانات الأفلام والمعلومات الوصفية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmbd.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Transmission",
     "description": "أدوات عميل Transmission وإدارة التنزيلات؛ يحتاج حزمًا إضافية قبل تشغيل السكريبت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=transmission",
+    "url": "https://online4tech.github.io/online4Tech/plugins/transmission.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "Transmission | بلجنات Enigma2 — Online4Tech",
+    "description": "أدوات عميل Transmission وإدارة التنزيلات؛ يحتاج حزمًا إضافية قبل تشغيل السكريبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/transmission.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "UltraAudio",
     "description": "إضافة صوتية لأجهزة Enigma2. راجع صفحة التفاصيل لمعرفة المتطلبات.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=ultraaudio",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ultraaudio.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -1495,61 +1844,103 @@
   {
     "title": "Vhannibal — Dual 13°E + 19°E",
     "description": "قائمة Vhannibal لقمرين Hot Bird 13°E وAstra 19.2°E. راجع توافق إعدادات الأقمار قبل الاستبدال.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4173",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-dual-13-e-19-e.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Vhannibal — Dual 13°E + 19°E | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة Vhannibal لقمرين Hot Bird 13°E وAstra 19.2°E. راجع توافق إعدادات الأقمار قبل الاستبدال.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-dual-13-e-19-e.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Vhannibal — Hot Bird 13°E",
     "description": "قائمة Vhannibal لقمر Hot Bird 13°E. تنبيه: السكربت يحذف ملفات القنوات والراديو الحالية قبل نسخ الجديدة؛ خذ نسخة احتياطية أولاً.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4171",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-hot-bird-13-e.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Vhannibal — Hot Bird 13°E | بلجنات Enigma2 — Online4Tech",
+    "description": "قائمة Vhannibal لقمر Hot Bird 13°E. تنبيه: السكربت يحذف ملفات القنوات والراديو الحالية قبل نسخ الجديدة؛ خذ نسخة احتياطية أولاً.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-hot-bird-13-e.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Vhannibal — Motor 70°E إلى 45°W",
     "description": "إعدادات Vhannibal للموتور عبر نطاق أقمار واسع. السكربت يحذف ملفات القنوات والراديو الحالية؛ تأكد من إعدادات الموتور وخذ نسخة احتياطية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4172",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-motor-70-e-45-w.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "Vhannibal — Motor 70°E إلى 45°W | بلجنات Enigma2 — Online4Tech",
+    "description": "إعدادات Vhannibal للموتور عبر نطاق أقمار واسع. السكربت يحذف ملفات القنوات والراديو الحالية؛ تأكد من إعدادات الموتور وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-motor-70-e-45-w.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Weather Plugin",
     "description": "عرض حالة الطقس والتوقعات عبر خدمات ومصادر تدعمها الإضافة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=weather-plugin",
+    "url": "https://online4tech.github.io/online4Tech/plugins/weather-plugin.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "Weather Plugin | بلجنات Enigma2 — Online4Tech",
+    "description": "عرض حالة الطقس والتوقعات عبر خدمات ومصادر تدعمها الإضافة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/weather-plugin.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Xstreamity",
     "description": "إضافة IPTV لقوائم Xtream Codes؛ تحقق من توافق الصورة قبل التثبيت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=xstreamity",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xstreamity.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "Xstreamity | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة IPTV لقوائم Xtream Codes؛ تحقق من توافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xstreamity.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "xtraEvent",
     "description": "إضافة لعرض أو معالجة بيانات الأحداث والبرامج بحسب مصدر المطوّر.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=xtraevent",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtraevent.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
+  },
+  {
+    "title": "xtraEvent | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة لعرض أو معالجة بيانات الأحداث والبرامج بحسب مصدر المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtraevent.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Xtream New",
     "description": "إضافة IPTV لأجهزة Enigma2؛ راجع صفحة التفاصيل للتعرّف على الوظائف ومصدر المشروع.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=xtreamnew",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtreamnew.html",
     "category": "إضافات",
     "brand": "Enigma2",
     "type": "Plugin",
@@ -1558,20 +1949,34 @@
   {
     "title": "Xtream2Audio",
     "description": "إضافة مرتبطة بتجربة الصوت والمحتوى على Enigma2.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=xtream2audio",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtream2audio.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Xtream2Audio | بلجنات Enigma2 — Online4Tech",
+    "description": "إضافة مرتبطة بتجربة الصوت والمحتوى على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtream2audio.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "غير محدد"
+    "type": "Plugin"
   },
   {
     "title": "Xtreamity",
     "description": "واجهة للوصول إلى محتوى Xtream Codes على أجهزة Enigma2 المتوافقة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=xtreamity",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtreamity.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "Xtreamity | بلجنات Enigma2 — Online4Tech",
+    "description": "واجهة للوصول إلى محتوى Xtream Codes على أجهزة Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtreamity.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "5.59-20260914"
+    "type": "Plugin"
   },
   {
     "title": "XtreamNew",
@@ -1592,20 +1997,322 @@
   {
     "title": "YouTube",
     "description": "الوصول إلى محتوى YouTube عبر إضافة متوافقة مع إصدار Enigma2 المثبت.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=youtube",
+    "url": "https://online4tech.github.io/online4Tech/plugins/youtube.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "YouTube | بلجنات Enigma2 — Online4Tech",
+    "description": "الوصول إلى محتوى YouTube عبر إضافة متوافقة مع إصدار Enigma2 المثبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/youtube.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "متعدد"
+    "type": "Plugin"
   },
   {
     "title": "ZSkin FHD",
     "description": "Skin بدقة FHD. سكربت المصدر يفك الأرشيف إلى نظام الملفات مباشرة؛ تأكد من توافق الصورة وخذ نسخة احتياطية من إعدادات السكين.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4178",
+    "url": "https://online4tech.github.io/online4Tech/plugins/zskin-fhd.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "من مستودع Emil Nabil"
+    "type": "Plugin"
+  },
+  {
+    "title": "ZSkin FHD | بلجنات Enigma2 — Online4Tech",
+    "description": "Skin بدقة FHD. سكربت المصدر يفك الأرشيف إلى نظام الملفات مباشرة؛ تأكد من توافق الصورة وخذ نسخة احتياطية من إعدادات السكين.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/zskin-fhd.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/advanced-screenshot.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "سكريبت تثبيت قائمة AjPanel من مستودع المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ajpanel-menu1.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "تثبيت حزمة Chromium من مستودعات صورة النظام؛ التوافق يعتمد على الصورة والمعمارية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/chromium.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "استعراض الملفات والمجلدات على جهاز Enigma2 وإدارة الملفات المدعومة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamexplorer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "طريقة تثبيت بديلة لـ e2iplayer عبر سكريبت الإعداد المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer-online-setup.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "مشغل وسائط وإضافات مضيفين؛ توجد طريقتان للتثبيت من المصادر المقدمة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "نسخة خفيفة من لوحة أدوات Emil لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emil-panel-lite.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "لوحة أدوات إضافية لأجهزة Enigma2 من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emilpanelpro.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "استيراد بيانات دليل البرامج الإلكتروني EPG من مصادر قابلة للتهيئة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/epg-import.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "مدير ملفات لأجهزة Enigma2 لتصفح الملفات وتنفيذ عمليات الإدارة المتاحة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/filecommander.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إدارة قوائم Xtream وتحويلها إلى قوائم IPTV مناسبة لبيئات Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedi-maker-xtream.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إنشاء باقات IPTV من بيانات Xtream على أجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedimakerxtream.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "حزمة DEB لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-deb.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "حزمة IPK لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة مرتبطة بخدمات Stalker على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multi-stalker.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة للمساعدة في إضافة قوائم IPTV إلى Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multiiptvadder.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة وسائط ومضيفين لـ Enigma2 من المستودع المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/my-tsiplayer.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/online4tech-channels.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "واجهة ويب لإدارة الرسيفر ومشاهدة معلوماته والتحكم في بعض وظائفه عبر الشبكة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openwebif.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "أداة مرتبطة ببيانات الأقمار/القنوات على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/satelliweb-e2.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "مساعدة في التعرف على المسلسلات وربطها بمعلومات الحلقات حسب المصدر والإعدادات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/seriesplugin.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/skybluescan.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "نسخة SmartAddonspanel من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-emil.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "نسخة SmartAddonspanel من مستودع HAN.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-han.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "أداة لدعم الترجمة وملفاتها في Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ssupport.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة مرتبطة ببيانات الأفلام والمعلومات الوصفية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmbd.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "عرض بيانات وصفية للأفلام والمسلسلات من The Movie Database في البلجنز المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmdb.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "أدوات عميل Transmission وإدارة التنزيلات؛ يحتاج حزمًا إضافية قبل تشغيل السكريبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/transmission.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "عرض حالة الطقس والتوقعات عبر خدمات ومصادر تدعمها الإضافة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/weather-plugin.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة IPTV لقوائم Xtream Codes؛ تحقق من توافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xstreamity.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة لعرض أو معالجة بيانات الأحداث والبرامج بحسب مصدر المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtraevent.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "إضافة مرتبطة بتجربة الصوت والمحتوى على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtream2audio.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "واجهة للوصول إلى محتوى Xtream Codes على أجهزة Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtreamity.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
+    "description": "الوصول إلى محتوى YouTube عبر إضافة متوافقة مع إصدار Enigma2 المثبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/youtube.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
   },
   {
     "title": "إزاي تنفّذ أمر؟",
@@ -1617,8 +2324,560 @@
   },
   {
     "title": "إضافات مشابهة",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/advanced-screenshot.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "سكريبت تثبيت قائمة AjPanel من مستودع المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ajpanel-menu1.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة مواقيت الصلاة والتنبيه لها على أجهزة Enigma2. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك النسخة الجديدة؛ خذ نسخة من إعداداتك وراجع توافق الصورة قبل ا…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/almuaddhin.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أرشيف Alternative Softcam Manager.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/alternative-softcam-manager.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "Skin HD لأجهزة DreamOS. ملف تثبيت مباشر؛ راجع التوافق مع صورة جهازك قبل فك الملفات إلى النظام.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/brushedalu-hd.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة CCcam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cccam.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "تثبيت حزمة Chromium من مستودعات صورة النظام؛ التوافق يعتمد على الصورة والمعمارية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/chromium.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة قنوات لتجميعة Astra 19.2°E وHot Bird 13°E. قد تستبدل إعدادات القنوات الحالية؛ راجع توافق الأقمار والتوصيلات وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e-13-e.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة قنوات لقمر Astra 19.2°E. سكربت المصدر يحدّث ملفات إعدادات القنوات على الرسيفر؛ احتفظ بنسخة احتياطية قبل التنفيذ.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-19-e.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة متعددة الأقمار تشمل 23°E و19.2°E و16°E و13°E و1.9°E و0.8°W. تأكد من إعدادات الـDiSEqC قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ciefp-6.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "ثيم FHD مع مثبت ذكي يحدد عائلة الصورة ويتحقق من إصدار Python وملف IPK ببصمة SHA256 قبل التثبيت. مدعوم حسب السكربت: OpenATV وEGAMI وPurE2 وOpenBH وOpenViX وOp…",
+    "url": "https://online4tech.github.io/online4Tech/plugins/cineview-fhd-mla.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "استعراض الملفات والمجلدات على جهاز Enigma2 وإدارة الملفات المدعومة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamexplorer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "تحديث قوائم الحزم في DreamOS دون ترقية الحزم المثبتة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4181.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "ترقية الحزم عبر apt في DreamOS. قد تغيّر مكونات النظام؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4183.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "طريقة تثبيت بديلة لـ e2iplayer عبر سكريبت الإعداد المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer-online-setup.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "مشغل وسائط وإضافات مضيفين؛ توجد طريقتان للتثبيت من المصادر المقدمة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/e2iplayer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "نسخة خفيفة من لوحة أدوات Emil لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emil-panel-lite.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "لوحة أدوات إضافية لأجهزة Enigma2 من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emilpanelpro.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أرشيف أداة Emu Installer.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/emu-installer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "Enigma2 plugin to play Blu-ray videos",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-plugin-blurayplayer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "استيراد بيانات دليل البرامج الإلكتروني EPG من مصادر قابلة للتهيئة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/epg-import.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "a collection of closed sourced e2 plugins",
+    "url": "https://online4tech.github.io/online4Tech/plugins/extra-plugins-python3.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "مدير ملفات لأجهزة Enigma2 لتصفح الملفات وتنفيذ عمليات الإدارة المتاحة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/filecommander.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "Skin FHD لأجهزة DreamOS. مثبت المصدر يحاول تحديث الحزم ويثبت عدة مكونات Skin إضافية قبل فك الأرشيف؛ راجع الاعتماديات ومساحة التخزين.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/holofhd-black.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أداة تنزيل الصور/الملفات المرتبطة ببيئة Enigma2. سكربت المصدر يحذف مجلد الإضافة القديم قبل التثبيت؛ لا تنفّذه أثناء وجود تحديث أو عملية أخرى.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/imagesdownloader.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة عرض معلومات الطقس على شريط المعلومات. سكربت المصدر يزيل مجلد النسخة السابقة ويثبت curl عند الحاجة؛ التوافق يعتمد على صورة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/infobarweather.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة أدوات صوتية لأجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ipaudio.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إدارة قوائم Xtream وتحويلها إلى قوائم IPTV مناسبة لبيئات Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedi-maker-xtream.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إنشاء باقات IPTV من بيانات Xtream على أجهزة Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/jedimakerxtream.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة DEB لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-deb.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة IPK لإضافة Levi45 Emulator.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/levi45-emulator-ipk.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة Mawaqit لعرض مواقيت الصلاة. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك الأرشيف؛ راجع التوافق وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mawaqit.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة MgCamd بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mgcamd.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة قنوات متعددة الأقمار من Morpheus883 لتجميعة 13°E و19.2°E. السكربت ينشئ نسخة احتياطية من /etc/enigma2 قبل الاستبدال.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-hot-bird-astra.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إعدادات قنوات للموتور من Morpheus883. السكربت ينشئ نسخة احتياطية مؤرخة من /etc/enigma2 قبل نسخ الإعدادات الجديدة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-motor-settings.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة إعدادات قنوات عامة من Morpheus883. السكربت ينشئ نسخة احتياطية قبل تحديث ملفات /etc/enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/morpheus883-settings.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة مرتبطة بخدمات Stalker على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multi-stalker.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة للمساعدة في إضافة قوائم IPTV إلى Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/multiiptvadder.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "ملف السكين المخصص لبيئات Python 3.12 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-12.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "ملف السكين المخصص لبيئات Python 3.13 فقط. لا تستخدمه مع إصدار Python مختلف؛ سكربت التثبيت يحذف مجلد السكين والحزمة السابقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/mx-maestra-black-weather-python-3-13.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة وسائط ومضيفين لـ Enigma2 من المستودع المقدم.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/my-tsiplayer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة NCam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ncam.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة موسعة للتعامل مع التنقل بالأرقام بين القنوات. سكربت المصدر يحذف مجلد SystemPlugins السابق قبل التثبيت؛ لا تستخدمه إلا بعد التأكد من التوافق.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/numberzapext.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "تثبيت قوائم قنوات جاهزة من 11 مصدر — قايمة أحمد رميح أولاً، ثم 10 قوائم تانية. اختار القايمة ونزّلها بأمر واحد.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/online4tech-channels.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "تحديث قوائم الحزم المتاحة فقط دون تثبيت ترقيات. مناسب لصور Enigma2 التي تستخدم opkg.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4180.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "ترقية حزم النظام عبر opkg. قد تؤدي ترقية الحزم عشوائياً إلى عدم استقرار الصورة أو تعارضات؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4182.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "واجهة ويب لإدارة الرسيفر ومشاهدة معلوماته والتحكم في بعض وظائفه عبر الشبكة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openwebif.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "حزمة OScam بصيغة TAR.GZ من المستودع المصدر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/oscam.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
     "description": "تفاصيل وتوافق إضافات Enigma2 من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة وظائف العرض متعدد النوافذ (Quad PiP) للأجهزة والصور المتوافقة. سكربت المصدر يزيل الحزمة ومجلد الإضافة القديمين قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/quadpip.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أداة مرتبطة ببيانات الأقمار/القنوات على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/satelliweb-e2.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "مساعدة في التعرف على المسلسلات وربطها بمعلومات الحلقات حسب المصدر والإعدادات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/seriesplugin.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "تنظيم احترافي لقوائم الأقمار والمفضلات.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/skybluescan.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "نسخة SmartAddonspanel من مستودع EmilNabil.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-emil.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "نسخة SmartAddonspanel من مستودع HAN.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/smartaddonspanel-han.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أداة لدعم الترجمة وملفاتها في Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/ssupport.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة مرتبطة ببيانات الأفلام والمعلومات الوصفية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmbd.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "عرض بيانات وصفية للأفلام والمسلسلات من The Movie Database في البلجنز المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/tmdb.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "أدوات عميل Transmission وإدارة التنزيلات؛ يحتاج حزمًا إضافية قبل تشغيل السكريبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/transmission.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة Vhannibal لقمرين Hot Bird 13°E وAstra 19.2°E. راجع توافق إعدادات الأقمار قبل الاستبدال.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-dual-13-e-19-e.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "قائمة Vhannibal لقمر Hot Bird 13°E. تنبيه: السكربت يحذف ملفات القنوات والراديو الحالية قبل نسخ الجديدة؛ خذ نسخة احتياطية أولاً.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-hot-bird-13-e.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إعدادات Vhannibal للموتور عبر نطاق أقمار واسع. السكربت يحذف ملفات القنوات والراديو الحالية؛ تأكد من إعدادات الموتور وخذ نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/vhannibal-motor-70-e-45-w.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "عرض حالة الطقس والتوقعات عبر خدمات ومصادر تدعمها الإضافة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/weather-plugin.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة IPTV لقوائم Xtream Codes؛ تحقق من توافق الصورة قبل التثبيت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xstreamity.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة لعرض أو معالجة بيانات الأحداث والبرامج بحسب مصدر المطوّر.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtraevent.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "إضافة مرتبطة بتجربة الصوت والمحتوى على Enigma2.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtream2audio.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "واجهة للوصول إلى محتوى Xtream Codes على أجهزة Enigma2 المتوافقة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/xtreamity.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "الوصول إلى محتوى YouTube عبر إضافة متوافقة مع إصدار Enigma2 المثبت.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/youtube.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "Skin بدقة FHD. سكربت المصدر يفك الأرشيف إلى نظام الملفات مباشرة؛ تأكد من توافق الصورة وخذ نسخة احتياطية من إعدادات السكين.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/zskin-fhd.html#relatedSection",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"
@@ -1762,38 +3021,66 @@
   {
     "title": "تحديث فهارس الحزم — DreamOS",
     "description": "تحديث قوائم الحزم في DreamOS دون ترقية الحزم المثبتة.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4181",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4181.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "Linux / Enigma2"
+    "type": "Plugin"
+  },
+  {
+    "title": "تحديث فهارس الحزم — DreamOS | بلجنات Enigma2 — Online4Tech",
+    "description": "تحديث قوائم الحزم في DreamOS دون ترقية الحزم المثبتة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4181.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "تحديث فهارس الحزم — OpenATV / Enigma2",
     "description": "تحديث قوائم الحزم المتاحة فقط دون تثبيت ترقيات. مناسب لصور Enigma2 التي تستخدم opkg.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4180",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4180.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "Linux / Enigma2"
+    "type": "Plugin"
+  },
+  {
+    "title": "تحديث فهارس الحزم — OpenATV / Enigma2 | بلجنات Enigma2 — Online4Tech",
+    "description": "تحديث قوائم الحزم المتاحة فقط دون تثبيت ترقيات. مناسب لصور Enigma2 التي تستخدم opkg.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4180.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "ترقية الحزم — DreamOS",
     "description": "ترقية الحزم عبر apt في DreamOS. قد تغيّر مكونات النظام؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4183",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4183.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "Linux / Enigma2"
+    "type": "Plugin"
+  },
+  {
+    "title": "ترقية الحزم — DreamOS | بلجنات Enigma2 — Online4Tech",
+    "description": "ترقية الحزم عبر apt في DreamOS. قد تغيّر مكونات النظام؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/dreamos-o4t-4183.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "ترقية الحزم — OpenATV / Enigma2",
     "description": "ترقية حزم النظام عبر opkg. قد تؤدي ترقية الحزم عشوائياً إلى عدم استقرار الصورة أو تعارضات؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
-    "url": "https://online4tech.github.io/online4Tech/plugins/plugin.html?id=o4t-4182",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4182.html",
     "category": "إضافات",
     "brand": "Enigma2",
-    "type": "Plugin",
-    "status": "Linux / Enigma2"
+    "type": "Plugin"
+  },
+  {
+    "title": "ترقية الحزم — OpenATV / Enigma2 | بلجنات Enigma2 — Online4Tech",
+    "description": "ترقية حزم النظام عبر opkg. قد تؤدي ترقية الحزم عشوائياً إلى عدم استقرار الصورة أو تعارضات؛ استخدمها فقط عند توصية مطور الصورة وبعد نسخة احتياطية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/openatv-enigma2-o4t-4182.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "تصفية النتائج",
@@ -1869,7 +3156,7 @@
   },
   {
     "title": "كل البلجنز",
-    "description": "تفاصيل وتوافق إضافات Enigma2 من Online4Tech.",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
     "url": "https://online4tech.github.io/online4Tech/plugins/index.html",
     "category": "إضافات",
     "brand": "Enigma2",
@@ -1917,7 +3204,7 @@
   },
   {
     "title": "مركز البلجنز",
-    "description": "تفاصيل وتوافق إضافات Enigma2 من Online4Tech.",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
     "url": "https://online4tech.github.io/online4Tech/plugins/index.html",
     "category": "إضافات",
     "brand": "Enigma2",
@@ -1965,7 +3252,7 @@
   },
   {
     "title": "← الرجوع لمركز البلجنز",
-    "description": "تفاصيل وتوافق إضافات Enigma2 من Online4Tech.",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
     "url": "https://online4tech.github.io/online4Tech/plugins/index.html",
     "category": "إضافات",
     "brand": "Enigma2",
@@ -5541,11 +6828,11 @@
   },
   {
     "title": "مركز إضافات Enigma2",
-    "description": "مركز إضافات Enigma2 من Online4Tech. ابحث وصفّي وقارن الإضافات واعرف التوافق والتنزيلات من مكان واحد.",
+    "description": "أداة لالتقاط صور من واجهة Enigma2. ملف التثبيت IPK؛ السكربت يثبته باستخدام opkg ويحتاج curl. تحقق من معمارية وتوافق الصورة قبل التثبيت.",
     "url": "https://online4tech.github.io/online4Tech/index.html",
     "category": "معلومات",
     "brand": "Enigma2",
-    "type": "Page"
+    "type": "Tools"
   },
   {
     "title": "مشاركة البيانات",
@@ -6606,7 +7893,7 @@
   {
     "title": "الأجهزة الجديدة‹☆ أحدث الموديلات➜ توصيل سريع♢ ضمان رسمي",
     "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
-    "url": "https://online4tech.github.io/online4Tech/store/new-devices/",
+    "url": "https://online4tech.github.io/online4Tech/store/index.html?quick=new",
     "category": "منتجات",
     "brand": "Dreambox",
     "type": "Product"
@@ -6622,7 +7909,7 @@
   {
     "title": "الأجهزة المستعملة‹✓ مفحوصة ومجربة♢ ضمان ساري✓ حالة ممتازة",
     "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
-    "url": "https://online4tech.github.io/online4Tech/store/used-devices/",
+    "url": "https://online4tech.github.io/online4Tech/store/index.html?quick=used",
     "category": "منتجات",
     "brand": "Dreambox",
     "type": "Product"
@@ -6638,7 +7925,7 @@
   {
     "title": "الإكسسوارات‹⬡ أدوات التسجيل⌁ كابلات وملحقات⌘ ريموتات",
     "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
-    "url": "https://online4tech.github.io/online4Tech/store/accessories/",
+    "url": "https://online4tech.github.io/online4Tech/store/index.html?quick=accessories",
     "category": "منتجات",
     "brand": "Dreambox",
     "type": "Product"
