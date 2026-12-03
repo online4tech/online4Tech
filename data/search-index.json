@@ -5196,14 +5196,6 @@
     "type": "Page"
   },
   {
-    "title": "باك اب ( نسخه الاحتياطية )",
-    "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
-    "url": "https://online4tech.github.io/online4Tech/#devices",
-    "category": "معلومات",
-    "brand": "Online4Tech",
-    "type": "Page"
-  },
-  {
     "title": "بتدور على جهاز استقبال؟",
     "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
     "url": "https://online4tech.github.io/online4Tech/",
@@ -6140,20 +6132,20 @@
     "type": "Page"
   },
   {
-    "title": "الاسكين",
-    "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
-    "url": "https://online4tech.github.io/online4Tech/#services",
-    "category": "ملفات",
-    "brand": "Online4Tech",
-    "type": "Tools"
-  },
-  {
     "title": "الاسكينات (Skins)",
     "description": "Online4Tech Enigma2 Manager — لوحة مساعدة لإدارة أجهزة Enigma2، وتجهيز أوامر SSH وTelnet وفحص التوافق.",
     "url": "https://online4tech.github.io/online4Tech/enigma2-manager.html#catalogSection",
     "category": "ملفات",
     "brand": "Enigma2",
     "type": "Tools"
+  },
+  {
+    "title": "الباك أب (النسخة الاحتياطية)",
+    "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
+    "url": "https://online4tech.github.io/online4Tech/#devices",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Backups"
   },
   {
     "title": "الباك أب وصور الأنظمة",
@@ -6170,6 +6162,14 @@
     "category": "ملفات",
     "brand": "Enigma2",
     "type": "Channels"
+  },
+  {
+    "title": "السكينات",
+    "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
+    "url": "https://online4tech.github.io/online4Tech/#services",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Tools"
   },
   {
     "title": "الشروحات والمساعدة",
@@ -6804,7 +6804,7 @@
     "type": "Plugin"
   },
   {
-    "title": "🎨الاسكين133 سكين Enigma2 بصور ومعاينة، وروابط تحميل مباشرة.افتح مكتبة الاسكين ←",
+    "title": "🎨السكينات133 سكين Enigma2 بصور ومعاينة، وروابط تحميل مباشرة.افتح مكتبة الاسكين ←",
     "description": "Online4Tech — ملفات قنوات Enigma2، باك أب لأجهزة Vu+ وDreambox، شروحات تقنية ومتجر أجهزة استقبال.",
     "url": "https://online4tech.github.io/online4Tech/skins.html",
     "category": "منتجات",
