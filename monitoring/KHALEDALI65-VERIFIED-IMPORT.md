@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-03T00:30:29Z
+- وقت التنفيذ: 2026-12-03T21:53:27Z
 - النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 131
+- إجمالي النسخ المنشورة بروابط Online4Tech: 142
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -142,3 +142,14 @@
 | openbh-6.0.005-vuzero4k-25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openbh-6.0.005-vuzero4k-25112026.zip) | Vu+ Zero 4K فقط |
 | openvix-6.9.007-vuzero4k_25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.007-vuzero4k_25112026.zip) | Vu+ Zero 4K فقط |
 | PurE2-7.6-vuzero4k_25112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/PurE2-7.6-vuzero4k_25112026.zip) | Vu+ Zero 4K فقط |
+| 01_egami-11.0-r23-vuuno4kse-03122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0005--01_egami-11.0-r23-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE فقط |
+| 02_openbh-6.0.005-vuuno4kse-03122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-201914/0001--02_openbh-6.0.005-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE فقط |
+| 03_PurE2-7.6-vuuno4kse_03122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0003--03_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE فقط |
+| 04_openatv-8.0.1-vuuno4kse-27112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0005--04_openatv-8.0.1-vuuno4kse-27112026.zip) | Vu+ Uno 4K SE فقط |
+| 05_openvix-6.9.007-vuuno4kse_27112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-201914/0004--05_openvix-6.9.007-vuuno4kse_27112026.zip) | Vu+ Uno 4K SE فقط |
+| egami-11.0-r23-vuultimo4k-03122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0001--egami-11.0-r23-vuultimo4k-03122026.zip) | Vu+ Ultimo 4K فقط |
+| 01_openatv-8.0.1-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0002--01_openatv-8.0.1-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 02_egami-11.0-r23-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-201914/0006--02_egami-11.0-r23-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 03_openbh-6.0.005-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-201914/0002--03_openbh-6.0.005-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 04_openvix-6.9.007-vuduo4kse_02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-201914/0003--04_openvix-6.9.007-vuduo4kse_02122026.zip) | Vu+ Duo 4K SE فقط |
+| 05_PurE2-7.6-vuduo4kse_02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/o4t-mirror-receiver_backups-20261203-202056/0004--05_PurE2-7.6-vuduo4kse_02122026.zip) | Vu+ Duo 4K SE فقط |
