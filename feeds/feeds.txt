@@ -1,11 +1,11 @@
 130 11685 H 7200 = DA DA 3F F3 CC A1 A1 0E = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-03 14:56 = https://live-feed.net/snap/13.0E/11686000_7200_H_sid1.thumb.2a0d3952.jpg
 160 11190 H 7200 = 82 E9 FE 69 97 52 16 FF = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = DSNG1-1(Main) =  =  = 2026-12-03 14:49 = https://live-feed.net/snap/16.0E/11190000_7200_H_sid1.thumb.2513adce.jpg
-160 11180 H 7200 = 81 E8 C8 31 DA B8 23 B5 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = 2026 AFC A =  =  = 2026-12-03 13:41 = https://live-feed.net/snap/16.0E/11181000_7200_H_sid1.thumb.087080e4.jpg
-160 12644 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-2 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-2 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.81 Mbit/s =  = 2026-12-03 15:50 = https://live-feed.net/snap/16.0E/12644000_30000_H_sid2.thumb.76b574bc.jpg
-130 11058 H 7200 = 98 CD 5D C2 ED 62 EF 3E = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.350d6f92.jpg
-160 10965 V 4800 = AB BA 26 8B DC AE 12 9C = POL-077 ENC-1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-077 ENC-1 =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/16.0E/10965000_4800_V_sid1.thumb.9cc54a0b.jpg
-160 11005 V 7500 = 77 93 52 5C 99 08 86 27 = POL047 TVN WAW = Eutelsat 16D ( 16E ) = 4:2:0 = POL047 TVN WAW =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/16.0E/11005000_7500_V_sid1.thumb.8e2bc745.jpg
+160 12644 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-2 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-2 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.81 Mbit/s =  = 2026-12-03 15:55 = https://live-feed.net/snap/16.0E/12644000_30000_H_sid2.thumb.76b574bc.jpg
+130 11058 H 7200 = 98 CD 5D C2 ED 62 EF 3E = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.350d6f92.jpg
+160 10965 V 4800 = AB BA 26 8B DC AE 12 9C = POL-077 ENC-1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-077 ENC-1 =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/16.0E/10965000_4800_V_sid1.thumb.9cc54a0b.jpg
+160 11005 V 7500 = 77 93 52 5C 99 08 86 27 = POL047 TVN WAW = Eutelsat 16D ( 16E ) = 4:2:0 = POL047 TVN WAW =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/16.0E/11005000_7500_V_sid1.thumb.8e2bc745.jpg
 130 11090 H 7199 = FF EB D1 BB 20 4E 01 6F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU STWT5 Beijing = Cband =  = 2026-12-03 12:22 = 
+160 11180 H 7200 = 81 E8 C8 31 DA B8 23 B5 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = 2026 AFC A =  =  = 2026-12-03 11:37 = https://live-feed.net/snap/16.0E/11181000_7200_H_sid1.thumb.087080e4.jpg
 1005 4164 V 7200 = E5 6F 92 E6 CB C3 09 97 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = TBS ADHOC ENC 3 = Adelaide United vs BG Pathum United =  = 2026-12-03 11:03 = 
 160 11153 H 7199 = E5 6F 92 E6 CB C3 09 97 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = TBS ADHOC ENC 3 = Adelaide United vs BG Pathum United =  = 2026-12-03 11:01 = 
 160 11162 H 7200 = B9 9F AD 05 74 30 D7 7B = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = FI03_NE3 = Machida Zelvia vs Tampines Rovers =  = 2026-12-03 10:39 = 
@@ -40,13 +40,13 @@
 130 11676 H 7200 = 75 A1 C2 D8 9C 81 74 91 = EHF-CLM-AAH-PLO = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-AAH-PLO = EHF Champions League - Aalborg Håndbold vs Orlen Wisla Plock =  = 2026-12-02 19:33 = 
 282 12637 H 9600 = 44 23 A2 09 13 23 32 68 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = G19 MAIN E-349 | AVP 1080P = COPA DEL REY =  = 2026-12-02 19:20 = 
 70 11102 V 7200 = 02 12 20 34 26 AB CD 9E = 7E = Eutelsat 7C ( 7E ) = HD = POL-058_ch1 | POLSAT = CHALLENGE CUP WOMEN =  = 2026-12-02 19:05 = 
-160 12607 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-1 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-1 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.55 Mbit/s =  = 2026-12-03 15:50 = https://live-feed.net/snap/16.0E/12607000_30000_H_sid1.thumb.2afc304f.jpg
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.2c05217c.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.095571e8.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a220e30b.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ddf1e54a.jpg
-130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-03 15:50 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.9772dde3.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 03 1A 29 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-03 15:50 = 
+160 12607 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-1 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-1 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.55 Mbit/s =  = 2026-12-03 15:55 = https://live-feed.net/snap/16.0E/12607000_30000_H_sid1.thumb.2afc304f.jpg
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.2c05217c.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.095571e8.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a220e30b.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ddf1e54a.jpg
+130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-03 15:55 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.9772dde3.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 03 1A 29 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-03 15:55 = 
 160 10986 V 9600 = AB BA 26 8B DC AE 12 9C = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = pol-052_harm = 📊 4:2:0 | 18.75 Mb/s =  = 2026-12-03 13:52 = 
 50 11171 H 7200 = A7 E8 DF 6E 0E E7 75 6A = لیگ قهرمانان آسیا /سطح ۲ = Asiasat5 100.5.E = 4:2:0 = CNSMG008-M = ⚽️🌟شانگهای شنهوآ - سوای رینگ =  = 2026-12-03 11:38 = 
 1005 11153 H 7199 = E5 6F 92 E6 CB C3 09 97 = لیگ قهرمانان آسیا /سطح ۲ = AsiaSat 5 ( 100.5E ) = 4:2:0 = TBS ADHOC ENC 3 = ⚽️🌟آدلایت یونابتد - پاتوم یونایتد =  = 2026-12-03 10:05 = 
@@ -61,6 +61,6 @@
 130 10838 V 7200 = E7 9F FD 83 ED 12 02 01 = 🤾‍♀🤾‍♀ = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA/B/U =  =  = 2026-12-02 18:53 = 
 130 11091 H 7200 = E7 9F FD 83 FD 12 02 11 = 🤾‍♀🤾‍♀ = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea =  =  = 2026-12-02 18:52 = 
 130 11107 H 9700 = E8 4F FA 31 DD 12 02 F1 = Hockey Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL GER BER PAR = Eisbären Berlin vs HC Dynamo Pardubice =  = 2026-12-02 18:36 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-03 15:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-03 15:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-03 15:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-03 15:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-03 15:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-03 15:55 = 
