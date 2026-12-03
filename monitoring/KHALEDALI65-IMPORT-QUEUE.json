@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T00:30:23.031682+00:00",
-  "source_scan_at": "2026-12-03T00:29:47.250274+00:00",
-  "total_new_candidates": 554,
+  "generated_at": "2026-12-03T21:54:15.554174+00:00",
+  "source_scan_at": "2026-12-03T21:53:36.053536+00:00",
+  "total_new_candidates": 547,
   "summary": {
     "manual_model_review": 196,
-    "model_matched_needs_archive_validation": 20,
+    "model_matched_needs_archive_validation": 10,
     "metadata_and_architecture_review_required": 3,
-    "manual_security_review_never_execute": 316,
+    "manual_security_review_never_execute": 319,
     "manual_content_review_never_execute": 19
   },
   "policy": {
@@ -54,7 +54,7 @@
       "repository": "KhaledAli65/Backup",
       "release": "",
       "asset": "Backup_image/backup_egami.tar.gz",
-      "size": 1831,
+      "size": 8586190,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz",
       "release_url": "",
       "published_at": "",
@@ -121,20 +121,6 @@
     },
     {
       "repository": "KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "asset": "01_openatv-8.0.1-vuuno4kse-27112026.zip",
-      "size": 316083865,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_openatv-8.0.1-vuuno4kse-27112026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-uno4kse",
-      "model": "Vu+ Uno 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
       "release": "Novalerse",
       "asset": "02_egami-11.0-r23-novaler4kse-26112026.zip",
       "size": 277461631,
@@ -149,34 +135,6 @@
     },
     {
       "repository": "KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "asset": "02_openvix-6.9.007-vuuno4kse_27112026.zip",
-      "size": 257559289,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_openvix-6.9.007-vuuno4kse_27112026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-uno4kse",
-      "model": "Vu+ Uno 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "asset": "03_egami-11.0-r23-vuuno4kse-01112026.zip",
-      "size": 255104359,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_egami-11.0-r23-vuuno4kse-01112026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-uno4kse",
-      "model": "Vu+ Uno 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
       "release": "Novalerse",
       "asset": "03_openpli-9.2-release-multiboxse-26112026.zip",
       "size": 176799202,
@@ -188,20 +146,6 @@
       "subcategory": "novaler-se",
       "model": "Novaler SE",
       "group": "Novaler"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "asset": "04_openbh-6.0.005-vuuno4kse-01112026.zip",
-      "size": 253712451,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_openbh-6.0.005-vuuno4kse-01112026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-uno4kse",
-      "model": "Vu+ Uno 4K SE",
-      "group": "Vu+"
     },
     {
       "repository": "KhaledAli65/books",
@@ -230,20 +174,6 @@
       "subcategory": "novaler-se",
       "model": "Novaler SE",
       "group": "Novaler"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "asset": "05_PurE2-7.6_vuuno4kse-01112026.zip",
-      "size": 254527069,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_PurE2-7.6_vuuno4kse-01112026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-uno4kse",
-      "model": "Vu+ Uno 4K SE",
-      "group": "Vu+"
     },
     {
       "repository": "KhaledAli65/books",
@@ -347,76 +277,6 @@
       "published_at": "2026-03-24T06:28:37Z",
       "type": "backup",
       "status": "manual_model_review"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuduo4kse",
-      "asset": "egami-11.0-r23-vuduo4kse-02122026.zip",
-      "size": 290455231,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/egami-11.0-r23-vuduo4kse-02122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
-      "published_at": "2026-03-26T05:46:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-duo4kse",
-      "model": "Vu+ Duo 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuduo4kse",
-      "asset": "openatv-8.0.1-vuduo4kse-02122026.zip",
-      "size": 297665775,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openatv-8.0.1-vuduo4kse-02122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
-      "published_at": "2026-03-26T05:46:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-duo4kse",
-      "model": "Vu+ Duo 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuduo4kse",
-      "asset": "openbh-6.0.005-vuduo4kse-02122026.zip",
-      "size": 242876694,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openbh-6.0.005-vuduo4kse-02122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
-      "published_at": "2026-03-26T05:46:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-duo4kse",
-      "model": "Vu+ Duo 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuduo4kse",
-      "asset": "openvix-6.9.007-vuduo4kse_02122026.zip",
-      "size": 251154337,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openvix-6.9.007-vuduo4kse_02122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
-      "published_at": "2026-03-26T05:46:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-duo4kse",
-      "model": "Vu+ Duo 4K SE",
-      "group": "Vu+"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Vuduo4kse",
-      "asset": "PurE2-7.6-vuduo4kse_02122026.zip",
-      "size": 310708553,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/PurE2-7.6-vuduo4kse_02122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
-      "published_at": "2026-03-26T05:46:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-duo4kse",
-      "model": "Vu+ Duo 4K SE",
-      "group": "Vu+"
     },
     {
       "repository": "KhaledAli65/books",
@@ -3237,6 +3097,17 @@
     {
       "repository": "KhaledAli65/Channels",
       "release": "Aiscript",
+      "asset": "Backup_settings.sh",
+      "size": 3460,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Backup_settings.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Aiscript",
+      "published_at": "2026-09-18T03:08:03Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Aiscript",
       "asset": "Cloud_More_Panel.sh",
       "size": 2601,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Cloud_More_Panel.sh",
@@ -4914,6 +4785,28 @@
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Youtube.sh",
       "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
       "published_at": "2026-09-18T03:17:50Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Aiscript",
+      "asset": "Restore_settings.sh",
+      "size": 3122,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Aiscript",
+      "published_at": "2026-09-18T03:08:03Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Aiscript",
+      "asset": "Restore_settings_egami.sh",
+      "size": 4914,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings_egami.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Aiscript",
+      "published_at": "2026-09-18T03:08:03Z",
       "type": "script",
       "status": "manual_security_review_never_execute"
     },
