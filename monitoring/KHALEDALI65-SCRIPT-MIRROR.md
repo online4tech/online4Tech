@@ -1,8 +1,8 @@
 # تقرير نقل سكريبتات وأوامر Telnet إلى Online4Tech
 
-- الملفات الجديدة المنقولة في هذه الجولة: 0
+- الملفات الجديدة المنقولة في هذه الجولة: 3
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 335
+- إجمالي الملفات في الفهرس: 338
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -78,6 +78,7 @@
 | KhaledAli65/books | install.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/28353e331bd8-books-install.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/books | khaled_restore.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/266de6213387-books-khaled_restore.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/books | whitelist.txt | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/1de7ece0d2c9-books-whitelist.txt) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | Backup_settings.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/98d6a2405c30-Channels-Backup_settings.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | Cloud_More_Panel.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/4bfe849997c7-Channels-Cloud_More_Panel.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | EMU-cccam.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/e5c689cc7c5a-Channels-EMU-cccam.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | EMU-gosatplus.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/6d13f95c7559-Channels-EMU-gosatplus.sh) | مراجعة يدوية مطلوبة |
@@ -243,6 +244,8 @@
 | KhaledAli65/Channels | PLUGIN-Xtream2audio.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/f8c13119760f-Channels-PLUGIN-Xtream2audio.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-XtreamNew.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c49208ee5193-Channels-PLUGIN-XtreamNew.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Youtube.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/f2fd8a031ac7-Channels-PLUGIN-Youtube.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | Restore_settings.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a4e2e2955c6e-Channels-Restore_settings.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | Restore_settings_egami.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/ffd0cde65cae-Channels-Restore_settings_egami.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | rootfs.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/77100fb8819e-Channels-rootfs.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-aglare.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/2c4f70be7ebf-Channels-SKIN-aglare.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-aglare_pli.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/671671f8f97a-Channels-SKIN-aglare_pli.sh) | مراجعة يدوية مطلوبة |

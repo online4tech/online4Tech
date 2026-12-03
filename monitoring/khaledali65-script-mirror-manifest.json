@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:53:26Z",
+  "generatedAt": "2026-12-03T21:55:08Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3350,6 +3350,36 @@
       "digest": "sha256:c088414968de5d15f92925b7becb0a57b0d346583915973a6f724ee7794c26f2",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c088414968de-Channels-PLUGIN-Bootlogo_swap_PLI.sh",
       "mirroredAt": "2026-11-28T10:28:17Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Backup_settings.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "Backup_settings.sh",
+      "size": 3460,
+      "digest": "sha256:98d6a2405c308849351559dcb45349bcc8d67f39e6a601832ca7025aa981c268",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/98d6a2405c30-Channels-Backup_settings.sh",
+      "mirroredAt": "2026-12-03T21:55:04Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "Restore_settings.sh",
+      "size": 3122,
+      "digest": "sha256:a4e2e2955c6eb57b400113e79bdcb45c90151f9d190e46faa6d72b74c535452c",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a4e2e2955c6e-Channels-Restore_settings.sh",
+      "mirroredAt": "2026-12-03T21:55:06Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings_egami.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "Restore_settings_egami.sh",
+      "size": 4914,
+      "digest": "sha256:ffd0cde65cae3f0aea6615a084d1a93c9212125378e428afaca778bfeafc3ad8",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/ffd0cde65cae-Channels-Restore_settings_egami.sh",
+      "mirroredAt": "2026-12-03T21:55:08Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
