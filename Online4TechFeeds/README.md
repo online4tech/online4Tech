@@ -36,13 +36,13 @@ wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/onl
 **للصور مفتوحة المصدر (.ipk) — OpenATV / OpenPLi / OBH / EGAMI:**
 
 ```sh
-wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.0_all.ipk -O /tmp/feeds.ipk && opkg install /tmp/feeds.ipk && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.19_all.ipk -O /tmp/feeds.ipk && opkg install /tmp/feeds.ipk && init 4 && sleep 2 && init 3
 ```
 
 **لـ DreamOS (.deb) — Dreambox Two / One:**
 
 ```sh
-wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.0_all.deb -O /tmp/feeds.deb && dpkg -i /tmp/feeds.deb && apt-get install -f -y && init 4 && sleep 2 && init 3
+wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.19_all.deb -O /tmp/feeds.deb && dpkg -i /tmp/feeds.deb && apt-get install -f -y && init 4 && sleep 2 && init 3
 ```
 
 بعد التثبيت، هتلاقي البلجن في قايمة الإضافات باسم **Online4Tech Feeds**.
@@ -53,8 +53,8 @@ wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/onl
 
 | الملف | الوصف |
 |---|---|
-| `enigma2-plugin-extensions-online4techfeeds_1.0.0_all.ipk` | حزمة التثبيت للصور مفتوحة المصدر |
-| `enigma2-plugin-extensions-online4techfeeds_1.0.0_all.deb` | حزمة التثبيت لـ DreamOS |
+| `enigma2-plugin-extensions-online4techfeeds_1.0.19_all.ipk` | حزمة التثبيت للصور مفتوحة المصدر |
+| `enigma2-plugin-extensions-online4techfeeds_1.0.19_all.deb` | حزمة التثبيت لـ DreamOS |
 | `install-feeds.sh` | سكربت التثبيت الذكي (بيختار الحزمة المناسبة) |
 
 كل الملفات موجودة في مجلد [`downloads/`](../downloads/) في المستودع.
@@ -63,7 +63,7 @@ wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/onl
 
 ## ℹ️ معلومات
 
-- **الإصدار:** 1.0.0
+- **الإصدار:** 1.0.19
 - **التوافق:** Enigma2 — Python 3
 - **المطوّر:** Online4Tech — أحمد رميح
 
