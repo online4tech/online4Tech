@@ -4,7 +4,7 @@
 130 11611 V 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = G55 Via1 = Arosa SC vs Celta Vigo =  = 2026-12-02 22:04 = 
 130 10820 V 7200 = E0 2F FA 09 DD 12 02 F1 = ITA 864 CEV = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 864 CEV = CEV Champions League Volley Women - Igor Gorgonzola Novara vs Ks Developres Rzesrow =  = 2026-12-02 21:18 = 
 130 11187 V 9600 = 21 4C 1A 87 23 C1 A2 86 = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = Club Portugalete vs Deportivo de A Coruña =  = 2026-12-02 20:51 = 
-160 11144 H 7200 = A8 55 B8 B5 38 13 25 70 = AFC CL2 2026 Main = Eutelsat 16D ( 16E ) = 4:2:0 = AFC CL2 2026 Main =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/16.0E/11144000_7200_H_sid1.thumb.51f807d0.jpg
+160 11144 H 7200 = A8 55 B8 B5 38 13 25 70 = AFC CL2 2026 Main = Eutelsat 16D ( 16E ) = 4:2:0 = AFC CL2 2026 Main =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/16.0E/11144000_7200_H_sid1.thumb.51f807d0.jpg
 282 12625 H 9600 = C1 34 11 06 5A 58 A1 53 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = M-56 VIA1 | M-56 VIA1 = COPA DEL REY =  = 2026-12-03 00:00 = 
 130 11062 V 7200 = 4C B0 F4 F0 2A 6F 8E 27 = 📡🎤فید پرس (مصاحبه) خبری پس از بازی لالیگا اسپانیا🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = رئال مادرید🆚️رئال سوسیداد =  = 2026-12-02 21:52 = 
 130 12525 H 7200 = 39 6F 12 BA 0D 02 FE 0D = EHF-CLM-MAG-DIB = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MAG-DIB = EHF Champions League - SC Magdeburg vs Dinamo Bucuresti =  = 2026-12-02 21:14 = 
@@ -25,12 +25,13 @@
 160 12537 H 7199 = 8C D2 C9 27 E7 D8 1F DE = Italian Men's Volleyball League, SuperLega = Eutelsat 16D ( 16E ) = 4:2:0 = ITA633_MAIN = Lube Civitanova vs Cisterna Volley =  = 2026-12-02 19:56 = 
 282 12637 H 9600 = 44 23 A2 09 13 23 32 68 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = G19 MAIN E-349 | AVP 1080P = COPA DEL REY =  = 2026-12-02 19:20 = 
 70 11102 V 7200 = 02 12 20 34 26 AB CD 9E = 7E = Eutelsat 7C ( 7E ) = HD = POL-058_ch1 | POLSAT = CHALLENGE CUP WOMEN =  = 2026-12-02 19:05 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.94adbad8.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.5e869001.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.2c7dd6ad.jpg
-130 11058 H 7200 = E7 A2 9C 25 5F 4B 81 2B = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.0a1beb0f.jpg
-130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-03 08:45 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.504a3cf9.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 03 1A 29 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-03 08:45 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.94adbad8.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.5e869001.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.9abfa608.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.aea7bc7e.jpg
+130 11058 H 7200 = E7 A2 9C 25 5F 4B 81 2B = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.1a4dd224.jpg
+130 11067 H 7200 = 72 4C 9D 5B B4 35 27 10 = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-03 08:50 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.12290ba1.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 03 1A 29 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-03 08:50 = 
 130 11071 V 7200 = 02 12 20 34 26 AD 26 F9 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = 📊 4:2:0 | 14.59 Mb/s =  = 2026-12-02 21:27 = 
 160 10974 V 9600 = AB BA 26 8B DC AE 12 9C = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-141 ENC1 = 📊 4:2:2 ⚠️ | 17.43 Mb/s =  = 2026-12-02 21:01 = 
 10 10959 H 7200 = 51 3B 68 F4 8C 30 5E 1A = لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORT = ⚽️🌟منچسترسیتی - لیدزیونایتد =  = 2026-12-02 20:32 = 
@@ -45,6 +46,6 @@
 830 4000 V 7200 = 61 B4 D9 EE 84 1A 4A E8 = International League T20 2026, Abu Dhabi = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Desert Vipers vs Abu Dhabi Knight Riders =  = 2026-12-02 12:37 = 
 1005 3992 V 7500 = 56 A7 19 16 9E E2 EA 6A = LaLiga, = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 5 = Real Sociedad vs Real Madrid =  = 2026-12-02 12:36 = 
 360 11658 V 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-11 SAT = Eutelsat 36D & Express AMU1 36.0E = 4:2:2 = TX-11 SAT =  =  = 2026-12-02 12:35 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-03 08:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-03 08:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-03 08:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-03 08:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-03 08:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-03 08:50 = 
