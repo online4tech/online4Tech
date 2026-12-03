@@ -5,19 +5,37 @@
   if (window.__online4techHeaderRuntime) return;
   window.__online4techHeaderRuntime = true;
 
-  // Google Analytics 4 — Online4Tech
+  // Google Analytics 4 — Online4Tech (with Consent Mode v2)
   // Load once on pages that include the shared site header.
+  const CONSENT_KEY = 'o4t_cookie_consent';
+  let savedConsent = '';
+  try { savedConsent = window.localStorage.getItem(CONSENT_KEY) || ''; } catch (_) {}
+
   if (!window.__online4techAnalyticsLoaded) {
     window.__online4techAnalyticsLoaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
     window.gtag('js', new Date());
-    window.gtag('config', 'G-9V2YEWWDZ2');
+    window.gtag('config', 'G-9V2YEWWDZ2', { anonymize_ip: true });
     const analyticsScript = document.createElement('script');
     analyticsScript.async = true;
     analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-9V2YEWWDZ2';
     document.head.appendChild(analyticsScript);
   }
+
+  window.o4tTrack = window.o4tTrack || function (eventName, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, Object.assign({ page_path: window.location.pathname }, params || {}));
+      }
+    } catch (_) {}
+  };
 
   const path = window.location.pathname;
   const parts = path.split('/').filter(Boolean);
@@ -390,9 +408,95 @@
     }
   }
 
+  function initPhase3Enhancements() {
+    // 1. Delegated GA4 event tracking (WhatsApp, contacts, downloads, install commands, search)
+    if (!window.__o4tEventTrackingBound) {
+      window.__o4tEventTrackingBound = true;
+      document.addEventListener('click', function (ev) {
+        const copyBtn = ev.target && ev.target.closest ? ev.target.closest('.copy-install-command, [data-copy]') : null;
+        if (copyBtn) {
+          window.o4tTrack('copy_action', {
+            action_type: copyBtn.classList.contains('copy-install-command') ? 'install_command' : 'copy_text',
+            label: (copyBtn.textContent || '').trim().slice(0, 80)
+          });
+          return;
+        }
+        const link = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+        if (!link) return;
+        const href = String(link.getAttribute('href') || '');
+        const label = (link.textContent || link.getAttribute('aria-label') || '').trim().slice(0, 80);
+        if (/wa\.me|api\.whatsapp\.com/i.test(href)) {
+          window.o4tTrack('whatsapp_click', { link_url: href.slice(0, 200), link_text: label });
+        } else if (/m\.me\/|messenger\.com/i.test(href)) {
+          window.o4tTrack('contact_click', { channel: 'messenger', link_text: label });
+        } else if (/^tel:/i.test(href)) {
+          window.o4tTrack('contact_click', { channel: 'phone', link_text: label });
+        } else if (/facebook\.com/i.test(href)) {
+          window.o4tTrack('contact_click', { channel: 'facebook', link_text: label });
+        } else if (/\.(ipk|deb|zip|tar\.gz|tgz|rar|7z|sh|exe)(?:$|[?#])|\/releases\//i.test(href)) {
+          window.o4tTrack('file_download', { file_url: href.slice(0, 200), link_text: label });
+        }
+      }, { passive: true });
+
+      document.addEventListener('submit', function (ev) {
+        const form = ev.target;
+        if (form && form.matches && form.matches('.o4t-search-form')) {
+          const inp = form.querySelector('input[type="search"], input[name="q"]');
+          const q = inp ? String(inp.value || '').trim() : '';
+          if (q) window.o4tTrack('search', { search_term: q.slice(0, 100) });
+        }
+      });
+    }
+
+    // 2. Cookie consent banner (shown once until user accepts or declines)
+    if (!savedConsent && !document.getElementById('o4t-cookie-banner')) {
+      const css = document.createElement('style');
+      css.id = 'o4t-cookie-style';
+      css.textContent =
+        '.o4t-cookie{position:fixed;inset:auto 14px 14px 14px;z-index:1200;max-width:560px;margin:0 auto;padding:14px 16px;border-radius:16px;background:rgba(11,23,40,.96);backdrop-filter:blur(10px);border:1px solid #2b4e70;box-shadow:0 16px 38px rgba(0,0,0,.45);color:#eef5ff;font-family:Tahoma,Arial,sans-serif;font-size:.86rem;line-height:1.65;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;direction:rtl}' +
+        '.o4t-cookie p{margin:0;flex:1 1 260px;color:#d6e4f5}.o4t-cookie a{color:#67d2ff;text-decoration:underline}' +
+        '.o4t-cookie-actions{display:flex;gap:8px;flex-shrink:0}' +
+        '.o4t-cookie button{border:0;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}' +
+        '.o4t-cookie .o4t-c-accept{background:linear-gradient(135deg,#38bdf8,#2563eb);color:#fff}' +
+        '.o4t-cookie .o4t-c-decline{background:#162b44;color:#cbd9ea;border:1px solid #2e4c6b}' +
+        '@media(max-width:560px){.o4t-cookie{inset:auto 10px 10px 10px;padding:12px}.o4t-cookie-actions{width:100%}.o4t-cookie button{flex:1}}';
+      document.head.appendChild(css);
+
+      const banner = document.createElement('div');
+      banner.id = 'o4t-cookie-banner';
+      banner.className = 'o4t-cookie';
+      banner.setAttribute('role', 'dialog');
+      banner.setAttribute('aria-label', 'إشعار ملفات تعريف الارتباط');
+      banner.innerHTML =
+        '<p>نستخدم ملفات تعريف الارتباط (Google Analytics) لقياس أداء الموقع وتحسين المحتوى. <a href="' + base + 'privacy.html">سياسة الخصوصية</a></p>' +
+        '<div class="o4t-cookie-actions">' +
+        '<button type="button" class="o4t-c-accept">موافق</button>' +
+        '<button type="button" class="o4t-c-decline">رفض</button>' +
+        '</div>';
+      const saveChoice = function (choice) {
+        try { window.localStorage.setItem(CONSENT_KEY, choice); } catch (_) {}
+        savedConsent = choice;
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', { analytics_storage: choice === 'granted' ? 'granted' : 'denied' });
+        }
+        banner.remove();
+      };
+      banner.querySelector('.o4t-c-accept').addEventListener('click', function () { saveChoice('granted'); });
+      banner.querySelector('.o4t-c-decline').addEventListener('click', function () { saveChoice('denied'); });
+      document.body.appendChild(banner);
+    }
+
+    // 3. Register PWA Service Worker for offline library & faster repeat visits
+    if ('serviceWorker' in navigator && /^https?:$/i.test(window.location.protocol)) {
+      const swScope = window.location.pathname.toLowerCase().startsWith('/online4tech/') ? '/online4Tech/' : '/';
+      navigator.serviceWorker.register(swScope + 'sw.js', { scope: swScope }).catch(function () {});
+    }
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', addOnline4TechSearchAndSEO, { once: true });
+    document.addEventListener('DOMContentLoaded', function () { addOnline4TechSearchAndSEO(); initPhase3Enhancements(); }, { once: true });
   } else {
     addOnline4TechSearchAndSEO();
+    initPhase3Enhancements();
   }
 })();
