@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-02T09:53:57.766578+00:00
+- آخر فحص: 2026-12-03T00:29:47.250274+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 804
+- الملفات المطابقة في الإصدارات: 802
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -129,13 +129,11 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openbh-6.0.005-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openbh-6.0.005-vuduo4k-19112026.zip) | 241,803,605 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openvix-6.9.007-vuduo4k_19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openvix-6.9.007-vuduo4k_19112026.zip) | 276,576,499 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [PurE2-7.6-vuduo4k_19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/PurE2-7.6-vuduo4k_19112026.zip) | 305,447,922 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [01_openpli-9.2-vuduo4kse-21112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/01_openpli-9.2-vuduo4kse-21112026.zip) | 146,733,359 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [02_openvix-6.9.006-vuduo4kse_13112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/02_openvix-6.9.006-vuduo4kse_13112026.zip) | 257,421,662 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [03_openatv-8.1.0.beta-vuduo4kse-12112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/03_openatv-8.1.0.beta-vuduo4kse-12112026.zip) | 329,602,471 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [04_egami-11.0-r23-vuduo4kse-02112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/04_egami-11.0-r23-vuduo4kse-02112026.zip) | 259,803,031 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [05_openatv-8.0.1-vuduo4kse-02112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/05_openatv-8.0.1-vuduo4kse-02112026.zip) | 265,912,352 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [06_openbh-6.0.005-vuduo4kse-02112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/06_openbh-6.0.005-vuduo4kse-02112026.zip) | 221,222,283 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [07_PurE2-7.6-vuduo4kse-02112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/07_PurE2-7.6-vuduo4kse-02112026.zip) | 243,013,286 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [egami-11.0-r23-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/egami-11.0-r23-vuduo4kse-02122026.zip) | 290,455,231 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [openatv-8.0.1-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openatv-8.0.1-vuduo4kse-02122026.zip) | 297,665,775 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [openbh-6.0.005-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openbh-6.0.005-vuduo4kse-02122026.zip) | 242,876,694 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [openvix-6.9.007-vuduo4kse_02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/openvix-6.9.007-vuduo4kse_02122026.zip) | 251,154,337 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4kse](https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse) | [PurE2-7.6-vuduo4kse_02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/PurE2-7.6-vuduo4kse_02122026.zip) | 310,708,553 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vusolo4k](https://github.com/KhaledAli65/books/releases/tag/Vusolo4k) | [egami-11.0-r23-vusolo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vusolo4k/egami-11.0-r23-vusolo4k-19112026.zip) | 307,714,032 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vusolo4k](https://github.com/KhaledAli65/books/releases/tag/Vusolo4k) | [openatv-8.0.1-vusolo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vusolo4k/openatv-8.0.1-vusolo4k-19112026.zip) | 292,732,748 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vusolo4k](https://github.com/KhaledAli65/books/releases/tag/Vusolo4k) | [openbh-6.0.005-vusolo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vusolo4k/openbh-6.0.005-vusolo4k-19112026.zip) | 230,620,551 bytes |
