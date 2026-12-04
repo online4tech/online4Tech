@@ -1,32 +1,35 @@
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-04 16:16 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.5d606e70.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-04 16:16 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.eb879795.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-04 16:16 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.751a1ccc.jpg
-130 11068 H 7200 = 87 35 A3 5F 9C 09 87 2C = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 16:16 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.bc47b4f4.jpg
+130 11090 H 7199 = D1 20 3E 2F 79 FF CF 47 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = European Championship Women =  = 2026-12-03 20:23 = 
+130 12679 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = CEV Champions League Volley 2027 - Women = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 123 A = Galatasaray Daikin vs VfB Suhl Thüringen =  = 2026-12-03 18:42 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-04 16:20 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.5d606e70.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-04 16:20 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.eb879795.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-04 16:20 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.751a1ccc.jpg
+130 11068 H 7200 = 87 35 A3 5F 9C 09 87 2C = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 16:20 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.bc47b4f4.jpg
+160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = F4-1 4.5MH = Eutelsat 16D ( 16E ) = 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 16:20 = https://live-feed.net/snap/16.0E/10976000_3600_H_sid1.thumb.54a1992e.jpg
+130 11642 H 9600 = A2 13 44 F9 23 23 32 78 = Spanish Cup, Copa del Rey = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01 ACB = Real Jaén vs Valencia =  = 2026-12-03 21:49 = 
+160 12537 H 7200 = 57 E2 6E A7 8D 96 EF 12 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 PIACENZA MAIN = 4.2.0 =  = 2026-12-03 21:17 = 
 130 11091 H 7200 = D1 20 3E 2F 79 FF FC 74 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = 📊 4:2:0 | 11.84 Mb/s =  = 2026-12-03 20:36 = 
-130 10839 V 7200 = D1 20 3E 2F 79 FF CA 42 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA / MAIN = 📊 4:2:0 | 12.20 Mb/s =  = 2026-12-03 19:57 = 
-130 12679 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = CEV Champions League Volley 2027 - Women = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 123 A = 🏐 =  = 2026-12-03 18:42 = 
 100 3905 V 3750 = D9 52 76 A1 6D F6 52 B5 = جام جهانی زیر۱۷سال = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = ⚽️💫اسپانیا - ایرلند =  = 2026-12-03 18:41 = 
-130 11090 H 7199 = D1 20 3E 2F 79 FF CF 47 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = 🤾‍♀🤾‍♀ =  = 2026-12-03 18:02 = 
-70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 16:16 = 
+130 10820 V 7199 = D1 20 3E 2F 79 FF BD 35 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = PR - Bratislava = Germany vs Sweden =  = 2026-12-03 18:04 = 
+130 12526 H 7199 = 82 5A AD 89 19 D7 98 88 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BER-PSG = Füchse Berlin vs Paris Saint-Germain Handball =  = 2026-12-03 18:03 = 
+130 11667 H 7199 = D8 B5 A9 36 E2 F6 13 EB = Greek Women's Volleyball League = HotBird 13F/13G ( 13E ) = 4:2:0 = E394 MAIN = Panathinaikos vs Panionios =  = 2026-12-03 17:50 = 
+130 10820 V 7200 = E0 2F FA 09 DD 12 02 F1 = ITA 864 CEV = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 864 CEV = CEV Champions League Volley Women - Igor Gorgonzola Novara vs Ks Developres Rzesrow =  = 2026-12-02 19:03 = 
+160 12527 H 7200 = 88 36 16 D4 51 88 B6 8F = Ferari3000 said: = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TP F1D9 MAIN = Provider: LIVESAT =  = 2026-11-29 16:49 = https://live-feed.net/snap/16.0E/12528000_7200_H_sid1.thumb.80482e3e.jpg
+130 10839 V 7199 = D1 20 3E 2F 79 FF CA 42 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA / MAIN = European Championship Women =  = 2026-12-03 20:06 = 
+130 10830 V 7199 = 8F A5 F6 2A 5E C1 E1 00 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-SPO-BAR = Sporting vs FC Barcelona HB =  = 2026-12-03 19:33 = 
+130 10847 V 7199 = D1 20 3E 2F 79 FF AC 24 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Switzerland vs North Macedonia =  = 2026-12-03 18:21 = 
+70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 16:20 = 
 100 3900 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید بوندسلیگا آلمان🇩🇪 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 6 = پادربورن🆚️بایرن مونیخ =  = 2026-12-04 12:57 = 
 100 3905 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = اسپانیول🆚️دیپورتیوو آلاوز =  = 2026-12-04 12:55 = 
 100 3895 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید لیگ سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = بولونیا🆚️آ اس رُم =  = 2026-12-04 12:42 = 
-130 11642 H 9600 = A2 13 44 F9 23 23 32 78 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = FI01 ACB = 📊 4:2:0 | 18.88 Mb/s =  = 2026-12-03 21:49 = 
 130 11075 V 9600 = 44 23 A2 09 13 23 32 68 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = E115- G65 VIA 2 = 📊 4:2:0 | 19.24 Mb/s =  = 2026-12-03 21:37 = 
 130 11623 V 9600 = 26 2A 3C 8C 15 67 AA 26 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = G21 Via1 = 📊 4:2:0 | 20.18 Mb/s =  = 2026-12-03 21:30 = 
-160 12537 H 7200 = 57 E2 6E A7 8D 96 EF 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 PIACENZA MAIN = 📊 4:2:0 | 15.25 Mb/s =  = 2026-12-03 21:17 = 
 130 11063 V 9600 = 1A AA 62 26 C1 1C 73 50 = 📡⚽️فید جام Copa D'el Rey اسپانیا🇪🇸🏆 = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = رئال آویلا🆚️ختافه =  = 2026-12-03 19:54 = 
-130 11088 V 7200 = 8F 28 DE 95 0E 34 FF 41 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 315 MAIN = 📊 4:2:0 | 14.33 Mb/s =  = 2026-12-03 19:51 = 
 420 11067 V 7500 = AE C5 AE 21 B2 DD 56 E5 = ترکیه کاپ = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 MAIN = ⚽️💫فتحیه اسپور - ایوب اسپور =  = 2026-12-03 18:45 = 
 830 4010 V 7200 = 9F F8 32 C9 68 9A CC CE = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders vs Gulf Giants =  = 2026-12-03 18:40 = 
 260 12631 V 3600 = FE DA FC D4 BB 00 D3 8E = Egypt League Cup = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 = Asyut Petroleum vs Arab Contractors FC =  = 2026-12-03 18:35 = 
 130 10819 H 7200 = 67 AA BB CC DF 03 12 F4 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC09 =  =  = 2026-12-03 18:33 = 
-130 10820 V 7199 = D1 20 3E 2F 79 FF BD 35 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = PR - Bratislava = 🤾‍♀🤾‍♀ =  = 2026-12-03 18:04 = 
-130 12526 H 7199 = 82 5A AD 89 19 D7 98 88 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BER-PSG = 🤾‍♀🤾‍♀ =  = 2026-12-03 18:03 = 
 305 11601 H 3500 = A1 16 DF 96 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Al Mosul SC vs Al Mina'a SC =  = 2026-12-03 17:55 = 
 100 3890 V 3750 = D9 52 76 A1 6D F6 52 B5 = FIFA U-17 World Cup 2026 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = Brazil U-17🇧🇷 & Morocco U-17 🇲🇦 =  = 2026-12-03 17:53 = 
-130 11666 H 7199 = A5 B8 C3 20 F7 D9 21 F1 = EUROCUP WOMEN = HotBird 13F/13G ( 13E ) = 4:2:0 = E394 BACK = PAO vs CASTORS =  = 2026-12-03 17:50 = 
-260 11140 V 8800 = 96 3A 59 29 69 11 C7 41 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = ⚽️🌟الجزیره - العین =  = 2026-12-03 16:17 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 16:16 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 16:16 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 16:16 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 16:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 16:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 16:20 = 
