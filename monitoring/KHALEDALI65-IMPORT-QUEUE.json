@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:13:14.908556+00:00",
-  "source_scan_at": "2026-12-03T22:12:48.565539+00:00",
+  "generated_at": "2026-12-04T03:12:04.907696+00:00",
+  "source_scan_at": "2026-12-04T03:11:35.808351+00:00",
   "total_new_candidates": 547,
   "summary": {
     "manual_model_review": 196,
@@ -54,7 +54,7 @@
       "repository": "KhaledAli65/Backup",
       "release": "",
       "asset": "Backup_image/backup_egami.tar.gz",
-      "size": 8586190,
+      "size": 1978,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz",
       "release_url": "",
       "published_at": "",
