@@ -16,7 +16,7 @@
 130 11637 H 7199 = CD CB BE 56 4D 44 BD 4E = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-12-04 17:57 = 
 130 11655 H 7119 = B4 6B B2 D1 29 AD 10 E6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = " ONE Fight 04/12 X Feed =  =  = 2026-12-04 17:51 = 
 130 11627 V 7199 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC 11 =  =  = 2026-12-04 17:50 = 
-130 11068 H 7199 = 87 35 A3 5F 9C 09 87 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:33 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.6fc63ea1.jpg
+130 11068 H 7199 = 87 35 A3 5F 9C 09 87 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:33 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.ed95462d.jpg
 130 11090 H 7199 = D1 20 3E 2F 79 FF CF 47 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = European Championship Women =  = 2026-12-03 20:23 = 
 130 12526 H 7199 = 82 5A AD 89 19 D7 98 88 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BER-PSG = Füchse Berlin vs Paris Saint-Germain Handball =  = 2026-12-03 18:03 = 
 130 12679 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = CEV Champions League Volley 2027 - Women = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 123 A = Galatasaray Daikin vs VfB Suhl Thüringen =  = 2026-12-03 18:00 = 
@@ -57,11 +57,11 @@
 1005 4115 H 7200 = 32 14 CA 10 DB 1C 5D 54 = Water Sports (Swimming Water Polo: Various Satellites) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 13:50 = 
 130 11684 H 7199 = C0 D4 FF 93 BB A3 11 6F = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 13:45 = 
 130 11609 V 7200 = A7 0E F2 A7 4D 76 E1 A4 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SWE-043 FIS CC TRONDHEIM = FIS Cross-Country World Cup -Trondheim (NOR) =  = 2026-12-04 13:33 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-05 01:40 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.cc0bc6d9.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-05 01:40 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.113383db.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-05 01:40 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.d38ac79f.jpg
-130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-05 01:40 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.040f4683.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 01:40 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-05 01:45 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.fb42f508.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-05 01:45 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.7e564227.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-05 01:45 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.3136124a.jpg
+130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-05 01:45 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.040f4683.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 01:45 = 
 130 10830 V 7200 = FF BB D1 8B 20 4E 79 E7 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO = 📊 4:2:0 | 12.31 Mb/s =  = 2026-12-04 21:06 = 
 160 10986 V 9600 = AB BA 26 8B DC AE 12 9C = 📊 4:2:0 | 19.77 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = TVP POL-32  ENC 1 =  =  = 2026-12-04 20:37 = 
 100 11246 H 7200 = F6 42 45 7D 15 43 F1 49 = 📊 4:2:0 | 14.56 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = F642-NICE =  =  = 2026-12-04 19:59 = 
@@ -69,6 +69,6 @@
 130 11209 V 14400 = 96 3A 59 29 69 11 C7 41 = 📡⚽️لیگ روشن عربستان سعودی🇸🇦 = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-032 MAIN = النصر🆚️القادسیه =  = 2026-12-04 19:39 = 
 10 11666 H 7200 = E6 C6 96 42 5A 5F D7 90 = لیگ قهرمانان آفریقا = ( 1E ) = 4:2:0 = MRC-008-LONGINES-BUC = ⚽️💫 فاسی (مغرب) - الهلال (سودان) =  = 2026-12-04 18:58 = 
 30 10981 H 3600 = 20 25 AE F3 EA 52 02 3E = فید مسابقات فوتبال بوندسلیگای آلمان = Eutelsat 3B ( 3E ) =  = F1-2 4.5MH = بایرن مونیخ و پادربورن =  = 2026-12-04 17:52 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 01:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 01:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 01:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 01:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 01:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 01:45 = 
