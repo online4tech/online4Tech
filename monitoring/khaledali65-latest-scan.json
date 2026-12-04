@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:12:48.565539+00:00",
+  "generated_at": "2026-12-04T03:11:35.808351+00:00",
   "owner": "KhaledAli65",
   "repositories_scanned": 11,
   "matching_release_assets": 805,
@@ -63,7 +63,7 @@
       "release_url": "",
       "published_at": "",
       "asset": "Backup_image/backup_egami.tar.gz",
-      "size": 8586190,
+      "size": 1978,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz",
       "content_type": "repository_file",
       "source_type": "repository_file",

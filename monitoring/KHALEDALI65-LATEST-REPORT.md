@@ -1,6 +1,6 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-03T22:12:48.565539+00:00
+- آخر فحص: 2026-12-04T03:11:35.808351+00:00
 - المستودعات العامة المفحوصة: 11
 - الملفات المطابقة في الإصدارات: 805
 - أخطاء الفحص: 0
@@ -15,7 +15,7 @@
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [backup-se.txt](https://raw.githubusercontent.com/KhaledAli65/Backup/main/backup-se.txt) | 3,515 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | 6,667 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | 2,097 bytes |
-| [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | 8,586,190 bytes |
+| [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | 1,978 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_OpenPLI.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenPLI.tar.gz) | 1,805 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | 4,472 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | 1,403 bytes |
