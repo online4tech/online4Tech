@@ -5291,6 +5291,22 @@
     "type": "Page"
   },
   {
+    "title": "SkyBlue AI Picon",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "SkyBlue Display Studio",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "SubExtractor Lite",
     "description": "تحميل وتثبيت SubExtractor Lite لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/subextractor-lite/index.html",
@@ -6675,6 +6691,70 @@
     "type": "Page"
   },
   {
+    "title": "سكاي بلو E2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو IPTV",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو RandomScan",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو Scan",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو فيدات 4:2:2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو كروما",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو للإشارة",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "سكاي بلو للترجمة",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "سياسة الخصوصية — Online4Tech",
     "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/privacy.html",
@@ -6790,6 +6870,14 @@
     "title": "ماذا يحدث بعد طلبك",
     "description": "حذف البيانات — Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/data-deletion.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "متصفح سكاي بلو",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -7123,6 +7211,14 @@
     "type": "Page"
   },
   {
+    "title": "🧩 إضافات SkyBlue",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "🧰 استكشف الأدوات",
     "description": "Online4Tech Enigma2 Manager — لوحة مساعدة لإدارة أجهزة Enigma2، وتجهيز أوامر SSH وTelnet وفحص التوافق.",
     "url": "https://online4tech.github.io/online4Tech/enigma2-manager.html",
@@ -7297,6 +7393,14 @@
     "category": "ملفات",
     "brand": "Vu+",
     "type": "Page"
+  },
+  {
+    "title": "SkyBlue Skins",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Tools"
   },
   {
     "title": "VTi",
@@ -8009,6 +8113,14 @@
     "category": "منتجات",
     "brand": "Enigma2",
     "type": "Plugin"
+  },
+  {
+    "title": "متجر سكاي بلو الرسمي",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#skyblue-source-addons",
+    "category": "منتجات",
+    "brand": "Online4Tech",
+    "type": "Page"
   },
   {
     "title": "مقارنة الأجهزة",
