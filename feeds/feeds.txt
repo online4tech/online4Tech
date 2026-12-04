@@ -16,7 +16,7 @@
 130 10839 V 7199 = D1 20 3E 2F 79 FF CA 42 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA / MAIN = European Championship Women =  = 2026-12-03 20:06 = 
 130 10830 V 7199 = 8F A5 F6 2A 5E C1 E1 00 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-SPO-BAR = Sporting vs FC Barcelona HB =  = 2026-12-03 19:33 = 
 130 10847 V 7199 = D1 20 3E 2F 79 FF AC 24 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Switzerland vs North Macedonia =  = 2026-12-03 18:21 = 
-70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 06:55 = 
+70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 07:00 = 
 130 11067 H 7200 = 87 35 A3 5F 9C 09 87 2C = 📊 4:2:0 | 14.47 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:14 = 
 130 11075 V 9600 = 44 23 A2 09 13 23 32 68 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = E115- G65 VIA 2 = 📊 4:2:0 | 19.24 Mb/s =  = 2026-12-03 21:37 = 
 130 11623 V 9600 = 26 2A 3C 8C 15 67 AA 26 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = G21 Via1 = 📊 4:2:0 | 20.18 Mb/s =  = 2026-12-03 21:30 = 
@@ -39,6 +39,6 @@
 160 11153 H 7199 = E5 6F 92 E6 CB C3 09 97 = AFC Champions League Two = Eutelsat 16D ( 16E ) = 4:2:0 = TBS ADHOC ENC 3 = Adelaide United vs BG Pathum United =  = 2026-12-03 09:35 = 
 160 11144 H 7199 = A8 55 B8 B5 38 13 25 70 = AFC Champions League Two = Eutelsat 16D ( 16E ) = 4:2:0 = AFC CL2 2026 Main = Lion City Sailors vs Tai Po =  = 2026-12-03 09:35 = 
 160 11162 H 7200 = B9 9F AD 05 74 30 D7 7B = AFC Champions League Two, = Eutelsat 16D ( 16E ) = 4:2:0 = FI03_NE3 = Machida Zelvia vs Tampines Rovers =  = 2026-12-03 09:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 06:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 06:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 06:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 07:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 07:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 07:00 = 
