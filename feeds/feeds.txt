@@ -20,7 +20,7 @@
 130 10839 V 7199 = D1 20 3E 2F 79 FF CA 42 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA / MAIN = European Championship Women =  = 2026-12-03 20:06 = 
 130 10830 V 7199 = 8F A5 F6 2A 5E C1 E1 00 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-SPO-BAR = Sporting vs FC Barcelona HB =  = 2026-12-03 19:33 = 
 130 10847 V 7199 = D1 20 3E 2F 79 FF AC 24 = European Championship Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Switzerland vs North Macedonia =  = 2026-12-03 18:21 = 
-70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 13:00 = 
+70 11778 H 30000 = CA 11 FE D9 0C 04 1A 2A = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-04 13:05 = 
 100 3900 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید بوندسلیگا آلمان🇩🇪 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 6 = پادربورن🆚️بایرن مونیخ =  = 2026-12-04 12:57 = 
 100 3905 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = اسپانیول🆚️دیپورتیوو آلاوز =  = 2026-12-04 12:55 = 
 100 3895 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید لیگ سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = بولونیا🆚️آ اس رُم =  = 2026-12-04 12:42 = 
@@ -38,6 +38,6 @@
 305 11601 H 3500 = A1 16 DF 96 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Al Mosul SC vs Al Mina'a SC =  = 2026-12-03 17:55 = 
 100 3890 V 3750 = D9 52 76 A1 6D F6 52 B5 = FIFA U-17 World Cup 2026 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = Brazil U-17🇧🇷 & Morocco U-17 🇲🇦 =  = 2026-12-03 17:53 = 
 260 11140 V 8800 = 96 3A 59 29 69 11 C7 41 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = ⚽️🌟الجزیره - العین =  = 2026-12-03 16:17 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 13:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 13:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 13:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-04 13:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-04 13:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-04 13:05 = 
