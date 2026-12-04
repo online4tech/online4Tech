@@ -64,7 +64,7 @@
   const card=b.closest('[data-skyblue-id]'); const link=card&&card.querySelector('a.btn.primary');
   if(!card||!link)return;
   const file='/tmp/o4t-'+card.dataset.skyblueId+'.ipk';
-  const command='f='+file+'; wget -O "$f" '+JSON.stringify(link.href)+' && echo \' '+card.dataset.skyblueSha+'  \'"$f" | sha256sum -c - && opkg install "$f"; r=$?; rm -f "$f"; exit $r';
+  const command='f='+file+'; wget -O "$f" '+JSON.stringify(link.href)+' && echo \'${card.dataset.skyblueSha}  \'"$f" | sha256sum -c - && opkg install "$f"; r=$?; rm -f "$f"; exit $r';
   try{await navigator.clipboard.writeText(command);b.textContent='تم نسخ أمر Telnet ✓';}
   catch(_){const t=document.createElement('textarea');t.value=command;document.body.appendChild(t);t.select();try{document.execCommand('copy');b.textContent='تم نسخ أمر Telnet ✓';}catch(__){b.textContent='تعذر النسخ';}t.remove();}
   setTimeout(()=>b.textContent='نسخ أمر Telnet بالبصمة',2200);
