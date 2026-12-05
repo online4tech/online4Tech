@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-04T03:12:04.907696+00:00
-- الملفات الجديدة بعد منع التكرار: 547
+- وقت الإنشاء: 2026-12-05T10:43:15.480590+00:00
+- الملفات الجديدة بعد منع التكرار: 566
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,36 +10,51 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 196 |
-| manual_security_review_never_execute | 319 |
+| manual_model_review | 197 |
+| manual_security_review_never_execute | 323 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 10 |
+| model_matched_needs_archive_validation | 24 |
 
 ## العناصر المرشحة
 
 | النوع | الحالة | الملف | الموديل | الحجم | المصدر |
 |---|---|---|---|---:|---|
 | backup | manual_model_review | [ajpanel_backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/ajpanel_backup.tar.gz) | غير محدد | 30,648 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 6,667 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 33,497 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | غير محدد | 2,097 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | غير محدد | 1,978 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | غير محدد | 1,718 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenPLI.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenPLI.tar.gz) | غير محدد | 1,805 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | غير محدد | 4,472 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | غير محدد | 1,403 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | غير محدد | 1,430 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_vix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_vix.tar.gz) | غير محدد | 2,470 bytes | KhaledAli65/Backup |
+| backup | model_matched_needs_archive_validation | [01_HDSatelite-0.8.0-novalerpro_05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/01_HDSatelite-0.8.0-novalerpro_05122026.zip) | Novaler Pro | 313,880,839 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [01_openatv-8.0.1-novaler4kse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openatv-8.0.1-novaler4kse-26112026.zip) | Novaler 4K | 303,128,152 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_egami-11.0-r23-novaler4kse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/02_egami-11.0-r23-novaler4kse-26112026.zip) | Novaler 4K | 277,461,631 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [02_OpenATV-8.0.1-multiboxpro_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/02_OpenATV-8.0.1-multiboxpro_04122026.zip) | Novaler Pro | 286,186,644 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [03_EGAMI-11.0-multiboxpro_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/03_EGAMI-11.0-multiboxpro_04122026.zip) | Novaler Pro | 284,814,575 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_openpli-9.2-release-multiboxse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/03_openpli-9.2-release-multiboxse-26112026.zip) | Novaler SE | 176,799,202 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [04_OpenBh-6.0-multiboxpro_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/04_OpenBh-6.0-multiboxpro_04122026.zip) | Novaler Pro | 222,469,882 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [04_openpli-scarthgap-multiboxse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/04_openpli-scarthgap-multiboxse-26112026.zip) | Novaler SE | 213,615,054 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [05_OpenPLi-wrynose-multiboxpro_24112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/05_OpenPLi-wrynose-multiboxpro_24112026.zip) | Novaler Pro | 222,853,714 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [05_openspa-8.7.003-novalerse-10112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openspa-8.7.003-novalerse-10112026.zip) | Novaler SE | 265,020,291 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [06_OpenATV-8.1.0_beta-multiboxpro_21112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/06_OpenATV-8.1.0_beta-multiboxpro_21112026.zip) | Novaler Pro | 297,562,418 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [06_OpenBh-6.0-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/06_OpenBh-6.0-multiboxse_06112026.zip) | Novaler SE | 223,147,791 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [07_OpenATV-8.1.0_beta-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/07_OpenATV-8.1.0_beta-multiboxse_06112026.zip) | Novaler SE | 257,229,709 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [07_PurE2-7.6-multiboxpro_21112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/07_PurE2-7.6-multiboxpro_21112026.zip) | Novaler Pro | 315,909,206 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [08_OpenSPA-8.7-multiboxpro_20112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/08_OpenSPA-8.7-multiboxpro_20112026.zip) | Novaler Pro | 301,141,032 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [08_OpenViX-6.9-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/08_OpenViX-6.9-multiboxse_06112026.zip) | Novaler SE | 235,364,816 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [09_openHDF-8.0-multiboxpro_09112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/09_openHDF-8.0-multiboxpro_09112026.zip) | Novaler Pro | 226,095,129 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [09_PurE2-7.6-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/09_PurE2-7.6-multiboxse_06112026.zip) | Novaler SE | 250,219,774 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [10_novalerSE_corvoboys_slot5.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/10_novalerSE_corvoboys_slot5.zip) | Novaler SE | 116,524,864 bytes | KhaledAli65/books |
-| backup | manual_model_review | [10_OpenViX-6.9-novaler4kpro_01112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/10_OpenViX-6.9-novaler4kpro_01112026.zip) | غير محدد | 245,983,429 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [10_Teamblue-8.0-multiboxpro_08112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/10_Teamblue-8.0-multiboxpro_08112026.zip) | Novaler Pro | 225,086,419 bytes | KhaledAli65/books |
+| backup | manual_model_review | [11_OpenViX-6.9-novaler4kpro_01112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/11_OpenViX-6.9-novaler4kpro_01112026.zip) | غير محدد | 245,983,429 bytes | KhaledAli65/books |
 | backup | manual_model_review | [14_novaler4kpro-3.53_recovery.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/14_novaler4kpro-3.53_recovery.zip) | غير محدد | 17,632,678 bytes | KhaledAli65/books |
 | backup | manual_model_review | [15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | غير محدد | 17,152,322 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [openatv-8.0.1-vuultimo4k-04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openatv-8.0.1-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K | 292,651,890 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [openbh-6.0.005-vuultimo4k-04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openbh-6.0.005-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K | 236,732,945 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [openvix-6.9.007-vuultimo4k_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openvix-6.9.007-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K | 263,096,949 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [PurE2-7.6-vuultimo4k_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/PurE2-7.6-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K | 308,570,136 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
 | backup | manual_model_review | [IPtoSAT.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/IPtoSAT.tar.gz) | غير محدد | 12,662 bytes | KhaledAli65/emu |
 | backup | manual_model_review | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | غير محدد | 524,509 bytes | KhaledAli65/emu |
@@ -314,6 +329,7 @@
 | script | manual_security_review_never_execute | [full_image_ATV.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_ATV.sh) | غير محدد | 12,221 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [full_image_BH.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_BH.sh) | غير محدد | 12,343 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [full_image_EGAMI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_EGAMI.sh) | غير محدد | 12,462 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [full_image_HDSat.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_HDSat.sh) | غير محدد | 12,229 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [full_image_PLI.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PLI.sh) | غير محدد | 12,331 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [full_image_PUR.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_PUR.sh) | غير محدد | 12,458 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [full_image_SPA.sh](https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_SPA.sh) | غير محدد | 12,342 bytes | KhaledAli65/Channels |
@@ -371,6 +387,7 @@
 | script | manual_security_review_never_execute | [PLUGIN-ButtonPatcher.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-ButtonPatcher.sh) | غير محدد | 5,083 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Channel_Logo_Changer.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Channel_Logo_Changer.sh) | غير محدد | 133 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-ChannelLingo.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-ChannelLingo.sh) | غير محدد | 195 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [PLUGIN-Channels_Editor.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Channels_Editor.sh) | غير محدد | 133 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Clearmem.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Clearmem.sh) | غير محدد | 2,595 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-ClouringServer.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-ClouringServer.sh) | غير محدد | 142 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-CustomChannelSlection.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-CustomChannelSlection.sh) | غير محدد | 119 bytes | KhaledAli65/Channels |
@@ -453,7 +470,7 @@
 | script | manual_security_review_never_execute | [Restore_settings.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings.sh) | غير محدد | 3,122 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [Restore_settings_egami.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/Restore_settings_egami.sh) | غير محدد | 4,914 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [rootfs.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/rootfs.sh) | غير محدد | 1,751 bytes | KhaledAli65/Channels |
-| script | manual_security_review_never_execute | [SKIN-aglare.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-aglare.sh) | غير محدد | 138 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [SKIN-aglare.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-aglare.sh) | غير محدد | 231 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-aglare_pli.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-aglare_pli.sh) | غير محدد | 138 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-ayam.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-ayam.sh) | غير محدد | 99 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-beta_pro.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-beta_pro.sh) | غير محدد | 2,597 bytes | KhaledAli65/Channels |
@@ -483,6 +500,7 @@
 | script | manual_security_review_never_execute | [SKIN-luka.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-luka.sh) | غير محدد | 1,692 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-malek.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-malek.sh) | غير محدد | 2,591 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-maxy.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-maxy.sh) | غير محدد | 1,701 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [SKIN-maxy_pro.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-maxy_pro.sh) | غير محدد | 94 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-metrix_xp.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-metrix_xp.sh) | غير محدد | 2,603 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-metrixneon.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-metrixneon.sh) | غير محدد | 2,599 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-MohammedSkin.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-MohammedSkin.sh) | غير محدد | 3,499 bytes | KhaledAli65/Channels |
@@ -504,6 +522,7 @@
 | script | manual_security_review_never_execute | [SKIN-pd1loi.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-pd1loi.sh) | غير محدد | 2,601 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-pdreamy.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-pdreamy.sh) | غير محدد | 2,596 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-premium.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-premium.sh) | غير محدد | 2,597 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [SKIN-Thamer7.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-Thamer7.sh) | غير محدد | 124 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-xdreamy.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-xdreamy.sh) | غير محدد | 132 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-youchie.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-youchie.sh) | غير محدد | 2,593 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [TOOL-Arabic_ATV_7.6.sh](https://github.com/KhaledAli65/Channels/releases/download/Toolscript/TOOL-Arabic_ATV_7.6.sh) | غير محدد | 2,589 bytes | KhaledAli65/Channels |
@@ -564,5 +583,5 @@
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/plugins/main/README.md) | غير محدد | 9 bytes | KhaledAli65/plugins |
 | text_or_command | manual_content_review_never_execute | [tar_list.txt](https://raw.githubusercontent.com/KhaledAli65/plugins/main/tar_list.txt) | غير محدد | 758 bytes | KhaledAli65/plugins |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/skins/main/README.md) | غير محدد | 8 bytes | KhaledAli65/skins |
-| text_or_command | manual_content_review_never_execute | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | غير محدد | 3,314 bytes | KhaledAli65/Slot |
+| text_or_command | manual_content_review_never_execute | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | غير محدد | 3,315 bytes | KhaledAli65/Slot |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/Slot/main/README.md) | غير محدد | 14 bytes | KhaledAli65/Slot |
