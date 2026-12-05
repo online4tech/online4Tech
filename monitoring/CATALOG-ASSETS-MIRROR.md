@@ -1,8 +1,8 @@
 # تقرير توحيد روابط ملفات الكتالوج على Online4Tech
 
-- الروابط الجديدة المنقولة في هذه الجولة: 0
+- الروابط الجديدة المنقولة في هذه الجولة: 1
 - الروابط التي تعذر نقلها: 1
-- إجمالي الروابط المؤرشفة: 77
+- إجمالي الروابط المؤرشفة: 78
 
 > تم نقل الملفات المباشرة والتحقق من سلامة الأرشيفات وبيانات IPK عند توفرها. لا يتم تشغيل أي سكريبت تلقائيًا. الروابط الأصلية محفوظة في بيانات التوثيق.
 
@@ -36,6 +36,7 @@
 | enigma2-plugin-extensions-advancedscreenshot_all.ipk | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/bfd32c2d37d8-enigma2-plugin-extensions-advancedscreenshot_all.ipk) | ipk |
 | enigma2-plugin-extensions-levi45emulator_all.deb | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/043b4f2fa18d-enigma2-plugin-extensions-levi45emulator_all.deb) | deb/ar |
 | enigma2-plugin-extensions-levi45emulator_all.ipk | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/4b908f3ec63e-enigma2-plugin-extensions-levi45emulator_all.ipk) | ipk |
+| enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/4bca4ad834fc-enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk) | ipk |
 | gemini-aio-backup-dreamtwo-20261027_171848.tar.xz | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/e9a7fba53b2d-gemini-aio-backup-dreamtwo-20261027_171848.tar.xz) | tar |
 | HoloFHD-Black.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/103ee7519ec5-HoloFHD-Black.sh) | text |
 | HoloFHD-Black.tar.gz | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/c9aeee4e32b3-HoloFHD-Black.tar.gz) | tar |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:07:58Z",
+  "generatedAt": "2026-12-05T10:43:15Z",
   "files": [
     {
       "sourceUrl": "https://github.com/emilnabil/backup-images/raw/refs/heads/main/backup-openatv/channel.sh",
@@ -968,6 +968,20 @@
         "crc": "passed"
       },
       "mirroredAt": "2026-11-22T09:53:13Z"
+    },
+    {
+      "sourceUrl": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "sourceAssetName": "enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "size": 5539630,
+      "digest": "sha256:4bca4ad834fccdea0407de3ece31660fbc9882f0e137a42b445b6a53b94e548d",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/4bca4ad834fc-enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "validation": {
+        "format": "ipk",
+        "package": "enigma2-plugin-softcams-ncam",
+        "version": "V16.0-r0",
+        "architecture": "all"
+      },
+      "mirroredAt": "2026-12-05T10:43:15Z"
     }
   ]
 }
