@@ -68,12 +68,12 @@
       "id": "softcam",
       "label": "السوفت كام",
       "icon": "🔐",
-      "count": 21,
+      "count": 22,
       "subcategories": [
         {
           "id": "packages",
           "label": "🔐 حزم Softcam",
-          "count": 21
+          "count": 22
         }
       ]
     },
@@ -13277,6 +13277,28 @@
       "originalSourceUrl": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
       "originalDetailUrl": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
       "mirrorTransferDate": "2026-12-03"
+    },
+    {
+      "id": 4518,
+      "name": "NCam V16.0-r0",
+      "category": "softcam",
+      "subcategory": "packages",
+      "group": "🔐 السوفيتكامات",
+      "description": "حزمة Ncam V16.0-r0 بصيغة IPK من مستودع Online4Tech. المعمارية all. راجع توافق الحزمة مع صورة جهازك وخذ نسخة احتياطية من إعدادات Softcam قبل الاستخدام.",
+      "version": "V16.0-r0",
+      "date": "2026-12-05",
+      "downloads": 0,
+      "keywords": "NCam Ncam V16.0-r0 Softcam Enigma2 IPK RAED",
+      "icon": "🔐",
+      "downloadUrl": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "guideUrl": "",
+      "detailUrl": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "sourceUrl": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "packageName": "enigma2-plugin-softcams-ncam",
+      "architecture": "all",
+      "compatibility": "Architecture: all",
+      "sourceDigest": "sha256:4bca4ad834fccdea0407de3ece31660fbc9882f0e137a42b445b6a53b94e548d",
+      "repository": "online4tech/Online4Tech-Repository"
     }
   ]
 }
