@@ -14,8 +14,8 @@
 130 11091 H 7200 = E7 9F FD 83 FD 12 02 11 = ROU-015 - EHF Oradea = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = Women's EHF Euro 2026 - Slovenia vs Iceland =  = 2026-12-05 11:19 = 
 160 12537 H 7199 = 8C D2 C9 27 E7 D8 1F DE = Italian Men's Volleyball League, SuperLega = Eutelsat 16D ( 16E ) = 4:2:0 = ITA633_MAIN = Lube Civitanova vs Cisterna Volley =  = 2026-12-05 22:00 = 
 130 11609 V 7500 = 16 27 FE 3B ED 20 26 33 = Concert feed = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 = 📊 4:2:0 | 9.62 Mb/s =  = 2026-12-05 21:50 = 
-130 10857 H 7200 = 28 31 BB 14 AA 16 46 06 = ENC 7 = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/13.0E/10857000_7200_H_sid1.thumb.ca9aad2f.jpg
-160 12719 H 5000 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/16.0E/12719000_5000_H_sid1.thumb.bab3ff45.jpg
+130 10857 H 7200 = 28 31 BB 14 AA 16 46 06 = ENC 7 = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/13.0E/10857000_7200_H_sid1.thumb.ca9aad2f.jpg
+160 12719 H 5000 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/16.0E/12719000_5000_H_sid1.thumb.bab3ff45.jpg
 130 11070 V 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-05 20:21 = https://live-feed.net/snap/13.0E/11071000_7200_V_sid1.thumb.b7f5e9da.jpg
 130 11067 H 7200 = 33 CA BC B9 76 A9 34 53 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = UFC Fight Night - Adesanya vs Kopylov =  = 2026-12-05 20:10 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.1a602749.jpg
 100 11264 V 15000 = 6C AE BE D8 E3 9D BF 3F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4:2:2 = Unname =  =  = 2026-12-05 19:59 = https://live-feed.net/snap/10.0E/11263000_15000_V_sid1.thumb.7db4b2bb.jpg
@@ -94,17 +94,17 @@
 0 11466 V 16960 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD = HOL324 FEED FR Newslive.nl =  =  = 2026-12-05 00:35 = 
 130 10847 V 7199 = FF FD D1 CD 20 4E 79 E7 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 =  = 2026-12-04 21:45 = 
 70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = Polsat Sport = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Liga Tauron - Zawiercie vs Norwid Czestochowa =  = 2026-12-04 21:32 = 
-160 12644 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-2 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-2 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.63 Mbit/s =  = 2026-12-05 20:40 = https://live-feed.net/snap/16.0E/12644000_30000_H_sid2.thumb.ebe1f1a9.jpg
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.78226dcf.jpg
-100 11276 V 7200 = 6C AE BE D8 E3 9D BF 3F = Unname = Eutelsat 10B ( 10E ) = 4:2:2 = Unname =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/10.0E/11276000_7200_V_sid1.thumb.2e4d3021.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.66493fa2.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.51e4945f.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.75c5a69e.jpg
-160 11153 H 7200 = E6 C6 96 42 5A 5F D7 90 = TUN 009 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = TUN 009 MAIN =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/16.0E/11153000_7200_H_sid1.thumb.97580833.jpg
-160 11171 H 7200 = E6 C6 96 42 5A 5F D7 90 = LK ENC 10 = Eutelsat 16D ( 16E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-05 20:40 = https://live-feed.net/snap/16.0E/11171000_7200_H_sid1.thumb.6ee65d87.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 20:40 = 
+160 12644 H 30000 = 62 98 A7 A1 BB 5E 32 4B = TX-2 SAT = Eutelsat 16D ( 16E ) = 4:2:2 = TX-2 SAT = 1920x540 | H.265/HEVC Video | 4:2:2 | 12.63 Mbit/s =  = 2026-12-05 20:45 = https://live-feed.net/snap/16.0E/12644000_30000_H_sid2.thumb.ebe1f1a9.jpg
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.78226dcf.jpg
+100 11276 V 7200 = 6C AE BE D8 E3 9D BF 3F = Unname = Eutelsat 10B ( 10E ) = 4:2:2 = Unname =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/10.0E/11276000_7200_V_sid1.thumb.2e4d3021.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.66493fa2.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.51e4945f.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.75c5a69e.jpg
+160 11153 H 7200 = E6 C6 96 42 5A 5F D7 90 = TUN 009 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = TUN 009 MAIN =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/16.0E/11153000_7200_H_sid1.thumb.97580833.jpg
+160 11171 H 7200 = E6 C6 96 42 5A 5F D7 90 = LK ENC 10 = Eutelsat 16D ( 16E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-05 20:45 = https://live-feed.net/snap/16.0E/11171000_7200_H_sid1.thumb.6ee65d87.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 20:45 = 
 100 3895 H 3750 = EB 54 4F 8E D0 B1 DA 5B = 📡⚽️فید لیگ سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = ناپولی🆚️لچه =  = 2026-12-05 19:59 = 
 100 3905 H 3750 = EB 54 4F 8E D0 B1 DA 5B = 📡⚽️فید لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = بارسلونا🆚️سلتاویگو =  = 2026-12-05 19:58 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 20:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 20:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 20:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 20:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 20:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 20:45 = 
