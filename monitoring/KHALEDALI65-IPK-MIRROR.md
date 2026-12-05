@@ -1,7 +1,7 @@
 # تقرير نقل حزم IPK إلى Online4Tech
 
 - الحزم الجديدة في هذه الجولة: 0
-- إجمالي الحزم المنشورة: 171
+- إجمالي الحزم المنشورة: 172
 - الملفات المرفوضة في هذه الجولة: 2
 
 > تم فحص بنية IPK وقراءة Package وVersion وArchitecture. هذا فحص بيانات وليس مراجعة أمنية للكود الداخلي؛ راجع التوافق قبل التثبيت.
@@ -179,6 +179,7 @@
 | enigma2-plugin-softcams-powercam-oscam | 11991-emu-r802 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/2bcceae6757a-enigma2-plugin-softcams-powercam-oscam_11991-emu-r802_all.ipk) |
 | enigma2-plugin-softcams-supcam-oscam | 11991-emu-r802 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/8844da1dd54c-enigma2-plugin-softcams-supcam-oscam_11991-emu-r802_all.ipk) |
 | enigma2-plugin-softcams-ultracam-oscam | 11991-emu-r802 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/74a183814823-enigma2-plugin-softcams-ultracam-oscam_11991-emu-r802_all.ipk) |
+| enigma2-plugin-softcams-ncam | V16.0-r0 | all | [تحميل](https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk) |
 
 ## ملفات مرفوضة
 - KhaledAli65/Slot / e2m3u2bouquet.ipk: ليس IPK/ar
