@@ -17,7 +17,7 @@
 305 11082 V 3500 = 15 5A B6 25 77 81 49 41 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = 4.2.0 =  = 2026-12-04 18:54 = 
 1005 3840 H 30000 = DA AF 8C 15 8A 2C 82 38 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Deportivo Alavés vs Espanyol =  = 2026-12-04 17:48 = 
 130 10829 V 7199 = FF FF D1 CF 20 4E 79 E7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO = Austria vs Croatia =  = 2026-12-04 17:30 = 
-70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 06:10 = 
+70 11778 H 30000 = CA 11 FE D9 0C 05 1A 2B = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-05 06:15 = 
 130 11088 V 7200 = 13 78 F2 7D D0 7F 17 66 = لیگ قهرمانان آفریقا = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = ⚽️💫ﻣﻮﻟﻮﺩﻳﺔ ﺍﻟﺠﺰﺍﺋﺮ ~ الزمالک مصر =  = 2026-12-04 21:55 = 
 130 10830 V 7200 = FF BB D1 8B 20 4E 79 E7 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO = 📊 4:2:0 | 12.31 Mb/s =  = 2026-12-04 21:06 = 
 130 11071 V 7120 = 11 DD 01 EF AA 7A A7 CB = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Rugby Bath v Bristol = 📊 4:2:0 | 12.09 Mb/s =  = 2026-12-04 20:58 = 
@@ -32,6 +32,6 @@
 130 11628 V 7200 = 13 78 F2 7D D0 7F 17 66 = فید مسابقات فوتبال CAF = HotBird 13F/13G ( 13E ) =  = LK ENC11 =  =  = 2026-12-04 17:29 = 
 130 11656 H 7120 = B4 6B B2 D1 29 AD 10 E6 = فید..فایت = HotBird 13F/13G ( 13E ) = 4:2:0 = " ONE Fight 04/12 X Feed =  =  = 2026-12-04 17:21 = 
 130 11637 H 7199 = CD CB BE 56 4D 44 BD 4E = فید..فوتبال ساحلی لیگ قهرمانان آفریقا = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-12-04 17:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 06:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 06:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 06:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-05 06:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-05 06:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-05 06:15 = 
