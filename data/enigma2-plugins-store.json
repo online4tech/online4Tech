@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "Online4Tech Plugins",
   "releaseUrl": "https://github.com/online4tech/online4Tech/releases/tag/o4t-enigma2-plugins-20261122",
-  "generatedAt": "2026-11-22",
-  "count": 44,
+  "generatedAt": "2026-12-05",
+  "count": 45,
   "items": [
     {
       "id": "o4t-plugin-novalar-1",
@@ -1235,6 +1235,34 @@
         "date": "16 mai 2026",
         "researchStatus": "preview-only",
         "researchNote": "بلجن من مكتبة Online4Tech. ملف التحميل مرفوع على Release الخاص بنا."
+      }
+    },
+    {
+      "id": "o4t-plugin-ncam-v16-r0",
+      "name": "enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "title": "NCam V16.0-r0",
+      "format": "ipk",
+      "size": 5536481,
+      "url": "https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk",
+      "command": "cd /tmp && wget --no-check-certificate -O ncam.ipk 'https://raw.githubusercontent.com/online4tech/Online4Tech-Repository/main/plugins/enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk' && echo '4bca4ad834fccdea0407de3ece31660fbc9882f0e137a42b445b6a53b94e548d  ncam.ipk' | sha256sum -c - && opkg install /tmp/ncam.ipk",
+      "commandLabel": "أمر تثبيت آمن مع التحقق من SHA-256",
+      "description": "حزمة NCam V16.0-r0 بصيغة IPK من مستودع Online4Tech. تحقق من توافقها مع صورة جهازك وخذ نسخة احتياطية من إعدادات Softcam قبل التثبيت.",
+      "tags": [
+        "Online4Tech",
+        "Enigma2",
+        "Softcam",
+        "NCam",
+        "V16.0-r0"
+      ],
+      "logo": "/online4Tech/assets/plugins/ncam-v16/logo.png",
+      "research": {
+        "sourceLinks": [],
+        "images": [],
+        "imageAlt": "لوجو NCam V16.0-r0",
+        "version": "V16.0-r0",
+        "date": "05 Dec 2026",
+        "researchStatus": "verified-package",
+        "researchNote": "ملف IPK منشور في مستودع Online4Tech؛ أمر التثبيت يتحقق من بصمة SHA-256 قبل التثبيت."
       }
     }
   ]
