@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:12:05Z",
+  "generatedAt": "2026-12-05T10:43:16Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3380,6 +3380,46 @@
       "digest": "sha256:ffd0cde65cae3f0aea6615a084d1a93c9212125378e428afaca778bfeafc3ad8",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/ffd0cde65cae-Channels-Restore_settings_egami.sh",
       "mirroredAt": "2026-12-03T21:55:08Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_HDSat.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "full_image_HDSat.sh",
+      "size": 12229,
+      "digest": "sha256:5c4b58f5466d093c916afa64d1305f591b02ad0dadeb3373fc096b449c04dae6",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/5c4b58f5466d-Channels-full_image_HDSat.sh",
+      "mirroredAt": "2026-12-05T10:43:10Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Channels_Editor.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PLUGIN-Channels_Editor.sh",
+      "size": 133,
+      "digest": "sha256:9362695e42a27a794828cf821358f1f1cab2a53fc2d17bcc0a5713569a0cd5f5",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/9362695e42a2-Channels-PLUGIN-Channels_Editor.sh",
+      "mirroredAt": "2026-12-05T10:43:12Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-maxy_pro.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "SKIN-maxy_pro.sh",
+      "size": 94,
+      "digest": "sha256:05c7006b12f102a73d55fcdcaf5ea1708bac1f959ec16335315958d341b35ca1",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/05c7006b12f1-Channels-SKIN-maxy_pro.sh",
+      "mirroredAt": "2026-12-05T10:43:13Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-Thamer7.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "SKIN-Thamer7.sh",
+      "size": 124,
+      "digest": "sha256:119be7a2dd34bded80393ba8e17deaa8f6ca292843efa88bf05505e4cdea9a9b",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/119be7a2dd34-Channels-SKIN-Thamer7.sh",
+      "mirroredAt": "2026-12-05T10:43:15Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
