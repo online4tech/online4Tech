@@ -1,0 +1,147 @@
+name: Import Vu+ Duo 4K SE OpenATV backup from MediaFire
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-mediafire-vuduo4kse-openatv-20261206
+  cancel-in-progress: false
+
+jobs:
+  import-backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout website repository
+        uses: actions/checkout@v4
+
+      - name: Download backup from MediaFire
+        shell: bash
+        run: |
+          set -euo pipefail
+          PAGE_URL="https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file"
+          ASSET="openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip"
+
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin
+          import os
+
+          page_url = "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file"
+          req = Request(page_url, headers={"User-Agent": "Mozilla/5.0"})
+          with urlopen(req, timeout=60) as response:
+              html = response.read().decode("utf-8", "replace")
+              final_page = response.geturl()
+
+          class DownloadButtonParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.url = None
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "a" and attrs.get("id") == "downloadButton" and attrs.get("href"):
+                      self.url = attrs["href"]
+
+          parser = DownloadButtonParser()
+          parser.feed(html)
+          download_url = urljoin(final_page, parser.url) if parser.url else None
+          if not download_url:
+              raise SystemExit("Could not locate MediaFire download button; stopping safely.")
+          with open(os.environ.get("GITHUB_ENV", "/tmp/github_env"), "a") as env:
+              env.write("MEDIAFIRE_DIRECT_URL=" + download_url + "\n")
+          PY
+
+          curl --fail --location --retry 4 --retry-delay 5 --connect-timeout 30 "$MEDIAFIRE_DIRECT_URL" --output "$ASSET"
+          test -s "$ASSET"
+          file "$ASSET"
+          unzip -t "$ASSET" >/dev/null
+          sha256sum "$ASSET" | tee backup.sha256
+          echo "Downloaded and ZIP integrity verified."
+
+      - name: Upload backup to the existing Vu+ Duo 4K SE release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="online4tech-backups-vuduo4kse"
+          ASSET="openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip"
+
+          gh release view "$TAG" >/dev/null
+          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$ASSET"; then
+            echo "Asset already exists; refusing to overwrite it."
+            exit 1
+          fi
+
+          gh release upload "$TAG" "$ASSET"
+          ASSET_SIZE="$(stat -c%s "$ASSET")"
+          REMOTE_SIZE="$(gh release view "$TAG" --json assets --jq ".assets[] | select(.name == \"$ASSET\") | .size")"
+          test "$ASSET_SIZE" = "$REMOTE_SIZE"
+          echo "Release asset uploaded and size verified: $ASSET ($ASSET_SIZE bytes)"
+          echo "ASSET_SIZE=$ASSET_SIZE" >> "$GITHUB_ENV"
+
+      - name: Add the backup to the website catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          catalog_path = Path("assets/allblugin/demo-data.json")
+          data = json.loads(catalog_path.read_text(encoding="utf-8"))
+          items = data.setdefault("items", [])
+
+          asset = "openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip"
+          tag = "online4tech-backups-vuduo4kse"
+          release_url = f"https://github.com/online4tech/online4Tech/releases/download/{tag}/{asset}"
+          mediafire_url = "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file"
+
+          existing = next((x for x in items if x.get("sourceAssetName") == asset or x.get("downloadUrl") == release_url), None)
+          if existing:
+              raise SystemExit("This backup is already listed in the catalog; no duplicate was added.")
+
+          next_id = max((int(x.get("id", 0)) for x in items if str(x.get("id", "")).isdigit()), default=0) + 1
+          size = int(__import__("os").environ["ASSET_SIZE"])
+          item = {
+              "id": next_id,
+              "name": "Vu+ Duo 4K SE — OpenATV 8.0.1",
+              "category": "backup",
+              "subcategory": "vu-duo4kse",
+              "group": "Vu+",
+              "description": "نسخة باك أب OpenATV 8.0.1 مخصصة لجهاز Vu+ Duo 4K SE، إعداد وتجهيز BY ahmad Rome7. تأكد من تطابق موديل الجهاز قبل الاستعادة.",
+              "version": "OpenATV 8.0.1",
+              "date": "2026-12-06",
+              "downloads": 0,
+              "keywords": "Vu+ Duo 4K SE OpenATV 8.0.1 Backup Rome7 النسخ الاحتياطية Enigma2",
+              "icon": "💾",
+              "downloadUrl": release_url,
+              "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+              "detailUrl": release_url,
+              "compatibility": "Vu+ Duo 4K SE فقط",
+              "sourceUrl": release_url,
+              "sourceAssetName": asset,
+              "sourceFileSize": size,
+              "sourceReleaseTag": tag,
+              "originalDownloadUrl": mediafire_url,
+              "originalDetailUrl": mediafire_url
+          }
+          items.append(item)
+          catalog_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Added catalog item id={next_id}: {item['name']}")
+          PY
+
+      - name: Commit catalog update
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/allblugin/demo-data.json
+          git commit -m "Add Vu+ Duo 4K SE OpenATV 8.0.1 backup"
+          git push
