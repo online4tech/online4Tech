@@ -84,17 +84,16 @@
 130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10 = 
 192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46 = 
 160 12512 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 02:54 = 
-1005 3952 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-06 00:44 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-07 00:40 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.f8cb67da.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-07 00:40 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.0207285b.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-07 00:40 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3d0df2fc.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-07 00:40 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.44d66b95.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 00:40 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-07 00:45 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.f8cb67da.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-07 00:45 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.0207285b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-07 00:45 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3d0df2fc.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-07 00:45 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.44d66b95.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 00:45 = 
 160 12638 V 4938 = 20 10 20 50 25 20 26 6B = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) =  = YSM-021 = 📊 Unknown | 10.02 Mb/s =  = 2026-12-06 20:57 = 
 160 12630 V 7200 = 13 57 AB 15 CD 24 68 59 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) =  = Live Broadcasting Line 1 = 📊 Unknown | 13.70 Mb/s =  = 2026-12-06 19:09 = 
 100 3905 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = اتلتیکو دِ مادرید🆚️رئال بتیس =  = 2026-12-06 18:30 = 
 100 3895 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید مشترک سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس🆚️اودینِزه =  = 2026-12-06 17:40 = 
 100 11262 V 7200 = DF 3F 4C 6A DB 7F 07 61 = 📡⚽️فید جام Emirates FA Cup بریتانیا🇬🇧 = Eutelsat 10B ( 10E ) = 4:2:2 = FA Cup Crewe v Plymouth Main = کرووه🆚️پلای‌موث =  = 2026-12-06 15:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 00:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 00:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 00:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 00:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 00:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 00:45 = 
