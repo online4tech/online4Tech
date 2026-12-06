@@ -51,10 +51,12 @@ jobs:
           download_url = urljoin(final_page, parser.url) if parser.url else None
           if not download_url:
               raise SystemExit("Could not locate MediaFire download button; stopping safely.")
-          with open(os.environ.get("GITHUB_ENV", "/tmp/github_env"), "a") as env:
-              env.write("MEDIAFIRE_DIRECT_URL=" + download_url + "\n")
+          with open("/tmp/mediafire_direct_url", "w", encoding="utf-8") as output:
+              output.write(download_url)
           PY
 
+          MEDIAFIRE_DIRECT_URL="$(cat /tmp/mediafire_direct_url)"
+          test -n "$MEDIAFIRE_DIRECT_URL"
           curl --fail --location --retry 4 --retry-delay 5 --connect-timeout 30 "$MEDIAFIRE_DIRECT_URL" --output "$ASSET"
           test -s "$ASSET"
           file "$ASSET"
