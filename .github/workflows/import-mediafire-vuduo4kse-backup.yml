@@ -75,23 +75,27 @@ jobs:
           ASSET="openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip"
 
           gh release view "$TAG" >/dev/null
-          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$ASSET"; then
-            echo "Asset already exists; refusing to overwrite it."
-            exit 1
-          fi
-
-          gh release upload "$TAG" "$ASSET"
           ASSET_SIZE="$(stat -c%s "$ASSET")"
           REMOTE_SIZE="$(gh release view "$TAG" --json assets --jq ".assets[] | select(.name == \"$ASSET\") | .size")"
-          test "$ASSET_SIZE" = "$REMOTE_SIZE"
-          echo "Release asset uploaded and size verified: $ASSET ($ASSET_SIZE bytes)"
+          if [ -n "$REMOTE_SIZE" ]; then
+            if [ "$ASSET_SIZE" != "$REMOTE_SIZE" ]; then
+              echo "Existing release asset has a different size; refusing to overwrite it."
+              exit 1
+            fi
+            echo "Matching release asset already exists; verified without overwriting."
+          else
+            gh release upload "$TAG" "$ASSET"
+            REMOTE_SIZE="$(gh release view "$TAG" --json assets --jq ".assets[] | select(.name == \"$ASSET\") | .size")"
+            test "$ASSET_SIZE" = "$REMOTE_SIZE"
+            echo "Release asset uploaded and size verified: $ASSET ($ASSET_SIZE bytes)"
+          fi
           echo "ASSET_SIZE=$ASSET_SIZE" >> "$GITHUB_ENV"
 
       - name: Add the backup to the website catalog
         shell: bash
         run: |
           set -euo pipefail
-          python3 - <<'PY'
+          cat > /tmp/update_backup_catalog.py <<'PY'
           import json
           from pathlib import Path
 
@@ -106,7 +110,8 @@ jobs:
 
           existing = next((x for x in items if x.get("sourceAssetName") == asset or x.get("downloadUrl") == release_url), None)
           if existing:
-              raise SystemExit("This backup is already listed in the catalog; no duplicate was added.")
+              print(f"Backup already exists in catalog (id={existing.get('id')}); leaving it unchanged.")
+              raise SystemExit(0)
 
           next_id = max((int(x.get("id", 0)) for x in items if str(x.get("id", "")).isdigit()), default=0) + 1
           size = int(__import__("os").environ["ASSET_SIZE"])
@@ -137,6 +142,7 @@ jobs:
           catalog_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print(f"Added catalog item id={next_id}: {item['name']}")
           PY
+          python3 /tmp/update_backup_catalog.py
 
       - name: Commit catalog update
         shell: bash
@@ -144,6 +150,20 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/allblugin/demo-data.json
-          git commit -m "Add Vu+ Duo 4K SE OpenATV 8.0.1 backup"
-          git push
+          for attempt in 1 2 3; do
+            git add assets/allblugin/demo-data.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Add Vu+ Duo 4K SE OpenATV 8.0.1 backup"
+            fi
+            if git push; then
+              echo "Catalog push completed."
+              exit 0
+            fi
+
+            echo "Push race detected (attempt $attempt); syncing latest main and safely reapplying the catalog entry."
+            git fetch origin main
+            git reset --hard origin/main
+            python3 /tmp/update_backup_catalog.py
+          done
+          echo "Could not push catalog update after 3 synchronized attempts."
+          exit 1
