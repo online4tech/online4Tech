@@ -13632,6 +13632,29 @@
       },
       "mirroredAt": "2026-12-06T07:45:08Z",
       "mirrorDigest": "sha256:8f20e62eb42c149619d728eeb99be9bbd6b2f0726c16d4464033924770454efb"
+    },
+    {
+      "id": 4529,
+      "name": "Vu+ Duo 4K SE — OpenATV 8.0.1",
+      "category": "backup",
+      "subcategory": "vu-duo4kse",
+      "group": "Vu+",
+      "description": "نسخة باك أب OpenATV 8.0.1 مخصصة لجهاز Vu+ Duo 4K SE، إعداد وتجهيز BY ahmad Rome7. تأكد من تطابق موديل الجهاز قبل الاستعادة.",
+      "version": "OpenATV 8.0.1",
+      "date": "2026-12-06",
+      "downloads": 0,
+      "keywords": "Vu+ Duo 4K SE OpenATV 8.0.1 Backup Rome7 النسخ الاحتياطية Enigma2",
+      "icon": "💾",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip",
+      "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip",
+      "compatibility": "Vu+ Duo 4K SE فقط",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip",
+      "sourceAssetName": "openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip",
+      "sourceFileSize": 374419066,
+      "sourceReleaseTag": "online4tech-backups-vuduo4kse",
+      "originalDownloadUrl": "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file",
+      "originalDetailUrl": "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file"
     }
   ]
 }
