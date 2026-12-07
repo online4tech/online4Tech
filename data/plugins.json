@@ -579,9 +579,9 @@
       ],
       "githubStars": 306,
       "directDownloadUrl": "https://drive.google.com/uc?export=download&id=1Cmfa7r5P01db2YP3qvD3V8LVjv9j16Hi",
-      "latestVersion": "2026-11-28--12-24-26",
-      "latestReleaseUrl": "https://github.com/picons/picons/releases/tag/2026-11-28--12-24-26",
-      "latestReleaseDate": "2026-11-29T05:03:47Z"
+      "latestVersion": "2026-12-06--01-19-49",
+      "latestReleaseUrl": "https://github.com/picons/picons/releases/tag/2026-12-06--01-19-49",
+      "latestReleaseDate": "2026-12-06T05:21:59Z"
     },
     {
       "id": "ipaudio-pro",
@@ -1606,9 +1606,9 @@
       "icon": "",
       "logoFound": false,
       "officialWebsite": "",
-      "latestVersion": "v1.0.30",
-      "latestReleaseUrl": "https://github.com/K3bOra/UltraAudio/releases/tag/v1.0.30",
-      "latestReleaseDate": "2026-11-29T14:56:39Z"
+      "latestVersion": "v1.0.31",
+      "latestReleaseUrl": "https://github.com/K3bOra/UltraAudio/releases/tag/v1.0.31",
+      "latestReleaseDate": "2026-12-07T15:08:41Z"
     },
     {
       "id": "scripts-tools",
@@ -1914,7 +1914,11 @@
           "label": "التثبيت من مستودع صورة النظام",
           "command": "opkg update && opkg install enigma2-plugin-extensions-xstreamity"
         }
-      ]
+      ],
+      "latestVersion": "5.59-20260914",
+      "latestReleaseUrl": "https://github.com/kiddac/XStreamity/releases/tag/5.59-20260914",
+      "latestReleaseDate": "2026-09-15T17:53:57Z",
+      "updateAvailable": false
     },
     {
       "id": "epg-import",
