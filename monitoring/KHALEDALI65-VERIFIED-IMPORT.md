@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-06T10:23:57Z
+- وقت التنفيذ: 2026-12-07T11:34:24Z
 - النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 152
+- إجمالي النسخ المنشورة بروابط Online4Tech: 154
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -163,3 +163,5 @@
 | 08_OpenSPA-8.7-multiboxpro_20112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/33e04c550aaa-08_OpenSPA-8.7-multiboxpro_20112026.zip) | Novaler Pro فقط |
 | 09_openHDF-8.0-multiboxpro_09112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/162c73ea7a94-09_openHDF-8.0-multiboxpro_09112026.zip) | Novaler Pro فقط |
 | 10_Teamblue-8.0-multiboxpro_08112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/8f20e62eb42c-10_Teamblue-8.0-multiboxpro_08112026.zip) | Novaler Pro فقط |
+| openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip) | Vu+ Duo 4K SE فقط |
+| egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip) | Vu+ Duo 4K SE فقط |
