@@ -759,8 +759,15 @@
     "url": "https://online4tech.github.io/online4Tech/plugins/boxpirates-cammanager.html",
     "category": "إضافات",
     "brand": "Online4Tech",
-    "type": "Plugin",
-    "status": "2.3.1"
+    "type": "Plugin"
+  },
+  {
+    "title": "BoxPirates Panel CamManager | بلجنات Enigma2 — Online4Tech",
+    "description": "مدير كامات من فريق BoxPirates لجهازك الإنيجما2 — من لوحة واحدة تشغّل الكام وتوقّفه وتبدّل بين الكامات بضغطة واحدة، من غير أوامر كل مرة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/boxpirates-cammanager.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin"
   },
   {
     "title": "Brushedalu HD",
@@ -2061,6 +2068,14 @@
   },
   {
     "title": "أمر التثبيت عبر Telnet",
+    "description": "مدير كامات من فريق BoxPirates لجهازك الإنيجما2 — من لوحة واحدة تشغّل الكام وتوقّفه وتبدّل بين الكامات بضغطة واحدة، من غير أوامر كل مرة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/boxpirates-cammanager.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "أمر التثبيت عبر Telnet",
     "description": "تثبيت حزمة Chromium من مستودعات صورة النظام؛ التوافق يعتمد على الصورة والمعمارية.",
     "url": "https://online4tech.github.io/online4Tech/plugins/chromium.html",
     "category": "إضافات",
@@ -2367,6 +2382,14 @@
     "title": "إضافات مشابهة",
     "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
     "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html#relatedSection",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
+    "title": "إضافات مشابهة",
+    "description": "مدير كامات من فريق BoxPirates لجهازك الإنيجما2 — من لوحة واحدة تشغّل الكام وتوقّفه وتبدّل بين الكامات بضغطة واحدة، من غير أوامر كل مرة.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/boxpirates-cammanager.html#relatedSection",
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"

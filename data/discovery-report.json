@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -8,7 +8,7 @@
     "\"Vu+ plugin\" in:name,description,readme",
     "\"E2 plugin\" in:name,description,readme"
   ],
-  "plugins_found": 129,
+  "plugins_found": 130,
   "valid_repositories": 17,
   "plugins_added": 0,
   "plugins_updated": 17,
@@ -73,7 +73,7 @@
   ],
   "added": [],
   "updated": [
-    "skybluescan",
+    "boxpirates-cammanager",
     "ajpanel",
     "arabicsavior",
     "enigmaplay",
@@ -91,7 +91,7 @@
     "extra-plugins-python3",
     "enigma2-plugin-blurayplayer"
   ],
-  "catalog_total": 84,
+  "catalog_total": 85,
   "limits": {
     "max_candidates_checked": 90,
     "max_new_per_run": 25,
