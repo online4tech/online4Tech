@@ -6,7 +6,7 @@
 130 10820 H 7200 = BC BC DA 52 DA 07 12 F3 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC09 = Hot Bird 13.0°E =  = 2026-12-07 21:15 = 
 130 10839 V 7200 = FF DA D1 AA 20 7E 79 17 = Ferari3000 said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SNG MEDYA / MAIN = European Championship Women from Antalya (Turkey),Group C,Round 3 =  = 2026-12-07 21:03 = 
 160 11173 H 7200 = 2D 01 AE DC C5 91 2E 84 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = IRQ014-M = استقلال ایران🇮🇷🆚️🇺🇿نفتچی فرگونا =  = 2026-12-07 17:42 = https://live-feed.net/snap/16.0E/11172000_7200_H_sid1.thumb.ddec8534.jpg
-160 11180 H 7200 = 1B 3A B6 0B 36 62 FD 95 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = SAU-033-Main = الهلال🇸🇦🆚️🇦🇪العین =  = 2026-12-07 17:37 = https://live-feed.net/snap/16.0E/11181000_7200_H_sid1.thumb.432e1ab3.jpg
+160 11180 H 7200 = 1B 3A B6 0B 36 62 FD 95 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = SAU-033-Main = الهلال🇸🇦🆚️🇦🇪العین =  = 2026-12-07 17:37 = https://live-feed.net/snap/16.0E/11181000_7200_H_sid1.thumb.31230bee.jpg
 160 11144 H 7200 = 32 6B C1 5E B1 4B 08 04 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = UZB-TAS-002 = Pakhtakor Tashkent vs Tractor FC =  = 2026-12-07 15:26 = 
 70 11132 V 7200 = D2 4E 90 B0 07 CC 3D 10 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:0 = ITA81 = Italy Serie C - Monopoli vs Giugliano =  = 2026-12-07 20:28 = 
 160 11190 H 7200 = 8F 47 53 29 2C 1E E4 2E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = QAT_039 M_ = 📊 4:2:0 | 12.42 Mb/s =  = 2026-12-07 17:40 = 
@@ -18,6 +18,8 @@
 160 11152 H 7199 = CF A4 E0 53 32 EC A3 C1 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = MAIN = Al Wasl vs Al-Ittihad =  = 2026-12-07 15:22 = 
 216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) = hd | 4.2.0 = SAU-0165 = Matchday 14 of 19 =  = 2026-12-07 15:05 = 
 130 10820 V 7199 = E7 9F FB 81 DD 12 05 F4 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 =  = 2026-12-05 20:57 = 
+420 11120 V 5001 = AB 97 5D 9F 07 C7 2C FA = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA 889 A =  =  = 2026-12-07 23:55 = 
+420 11462 V 7200 = F1 6D A8 06 9B 11 CC 78 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-07 23:46 = 
 19 11499 V 5000 = 07 12 20 39 26 19 07 46 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = BulgariaSat 1 ( 1.9E ) = 4.2.0 = ARTI BIR YAPIM MAIN =  =  = 2026-12-07 21:20 = 
 282 12510 H 15000 = 31 CD B0 AE F4 A1 82 17 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = HD = Unnamed =  =  = 2026-12-07 20:15 = 
 420 11647 V 7500 = 2D FC 54 7D A8 9F 32 79 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = M 21-A =  =  = 2026-12-07 20:07 = 
@@ -29,17 +31,17 @@
 100 11257 H 7500 = C9 A5 33 A1 B5 C4 3D B6 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-07 04:31 = 
 100 11246 H 7500 = C9 A5 33 A1 B5 C4 3D B6 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-07 00:53 = 
 1005 3973 H 7500 = D3 DB FF AD 15 9F CE 82 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 =  =  = 2026-12-07 00:24 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aecbf708.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.f9bee83b.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.f9f8b95b.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.3f3b3c4f.jpg
-130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.8685193f.jpg
-160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL018 TVN WAW p1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL018 TVN WAW p1 =  =  = 2026-12-07 22:30 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.8360f17a.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 22:30 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aecbf708.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.f9bee83b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.f9f8b95b.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.3f3b3c4f.jpg
+130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.8685193f.jpg
+160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL018 TVN WAW p1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL018 TVN WAW p1 =  =  = 2026-12-07 22:35 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.30a3401d.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 22:35 = 
 1005 4162 V 7200 = 1B 3A B6 0B 36 62 FD 95 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = SAU-033-Main = ⚽️الهلال - العین =  = 2026-12-07 19:15 = 
 1005 3840 V 30000 = 5E 75 CB 9E A6 16 2A E6 = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = مالاگا🆚️سِویا =  = 2026-12-07 14:59 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لیگ سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = ونیز🆚️ساسولو =  = 2026-12-07 14:57 = 
 830 4010 V 7200 = 41 C3 B2 B6 C5 BC 86 07 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M leage = 🏏🏏 =  = 2026-12-07 14:22 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 22:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 22:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 22:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 22:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 22:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 22:35 = 
