@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-06T10:23:32.640490+00:00
+- آخر فحص: 2026-12-07T11:33:51.439053+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 811
+- الملفات المطابقة في الإصدارات: 816
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -15,7 +15,7 @@
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [backup-se.txt](https://raw.githubusercontent.com/KhaledAli65/Backup/main/backup-se.txt) | 3,522 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | 33,497 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | 2,097 bytes |
-| [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | 1,978 bytes |
+| [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | 1,291 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | 1,718 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_OpenPLI.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenPLI.tar.gz) | 1,805 bytes |
 | [KhaledAli65/Backup](https://github.com/KhaledAli65/Backup) | []() | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | 4,472 bytes |
@@ -94,11 +94,14 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | []() | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | 10,867 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | []() | [whitelist.txt](https://raw.githubusercontent.com/KhaledAli65/books/main/whitelist.txt) | 90 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [egami-11.0-r23-novaler4k-07112026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/egami-11.0-r23-novaler4k-07112026.zip) | 236,411,992 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [egami-11.0-r23-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/egami-11.0-r23-novaler4k-07122026.zip) | 257,184,782 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [hdsatelit-0.8.0-novaler4k-05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/hdsatelit-0.8.0-novaler4k-05122026.zip) | 340,902,594 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [openatv-8.0.1-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | 260,678,872 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [openatv-8.1.0.beta-novaler4k-07112026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.1.0.beta-novaler4k-07112026.zip) | 243,465,044 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [openbh-6.0.005-novaler4k_07112026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openbh-6.0.005-novaler4k_07112026.zip) | 210,768,715 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [openvix-6.9.006-novaler4k_07112026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openvix-6.9.006-novaler4k_07112026.zip) | 221,806,371 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [PurE2-7.6-novaler4k-07112026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/PurE2-7.6-novaler4k-07112026.zip) | 236,005,381 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novaler4k](https://github.com/KhaledAli65/books/releases/tag/Novaler4k) | [PurE2-7.6-novaler4k_07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/PurE2-7.6-novaler4k_07122026.zip) | 285,828,257 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [01_HDSatelite-0.8.0-novalerpro_05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/01_HDSatelite-0.8.0-novalerpro_05122026.zip) | 313,880,839 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [02_OpenATV-8.0.1-multiboxpro_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/02_OpenATV-8.0.1-multiboxpro_04122026.zip) | 286,186,644 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [03_EGAMI-11.0-multiboxpro_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/03_EGAMI-11.0-multiboxpro_04122026.zip) | 284,814,575 bytes |
@@ -126,6 +129,8 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerse](https://github.com/KhaledAli65/books/releases/tag/Novalerse) | [10_novalerSE_corvoboys_slot5.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/10_novalerSE_corvoboys_slot5.zip) | 116,524,864 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.tar.gz](https://github.com/KhaledAli65/books/releases/download/Picon/picon.tar.gz) | 57,120,643 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.zip](https://github.com/KhaledAli65/books/releases/download/Picon/picon.zip) | 58,606,930 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-06122026.zip) | 321,325,298 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenBh-6.0-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-06122026.zip) | 344,409,107 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [egami-11.0-r23-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/egami-11.0-r23-vuduo4k-19112026.zip) | 328,750,389 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openatv-8.0.1-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openatv-8.0.1-vuduo4k-19112026.zip) | 308,788,571 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openbh-6.0.005-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openbh-6.0.005-vuduo4k-19112026.zip) | 241,803,605 bytes |
