@@ -117,7 +117,7 @@ jobs:
           size = int(__import__("os").environ["ASSET_SIZE"])
           item = {
               "id": next_id,
-              "name": "Vu+ Duo 4K SE — EGAMI 11.0 R23",
+              "name": "Vu+ Duo 4K SE — EGAMI 11.0 R23 By Romeh",
               "category": "backup",
               "subcategory": "vu-duo4kse",
               "group": "Vu+",
