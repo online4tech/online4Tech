@@ -101,6 +101,11 @@ def main():
     # Fetch first; do not write partial catalog updates if any API request fails.
     for plugin in plugins:
         slug = repository_slug(plugin)
+        if slug and slug.lower() == "online4tech/online4tech":
+            # Own site repo is not an upstream plugin source; never report its
+            # releases as updates for a plugin card hosted on the site.
+            skipped.append({"id": plugin.get("id", ""), "name": plugin.get("name", ""), "repository": slug, "reason": "Own site repo is not an upstream plugin source"})
+            continue
         if not slug:
             skipped.append({"id": plugin.get("id", ""), "name": plugin.get("name", ""), "reason": "No repository-root GitHub URL"})
             continue
