@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-06T10:23:58.128298+00:00
-- الملفات الجديدة بعد منع التكرار: 557
+- وقت الإنشاء: 2026-12-07T11:34:20.271872+00:00
+- الملفات الجديدة بعد منع التكرار: 562
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,10 +10,10 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 197 |
+| manual_model_review | 199 |
 | manual_security_review_never_execute | 323 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 15 |
+| model_matched_needs_archive_validation | 18 |
 
 ## العناصر المرشحة
 
@@ -22,7 +22,7 @@
 | backup | manual_model_review | [ajpanel_backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/ajpanel_backup.tar.gz) | غير محدد | 30,648 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 33,497 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | غير محدد | 2,097 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | غير محدد | 1,978 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | غير محدد | 1,291 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | غير محدد | 1,718 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenPLI.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenPLI.tar.gz) | غير محدد | 1,805 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | غير محدد | 4,472 bytes | KhaledAli65/Backup |
@@ -41,10 +41,15 @@
 | backup | manual_model_review | [11_OpenViX-6.9-novaler4kpro_01112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/11_OpenViX-6.9-novaler4kpro_01112026.zip) | غير محدد | 245,983,429 bytes | KhaledAli65/books |
 | backup | manual_model_review | [14_novaler4kpro-3.53_recovery.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/14_novaler4kpro-3.53_recovery.zip) | غير محدد | 17,632,678 bytes | KhaledAli65/books |
 | backup | manual_model_review | [15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | غير محدد | 17,152,322 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [egami-11.0-r23-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/egami-11.0-r23-novaler4k-07122026.zip) | Novaler 4K | 257,184,782 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-novaler4k-05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/hdsatelit-0.8.0-novaler4k-05122026.zip) | Novaler 4K | 340,902,594 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-06122026.zip) | غير محدد | 321,325,298 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | Novaler 4K | 260,678,872 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-vuultimo4k-04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openatv-8.0.1-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K | 292,651,890 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenBh-6.0-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-06122026.zip) | غير محدد | 344,409,107 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openbh-6.0.005-vuultimo4k-04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openbh-6.0.005-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K | 236,732,945 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openvix-6.9.007-vuultimo4k_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openvix-6.9.007-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K | 263,096,949 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [PurE2-7.6-novaler4k_07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/PurE2-7.6-novaler4k_07122026.zip) | Novaler 4K | 285,828,257 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [PurE2-7.6-vuultimo4k_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/PurE2-7.6-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K | 308,570,136 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
 | backup | manual_model_review | [IPtoSAT.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/IPtoSAT.tar.gz) | غير محدد | 12,662 bytes | KhaledAli65/emu |
