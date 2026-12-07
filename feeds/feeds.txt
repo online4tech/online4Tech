@@ -15,7 +15,7 @@
 160 12718 H 4998 = 13 57 AB 15 CD 24 68 59 = CHL GER BER PAR = Eutelsat 16D ( 16E ) = 4:2:0 =  = Hungary men NB I. =  = 2026-12-06 18:38 = 
 130 11636 V 7200 = 95 5C 80 71 B9 DE 21 B8 = POR 21 = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Liga SOLVERDE Volleyball - Efanor vs Braga =  = 2026-12-06 16:42 = 
 160 12510 H 7200 = 01 E9 D9 C3 5B DE 65 9E = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA633_BACKUP = 4.2.0 =  = 2026-12-06 15:15 = 
-70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 05:45 = 
+70 11778 H 30000 = CA 11 FE D9 0C 07 1A 2D = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-07 05:50 = 
 160 12638 V 4938 = 20 10 20 50 25 20 26 6B = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) =  = YSM-021 = 📊 Unknown | 10.02 Mb/s =  = 2026-12-06 20:57 = 
 130 12679 H 7200 = 45 66 98 43 33 33 31 97 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 = 📊 4:2:2 ⚠️ | 14.84 Mb/s =  = 2026-12-06 20:44 = 
 160 11154 H 7200 = AA AA 06 5A 12 BB BB 88 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = E-73 = 📊 4:2:0 | 14.66 Mb/s =  = 2026-12-06 20:01 = 
@@ -29,6 +29,6 @@
 130 11213 V 7200 = D0 C2 6E 00 9D C1 2F 8D = جام کنفدراسیون آفریقا = HotBird 13F/13G ( 13E ) = 4:2:0 = Service-1 = CAF African Confederation Cup , =  = 2026-12-06 17:43 = 
 100 3895 H 3750 = D9 52 76 A1 6D F6 52 B5 = 📡⚽️فید مشترک سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس🆚️اودینِزه =  = 2026-12-06 17:40 = 
 100 11262 V 7200 = DF 3F 4C 6A DB 7F 07 61 = 📡⚽️فید جام Emirates FA Cup بریتانیا🇬🇧 = Eutelsat 10B ( 10E ) = 4:2:2 = FA Cup Crewe v Plymouth Main = کرووه🆚️پلای‌موث =  = 2026-12-06 15:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 05:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 05:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 05:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-07 05:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-07 05:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-07 05:50 = 
