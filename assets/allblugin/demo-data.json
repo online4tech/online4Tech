@@ -13655,6 +13655,29 @@
       "sourceReleaseTag": "online4tech-backups-vuduo4kse",
       "originalDownloadUrl": "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file",
       "originalDetailUrl": "https://www.mediafire.com/file/t5pql4zwge3j47u/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip/file"
+    },
+    {
+      "id": 4530,
+      "name": "Vu+ Duo 4K SE — EGAMI 11.0 R23",
+      "category": "backup",
+      "subcategory": "vu-duo4kse",
+      "group": "Vu+",
+      "description": "نسخة باك أب EGAMI 11.0 R23 مخصصة لجهاز Vu+ Duo 4K SE، إعداد وتجهيز BY ahmad Rome7. تأكد من تطابق موديل الجهاز قبل الاستعادة.",
+      "version": "EGAMI 11.0 R23",
+      "date": "2026-12-07",
+      "downloads": 0,
+      "keywords": "Vu+ Duo 4K SE EGAMI 11.0 R23 Backup Rome7 النسخ الاحتياطية Enigma2",
+      "icon": "💾",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip",
+      "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip",
+      "compatibility": "Vu+ Duo 4K SE فقط",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip",
+      "sourceAssetName": "egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip",
+      "sourceFileSize": 347075413,
+      "sourceReleaseTag": "online4tech-backups-vuduo4kse",
+      "originalDownloadUrl": "https://www.mediafire.com/file/btd7qlzc1sbvst6/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip/file",
+      "originalDetailUrl": "https://www.mediafire.com/file/btd7qlzc1sbvst6/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip/file"
     }
   ]
 }
