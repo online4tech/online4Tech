@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -9,9 +9,9 @@
     "\"E2 plugin\" in:name,description,readme"
   ],
   "plugins_found": 130,
-  "valid_repositories": 17,
+  "valid_repositories": 16,
   "plugins_added": 0,
-  "plugins_updated": 17,
+  "plugins_updated": 16,
   "duplicates_skipped": 4,
   "failed_sources": [
     {
@@ -73,7 +73,6 @@
   ],
   "added": [],
   "updated": [
-    "boxpirates-cammanager",
     "ajpanel",
     "arabicsavior",
     "enigmaplay",
