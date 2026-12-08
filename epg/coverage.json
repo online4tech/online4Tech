@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-07 12:47 UTC",
+ "generated": "2026-12-08 14:01 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 356,
+   "with_epg": 304,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     71,
+     72,
      117
     ],
     "OSN": [
-     25,
+     8,
      47
     ],
     "Rotana": [
@@ -25,18 +25,18 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 345,
+   "with_epg": 293,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     64,
+     65,
      116
     ],
     "OSN": [
-     25,
+     8,
      61
     ],
     "Rotana": [
@@ -47,7 +47,7 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 126,
+   "with_epg": 106,
    "groups": {
     "MBC": [
      20,
@@ -58,7 +58,7 @@
      18
     ],
     "OSN": [
-     15,
+     4,
      33
     ],
     "Rotana": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8325,
-   "from": "20261205",
-   "to": "20261208"
+   "programmes": 8309,
+   "from": "20261206",
+   "to": "20261209"
   },
   "beinsports.com": {
    "channels": 54,
-   "programmes": 4314,
-   "from": "20261207",
-   "to": "20261209"
+   "programmes": 4296,
+   "from": "20261208",
+   "to": "20261210"
   },
   "elcinema.com": {
-   "channels": 192,
-   "programmes": 4748,
-   "from": "20261207",
-   "to": "20261208"
+   "channels": 214,
+   "programmes": 5688,
+   "from": "20261208",
+   "to": "20261209"
   },
   "osn.com": {
-   "channels": 137,
-   "programmes": 13111,
-   "from": "20261206",
-   "to": "20261208"
+   "channels": 8,
+   "programmes": 728,
+   "from": "20261207",
+   "to": "20261209"
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 1046,
-   "from": "20261206",
-   "to": "20261208"
+   "programmes": 1047,
+   "from": "20261207",
+   "to": "20261209"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 6250,
-   "from": "20261206",
-   "to": "20261209"
+   "programmes": 6124,
+   "from": "20261207",
+   "to": "20261210"
   }
  }
 }
