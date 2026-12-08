@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T11:34:20.271872+00:00",
-  "source_scan_at": "2026-12-07T11:33:51.439053+00:00",
-  "total_new_candidates": 562,
+  "generated_at": "2026-12-08T13:15:08.259359+00:00",
+  "source_scan_at": "2026-12-08T13:14:00.641252+00:00",
+  "total_new_candidates": 568,
   "summary": {
-    "manual_model_review": 199,
-    "model_matched_needs_archive_validation": 18,
+    "manual_model_review": 202,
+    "model_matched_needs_archive_validation": 20,
     "metadata_and_architecture_review_required": 3,
-    "manual_security_review_never_execute": 323,
+    "manual_security_review_never_execute": 324,
     "manual_content_review_never_execute": 19
   },
   "policy": {
@@ -291,6 +291,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "CloudMoreDownloader.tar.gz",
+      "size": 81397,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/CloudMoreDownloader.tar.gz",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Novaler4k",
       "asset": "egami-11.0-r23-novaler4k-07122026.zip",
       "size": 257184782,
@@ -323,6 +334,28 @@
       "asset": "OpenATV-8.0.1-KhaledAli-06122026.zip",
       "size": 321325298,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-06122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.0.1-KhaledAli-07122026.zip",
+      "size": 415974909,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-07122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.0.1-KhaledAli-08122026.zip",
+      "size": 493501207,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-08122026.zip",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
       "published_at": "2026-10-24T11:07:59Z",
       "type": "backup",
@@ -369,6 +402,20 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Novaler4k",
+      "asset": "openbh-6.0.005-novaler4k_07122026.zip",
+      "size": 236251415,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Novaler4k/openbh-6.0.005-novaler4k_07122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Novaler4k",
+      "published_at": "2026-03-24T08:03:48Z",
+      "type": "backup",
+      "status": "model_matched_needs_archive_validation",
+      "subcategory": "novaler-4k",
+      "model": "Novaler 4K",
+      "group": "Novaler"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Vuultimo4k",
       "asset": "openbh-6.0.005-vuultimo4k-04122026.zip",
       "size": 236732945,
@@ -380,6 +427,20 @@
       "subcategory": "vu-ultimo4k",
       "model": "Vu+ Ultimo 4K",
       "group": "Vu+"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Novaler4k",
+      "asset": "openspa-8.7.003-novaler4k-07122026.zip",
+      "size": 294182477,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Novaler4k/openspa-8.7.003-novaler4k-07122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Novaler4k",
+      "published_at": "2026-03-24T08:03:48Z",
+      "type": "backup",
+      "status": "model_matched_needs_archive_validation",
+      "subcategory": "novaler-4k",
+      "model": "Novaler 4K",
+      "group": "Novaler"
     },
     {
       "repository": "KhaledAli65/books",
@@ -449,7 +510,7 @@
       "repository": "KhaledAli65/emu",
       "release": "Emu",
       "asset": "khaled_fullsat.tar.gz",
-      "size": 524509,
+      "size": 515417,
       "download_url": "https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz",
       "release_url": "https://github.com/KhaledAli65/emu/releases/tag/Emu",
       "published_at": "2026-07-20T05:20:01Z",
@@ -537,7 +598,7 @@
       "repository": "KhaledAli65/novaler",
       "release": "",
       "asset": "khaled_fullsat.tar.gz",
-      "size": 524509,
+      "size": 515417,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/novaler/main/khaled_fullsat.tar.gz",
       "release_url": "",
       "published_at": "",
@@ -3649,6 +3710,17 @@
     {
       "repository": "KhaledAli65/Channels",
       "release": "Panelscript",
+      "asset": "PANEL-AddonsDownloader.sh",
+      "size": 3804,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-AddonsDownloader.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Panelscript",
+      "published_at": "2026-09-18T03:15:21Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Panelscript",
       "asset": "PANEL-AIO_Panel.sh",
       "size": 102,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-AIO_Panel.sh",
@@ -6114,7 +6186,7 @@
       "repository": "KhaledAli65/emu",
       "release": "",
       "asset": "backup-4k.txt",
-      "size": 2157,
+      "size": 2149,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/emu/main/backup-4k.txt",
       "release_url": "",
       "published_at": "",
