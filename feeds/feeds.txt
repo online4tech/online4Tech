@@ -32,16 +32,16 @@
 19 11141 V 8800 = 81 11 81 13 19 81 19 B3 = SPORT Shows  Press Conference (News Awards  Magazine Shows eg Sky SportTransworldOmnisport) feeds = BulgariaSat 1 ( 1.9E ) = 4.2.0 = SNG-02 Chain B Ser-1 =  =  = 2026-12-07 12:27 = 
 1005 3975 V 7499 = E3 68 3D 88 A1 70 7E 8F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 13 =  = 2026-12-07 04:50 = 
 100 11257 H 7500 = C9 A5 33 A1 B5 C4 3D B6 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-07 04:31 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-08 02:00 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.ad87b033.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-08 02:00 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3a9926c8.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-08 02:00 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.c230d75a.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-08 02:00 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.b5bce47a.jpg
-130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-08 02:00 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.72017cf9.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 08 1A 2E = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-08 02:00 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-08 02:05 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.ac133a77.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-08 02:05 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3a9926c8.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-08 02:05 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.c230d75a.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-08 02:05 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.b5bce47a.jpg
+130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-08 02:05 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.72017cf9.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 08 1A 2E = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-08 02:05 = 
 1005 4162 V 7200 = 1B 3A B6 0B 36 62 FD 95 = لیگ نخبگان آسیا = AsiaSat 5 ( 100.5E ) = 4:2:0 = SAU-033-Main = ⚽️الهلال - العین =  = 2026-12-07 19:15 = 
 1005 3840 V 30000 = 5E 75 CB 9E A6 16 2A E6 = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = مالاگا🆚️سِویا =  = 2026-12-07 14:59 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لیگ سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = ونیز🆚️ساسولو =  = 2026-12-07 14:57 = 
 830 4010 V 7200 = 41 C3 B2 B6 C5 BC 86 07 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M leage = 🏏🏏 =  = 2026-12-07 14:22 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-08 02:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-08 02:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-08 02:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-08 02:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-08 02:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-08 02:05 = 
