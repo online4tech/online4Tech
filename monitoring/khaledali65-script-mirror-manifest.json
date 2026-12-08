@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:34:20Z",
+  "generatedAt": "2026-12-08T13:14:32Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3420,6 +3420,16 @@
       "digest": "sha256:119be7a2dd34bded80393ba8e17deaa8f6ca292843efa88bf05505e4cdea9a9b",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/119be7a2dd34-Channels-SKIN-Thamer7.sh",
       "mirroredAt": "2026-12-05T10:43:15Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-AddonsDownloader.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PANEL-AddonsDownloader.sh",
+      "size": 3804,
+      "digest": "sha256:c2ccc054a09b461b0413d836cf7b64cb0fa11ac76c6f232a01b1bcdd55187201",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c2ccc054a09b-Channels-PANEL-AddonsDownloader.sh",
+      "mirroredAt": "2026-12-08T13:14:32Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]

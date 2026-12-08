@@ -1,8 +1,8 @@
 # تقرير نقل سكريبتات وأوامر Telnet إلى Online4Tech
 
-- الملفات الجديدة المنقولة في هذه الجولة: 0
+- الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 342
+- إجمالي الملفات في الفهرس: 343
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -127,6 +127,7 @@
 | KhaledAli65/Channels | Novaler_MultiBoot.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/843655f701c2-Channels-Novaler_MultiBoot.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | Novaler_MultiBoot_HDD.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/7ccc679029db-Channels-Novaler_MultiBoot_HDD.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | Novaler_MultiBoot_USB.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/3c27a6bfc94c-Channels-Novaler_MultiBoot_USB.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PANEL-AddonsDownloader.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c2ccc054a09b-Channels-PANEL-AddonsDownloader.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-AIO_Panel.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/73cae26b9ea9-Channels-PANEL-AIO_Panel.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-Ajpanel.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/91b65da8b764-Channels-PANEL-Ajpanel.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-Ciefp.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/4b2550dbb27d-Channels-PANEL-Ciefp.sh) | مراجعة يدوية مطلوبة |
