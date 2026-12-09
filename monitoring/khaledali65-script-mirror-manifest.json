@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:14:32Z",
+  "generatedAt": "2026-12-09T14:53:49Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3430,6 +3430,16 @@
       "digest": "sha256:c2ccc054a09b461b0413d836cf7b64cb0fa11ac76c6f232a01b1bcdd55187201",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c2ccc054a09b-Channels-PANEL-AddonsDownloader.sh",
       "mirroredAt": "2026-12-08T13:14:32Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-ThamerNavyBlue.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "SKIN-ThamerNavyBlue.sh",
+      "size": 140,
+      "digest": "sha256:818307a4cc7b612287baea1a08a8dc55f96e8e756b6eb73f71951335c2f1b99d",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/818307a4cc7b-Channels-SKIN-ThamerNavyBlue.sh",
+      "mirroredAt": "2026-12-09T14:53:49Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]

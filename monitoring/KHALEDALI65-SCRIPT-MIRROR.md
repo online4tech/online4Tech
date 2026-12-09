@@ -2,7 +2,7 @@
 
 - الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 343
+- إجمالي الملفات في الفهرس: 344
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -303,6 +303,7 @@
 | KhaledAli65/Channels | SKIN-pdreamy.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/3191c73f852a-Channels-SKIN-pdreamy.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-premium.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/dc5fbb748663-Channels-SKIN-premium.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-Thamer7.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/119be7a2dd34-Channels-SKIN-Thamer7.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | SKIN-ThamerNavyBlue.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/818307a4cc7b-Channels-SKIN-ThamerNavyBlue.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-xdreamy.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/6484c92376ce-Channels-SKIN-xdreamy.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-youchie.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/92347fce22e8-Channels-SKIN-youchie.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | TOOL-Arabic_ATV_7.6.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/26b8550c25bf-Channels-TOOL-Arabic_ATV_7.6.sh) | مراجعة يدوية مطلوبة |
