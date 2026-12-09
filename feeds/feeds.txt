@@ -11,7 +11,7 @@
 130 11090 H 7199 = E0 2F FF 0E DD 12 08 F7 = Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 478 Main = Lube Civitanova vs Trentino =  = 2026-12-08 19:09 = 
 130 12544 H 7199 = 09 0C A7 BC 3C 1C 0A 62 = 1. Divisao Women = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Castelo Maia vs Sporting =  = 2026-12-08 18:37 = 
 130 12592 V 7200 = B3 A3 27 7D 18 58 2F 9F = ITA 491 TR 94 D MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 TR 94 D MAIN = Italy Volleyball Serie A - Monza vs Cisterna =  = 2026-12-08 18:36 = 
-70 11778 H 30000 = CA 11 FE D9 0C 09 1A 2F = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-09 07:00 = 
+70 11778 H 30000 = CA 11 FE D9 0C 09 1A 2F = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-09 07:05 = 
 130 11087 V 9875 = 33 18 EF 3A 08 ED C7 BC = 📊 4:2:2 ⚠️ | 9.26 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:2 = UCL_IHL_GVA_Fi01 =  =  = 2026-12-09 00:40 = 
 130 12680 H 7120 = 34 20 99 ED D3 55 2C 54 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - West Ham v Middlesbrough = 📊 4:2:0 | 12.09 Mb/s =  = 2026-12-08 22:26 = 
 130 10820 V 7200 = E7 9F FD 83 AD 12 08 C7 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = PR - BRA SRB SWE = 📊 4:2:0 | 12.03 Mb/s =  = 2026-12-08 21:11 = 
@@ -32,6 +32,6 @@
 1005 3860 V 30000 = 39 CB 2B 2F D3 90 A7 0A = AFC Champions League = AsiaSat 5 ( 100.5E ) = 4:2:0 = Qat037 M = Al-Gharafa vs Al-Nassr =  = 2026-12-08 14:34 = 
 1005 3886 V 7200 = 85 AD DF 11 0E 54 40 A2 = AFC Champions League = AsiaSat 5 ( 100.5E ) = 4:2:0 = JOR021/MAIN = Al-Hussein Irbid vs Al Seeb SC =  = 2026-12-08 14:32 = 
 830 4010 V 7200 = 5B D4 FF 2E C2 7A 72 AE = International League T20 2026, Dubai, Dubai Capitals VS Sharjah Warriorz = ( 83E ) = 4:2:0 = ILT20 M leage = 🏏🏏 =  = 2026-12-08 14:29 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-09 07:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-09 07:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-09 07:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-09 07:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-09 07:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-09 07:05 = 
