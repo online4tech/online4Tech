@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-08T13:14:31Z
-- النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 154
+- وقت التنفيذ: 2026-12-09T14:54:39Z
+- النسخ الجديدة في هذه الجولة: 4
+- إجمالي النسخ المنشورة بروابط Online4Tech: 158
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -165,3 +165,7 @@
 | 10_Teamblue-8.0-multiboxpro_08112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/8f20e62eb42c-10_Teamblue-8.0-multiboxpro_08112026.zip) | Novaler Pro فقط |
 | openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/openatv-8.0.1-vuduo4kse-backup-6-12-2026BY.Rome7.zip) | Vu+ Duo 4K SE فقط |
 | egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip) | Vu+ Duo 4K SE فقط |
+| 03_HDSatelite-0.8.0-novalerpro_05122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/d86195e1d73f-03_HDSatelite-0.8.0-novalerpro_05122026.zip) | Novaler Pro فقط |
+| 04_EGAMI-11.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/5408f98763bc-04_EGAMI-11.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
+| 05_OpenBh-6.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/ace46e809ee4-05_OpenBh-6.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
+| 06_OpenPLi-wrynose-multiboxpro_24112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/084a60800045-06_OpenPLi-wrynose-multiboxpro_24112026.zip) | Novaler Pro فقط |
