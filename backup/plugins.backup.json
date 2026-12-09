@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "schemaVersion": 4,
   "categories": [
     "Developer Tools",
@@ -231,10 +231,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -349,6 +345,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -377,7 +377,7 @@
       "githubStars": 13,
       "githubForks": 0,
       "lastUpdated": "2026-04-23T15:08:07Z",
-      "popularityScore": 6.434,
+      "popularityScore": 6.426,
       "telnetCommands": [
         {
           "label": "AJPanel — المصدر الرسمي",
@@ -752,10 +752,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -870,6 +866,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -898,7 +898,7 @@
       "githubStars": 3,
       "githubForks": 3,
       "lastUpdated": "2026-12-01T23:47:57Z",
-      "popularityScore": 6.83,
+      "popularityScore": 6.826,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -939,10 +939,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -1057,6 +1053,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1086,7 +1086,7 @@
       "features": [],
       "githubStars": 0,
       "githubForks": 0,
-      "lastUpdated": "2026-12-08T13:18:23Z",
+      "lastUpdated": "2026-12-09T15:06:52Z",
       "popularityScore": 2.0,
       "telnetCommands": [
         {
@@ -1133,10 +1133,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -1251,6 +1247,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1281,7 +1281,7 @@
       "githubStars": 1,
       "githubForks": 4,
       "lastUpdated": "2026-12-04T00:32:15Z",
-      "popularityScore": 5.786,
+      "popularityScore": 5.782,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع المطوّر",
@@ -1325,10 +1325,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -1443,6 +1439,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1471,7 +1471,7 @@
       "githubStars": 5,
       "githubForks": 4,
       "lastUpdated": "2026-11-30T12:09:15Z",
-      "popularityScore": 7.968,
+      "popularityScore": 7.964,
       "telnetCommands": [
         {
           "label": "تحديث المستودعات",
@@ -1732,8 +1732,8 @@
       "name": "Xtreamity",
       "slug": "xtreamity",
       "description": "Enigma2 plugin is for playing official Xtream Codes IPTV playlists.",
-      "version": "5.59-20260914",
-      "releaseDate": "2026-09-15T17:53:57Z",
+      "version": "5.76-20261208",
+      "releaseDate": "2026-12-08T21:07:06Z",
       "author": "kiddac",
       "category": "IPTV",
       "platform": "Enigma2",
@@ -1751,20 +1751,16 @@
       "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/kiddac/XStreamity",
-        "githubRelease": "https://github.com/kiddac/XStreamity/releases/tag/5.59-20260914"
+        "githubRelease": "https://github.com/kiddac/XStreamity/releases/tag/5.76-20261208"
       },
       "featured": true,
       "icon": "https://raw.githubusercontent.com/kiddac/XStreamity/master/XStreamity/usr/lib/enigma2/python/Plugins/Extensions/XStreamity/skins/fhd/common/logo.png",
       "logoFound": true,
       "thumbnail": "https://raw.githubusercontent.com/kiddac/XStreamity/master/XStreamity/usr/lib/enigma2/python/Plugins/Extensions/XStreamity/skins/fhd/common/logo.png",
       "screenshots": [],
-      "downloadUrl": "https://github.com/kiddac/XStreamity/releases/tag/5.59-20260914",
+      "downloadUrl": "https://github.com/kiddac/XStreamity/releases/tag/5.76-20261208",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-11-09",
           "action": "plugin-updated"
@@ -1880,6 +1876,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1907,8 +1907,8 @@
       "features": [],
       "githubStars": 58,
       "githubForks": 32,
-      "lastUpdated": "2026-11-08T14:01:53Z",
-      "popularityScore": 15.292,
+      "lastUpdated": "2026-12-08T21:05:31Z",
+      "popularityScore": 15.4,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2026,10 +2026,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -2144,6 +2140,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2174,7 +2174,7 @@
       "githubStars": 2,
       "githubForks": 0,
       "lastUpdated": "2026-11-20T20:23:56Z",
-      "popularityScore": 4.134,
+      "popularityScore": 4.131,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع GitHub",
@@ -2551,10 +2551,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -2669,6 +2665,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2694,7 +2694,7 @@
       "githubStars": 32,
       "githubForks": 99,
       "lastUpdated": "2026-11-27T13:15:59Z",
-      "popularityScore": 15.86,
+      "popularityScore": 15.856,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2739,10 +2739,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -2857,6 +2853,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2893,7 +2893,7 @@
       "githubStars": 217,
       "githubForks": 221,
       "lastUpdated": "2026-05-15T15:54:29Z",
-      "popularityScore": 20.11,
+      "popularityScore": 20.103,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -3067,10 +3067,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -3185,6 +3181,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -3208,7 +3208,7 @@
       "features": [],
       "githubStars": 1,
       "githubForks": 0,
-      "lastUpdated": "2026-12-07T15:33:05Z",
+      "lastUpdated": "2026-12-09T01:08:05Z",
       "popularityScore": 3.386,
       "telnetCommands": [
         {
@@ -4038,10 +4038,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -4156,6 +4152,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4180,7 +4180,7 @@
       "githubStars": 1,
       "githubForks": 2,
       "lastUpdated": "2026-06-05T20:10:27Z",
-      "popularityScore": 4.349,
+      "popularityScore": 4.345,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4223,10 +4223,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -4341,6 +4337,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4365,7 +4365,7 @@
       "githubStars": 12,
       "githubForks": 4,
       "lastUpdated": "2026-09-16T15:28:50Z",
-      "popularityScore": 9.24,
+      "popularityScore": 9.233,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4524,10 +4524,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -4642,6 +4638,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4666,7 +4666,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-11-18T20:45:27Z",
-      "popularityScore": 1.93,
+      "popularityScore": 1.926,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4765,10 +4765,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -4883,6 +4879,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4903,7 +4903,7 @@
       "githubStars": 0,
       "githubForks": 2,
       "lastUpdated": "2025-07-05T08:11:31Z",
-      "popularityScore": 1.718
+      "popularityScore": 1.715
     },
     {
       "id": "enigma2-plugin-blurayplayer",
@@ -4941,10 +4941,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -5059,6 +5055,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -5079,7 +5079,7 @@
       "githubStars": 3,
       "githubForks": 5,
       "lastUpdated": "2025-07-10T13:07:00Z",
-      "popularityScore": 5.549
+      "popularityScore": 5.545
     },
     {
       "id": "o4t-4158",
@@ -8565,10 +8565,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-08",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-09",
           "action": "plugin-updated"
         },
@@ -8683,6 +8679,10 @@
         {
           "date": "2026-12-08",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-09",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8708,7 +8708,7 @@
       ],
       "githubStars": 1,
       "githubForks": 0,
-      "lastUpdated": "2026-12-07T16:15:20Z",
+      "lastUpdated": "2026-12-09T12:50:16Z",
       "popularityScore": 3.386
     },
     {
