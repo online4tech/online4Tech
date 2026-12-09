@@ -6,12 +6,12 @@
       "id": "plugins",
       "label": "البلجنات",
       "icon": "📦",
-      "count": 147,
+      "count": 148,
       "subcategories": [
         {
           "id": "enigma",
           "label": "📦 إضافات Enigma2",
-          "count": 134,
+          "count": 135,
           "items": [
             "AlMuaddhin",
             "ImagesDownloader",
@@ -13678,6 +13678,39 @@
       "sourceReleaseTag": "online4tech-backups-vuduo4kse",
       "originalDownloadUrl": "https://www.mediafire.com/file/btd7qlzc1sbvst6/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip/file",
       "originalDetailUrl": "https://www.mediafire.com/file/btd7qlzc1sbvst6/egami-11.0.r23-vuduo4kse-backup-20261207_BY.Rome7.zip/file"
+    },
+    {
+      "id": 4531,
+      "name": "enigma2 plugin extensions eliesatpanel",
+      "category": "plugins",
+      "subcategory": "enigma",
+      "group": "Enigma2",
+      "description": "ElieSat Panel الإصدار 1.67 — المعمارية all. تحقق من التوافق قبل التثبيت.",
+      "version": "1.67",
+      "date": "2026-08-01",
+      "downloads": 0,
+      "keywords": "enigma2-plugin-extensions-eliesatpanel 1.67 all Enigma2 IPK",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk",
+      "command": "wget -q \"https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk\" -O /tmp/enigma2-plugin-extensions-eliesatpanel.ipk && opkg install /tmp/enigma2-plugin-extensions-eliesatpanel.ipk && printf '\\n========================================\\n        Online4Tech\\n     خليك دايمًا أونلاين\\n========================================\\nThis package is provided by Online4Tech\\nWebsite: https://online4tech.github.io/online4Tech/\\nBY ahmad Rome7\\n01006699169\\n========================================\\n'",
+      "installCommand": "wget -q \"https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk\" -O /tmp/enigma2-plugin-extensions-eliesatpanel.ipk && opkg install /tmp/enigma2-plugin-extensions-eliesatpanel.ipk && printf '\\n========================================\\n        Online4Tech\\n     خليك دايمًا أونلاين\\n========================================\\nThis package is provided by Online4Tech\\nWebsite: https://online4tech.github.io/online4Tech/\\nBY ahmad Rome7\\n01006699169\\n========================================\\n'",
+      "guideUrl": "#",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk",
+      "icon": "📦",
+      "compatibility": "Architecture: all",
+      "packageName": "enigma2-plugin-extensions-eliesatpanel",
+      "architecture": "all",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk",
+      "originalSourceUrl": "https://github.com/KhaledAli65/Slot/releases/download/Panel/eliesatpanel.ipk",
+      "sourceRepo": "KhaledAli65/Slot",
+      "sourceAssetName": "eliesatpanel.ipk",
+      "sourceFileSize": 14589802,
+      "sourceDigest": "sha256:c0116f87b68ac3dad05cee61131016423040abddf828b55fef5eea1817f6fe86",
+      "mirroredAt": "2026-12-09T14:53:38Z",
+      "mirrorDigest": "sha256:c0116f87b68ac3dad05cee61131016423040abddf828b55fef5eea1817f6fe86",
+      "packageValidation": {
+        "format": "ipk/ar",
+        "controlMetadata": "passed"
+      }
     }
   ]
 }
