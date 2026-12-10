@@ -15,7 +15,7 @@
 70 11094 V 7200 = 20 26 A9 EF 97 1A CA 7B = POL-058_ch1 | H264 = Eutelsat 7C ( 7E ) =  = POL-058_ch1 | H264 =  =  = 2026-12-09 18:01 = 
 130 11693 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Ziraat Bankasi vs Montpellier =  = 2026-12-09 17:59 = 
 130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH = MT Melsungen vs Aalborg Håndbold =  = 2026-12-09 17:26 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0A 1A 30 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-10 06:25 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0A 1A 30 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-10 06:30 = 
 160 12630 H 7200 = 09 12 20 3B 26 BA BE 9E = 📊 4:2:0 | 14.92 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = REYER VE-CL.NAPOCA =  =  = 2026-12-09 21:55 = 
 130 11694 H 7120 = 32 98 27 F1 7A 34 52 00 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Southampton v Burnley = 📊 4:2:0 | 12.56 Mb/s =  = 2026-12-09 21:31 = 
 130 11677 H 7200 = FF 55 DD 31 44 AB C1 B0 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = NANTERRE = 📊 4:2:0 | 12.96 Mb/s =  = 2026-12-09 20:44 = 
@@ -36,6 +36,6 @@
 1005 3806 V 7200 = 1C CA 23 09 C1 11 63 35 = آسيا - مسابقات باشگاهی آسه آن - گروه A = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M = ⚽️💫کوچینگ سیتی - بورنئو =  = 2026-12-09 12:19 = 
 1005 4007 H 7200 = 21 4C 1A 87 23 CB A1 8F = آسيا - مسابقات باشگاهی آسه آن - گروه A = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = ⚽️💫 راتچابوری - مانیلا دیگر =  = 2026-12-09 12:17 = 
 130 11087 V 9874 = 07 4F 5F B5 F6 EC 61 43 = لیگ جوانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = ⚽️💫آرسنال - رئال مادرید =  = 2026-12-09 12:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-10 06:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-10 06:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-10 06:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-10 06:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-10 06:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-10 06:30 = 
