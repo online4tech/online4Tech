@@ -18,13 +18,13 @@
 70 11094 V 7200 = 20 26 A9 EF 97 1A CA 7B = POL-058_ch1 | H264 = Eutelsat 7C ( 7E ) =  = POL-058_ch1 | H264 =  =  = 2026-12-09 18:01 = 
 130 11693 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Ziraat Bankasi vs Montpellier =  = 2026-12-09 17:59 = 
 130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = EHF Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH = MT Melsungen vs Aalborg Håndbold =  = 2026-12-09 17:26 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.bfe82b9f.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.7428aba5.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.25c2926f.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.538cb4ee.jpg
-130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.6f0fe418.jpg
-130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-10 15:50 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.b9bbb165.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0A 1A 30 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-10 15:50 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.bfe82b9f.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.7428aba5.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.25c2926f.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.538cb4ee.jpg
+130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.6f0fe418.jpg
+130 11068 H 7200 = 72 4C 9D 5B B4 35 35 1E = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-10 15:55 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.b9bbb165.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0A 1A 30 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-10 15:55 = 
 50 3735 V 7200 = 2C 31 AB 08 23 15 1C 54 = مسابقات باشگاهی آسه آن = Asiasat.100.5.E = 4:2:0 = MYASTRKL-M = ⚽️💫جوهر دارالتعظیم - شان یونایتد =  = 2026-12-10 15:37 = 
 160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL037 TVN24 BIA = 📊 4:2:0 | 16.20 Mb/s =  = 2026-12-10 14:18 = 
 160 10965 V 4800 = AB BA 26 8B DC AE 12 9C = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-077 ENC-1 = 📊 4:2:0 | 9.98 Mb/s =  = 2026-12-10 14:17 = 
@@ -36,7 +36,6 @@
 130 12583 V 7200 = E5 F8 B2 8F D6 C9 41 E0 = 📡⚽️فید لیگ قهرمانان اروپا🇪🇺 = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL307 M22 MAIN = پی‌اس‌وی آیندهووِن🇳🇱🆚️🇪🇸اتلتیکو دِ مادرید =  = 2026-12-09 19:50 = 
 160 11154 H 7200 = D1 A1 27 99 4D 07 11 65 = 📡⚽️فید جام بین قاره‌ای فیفا🏆🗺 = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ = پالمریاس🇧🇷🆚️🇲🇽تُلوکا =  = 2026-12-09 17:53 = 
 160 11181 H 7200 = C9 78 22 63 7B 94 11 20 = 📡⚽️فید لیگ نخبگان آسیا ۲🌍 = Eutelsat 16D ( 16E ) = 4:2:0 = OMAN M = النهدا🇴🇲🆚️🇯🇴الفیصلی =  = 2026-12-09 17:44 = 
-160 12600 H 17140 = 46 97 FA D7 BA 94 FA 48 = 📡⚽️فید لیگ قهرمانان اروپا🇪🇺 = Eutelsat 16D ( 16E ) = 4:2:2 = STU-LIL FEED 1 = لیل🇫🇷🆚️🇩🇪وی‌اف‌بی اشتوتگارت =  = 2026-12-09 17:16 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-10 15:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-10 15:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-10 15:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-10 15:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-10 15:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-10 15:55 = 
