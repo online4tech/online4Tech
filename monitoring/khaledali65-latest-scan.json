@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T14:53:04.889285+00:00",
+  "generated_at": "2026-12-10T16:52:50.031430+00:00",
   "owner": "KhaledAli65",
   "repositories_scanned": 11,
-  "matching_release_assets": 819,
+  "matching_release_assets": 820,
   "assets": [
     {
       "repository": "KhaledAli65/Backup",
@@ -1472,30 +1472,6 @@
       "release": "Twin",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
       "published_at": "2026-10-24T11:07:59Z",
-      "asset": "OpenATV-8.0.1-KhaledAli-06122026.zip",
-      "size": 321325298,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-06122026.zip",
-      "content_type": "application/octet-stream",
-      "source_type": "release_asset"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "repository_url": "https://github.com/KhaledAli65/books",
-      "release": "Twin",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
-      "asset": "OpenATV-8.0.1-KhaledAli-07122026.zip",
-      "size": 415974909,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-07122026.zip",
-      "content_type": "application/octet-stream",
-      "source_type": "release_asset"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "repository_url": "https://github.com/KhaledAli65/books",
-      "release": "Twin",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
       "asset": "OpenATV-8.0.1-KhaledAli-08122026.zip",
       "size": 493501207,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-08122026.zip",
@@ -1520,9 +1496,21 @@
       "release": "Twin",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
       "published_at": "2026-10-24T11:07:59Z",
-      "asset": "OpenBh-6.0-KhaledAli-06122026.zip",
-      "size": 344409107,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-06122026.zip",
+      "asset": "OpenBh-6.0-KhaledAli-10122026.zip",
+      "size": 357611239,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-10122026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "repository_url": "https://github.com/KhaledAli65/books",
+      "release": "Twin",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "asset": "OpenViX-6.9-KhaledAli-10122026.zip",
+      "size": 317202963,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenViX-6.9-KhaledAli-10122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -5065,6 +5053,18 @@
       "asset": "06_TSimage-13.0-dm520-17112026.zip",
       "size": 280931256,
       "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/06_TSimage-13.0-dm520-17112026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/Dreambox",
+      "repository_url": "https://github.com/KhaledAli65/Dreambox",
+      "release": "Dm525",
+      "release_url": "https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525",
+      "published_at": "2026-07-21T13:59:17Z",
+      "asset": "openATV-8.1-beta-dm520-10122026.zip",
+      "size": 237341791,
+      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/openATV-8.1-beta-dm520-10122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -8736,6 +8736,18 @@
       "content_type": "repository_file",
       "source_type": "repository_file",
       "branch": "main"
+    },
+    {
+      "repository": "KhaledAli65/Slot",
+      "repository_url": "https://github.com/KhaledAli65/Slot",
+      "release": "Panel",
+      "release_url": "https://github.com/KhaledAli65/Slot/releases/tag/Panel",
+      "published_at": "2026-08-01T07:17:31Z",
+      "asset": "addon_manager.ipk",
+      "size": 3954436,
+      "download_url": "https://github.com/KhaledAli65/Slot/releases/download/Panel/addon_manager.ipk",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
     },
     {
       "repository": "KhaledAli65/Slot",

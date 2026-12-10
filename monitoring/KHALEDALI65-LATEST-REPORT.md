@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-09T14:53:04.889285+00:00
+- آخر فحص: 2026-12-10T16:52:50.031430+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 819
+- الملفات المطابقة في الإصدارات: 820
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -126,11 +126,10 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerse](https://github.com/KhaledAli65/books/releases/tag/Novalerse) | [10_novalerSE_corvoboys_slot5.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/10_novalerSE_corvoboys_slot5.zip) | 116,524,864 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.tar.gz](https://github.com/KhaledAli65/books/releases/download/Picon/picon.tar.gz) | 63,499,920 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.zip](https://github.com/KhaledAli65/books/releases/download/Picon/picon.zip) | 64,957,597 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-06122026.zip) | 321,325,298 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-07122026.zip) | 415,974,909 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-08122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-08122026.zip) | 493,501,207 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-09122026.zip) | 327,491,471 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenBh-6.0-KhaledAli-06122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-06122026.zip) | 344,409,107 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenBh-6.0-KhaledAli-10122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-10122026.zip) | 357,611,239 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenViX-6.9-KhaledAli-10122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenViX-6.9-KhaledAli-10122026.zip) | 317,202,963 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [egami-11.0-r23-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/egami-11.0-r23-vuduo4k-19112026.zip) | 328,750,389 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openatv-8.0.1-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openatv-8.0.1-vuduo4k-19112026.zip) | 308,788,571 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [openbh-6.0.005-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/openbh-6.0.005-vuduo4k-19112026.zip) | 241,803,605 bytes |
@@ -426,6 +425,7 @@
 | [KhaledAli65/Dreambox](https://github.com/KhaledAli65/Dreambox) | [Dm525](https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525) | [04_OpenBH-6.0-dm520-16112026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/04_OpenBH-6.0-dm520-16112026.zip) | 227,154,651 bytes |
 | [KhaledAli65/Dreambox](https://github.com/KhaledAli65/Dreambox) | [Dm525](https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525) | [05_OpenVix-6.9-dm520-16112026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/05_OpenVix-6.9-dm520-16112026.zip) | 214,880,648 bytes |
 | [KhaledAli65/Dreambox](https://github.com/KhaledAli65/Dreambox) | [Dm525](https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525) | [06_TSimage-13.0-dm520-17112026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/06_TSimage-13.0-dm520-17112026.zip) | 280,931,256 bytes |
+| [KhaledAli65/Dreambox](https://github.com/KhaledAli65/Dreambox) | [Dm525](https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525) | [openATV-8.1-beta-dm520-10122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/openATV-8.1-beta-dm520-10122026.zip) | 237,341,791 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | []() | [backup-4k.txt](https://raw.githubusercontent.com/KhaledAli65/emu/main/backup-4k.txt) | 2,149 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | []() | [enigma2-plugin-softcams-gosatplus-oscam_11991-emu-r802_all.ipk](https://raw.githubusercontent.com/KhaledAli65/emu/main/enigma2-plugin-softcams-gosatplus-oscam_11991-emu-r802_all.ipk) | 4,610,576 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | []() | [enigma2-plugin-softcams-ncam.ipk](https://raw.githubusercontent.com/KhaledAli65/emu/main/enigma2-plugin-softcams-ncam.ipk) | 5,539,630 bytes |
@@ -715,6 +715,7 @@
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [e2multiboot_engine.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/e2multiboot_engine.sh) | 2,540 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [install-feed.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/install-feed.sh) | 1,537 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [README.md](https://raw.githubusercontent.com/KhaledAli65/Slot/main/README.md) | 14 bytes |
+| [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | [Panel](https://github.com/KhaledAli65/Slot/releases/tag/Panel) | [addon_manager.ipk](https://github.com/KhaledAli65/Slot/releases/download/Panel/addon_manager.ipk) | 3,954,436 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | [Panel](https://github.com/KhaledAli65/Slot/releases/tag/Panel) | [ajpanel.ipk](https://github.com/KhaledAli65/Slot/releases/download/Panel/ajpanel.ipk) | 541,714 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | [Panel](https://github.com/KhaledAli65/Slot/releases/tag/Panel) | [Cloud_More_Panel.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/Panel/Cloud_More_Panel.tar.gz) | 13,022 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | [Panel](https://github.com/KhaledAli65/Slot/releases/tag/Panel) | [eliesatpanel.ipk](https://github.com/KhaledAli65/Slot/releases/download/Panel/eliesatpanel.ipk) | 14,589,802 bytes |
