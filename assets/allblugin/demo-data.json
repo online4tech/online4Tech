@@ -6,12 +6,12 @@
       "id": "plugins",
       "label": "البلجنات",
       "icon": "📦",
-      "count": 148,
+      "count": 149,
       "subcategories": [
         {
           "id": "enigma",
           "label": "📦 إضافات Enigma2",
-          "count": 135,
+          "count": 136,
           "items": [
             "AlMuaddhin",
             "ImagesDownloader",
@@ -13843,6 +13843,39 @@
       },
       "mirroredAt": "2026-12-09T14:54:39Z",
       "mirrorDigest": "sha256:084a60800045308ec73724572895faff7f90296d189801b5b07fb62aad05c877"
+    },
+    {
+      "id": 4536,
+      "name": "enigma2 plugin extensions addon",
+      "category": "plugins",
+      "subcategory": "enigma",
+      "group": "Enigma2",
+      "description": "Addon الإصدار v1.0 — المعمارية all. تحقق من التوافق قبل التثبيت.",
+      "version": "v1.0",
+      "date": "2026-08-01",
+      "downloads": 0,
+      "keywords": "enigma2-plugin-extensions-addon v1.0 all Enigma2 IPK",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk",
+      "command": "wget -q \"https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk\" -O /tmp/enigma2-plugin-extensions-addon.ipk && opkg install /tmp/enigma2-plugin-extensions-addon.ipk && printf '\\n========================================\\n        Online4Tech\\n     خليك دايمًا أونلاين\\n========================================\\nThis package is provided by Online4Tech\\nWebsite: https://online4tech.github.io/online4Tech/\\nBY ahmad Rome7\\n01006699169\\n========================================\\n'",
+      "installCommand": "wget -q \"https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk\" -O /tmp/enigma2-plugin-extensions-addon.ipk && opkg install /tmp/enigma2-plugin-extensions-addon.ipk && printf '\\n========================================\\n        Online4Tech\\n     خليك دايمًا أونلاين\\n========================================\\nThis package is provided by Online4Tech\\nWebsite: https://online4tech.github.io/online4Tech/\\nBY ahmad Rome7\\n01006699169\\n========================================\\n'",
+      "guideUrl": "#",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk",
+      "icon": "📦",
+      "compatibility": "Architecture: all",
+      "packageName": "enigma2-plugin-extensions-addon",
+      "architecture": "all",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk",
+      "originalSourceUrl": "https://github.com/KhaledAli65/Slot/releases/download/Panel/addon_manager.ipk",
+      "sourceRepo": "KhaledAli65/Slot",
+      "sourceAssetName": "addon_manager.ipk",
+      "sourceFileSize": 3954436,
+      "sourceDigest": "sha256:f67b4c31b3964026b98a3b71a29069b50dcd6b13a2a5712f1b31d52eeae527db",
+      "mirroredAt": "2026-12-10T16:53:17Z",
+      "mirrorDigest": "sha256:f67b4c31b3964026b98a3b71a29069b50dcd6b13a2a5712f1b31d52eeae527db",
+      "packageValidation": {
+        "format": "ipk/ar",
+        "controlMetadata": "passed"
+      }
     }
   ]
 }
