@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:54:00Z",
+  "generatedAt": "2026-12-11T18:12:11Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3440,6 +3440,16 @@
       "digest": "sha256:818307a4cc7b612287baea1a08a8dc55f96e8e756b6eb73f71951335c2f1b99d",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/818307a4cc7b-Channels-SKIN-ThamerNavyBlue.sh",
       "mirroredAt": "2026-12-09T14:53:49Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TarjimLi.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PLUGIN-TarjimLi.sh",
+      "size": 133,
+      "digest": "sha256:5d7c1e4c8273103ccdbc7d333cf626d7b8c0e526669309f8db2c37e5f3e8bf9b",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/5d7c1e4c8273-Channels-PLUGIN-TarjimLi.sh",
+      "mirroredAt": "2026-12-11T18:12:11Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
