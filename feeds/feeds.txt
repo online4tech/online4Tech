@@ -58,14 +58,14 @@
 1005 3966 V 7499 = 59 59 23 D5 87 99 17 37 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 14 =  = 2026-12-11 05:03 = 
 130 10829 V 7200 = CD 19 B6 9C 46 9E 32 16 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C2 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-11 04:26 = 
 130 10820 V 7200 = 94 BA 28 76 35 64 42 DB = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-11 04:25 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-12 01:15 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.bd13a932.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-12 01:15 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3abced1c.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-12 01:15 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.08198bd8.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 01:15 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-12 01:20 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.bd13a932.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-12 01:20 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3abced1c.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-12 01:20 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.08198bd8.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 01:20 = 
 192 11574 V 10000 = 73 69 CD A9 22 93 78 2D = 📡🏆فید مراسم قرعه‌کشی جام جهانی بانوان ۲۰۲۷🌏 = Astra 1N/1P ( 19.2E ) = 4:2:2 = FIFA WWC Draw = Telegram | @hacksatfeed =  = 2026-12-11 20:06 = 
 305 11601 H 3500 = B3 17 DF A9 BC CD FA 83 = لیگ ستارگان عراق = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Iraq Stars League, =  = 2026-12-11 19:09 = 
 130 11208 V 14400 = 4B BC C5 CC 88 85 1D 2A = 📡⚽️فید لیگ روشن عربستان🇸🇦 = HotBird 13F/13G ( 13E ) = 4:2:2 = E-272 main = القادسیه🆚️الفتح =  = 2026-12-11 16:34 = 
 216 11005 H 7200 = DD 34 7D 8E 20 FD C2 DF = 📡⚽️فید لیگ دسته یک عربستان🇸🇦 = : Eutelsat 21.6°E = 4:2:0 = Main SAUDI065 = الهجر🆚️العروبه =  = 2026-12-11 16:29 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 01:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 01:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 01:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 01:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 01:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 01:20 = 
