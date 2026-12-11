@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-10T16:53:24.020369+00:00
-- الملفات الجديدة بعد منع التكرار: 571
+- وقت الإنشاء: 2026-12-11T18:12:04.824602+00:00
+- الملفات الجديدة بعد منع التكرار: 576
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,8 +10,8 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 204 |
-| manual_security_review_never_execute | 325 |
+| manual_model_review | 208 |
+| manual_security_review_never_execute | 326 |
 | metadata_and_architecture_review_required | 3 |
 | model_matched_needs_archive_validation | 20 |
 
@@ -47,6 +47,7 @@
 | backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-novaler4k-05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/hdsatelit-0.8.0-novaler4k-05122026.zip) | Novaler 4K | 340,902,594 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-08122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-08122026.zip) | غير محدد | 493,501,207 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-09122026.zip) | غير محدد | 327,491,471 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-11122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip) | غير محدد | 375,973,482 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | Novaler 4K | 260,678,872 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-vuultimo4k-04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/openatv-8.0.1-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K | 292,651,890 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenBh-6.0-KhaledAli-10122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli-10122026.zip) | غير محدد | 357,611,239 bytes | KhaledAli65/books |
@@ -58,7 +59,10 @@
 | backup | model_matched_needs_archive_validation | [PurE2-7.6-novaler4k_07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/PurE2-7.6-novaler4k_07122026.zip) | Novaler 4K | 285,828,257 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [PurE2-7.6-vuultimo4k_04122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuultimo4k/PurE2-7.6-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K | 308,570,136 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
-| backup | manual_model_review | [openATV-8.1-beta-dm520-10122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/openATV-8.1-beta-dm520-10122026.zip) | غير محدد | 237,341,791 bytes | KhaledAli65/Dreambox |
+| backup | manual_model_review | [00_openATV-8.0.1-dm520-internal.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/00_openATV-8.0.1-dm520-internal.zip) | غير محدد | 132,659,549 bytes | KhaledAli65/Dreambox |
+| backup | manual_model_review | [01_OpenPLI-GCC-16.2-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/01_OpenPLI-GCC-16.2-dm520-11122026.zip) | غير محدد | 262,140,113 bytes | KhaledAli65/Dreambox |
+| backup | manual_model_review | [02_TSimage-13.0-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/02_TSimage-13.0-dm520-11122026.zip) | غير محدد | 295,199,809 bytes | KhaledAli65/Dreambox |
+| backup | manual_model_review | [03_openATV-8.1-beta-dm520-10122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/03_openATV-8.1-beta-dm520-10122026.zip) | غير محدد | 237,341,791 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [IPtoSAT.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/IPtoSAT.tar.gz) | غير محدد | 12,662 bytes | KhaledAli65/emu |
 | backup | manual_model_review | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | غير محدد | 515,417 bytes | KhaledAli65/emu |
 | backup | manual_model_review | [channels.zip](https://raw.githubusercontent.com/KhaledAli65/novaler/main/channels.zip) | غير محدد | 379,047 bytes | KhaledAli65/novaler |
@@ -446,6 +450,7 @@
 | script | manual_security_review_never_execute | [PLUGIN-Supssupport.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Supssupport.sh) | غير محدد | 155 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Supssupport_Pro.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Supssupport_Pro.sh) | غير محدد | 128 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-SupTV.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-SupTV.sh) | غير محدد | 87 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [PLUGIN-TarjimLi.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TarjimLi.sh) | غير محدد | 133 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-TimeShiftDelay.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TimeShiftDelay.sh) | غير محدد | 73 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-TiviMate.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TiviMate.sh) | غير محدد | 84 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-TMBD.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TMBD.sh) | غير محدد | 3,155 bytes | KhaledAli65/Channels |

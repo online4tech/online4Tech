@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:53:24.020369+00:00",
-  "source_scan_at": "2026-12-10T16:52:50.031430+00:00",
-  "total_new_candidates": 571,
+  "generated_at": "2026-12-11T18:12:04.824602+00:00",
+  "source_scan_at": "2026-12-11T18:11:36.929431+00:00",
+  "total_new_candidates": 576,
   "summary": {
-    "manual_model_review": 204,
+    "manual_model_review": 208,
     "model_matched_needs_archive_validation": 20,
     "metadata_and_architecture_review_required": 3,
-    "manual_security_review_never_execute": 325,
+    "manual_security_review_never_execute": 326,
     "manual_content_review_never_execute": 19
   },
   "policy": {
@@ -363,6 +363,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.0.1-KhaledAli-11122026.zip",
+      "size": 375973482,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Novaler4k",
       "asset": "openatv-8.0.1-novaler4k-07122026.zip",
       "size": 260678872,
@@ -509,9 +520,42 @@
     {
       "repository": "KhaledAli65/Dreambox",
       "release": "Dm525",
-      "asset": "openATV-8.1-beta-dm520-10122026.zip",
+      "asset": "00_openATV-8.0.1-dm520-internal.zip",
+      "size": 132659549,
+      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/00_openATV-8.0.1-dm520-internal.zip",
+      "release_url": "https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525",
+      "published_at": "2026-07-21T13:59:17Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/Dreambox",
+      "release": "Dm525",
+      "asset": "01_OpenPLI-GCC-16.2-dm520-11122026.zip",
+      "size": 262140113,
+      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/01_OpenPLI-GCC-16.2-dm520-11122026.zip",
+      "release_url": "https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525",
+      "published_at": "2026-07-21T13:59:17Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/Dreambox",
+      "release": "Dm525",
+      "asset": "02_TSimage-13.0-dm520-11122026.zip",
+      "size": 295199809,
+      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/02_TSimage-13.0-dm520-11122026.zip",
+      "release_url": "https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525",
+      "published_at": "2026-07-21T13:59:17Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/Dreambox",
+      "release": "Dm525",
+      "asset": "03_openATV-8.1-beta-dm520-10122026.zip",
       "size": 237341791,
-      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/openATV-8.1-beta-dm520-10122026.zip",
+      "download_url": "https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/03_openATV-8.1-beta-dm520-10122026.zip",
       "release_url": "https://github.com/KhaledAli65/Dreambox/releases/tag/Dm525",
       "published_at": "2026-07-21T13:59:17Z",
       "type": "backup",
@@ -4769,6 +4813,17 @@
       "asset": "PLUGIN-SupTV.sh",
       "size": 87,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-SupTV.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
+      "published_at": "2026-09-18T03:17:50Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Pluginscript",
+      "asset": "PLUGIN-TarjimLi.sh",
+      "size": 133,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TarjimLi.sh",
       "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
       "published_at": "2026-09-18T03:17:50Z",
       "type": "script",
