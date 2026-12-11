@@ -13876,6 +13876,29 @@
         "format": "ipk/ar",
         "controlMetadata": "passed"
       }
+    },
+    {
+      "id": 4537,
+      "name": "Vu+ Zero 4K — OpenATV 8.0.1 (باك أب من جهاز أحمد)",
+      "category": "backup",
+      "subcategory": "vu-zero4k",
+      "group": "Vu+",
+      "description": "باك أب OpenATV 8.0.1 من جهاز Vu+ Zero 4K نفسه، مجهز بأحدث القنوات والبيكونات وبلجنات جاهزة (AJPanel, MyStreamer, OpenMultiboot, File Commander) وسكين بشكل احترافي. تأكد من تطابق موديل الجهاز قبل الاستعادة.",
+      "version": "OpenATV 8.0.1 — 30-10-2026",
+      "date": "2026-10-30",
+      "downloads": 0,
+      "keywords": "Vu+ Zero 4K OpenATV 8.0.1 Backup باك أب النسخ الاحتياطية Enigma2 AJPanel MyStreamer OpenMultiboot",
+      "icon": "💾",
+      "downloadUrl": "https://is.gd/wOgfy8",
+      "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-30102026.zip",
+      "compatibility": "Vu+ Zero 4K فقط",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openatv-8.0.1-vuzero4k-30102026.zip",
+      "sourceAssetName": "openatv-8.0.1-vuzero4k-30102026.zip",
+      "sourceFileSize": 263801424,
+      "sourceReleaseTag": "online4tech-backups-zero4k",
+      "originalDownloadUrl": "https://www.mediafire.com/file/8qq9m9y8vpnon70/openatv-8.0.1-vuzero4k-backup-20261030_2008_usb.zip/file",
+      "originalDetailUrl": "https://www.mediafire.com/file/8qq9m9y8vpnon70/openatv-8.0.1-vuzero4k-backup-20261030_2008_usb.zip/file"
     }
   ]
 }
