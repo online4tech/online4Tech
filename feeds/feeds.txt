@@ -4,6 +4,8 @@
 160 10973 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = Fal1 Enc1 = ⚽️🌟هرتابرلین  - دارمشتات =  = 2026-12-12 13:43 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TKS.TRT.M14 A = ⚽️🌟سیواس اسپور - کاراگومروک =  = 2026-12-12 13:21 = 
 420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main = Basketbol Süper Ligi =  = 2026-12-12 13:06 = 
+260 11138 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cubic073-A = ⚽️🌟الاهلی دبی - بنی یاس =  = 2026-12-12 14:42 = 
+260 11132 V 4400 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = ⚽️🌟العین - حتا =  = 2026-12-12 14:34 = 
 192 11634 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIA F1 Awards APAC-M = 🏟محل برگزاری: شانگهای، چین🇨🇳 =  = 2026-12-12 13:43 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-12 13:24 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 = ⛸⛸ =  = 2026-12-12 13:21 = 
@@ -16,8 +18,6 @@
 282 12524 H 7200 = 12 12 AE D2 BC 20 09 E5 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-12 14:59 = 
 130 11061 V 7199 = 4B CC 98 AF 23 CC 64 53 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA864 A FIS =  =  = 2026-12-12 14:53 = 
 260 11127 V 4400 = 28 8A 56 08 69 55 B8 76 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 02 - Chain B =  =  = 2026-12-12 14:47 = 
-260 11138 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cubic073-A =  =  = 2026-12-12 14:42 = 
-260 11132 V 4400 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main =  =  = 2026-12-12 14:34 = 
 192 11490 V 7200 = EA AE B3 4B A8 ED 69 FE = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 1N/1P ( 19.2E ) = 4:2:0 = Unname =  =  = 2026-12-12 14:24 = 
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 14:17 = 
 70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 7C ( 7E ) = 4.2.2 = POL-040_ch1 = Message from Poland =  = 2026-12-12 14:12 = 
@@ -26,7 +26,7 @@
 0 11537 H 7200 = 81 3C FF BC 45 00 2C 71 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = HD | 4.2.0 = BKFC 97  Hollywood FL =  =  = 2026-12-12 03:33 = 
 216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = 21.6E = ( 21.6E ) = 4:2:0 = F-509 LNH SARAN MAIN = 4.2.0 =  = 2026-12-11 20:42 = 
 130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed = Germany vs Poland =  = 2026-12-11 20:32 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 13:45 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 13:50 = 
 420 11687 V 7500 = 76 3C BA 6C B7 62 3E 57 = لیگ ۱ ترکیه = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M17 - A = TFF 1. Lig. =  = 2026-12-12 12:29 = 
 130 11609 V 7200 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup, Innsbruck, Austria 2026/27 = HotBird 13F/13G ( 13E ) = 4:2:0 = TVS UE1 HD Sendeweg1 = ⛷⛷ =  = 2026-12-12 12:12 = 
 130 11637 V 7120 = CC 3D 34 3D 3A 42 3E BA = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Bolton Wanderers v Wrexham = 📊 4:2:0 | 12.04 Mb/s =  = 2026-12-11 21:33 = 
@@ -37,6 +37,6 @@
 130 11070 V 7200 = 87 B0 EC 23 BC AE BF 29 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = 📊 4:2:0 | 15.13 Mb/s =  = 2026-12-11 20:12 = 
 160 12512 V 7200 = F5 11 46 4C 36 23 F1 4A = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = 📊 4:2:0 | 14.49 Mb/s =  = 2026-12-11 19:54 = 
 160 11172 H 7500 = B0 22 54 26 98 CF AB 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN = 📊 4:2:0 | 15.62 Mb/s =  = 2026-12-11 19:08 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 13:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 13:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 13:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 13:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 13:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 13:50 = 
