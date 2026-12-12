@@ -18,7 +18,7 @@
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 01:38 = 
 216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = 21.6E = ( 21.6E ) = 4:2:0 = F-509 LNH SARAN MAIN = 4.2.0 =  = 2026-12-11 20:42 = 
 130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed = Germany vs Poland =  = 2026-12-11 20:32 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 12:15 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 12:20 = 
 130 11636 V 7200 = 0D CB 31 09 BE 41 D2 D1 = FIS Freestyle World Cup - Ruka (FIN) = HotBird 13F/13G ( 13E ) = 4:2:0 = FREESTYLE_RUKA_M = ⛷🏂 =  = 2026-12-12 12:14 = 
 130 11655 H 7200 = D0 88 4B A3 AD BD 97 01 = FIS Snowboard Cross World Cup 2026/27, Italy = HotBird 13F/13G ( 13E ) = 4:2:0 = TA 340 (A) MAIN = ⛷⛷ =  = 2026-12-12 12:13 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. =  = 2026-12-12 12:07 = 
@@ -28,10 +28,9 @@
 100 11267 V 7200 = 34 BB 12 01 BB 34 BB AA = 📊 4:2:0 | 11.97 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-11 20:48 = 
 100 11258 V 7200 = 34 AA 12 F0 AA 34 AA 88 = 📊 4:2:0 | 12.46 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = Glasgow v Section Paloise =  =  = 2026-12-11 20:46 = 
 130 11070 V 7200 = 87 B0 EC 23 BC AE BF 29 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = 📊 4:2:0 | 15.13 Mb/s =  = 2026-12-11 20:12 = 
-192 11574 V 10000 = 73 69 CD A9 22 93 78 2D = فید مراسم قرعه‌کشی جام جهانی بانوان ۲۰۲۷ = Astra 1N/1P ( 19.2E ) = 4:2:2 =  = 4:2:2 =  = 2026-12-11 20:06 = 
 160 12512 V 7200 = F5 11 46 4C 36 23 F1 4A = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = 📊 4:2:0 | 14.49 Mb/s =  = 2026-12-11 19:54 = 
 160 12656 H 9875 = 11 12 BA DD ED 24 12 23 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC Bayern = 📊 4:2:0 | 20.09 Mb/s =  = 2026-12-11 19:09 = 
 160 11172 H 7500 = B0 22 54 26 98 CF AB 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN = 📊 4:2:0 | 15.62 Mb/s =  = 2026-12-11 19:08 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 12:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 12:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 12:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 12:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 12:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 12:20 = 
