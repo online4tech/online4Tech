@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T18:12:04.824602+00:00",
-  "source_scan_at": "2026-12-11T18:11:36.929431+00:00",
-  "total_new_candidates": 576,
+  "generated_at": "2026-12-12T16:55:22.127054+00:00",
+  "source_scan_at": "2026-12-12T16:54:52.285205+00:00",
+  "total_new_candidates": 578,
   "summary": {
-    "manual_model_review": 208,
+    "manual_model_review": 209,
     "model_matched_needs_archive_validation": 20,
     "metadata_and_architecture_review_required": 3,
-    "manual_security_review_never_execute": 326,
+    "manual_security_review_never_execute": 327,
     "manual_content_review_never_execute": 19
   },
   "policy": {
@@ -304,7 +304,7 @@
       "repository": "KhaledAli65/books",
       "release": "Novalerpro",
       "asset": "15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip",
-      "size": 17152322,
+      "size": 17152323,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Novalerpro/15_openatv-8.0.1-novaler4kpro_recovery_emmc.zip",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Novalerpro",
       "published_at": "2026-03-24T06:28:37Z",
@@ -327,6 +327,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "HD_Satelit-0.8.0-KhaledAli-12122026.zip",
+      "size": 401767547,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/HD_Satelit-0.8.0-KhaledAli-12122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Novaler4k",
       "asset": "hdsatelit-0.8.0-novaler4k-05122026.zip",
       "size": 340902594,
@@ -338,17 +349,6 @@
       "subcategory": "novaler-4k",
       "model": "Novaler 4K",
       "group": "Novaler"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Twin",
-      "asset": "OpenATV-8.0.1-KhaledAli-08122026.zip",
-      "size": 493501207,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-08122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
-      "type": "backup",
-      "status": "manual_model_review"
     },
     {
       "repository": "KhaledAli65/books",
@@ -367,6 +367,17 @@
       "asset": "OpenATV-8.0.1-KhaledAli-11122026.zip",
       "size": 375973482,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.0.1-KhaledAli-13122026.zip",
+      "size": 388007365,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-13122026.zip",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
       "published_at": "2026-10-24T11:07:59Z",
       "type": "backup",
@@ -4843,6 +4854,17 @@
     {
       "repository": "KhaledAli65/Channels",
       "release": "Pluginscript",
+      "asset": "PLUGIN-TiviHome.sh",
+      "size": 83,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TiviHome.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
+      "published_at": "2026-09-18T03:17:50Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Pluginscript",
       "asset": "PLUGIN-TiviMate.sh",
       "size": 84,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TiviMate.sh",
@@ -5867,7 +5889,7 @@
       "repository": "KhaledAli65/Channels",
       "release": "Toolscript",
       "asset": "TOOL-Khaled_softcam_update.sh",
-      "size": 181,
+      "size": 194,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Toolscript/TOOL-Khaled_softcam_update.sh",
       "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Toolscript",
       "published_at": "2026-09-18T03:21:25Z",
