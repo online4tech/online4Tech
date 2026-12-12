@@ -1,13 +1,13 @@
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-228 Main = ⚽️🌟فیرنس  - لیریا =  = 2026-12-12 13:50 = 
 160 10973 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = Fal1 Enc1 = ⚽️🌟هرتابرلین  - دارمشتات =  = 2026-12-12 13:43 = 
+130 11636 V 7200 = 0D CB 31 09 BE 41 D2 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FREESTYLE_RUKA_M = FIS Freestyle World Cup - Ruka (FIN) =  = 2026-12-12 13:33 = 
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = UFC 335 =  = 2026-12-12 13:24 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TKS.TRT.M14 A = ⚽️🌟سیواس اسپور - کاراگومروک =  = 2026-12-12 13:21 = 
 420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main = Basketbol Süper Ligi =  = 2026-12-12 13:06 = 
+130 11655 H 7200 = D0 88 4B A3 AD BD 97 01 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = TA 340 (A) MAIN = Hot Bird 13.0E =  = 2026-12-12 13:06 = 
 160 12655 H 9875 = 12 12 BA DE BE 20 09 E7 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Bremen = German Frauen-Bundesliga =  = 2026-12-12 14:01 = 
-130 11636 V 7200 = 0D CB 31 09 BE 41 D2 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FREESTYLE_RUKA_M = FIS Freestyle World Cup - Ruka (FIN) =  = 2026-12-12 13:33 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-12 13:24 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 = ⛸⛸ =  = 2026-12-12 13:21 = 
-130 11655 H 7200 = D0 88 4B A3 AD BD 97 01 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = TA 340 (A) MAIN = ⛷⛷ =  = 2026-12-12 13:06 = 
 130 11609 V 7200 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 | HD = TVS UE1 HD Sendeweg1 = ⛷⛷ =  = 2026-12-12 12:59 = 
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante UD vs Deportivo Alavés =  = 2026-12-12 11:07 = 
 130 10838 V 7199 = E7 9F FC 82 CD 12 11 F0 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Netherlands vs France =  = 2026-12-11 21:03 = 
@@ -24,7 +24,7 @@
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 01:38 = 
 216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = 21.6E = ( 21.6E ) = 4:2:0 = F-509 LNH SARAN MAIN = 4.2.0 =  = 2026-12-11 20:42 = 
 130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed = Germany vs Poland =  = 2026-12-11 20:32 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 12:35 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 12:40 = 
 420 11687 V 7500 = 76 3C BA 6C B7 62 3E 57 = لیگ ۱ ترکیه = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M17 - A = TFF 1. Lig. =  = 2026-12-12 12:29 = 
 130 11637 V 7120 = CC 3D 34 3D 3A 42 3E BA = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Bolton Wanderers v Wrexham = 📊 4:2:0 | 12.04 Mb/s =  = 2026-12-11 21:33 = 
 160 12594 H 7200 = F5 77 46 B2 40 23 F1 54 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PGM C+ PRO D2 AGEN VS AURILLAC = 📊 4:2:0 | 14.59 Mb/s =  = 2026-12-11 21:15 = 
@@ -34,6 +34,6 @@
 130 11070 V 7200 = 87 B0 EC 23 BC AE BF 29 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = 📊 4:2:0 | 15.13 Mb/s =  = 2026-12-11 20:12 = 
 160 12512 V 7200 = F5 11 46 4C 36 23 F1 4A = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = 📊 4:2:0 | 14.49 Mb/s =  = 2026-12-11 19:54 = 
 160 11172 H 7500 = B0 22 54 26 98 CF AB 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN = 📊 4:2:0 | 15.62 Mb/s =  = 2026-12-11 19:08 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 12:35 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 12:35 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 12:35 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 12:40 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 12:40 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 12:40 = 
