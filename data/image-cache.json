@@ -11,7 +11,7 @@
     ],
     "githubStars": 13,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "popking159/MyStreamer": {
     "schema": 3,
@@ -23,7 +23,7 @@
     "screenshots": [],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "popking159/SubsSupportPro": {
     "schema": 3,
@@ -60,7 +60,7 @@
   },
   "Ahmadarjan1/EnigmaPlay-Repo": {
     "schema": 3,
-    "sha": "659d13a66e7c5851c06a9d915fe84c81281465f0",
+    "sha": "121e191cdd9998840084820ad00384a2b33f8408",
     "slug": "enigmaplay",
     "icon": "",
     "thumbnail": "",
@@ -68,7 +68,7 @@
     "screenshots": [],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "fairbird/RaedQuickSignal": {
     "schema": 3,
@@ -83,7 +83,7 @@
     ],
     "githubStars": 5,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "xximhxx/Alkuds-ipaudio-MAC-Xtreme-Player": {
     "schema": 3,
@@ -95,7 +95,7 @@
     "screenshots": [],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "fairbird/ArabicSavior": {
     "schema": 3,
@@ -127,7 +127,7 @@
     ],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "K3bOra/UltraAudio": {
     "schema": 3,
@@ -148,7 +148,7 @@
     ],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "biko-73/AjPanel": {
     "schema": 3,
@@ -183,7 +183,7 @@
     ],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "emilnabil/download-plugins": {
     "schema": 3,
@@ -195,7 +195,7 @@
     "screenshots": [],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "angelheart150/My_e2iplayer_hosts": {
     "schema": 3,
@@ -207,7 +207,7 @@
     "screenshots": [],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "biko-73/TMBD": {
     "schema": 3,
@@ -216,10 +216,13 @@
     "icon": "",
     "thumbnail": "",
     "logoFound": false,
-    "screenshots": [],
+    "screenshots": [
+      "images/plugins/tmbd/screenshot-1.webp",
+      "images/plugins/tmbd/screenshot-2.webp"
+    ],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "Ham-ahmed/Secript-Panel": {
     "schema": 3,
@@ -231,7 +234,7 @@
     "screenshots": [],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "angelheart150/My-tsiplayer": {
     "schema": 3,
@@ -243,7 +246,7 @@
     "screenshots": [],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "popking159/ssupport": {
     "schema": 3,
@@ -267,7 +270,7 @@
     "screenshots": [],
     "githubStars": 12,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "biko-73/JediMakerXtream": {
     "schema": 3,
@@ -279,7 +282,7 @@
     "screenshots": [],
     "githubStars": 6,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "biko-73/Multi-Stalker": {
     "schema": 3,
@@ -291,7 +294,7 @@
     "screenshots": [],
     "githubStars": 3,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "emilnabil/ipaudiopro": {
     "schema": 3,
@@ -307,7 +310,7 @@
   },
   "picons/picons": {
     "schema": 3,
-    "sha": "070ddad0a284b8b6995301733c1a2fbf252f812e",
+    "sha": "5cc3835598a7a86c7b7350c987cb989284d9d301",
     "slug": "picons",
     "icon": "",
     "thumbnail": "",
@@ -315,7 +318,7 @@
     "screenshots": [],
     "githubStars": 306,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "kiddac/XStreamity": {
     "schema": 3,
@@ -331,7 +334,7 @@
   },
   "OpenPLi/enigma2-plugins": {
     "schema": 3,
-    "sha": "dc2c19c7f4b59c0356eb1df5cd00ab831714b9d4",
+    "sha": "9ab5d26c219c94a07a5311134b6e56543be90132",
     "slug": "weather-plugin",
     "icon": "",
     "thumbnail": "",
@@ -343,7 +346,7 @@
     ],
     "githubStars": 32,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "ciefp/CiefpTMDBSearch": {
     "schema": 3,
@@ -364,7 +367,7 @@
     ],
     "githubStars": 2,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "E2OpenPlugins/e2openplugin-OpenWebif": {
     "schema": 3,
@@ -378,7 +381,7 @@
     ],
     "githubStars": 217,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "ahmedhussein4342-lgtm/XtreamNew": {
     "schema": 3,
@@ -399,7 +402,7 @@
     ],
     "githubStars": 1,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "BliNeR-KeY/extra-plugins-python3": {
     "schema": 3,
@@ -411,7 +414,7 @@
     "screenshots": [],
     "githubStars": 0,
     "iconSource": "",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   },
   "Taapat/enigma2-plugin-blurayplayer": {
     "schema": 3,
@@ -429,7 +432,7 @@
   },
   "online4tech/online4Tech": {
     "schema": 3,
-    "sha": "520209ae86423123d588f76a4c93096b249a757a",
+    "sha": "e54c1e2c815d93a7a4b8fe8046e2705b200b92c0",
     "slug": "boxpirates-cammanager",
     "icon": "images/plugins/boxpirates-cammanager/icon.webp",
     "thumbnail": "images/plugins/boxpirates-cammanager/thumbnail.webp",
@@ -446,6 +449,6 @@
     ],
     "githubStars": 1,
     "iconSource": "images/plugins/arabicsavior/icon.webp",
-    "checkedAt": "2026-12-11T20:27:06.120Z"
+    "checkedAt": "2026-12-12T19:16:41.682Z"
   }
 }
