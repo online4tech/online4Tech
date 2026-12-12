@@ -2,7 +2,7 @@
 
 - الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 345
+- إجمالي الملفات في الفهرس: 346
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -224,6 +224,7 @@
 | KhaledAli65/Channels | PLUGIN-SupTV.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/f192480df9c1-Channels-PLUGIN-SupTV.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-TarjimLi.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/5d7c1e4c8273-Channels-PLUGIN-TarjimLi.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-TimeShiftDelay.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/00783aa112fc-Channels-PLUGIN-TimeShiftDelay.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PLUGIN-TiviHome.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/39cb0352a1be-Channels-PLUGIN-TiviHome.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-TiviMate.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/7e05f941d088-Channels-PLUGIN-TiviMate.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-TMBD.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/65eca6889b60-Channels-PLUGIN-TMBD.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Transmission.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/8aa02574719d-Channels-PLUGIN-Transmission.sh) | مراجعة يدوية مطلوبة |
