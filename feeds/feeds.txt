@@ -10,7 +10,7 @@
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 01:38 = 
 216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = 21.6E = ( 21.6E ) = 4:2:0 = F-509 LNH SARAN MAIN = 4.2.0 =  = 2026-12-11 20:42 = 
 130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed = Germany vs Poland =  = 2026-12-11 20:32 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 08:55 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 09:00 = 
 160 12594 H 7200 = F5 77 46 B2 40 23 F1 54 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PGM C+ PRO D2 AGEN VS AURILLAC = 📊 4:2:0 | 14.59 Mb/s =  = 2026-12-11 21:15 = 
 100 11267 V 7200 = 34 BB 12 01 BB 34 BB AA = 📊 4:2:0 | 11.97 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-11 20:48 = 
 100 11258 V 7200 = 34 AA 12 F0 AA 34 AA 88 = 📊 4:2:0 | 12.46 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = Glasgow v Section Paloise =  =  = 2026-12-11 20:46 = 
@@ -20,6 +20,6 @@
 305 11601 H 3500 = B3 17 DF A9 BC CD FA 83 = لیگ ستارگان عراق = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Iraq Stars League, =  = 2026-12-11 19:09 = 
 160 11172 H 7500 = B0 22 54 26 98 CF AB 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN = 📊 4:2:0 | 15.62 Mb/s =  = 2026-12-11 19:08 = 
 130 11080 V 7200 = AB CD 12 8A 34 EF FF 22 = 📡⚽️فید لیگ برتر زنان فرانسه (Arkema)🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F641 D1 ARKEMA PARIS FC BKP = پاریس اف‌سی🆚️المپیک مارسِی =  = 2026-12-11 18:28 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 08:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 08:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 08:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 09:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 09:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 09:00 = 
