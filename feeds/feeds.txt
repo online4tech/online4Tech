@@ -24,7 +24,7 @@
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 01:38 = 
 216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = 21.6E = ( 21.6E ) = 4:2:0 = F-509 LNH SARAN MAIN = 4.2.0 =  = 2026-12-11 20:42 = 
 130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed = Germany vs Poland =  = 2026-12-11 20:32 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 13:15 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0C 1A 32 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-12 13:20 = 
 420 11687 V 7500 = 76 3C BA 6C B7 62 3E 57 = لیگ ۱ ترکیه = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M17 - A = TFF 1. Lig. =  = 2026-12-12 12:29 = 
 130 11637 V 7120 = CC 3D 34 3D 3A 42 3E BA = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Bolton Wanderers v Wrexham = 📊 4:2:0 | 12.04 Mb/s =  = 2026-12-11 21:33 = 
 160 12594 H 7200 = F5 77 46 B2 40 23 F1 54 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PGM C+ PRO D2 AGEN VS AURILLAC = 📊 4:2:0 | 14.59 Mb/s =  = 2026-12-11 21:15 = 
@@ -34,6 +34,6 @@
 130 11070 V 7200 = 87 B0 EC 23 BC AE BF 29 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = 📊 4:2:0 | 15.13 Mb/s =  = 2026-12-11 20:12 = 
 160 12512 V 7200 = F5 11 46 4C 36 23 F1 4A = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = 📊 4:2:0 | 14.49 Mb/s =  = 2026-12-11 19:54 = 
 160 11172 H 7500 = B0 22 54 26 98 CF AB 12 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN = 📊 4:2:0 | 15.62 Mb/s =  = 2026-12-11 19:08 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 13:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 13:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 13:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-12 13:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-12 13:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-12 13:20 = 
