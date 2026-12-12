@@ -286,7 +286,7 @@ body{background:radial-gradient(ellipse at 75% -10%,#153a5b 0,transparent 42%),v
 }
 .download-outline:hover::after { animation-duration: 1.4s; }
 </style>
-</head>
+<style>@media(max-width:768px){.contact-rail{display:none!important}}</style><style>#backupList .backup-row{flex:0 0 auto;min-height:auto}@media(max-width:768px){.gallery-link{max-height:56px;overflow:hidden}}</style></head>
 <body><div class="wrap">
 <header class="top"><a class="brand site-logo-brand" href="../index.html" aria-label="Online4Tech - خليك دايما اونلاين"><img src="../assets/site-logo.svg" alt="Online4Tech — خليك دايما اونلاين"></a><nav class="site-main-nav" aria-label="القائمة الرئيسية"><a class="" href="../index.html">⌂ الرئيسية</a><a class="" href="../library.html">📂 مكتبة التحميل</a><a class="" href="../store/index.html">🛍️ المتجر</a><a href="../tutorials.html">📘 شــــرح</a><a href="../index.html#contact">✉️ الاتصال بنا</a></nav></header>
 <main><section class="hero"><span class="eyebrow">DEVICE BACKUP LIBRARY</span><h1 id="pageTitle">تحميل باك أب الجهاز</h1><p>الملفات والروابط المعروضة هنا خاصة بالموديل المحدد. راجع نوع الصورة وتفاصيل النسخة قبل التحميل أو الاستعادة.</p></section>
@@ -393,8 +393,8 @@ if (!device) {
 })().catch(error=>{console.error("[Online4Tech] Backup catalog:",error);const title=document.getElementById("pageTitle");if(title)title.textContent="تعذر تحميل مكتبة النسخ";const list=document.getElementById("backupList");if(list)list.innerHTML="<div class=empty>تعذر تحميل بيانات الباك أب حاليًا. حدّث الصفحة بعد قليل.</div>";});</script>
 
 <nav class="contact-rail" aria-label="تواصل سريع">
-<a class="rail-phone" href="tel:+201092978131" aria-label="اتصل على 01092978131" title="اتصال هاتفي"><span class="rail-icon" aria-hidden="true">☎</span><span class="rail-label">01092978131</span></a>
-<a class="rail-whatsapp" href="https://wa.me/201092978131" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"><span class="rail-icon" aria-hidden="true">◉</span><span class="rail-label">واتساب</span></a>
+<a class="rail-phone" href="tel:+201006699169" aria-label="اتصل على 01006699169" title="اتصال هاتفي"><span class="rail-icon" aria-hidden="true">☎</span><span class="rail-label">01006699169</span></a>
+<a class="rail-whatsapp" href="https://wa.me/201006699169" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"><span class="rail-icon" aria-hidden="true">◉</span><span class="rail-label">واتساب</span></a>
 <a class="rail-messenger" href="https://m.me/ahmad.m.romeh/" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر ماسنجر"><span class="rail-icon" aria-hidden="true">➤</span><span class="rail-label">ماسنجر</span></a>
 </nav>
 <script src="../assets/gallery-buttons.js?v=4" defer></script><script src="../assets/site-header.js?v=6" defer></script>
