@@ -4,6 +4,7 @@
 100 10754 H 7199 = 36 CC 12 14 CC 36 CC CE = European Rugby Champions Cup = Eutelsat 10B ( 10E ) = 4:2:0 = ICC Racing 92 v Gloucester = Racing 92 vs Gloucester = European Rugby Champions Cup = 2026-12-13 20:13 = https://live-feed.net/snap/10.0E/10754000_7200_H_sid1.thumb.c17a1270.jpg
 130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-13 18:30 = https://live-feed.net/snap/13.0E/11059000_7200_H_sid1.thumb.2472d3d5.jpg
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-13 16:22 = 
+70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-13 22:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.f991a3d8.jpg
 130 10818 H 7200 = E3 7F F9 5B 1D 01 19 37 = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed = EHF Euro Women: Netherlands W vs. Sweden W = Europe = 2026-12-13 20:53 = https://live-feed.net/snap/13.0E/10819000_7200_H_sid1.thumb.2738868f.jpg
 130 11647 H 7200 = E9 3F 22 4A 84 8B B2 C1 = Fi12_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = Breogan vs Real Madrid = كرة سلة = 2026-12-13 19:28 = https://live-feed.net/snap/13.0E/11647000_7200_H_sid1.thumb.64d78d3c.jpg
 160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN = SuperLega: Milano vs. Piacenza = كرة طائرة = 2026-12-13 19:00 = 
@@ -16,7 +17,6 @@
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-13 22:28 = 
 216 11582 H 5000 = FE ED 13 FE 12 20 26 58 = Union Touarga = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-13 22:12 = 
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante UD vs Deportivo Alavés = LaLiga, Round 16 = 2026-12-13 21:35 = 
-400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A = 🌟خورفکان - عجمان = لیگ امارات = 2026-12-13 21:31 = 
 1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = USA NFL, Week 14, RedZone = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-13 21:20 = 
 1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = USA NFL, Week 14, Cincinnati Bengals vs Kansas City Chiefs = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 = Cincinnati Bengals vs Kansas City Chiefs = كرة قدم أمريكية NFL = 2026-12-13 21:18 = 
 130 11646 H 7199 = F3 83 2E A4 AA 03 48 F5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-13 20:37 = 
@@ -66,10 +66,10 @@
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-12 12:04 = 
-70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-11 19:25 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.63de8ab5.jpg
 70 11120 V 5000 = 37 C4 2E 29 07 C5 55 21 = 7E = Eutelsat 7C ( 7E ) = HD = ITA_907_B =  = غير مصنف = 2026-12-10 18:51 = 
 130 11088 V 7200 = F0 67 C9 20 2E BB 16 FF = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-10 18:44 = 
 0 3875 H 7200 = AC DC 20 A8 26 07 12 3F = Ses 14 47w =  = 4:2:0 = .MUNDIAL DE CLUBES VOLEY FEMININ =  = كرة طائرة = 2026-12-13 21:51 = 
+400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A =  = غير مصنف = 2026-12-13 21:31 = 
 130 11107 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = Service_MENA_08 (Globecast) =  = غير مصنف = 2026-12-13 21:24 = 
 260 12607 V 4305 = DA B2 ED 79 1E 38 AE 04 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Badr 4/5/6/7 ( 26E ) = HD =  =  = غير مصنف = 2026-12-13 20:43 = 
 260 11126 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-13 20:21 = 
@@ -112,14 +112,14 @@
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO =  = غير مصنف = 2026-12-13 01:29 = 
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  = غير مصنف = 2026-12-13 00:45 = 
 3380 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = Verdeoro said: = ( 22W ) = 4:2:0 = UFC PATH C PRI =  = فنون قتالية MMA = 2026-12-12 23:15 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 21:59 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.d83703bf.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 21:59 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.d071a8fc.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 21:59 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.2b946725.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 21:59 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 22:04 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.d83703bf.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 22:04 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.d071a8fc.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 22:04 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.2b946725.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 22:04 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
 260 11126 V 4400 = 28 8A 56 08 69 55 B8 76 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-MAIN = 🌟یونایتد - الجزیره = لیگ امارات = 2026-12-13 17:13 = 
 305 11601 H 3500 = D1 26 DF D6 BC CD FA 83 = جام حذفی عراق = Arabsat ( 30.5E ) = 4:2:0 = JECOR 01 = 🌟نفت بصره - الجیش = جام حذفی عراق = 2026-12-13 17:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 21:59 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 21:59 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 21:59 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 22:04 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 22:04 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 22:04 = 
