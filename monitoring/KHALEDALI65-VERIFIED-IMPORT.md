@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-12T16:55:21Z
-- النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 158
+- وقت التنفيذ: 2026-12-13T16:01:19Z
+- النسخ الجديدة في هذه الجولة: 7
+- إجمالي النسخ المنشورة بروابط Online4Tech: 165
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -169,3 +169,10 @@
 | 04_EGAMI-11.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/5408f98763bc-04_EGAMI-11.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
 | 05_OpenBh-6.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/ace46e809ee4-05_OpenBh-6.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
 | 06_OpenPLi-wrynose-multiboxpro_24112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/084a60800045-06_OpenPLi-wrynose-multiboxpro_24112026.zip) | Novaler Pro فقط |
+| EGAMI-11.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/5408f98763bc-EGAMI-11.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
+| HDSatelite-0.8.0-novalerpro_05122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/d86195e1d73f-HDSatelite-0.8.0-novalerpro_05122026.zip) | Novaler Pro فقط |
+| OpenBh-6.0-multiboxpro_13122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/a03b829ae32b-OpenBh-6.0-multiboxpro_13122026.zip) | Novaler Pro فقط |
+| OpenPLi-wrynose-multiboxpro_24112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/084a60800045-OpenPLi-wrynose-multiboxpro_24112026.zip) | Novaler Pro فقط |
+| OpenSPA-8.7-multiboxpro_20112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/33e04c550aaa-OpenSPA-8.7-multiboxpro_20112026.zip) | Novaler Pro فقط |
+| OpenViX-6.9-multiboxpro_13122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/383c6fc54456-OpenViX-6.9-multiboxpro_13122026.zip) | Novaler Pro فقط |
+| PurE2-7.6-multiboxpro_21112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/959ccbffb7cf-PurE2-7.6-multiboxpro_21112026.zip) | Novaler Pro فقط |
