@@ -124,12 +124,13 @@
 130 11628 V 8020 = C3 06 2A F3 72 28 A2 3C = UEFA Europa League & Conference League - Multigoals & Highlights Show = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE =  = UEFA Europa League & Conference League = 2026-12-12 16:04 = 
 20 12610 V 7200 = D1 21 2E 20 01 FF EE EE = Albahraniy said: = ( 2E ) = 4:2:0 = POL-100 MAIN =  = ISU SPEED SKATING WORLD CUP, Stavanger, Norway = 2026-12-12 16:01 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-12 15:55 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 15:47 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.084e7c80.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 15:47 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.138d9641.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 15:47 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 15:52 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.084e7c80.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 15:52 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.e2ed09fd.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 15:52 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.138d9641.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 15:52 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام جهانی زیر ۱۷ سال🏆🌍 = : Eutelsat 21.0°E = 4:2:0 = WDL Doha WF =  = فید فینال جام جهانی زیر ۱۷ سال🏆🌍 = 2026-12-13 15:29 = 
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - الاتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 100 3905 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 =  = فید مشترک لالیگا اسپانیا🇪🇸 = 2026-12-13 14:51 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 15:47 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 15:47 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 15:47 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 15:52 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 15:52 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 15:52 = 
