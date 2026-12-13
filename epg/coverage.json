@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-12 17:48 UTC",
+ "generated": "2026-12-13 17:06 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 284,
+   "with_epg": 342,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     71,
+     70,
      117
     ],
     "OSN": [
-     8,
+     25,
      47
     ],
     "Rotana": [
@@ -25,18 +25,18 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 278,
+   "with_epg": 333,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     64,
+     63,
      116
     ],
     "OSN": [
-     8,
+     25,
      61
     ],
     "Rotana": [
@@ -47,7 +47,7 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 95,
+   "with_epg": 119,
    "groups": {
     "MBC": [
      20,
@@ -58,7 +58,7 @@
      18
     ],
     "OSN": [
-     4,
+     15,
      33
     ],
     "Rotana": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8638,
-   "from": "20261210",
-   "to": "20261213"
+   "programmes": 8356,
+   "from": "20261211",
+   "to": "20261214"
   },
   "beinsports.com": {
    "channels": 54,
-   "programmes": 4068,
-   "from": "20261212",
-   "to": "20261214"
+   "programmes": 3700,
+   "from": "20261213",
+   "to": "20261215"
   },
   "elcinema.com": {
-   "channels": 157,
-   "programmes": 3867,
-   "from": "20261212",
-   "to": "20261213"
+   "channels": 150,
+   "programmes": 3483,
+   "from": "20261213",
+   "to": "20261214"
   },
   "osn.com": {
-   "channels": 8,
-   "programmes": 688,
-   "from": "20261211",
-   "to": "20261213"
+   "channels": 137,
+   "programmes": 16861,
+   "from": "20261212",
+   "to": "20261214"
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 1013,
-   "from": "20261211",
-   "to": "20261213"
+   "programmes": 1042,
+   "from": "20261212",
+   "to": "20261214"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 5158,
-   "from": "20261211",
-   "to": "20261214"
+   "programmes": 5755,
+   "from": "20261212",
+   "to": "20261215"
   }
  }
 }
