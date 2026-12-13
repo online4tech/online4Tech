@@ -12,7 +12,6 @@
 160 11169 H 7199 = D1 6D 94 D2 6F 10 1E 9D = FIFA U-17 World Cup Qatar 2026, Final = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Spain U-17 vs Italy U-17 = FIFA U-17 World Cup Qatar 2026, Final = 2026-12-13 18:19 = 
 130 11635 V 7200 = 08 58 9D FD 14 69 F8 75 = POR 21 = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Portugeuese Volleyball Women: SC Braga vs. Lexos SC = كرة طائرة = 2026-12-13 16:58 = 
 130 11592 H 9875 = 5A DB 05 3A 4A 26 AE 1E = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 hb 13 155a12 main = فید.. ورزش های زمستانی - اسکی = Audi FIS Ski World Cup = 2026-12-13 16:08 = 
-30 10969 H 7500 = 25 6B FA 8A CD 57 4A 6E = Premier League = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORTS HD (TANDBERG Television) = Crystal Palace Vs Manchester Utd = Premier League = 2026-12-13 23:46 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-13 23:42 = 
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante UD vs Deportivo Alavés = LaLiga, Round 16 = 2026-12-13 23:05 = 
 216 11582 H 5000 = FE ED 13 FE 12 20 26 58 = Union Touarga = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-13 22:12 = 
@@ -69,6 +68,7 @@
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-12 12:04 = 
 70 11120 V 5000 = 37 C4 2E 29 07 C5 55 21 = 7E = Eutelsat 7C ( 7E ) = HD = ITA_907_B =  = غير مصنف = 2026-12-10 18:51 = 
 130 11088 V 7200 = F0 67 C9 20 2E BB 16 FF = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-10 18:44 = 
+30 10969 H 7500 = 25 6B FA 8A CD 57 4A 6E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3B ( 3E ) = 4:2:0 | HD =  =  = غير مصنف = 2026-12-13 23:46 = 
 1005 3944 H 7499 = 9B 07 85 27 87 3E 3A FF = Teams: Los Angeles Chargers vs Las Vegas Raiders (@ Allegiant Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 (Provider ID: SES USA) = Los Angeles Chargers vs Las Vegas Raiders = كرة قدم أمريكية NFL = 2026-12-13 23:00 = 
 0 3875 H 7200 = AC DC 20 A8 26 07 12 3F = Ses 14 47w =  = 4:2:0 = .MUNDIAL DE CLUBES VOLEY FEMININ =  = كرة طائرة = 2026-12-13 21:51 = 
 400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A =  = غير مصنف = 2026-12-13 21:31 = 
@@ -113,14 +113,14 @@
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO =  = غير مصنف = 2026-12-13 01:29 = 
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  = غير مصنف = 2026-12-13 00:45 = 
 3380 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = Verdeoro said: = ( 22W ) = 4:2:0 = UFC PATH C PRI =  = فنون قتالية MMA = 2026-12-12 23:15 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 23:09 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.45bd462d.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 23:09 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.ad509ae8.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 23:09 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.33feaa2e.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 23:09 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 23:14 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.45bd462d.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 23:14 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.ad509ae8.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 23:14 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.33feaa2e.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 23:14 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
 260 11126 V 4400 = 28 8A 56 08 69 55 B8 76 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-MAIN = 🌟یونایتد - الجزیره = لیگ امارات = 2026-12-13 17:13 = 
 305 11601 H 3500 = D1 26 DF D6 BC CD FA 83 = جام حذفی عراق = Arabsat ( 30.5E ) = 4:2:0 = JECOR 01 = 🌟نفت بصره - الجیش = جام حذفی عراق = 2026-12-13 17:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 23:09 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 23:09 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 23:09 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 23:14 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 23:14 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 23:14 = 
