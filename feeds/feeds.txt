@@ -18,6 +18,7 @@
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira vs. Lopes = فنون قتالية MMA = 2026-12-12 13:20 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.0821f563.jpg
 160 12655 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-141 ENC1 =  = Ekstraklasa League (Polska Football) = 2026-12-13 16:34 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD =  = غير مصنف = 2026-12-13 16:28 = 
+830 4010 V 7200 = 77 16 8E 1B 49 AB 47 3B = International League T20 2026, Dubai, Desert Vipers vs Gulf Giants = ( 83E ) = 4:2:0 = ILT20 M leage = Desert Vipers vs Gulf Giants = International League T20 2026, Dubai = 2026-12-13 16:08 = 
 130 11604 H 9875 = F5 6C 4E AF D1 41 A4 B6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 hb13 f 155c12 clean =  = Audi FIS Ski World Cup = 2026-12-13 16:06 = 
 282 12702 V 7200 = 13 12 BB E0 FA 12 69 75 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-473 Grossaspach =  = 3.BUNDESLIGA = 2026-12-13 16:05 = 
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante UD vs Deportivo Alavés = LaLiga, Round 16 = 2026-12-13 15:34 = 
@@ -37,13 +38,12 @@
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  = فنون قتالية MMA = 2026-12-13 02:31 = 
 130 12602 V 7199 = AB 20 26 F1 12 12 BA DE = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Lusitânia Lourosa vs Tondela = Liga Portugal 2 = 2026-12-12 20:53 = 
 130 11636 V 7200 = 0D CB 31 09 BE 41 D2 D1 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = FREESTYLE_RUKA_M =  = FIS Freestyle World Cup = 2026-12-12 17:49 = 
-830 4010 V 7200 = F3 EA C4 A1 56 29 1B 9A = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders vs Desert Vipers​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-12 16:10 = 
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = Liga Portugal 2, Round 14, Feirense vs União de Leiria = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Feirense vs União de Leiria = Liga Portugal 2, Round 14 = 2026-12-12 12:28 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-12 12:04 = 
 420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Bandırma Bordo - Fenerbahçe = كرة سلة = 2026-12-12 12:02 = 
-70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-11 19:25 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.28e6054f.jpg
+70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-11 19:25 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.8c1dc4df.jpg
 70 11120 V 5000 = 37 C4 2E 29 07 C5 55 21 = 7E = Eutelsat 7C ( 7E ) = HD = ITA_907_B =  = غير مصنف = 2026-12-10 18:51 = 
 130 11088 V 7200 = F0 67 C9 20 2E BB 16 FF = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-10 18:44 = 
 260 12630 V 7500 = FE ED CD B8 BB AD 03 6B = Premier League Egypt = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cleopatra = Petrojet - Pyramids = Premier League Egypt = 2026-12-10 16:52 = 
@@ -122,13 +122,13 @@
 100 11267 V 7199 = 34 BB 12 01 BB 34 BB AA = Mo_ha said: = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  = European Rugby Champions Cup = 2026-12-12 16:44 = 
 160 11058 H 4798 = NO KEY = CZE 046 = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-12 16:36 = 
 130 11618 V 7120 = D3 2C 32 31 41 88 A2 6B = English Championship - Matchday 21 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL Charlton Athletic v Swansea = Charlton Athletic vs. Swansea City = English Championship = 2026-12-12 16:28 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 16:07 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.e35450ab.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 16:07 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.7518e3bf.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 16:07 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ee6346c2.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 16:07 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 16:12 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.e35450ab.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 16:12 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.7518e3bf.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 16:12 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ee6346c2.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 16:12 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام جهانی زیر ۱۷ سال🏆🌍 = : Eutelsat 21.0°E = 4:2:0 = WDL Doha WF =  = فید فینال جام جهانی زیر ۱۷ سال🏆🌍 = 2026-12-13 15:29 = 
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - الاتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 100 3905 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 =  = فید مشترک لالیگا اسپانیا🇪🇸 = 2026-12-13 14:51 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 16:07 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 16:07 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 16:07 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 16:12 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 16:12 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 16:12 = 
