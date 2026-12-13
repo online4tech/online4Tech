@@ -20,7 +20,7 @@
     count.textContent='عرض '+shown.length+' من '+items.length+' بلجن';
     grid.innerHTML=shown.map(x=>{
       const research=x.research||{};
-      const localLogo=x.logo||'';
+      let localLogo=x.logo||''; if(localLogo&&!/(ncam-v16|thamer7channels)/.test(localLogo))localLogo=localLogo.replace(/logo\.png$/,'logo.svg');
       const fallbackLogo=(Array.isArray(research.images)&&research.images[0])||'';
       const folder=slugFromLogo(localLogo)+'/gallery';
       const image=localLogo||fallbackLogo||defaultLogo;
