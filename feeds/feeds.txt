@@ -2,11 +2,11 @@
 160 11125 H 4936 = 48 B5 7C 79 66 63 42 0B = MTVA Hungary Feeds = Eutelsat 16D ( 16E ) = 4:2:0 = HUN-013 Line 1 =  =  = 2026-12-13 12:42 = https://live-feed.net/snap/16.0E/11125000_4938_H_sid1.thumb.ad18d55a.jpg
 160 11180 H 7500 = AB BA 20 85 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = Main =  =  = 2026-12-13 12:40 = https://live-feed.net/snap/16.0E/11180000_7500_H_sid1.thumb.48f39533.jpg
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-13 11:25 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.e82c31bf.jpg
-130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-13 11:24 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.c2fe430a.jpg
-130 10820 V 7198 = 6B 26 5B EC 78 D8 91 E1 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-13 11:07 = https://live-feed.net/snap/13.0E/10820000_7200_V_sid1.thumb.a38716b6.jpg
-70 10763 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/7.0E/10763000_30000_H_sid1.thumb.d5dd934d.jpg
-130 11631 H 9875 = 0D F9 51 57 DC B6 4A DC = YSM 009 - SPAR EUROPEAN CROSS COUNTRY CHAMPIONSHIP = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM 009 - SPAR EUROPEAN CROSS COUNTRY CHAMPIONSHIP =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/13.0E/11631000_9875_H_sid1.thumb.2f70e3b4.jpg
-160 10986 V 9600 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-78 ENC 2 =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/16.0E/10986000_9600_V_sid378.thumb.787d9198.jpg
+130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-13 11:24 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.22310775.jpg
+130 10820 V 7198 = 6B 26 5B EC 78 D8 91 E1 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-13 11:07 = https://live-feed.net/snap/13.0E/10820000_7200_V_sid1.thumb.6b76e03a.jpg
+70 10763 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/7.0E/10763000_30000_H_sid1.thumb.d5dd934d.jpg
+130 11631 H 9875 = 0D F9 51 57 DC B6 4A DC = YSM 009 - SPAR EUROPEAN CROSS COUNTRY CHAMPIONSHIP = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM 009 - SPAR EUROPEAN CROSS COUNTRY CHAMPIONSHIP =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/13.0E/11631000_9875_H_sid1.thumb.6a6c0fbf.jpg
+160 10986 V 9600 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-78 ENC 2 =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/16.0E/10986000_9600_V_sid378.thumb.787d9198.jpg
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD = رُزاریو سنترال🆚️ریور پلاته =  = 2026-12-13 01:02 = 
 160 11172 H 7200 = B2 79 5C 87 8E A6 A3 D7 = 📡⚽️فید فینال جام جهانی زیر ۱۷ سال🌏 = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 M = ایتالیا🇮🇹🆚️🇪🇸اسپانیا =  = 2026-12-12 16:34 = 
 31 10959 H 7499 = 51 3B 68 F4 8C 30 5E 1A = AFC Champions League Elite = ( 3.1E ) = 4:2:0 = bein Sport = الاهلی عربستان 🆚 شباب الاهلی امارات =  = 2026-12-08 16:25 = 
@@ -15,10 +15,10 @@
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31 = 
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29 = 
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.e19fa5b6.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.b47f62d1.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-13 11:59 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.9b9b6c74.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 11:59 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.e19fa5b6.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.72d7ca4b.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-13 12:04 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.371159c4.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 12:04 = 
 130 12602 V 7199 = AB 20 26 F1 12 12 BA DE = لیگ ۲ پرتغال = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = ⚽️🌟توندلا - لوسیتانیا =  = 2026-12-12 20:53 = 
 130 11628 V 8020 = C3 06 2A F3 72 28 A2 3C = 📡⚽️فید لیگ کنفرانس و اروپا لیگ🇪🇺 = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE = 🎞فید هایلایت و گل های چندگانه =  = 2026-12-12 18:50 = 
 260 11113 H 6200 = 61 11 88 FA 79 82 29 24 = 📡🏁فید مسابقات بین‌المللی دریفت آزاد لیوا ۲۰۲۷ ابوظبی🇦🇪 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 02 - Chain A = Telegram | @hacksatfeed =  = 2026-12-12 18:50 = 
@@ -37,8 +37,6 @@
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = HSBC BWF World Tour Finals 2026 - HANGZHOU, CHINA = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = 🏸 =  = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. =  = 2026-12-12 12:07 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 = ⛸⛸ =  = 2026-12-12 12:04 = 
-420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Bandırma Bordo - Fenerbahçe =  = 2026-12-12 12:02 = 
-130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = T-Mobile Arena, Las Vegas, Nevada =  = 2026-12-12 12:00 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 11:59 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 11:59 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 11:59 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 12:04 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 12:04 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 12:04 = 
