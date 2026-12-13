@@ -18,11 +18,11 @@
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31 = 
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29 = 
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45 = 
-70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-13 12:49 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.b2fa6a7f.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-13 12:49 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.9cc4cca6.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-13 12:49 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.fc1680f0.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-13 12:49 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.bc5fd06d.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 12:49 = 
+70 10762 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  =  = 2026-12-13 12:54 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.b2fa6a7f.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  =  = 2026-12-13 12:54 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.9cc4cca6.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  =  = 2026-12-13 12:54 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.fc1680f0.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  =  = 2026-12-13 12:54 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.bc5fd06d.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 12:54 = 
 130 11188 V 9875 = 73 AB 48 66 BC CB 63 EA = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = Cyclocross Main = 📊 4:2:0 | 19.96 Mb/s =  = 2026-12-13 12:08 = 
 130 12602 V 7199 = AB 20 26 F1 12 12 BA DE = لیگ ۲ پرتغال = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = ⚽️🌟توندلا - لوسیتانیا =  = 2026-12-12 20:53 = 
 130 11628 V 8020 = C3 06 2A F3 72 28 A2 3C = 📡⚽️فید لیگ کنفرانس و اروپا لیگ🇪🇺 = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE = 🎞فید هایلایت و گل های چندگانه =  = 2026-12-12 18:50 = 
@@ -34,6 +34,6 @@
 130 11620 V 7120 = D3 2C 32 31 41 88 A2 6B = 📡⚽️فید لیگ EFL Championship انگلیس🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL Charlton Athletic v Swansea = شارلتون اتلتیک🆚️سوان‌سی =  = 2026-12-12 16:50 = 
 130 11083 V 14400 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید بوندسلیگا آلمان🇩🇪 = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi19GNVE_Buli6 = آینتراخت فرانکفورت🆚️مونشن گلادباخ =  = 2026-12-12 16:43 = 
 305 11601 H 3500 = C1 17 DF B7 BC CD FA 83 = لیگ ستارگان عراق = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = ⚽️🌟الدیالی - الشرطه =  = 2026-12-12 15:16 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 12:49 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 12:49 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 12:49 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 12:54 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 12:54 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 12:54 = 
