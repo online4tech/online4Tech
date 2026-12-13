@@ -1,8 +1,8 @@
 130 10829 H 7200 = D9 A4 94 11 08 E9 62 53 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Germany vs France = Women's EHF EURO 2026 = 2026-12-13 19:55 = https://live-feed.net/snap/13.0E/10828000_7200_H_sid1.thumb.92f0a630.jpg
-160 11169 H 7199 = D1 6D 94 D2 6F 10 1E 9D = FIFA U-17 World Cup Qatar 2026, Final = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Spain U-17 vs Italy U-17 = FIFA U-17 World Cup Qatar 2026, Final = 2026-12-13 18:19 = https://live-feed.net/snap/16.0E/11172000_7200_H_sid1.thumb.c9bb7b5d.jpg
-160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN =  = كرة طائرة = 2026-12-13 19:00 = https://live-feed.net/snap/16.0E/12510000_7200_H_sid1.thumb.f29add01.jpg
+160 11169 H 7199 = D1 6D 94 D2 6F 10 1E 9D = FIFA U-17 World Cup Qatar 2026, Final = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Spain U-17 vs Italy U-17 = FIFA U-17 World Cup Qatar 2026, Final = 2026-12-13 18:19 = https://live-feed.net/snap/16.0E/11172000_7200_H_sid1.thumb.f9fbf882.jpg
+160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN =  = كرة طائرة = 2026-12-13 19:00 = https://live-feed.net/snap/16.0E/12510000_7200_H_sid1.thumb.3aaba65d.jpg
 130 10809 H 7200 = 20 A0 81 41 FF F2 BE AF = PAOK VS PAO = HotBird 13F/13G ( 13E ) = 4:2:0 = PAOK VS PAO = Super League: PAOK vs. Panathinaikos = كرة قدم يونانية/قبرصية = 2026-12-13 18:57 = https://live-feed.net/snap/13.0E/10810000_7200_H_sid1.thumb.42a67cbb.jpg
-160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Betclic 1. Liga = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 = Arka Gdynia vs OKS Odra Opole = Betclic 1. Liga = 2026-12-13 18:54 = https://live-feed.net/snap/16.0E/10986000_9600_V_sid348.thumb.ac41b63c.jpg
+160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Betclic 1. Liga = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 = Arka Gdynia vs OKS Odra Opole = Betclic 1. Liga = 2026-12-13 18:54 = https://live-feed.net/snap/16.0E/10986000_9600_V_sid348.thumb.c1e37b9a.jpg
 130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-13 18:30 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.89467030.jpg
 100 11246 H 7200 = 6A 94 A3 A1 DB 64 0E 4D = 10E = Eutelsat 10B ( 10E ) = 4:2:0 = ITA =  = رجبي = 2026-12-13 18:26 = https://live-feed.net/snap/10.0E/11246000_7200_H_sid1.thumb.a0dba37c.jpg
 160 12643 H 9875 = 13 12 AF D4 EC 19 07 0C = German Frauen Bundesliga - Matchday 12 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Freibg-Wolfsbg = Freiburg vs. Wolfsburg = German Frauen Bundesliga = 2026-12-13 18:13 = https://live-feed.net/snap/16.0E/12644000_9875_H_sid1.thumb.4af786c7.jpg
@@ -53,12 +53,12 @@
 130 10820 V 7198 = 6B 26 5B EC 78 D8 91 E1 = Hot Bird 13B/13C/13E @ 13.0E ( KU-BAND ) = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 (Globecast Asia) =  = ريشة طائرة = 2026-12-13 11:07 = 
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  = فنون قتالية MMA = 2026-12-13 02:31 = 
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = Liga Profesional de Fútbol (Final) = Eutelsat 10B ( 10E ) = 4:2:0 = AFD = Club Atlético Rosario Central - Club Atlético River Plate = Liga Profesional de Fútbol (Final) = 2026-12-13 01:02 = 
-160 11187 H 7199 = 5F D5 9C D0 EA E9 9E 71 = UTS Tennis Gothenburg by BNP Paribas = Eutelsat 16D ( 16E ) = 4:2:0 = SWE-054 MAIN =  = تنس = 2026-12-12 12:40 = https://live-feed.net/snap/16.0E/11190000_7200_H_sid1.thumb.c4baf5b4.jpg
+160 11187 H 7199 = 5F D5 9C D0 EA E9 9E 71 = UTS Tennis Gothenburg by BNP Paribas = Eutelsat 16D ( 16E ) = 4:2:0 = SWE-054 MAIN =  = تنس = 2026-12-12 12:40 = https://live-feed.net/snap/16.0E/11190000_7200_H_sid1.thumb.c6b1de4b.jpg
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = Liga Portugal 2, Round 14, Feirense vs União de Leiria = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Feirense vs União de Leiria = Liga Portugal 2, Round 14 = 2026-12-12 12:28 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-12 12:04 = 
-70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-11 19:25 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.0fe7cb5e.jpg
+70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-11 19:25 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.3414b70a.jpg
 70 11120 V 5000 = 37 C4 2E 29 07 C5 55 21 = 7E = Eutelsat 7C ( 7E ) = HD = ITA_907_B =  = غير مصنف = 2026-12-10 18:51 = 
 130 11088 V 7200 = F0 67 C9 20 2E BB 16 FF = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-10 18:44 = 
 900 11491 V 6900 = 80 92 45 57 38 27 61 C0 = Bulgaria Football Feeds = Yamal 401 ( 90E ) = 4:2:0 =  =  = غير مصنف = 2026-12-13 19:34 = 
@@ -111,12 +111,10 @@
 70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = POL-103_ch1 = Eutelsat 7C ( 7E ) = 4:2:0 = POL-103_ch1 = Christmas Party - Christmas Hit List = حفلات = 2026-12-12 19:37 = 
 70 10957 H 7200 = 12 12 CD F1 BA 91 74 BF = -------------------------- = Eutelsat 7C ( 7E ) = 4:2:2 = PATH1 Dirty = Table Tennis - Die Promi Tischtennis WM - Dusseldorf (GER) = تنس = 2026-12-12 19:36 = 
 130 11628 V 7200 = D1 A0 21 92 52 16 C9 31 = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-12 19:26 = 
-70 11102 V 7200 = 15 58 35 A2 71 42 63 16 = Polsat Sport = Eutelsat 7C ( 7E ) = 4:2:0 = Polsat Sport = Combat sports: Babilon MMA 62 in Ustka - light heavyweight: Szymon Kołecki - Michał Dreczkowski = فنون قتالية MMA = 2026-12-12 19:18 = 
-216 11596 H 5000 = FE ED 12 FD 12 20 26 58 = DHJ = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-12 19:15 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 19:14 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.0f87d04b.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 19:14 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.985786eb.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 19:14 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.c3c9193f.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 19:14 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 19:19 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.0f87d04b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 19:19 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.985786eb.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 19:19 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.c3c9193f.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 19:19 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 =  = غير مصنف = 2026-12-13 17:53 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
@@ -125,6 +123,6 @@
 400 11139 V 4400 = 14 63 78 EF 74 73 69 50 = لیگ امارات = ( 40E ) = 4:2:0 = Cubic073-B = 🌟خورفکان - عجمان = لیگ امارات = 2026-12-13 14:57 = 
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - الاتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 305 11596 H 3500 = D0 26 DF D5 BC CD FA 83 = جام حذفی عراق = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = 🌟الناصریه - الحسین بغداد = جام حذفی عراق = 2026-12-13 14:53 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 19:14 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 19:14 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 19:14 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 19:19 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 19:19 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 19:19 = 
