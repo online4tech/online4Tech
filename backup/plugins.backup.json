@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "schemaVersion": 4,
   "categories": [
     "Developer Tools",
@@ -231,10 +231,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -349,6 +345,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -377,7 +377,7 @@
       "githubStars": 13,
       "githubForks": 0,
       "lastUpdated": "2026-04-23T15:08:07Z",
-      "popularityScore": 6.415,
+      "popularityScore": 6.411,
       "telnetCommands": [
         {
           "label": "AJPanel — المصدر الرسمي",
@@ -752,10 +752,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -870,6 +866,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -898,7 +898,7 @@
       "githubStars": 3,
       "githubForks": 3,
       "lastUpdated": "2026-12-01T23:47:57Z",
-      "popularityScore": 6.815,
+      "popularityScore": 6.811,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -939,10 +939,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -1057,6 +1053,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1086,7 +1086,7 @@
       "features": [],
       "githubStars": 0,
       "githubForks": 0,
-      "lastUpdated": "2026-12-12T17:18:31Z",
+      "lastUpdated": "2026-12-13T16:48:30Z",
       "popularityScore": 2.0,
       "telnetCommands": [
         {
@@ -1133,10 +1133,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -1251,6 +1247,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1281,7 +1281,7 @@
       "githubStars": 1,
       "githubForks": 4,
       "lastUpdated": "2026-12-04T00:32:15Z",
-      "popularityScore": 5.771,
+      "popularityScore": 5.767,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع المطوّر",
@@ -1325,10 +1325,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -1443,6 +1439,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1470,8 +1470,8 @@
       "features": [],
       "githubStars": 5,
       "githubForks": 4,
-      "lastUpdated": "2026-12-11T16:50:45Z",
-      "popularityScore": 7.994,
+      "lastUpdated": "2026-12-13T16:51:32Z",
+      "popularityScore": 7.998,
       "telnetCommands": [
         {
           "label": "تحديث المستودعات",
@@ -1762,10 +1762,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -1880,6 +1876,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1907,8 +1907,8 @@
       "features": [],
       "githubStars": 58,
       "githubForks": 32,
-      "lastUpdated": "2026-12-08T21:05:31Z",
-      "popularityScore": 15.389,
+      "lastUpdated": "2026-12-13T16:11:44Z",
+      "popularityScore": 15.4,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2026,10 +2026,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -2144,6 +2140,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2174,7 +2174,7 @@
       "githubStars": 2,
       "githubForks": 0,
       "lastUpdated": "2026-11-20T20:23:56Z",
-      "popularityScore": 4.119,
+      "popularityScore": 4.116,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع GitHub",
@@ -2551,10 +2551,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -2669,6 +2665,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2694,7 +2694,7 @@
       "githubStars": 32,
       "githubForks": 99,
       "lastUpdated": "2026-12-12T13:49:25Z",
-      "popularityScore": 15.901,
+      "popularityScore": 15.897,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2739,10 +2739,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -2857,6 +2853,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2893,7 +2893,7 @@
       "githubStars": 217,
       "githubForks": 221,
       "lastUpdated": "2026-05-15T15:54:29Z",
-      "popularityScore": 20.092,
+      "popularityScore": 20.088,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -3067,10 +3067,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -3185,6 +3181,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -3209,7 +3209,7 @@
       "githubStars": 1,
       "githubForks": 0,
       "lastUpdated": "2026-12-09T21:48:47Z",
-      "popularityScore": 3.379,
+      "popularityScore": 3.375,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -3647,7 +3647,10 @@
       "featured": false,
       "latest": false,
       "downloadsCount": 0,
-      "screenshots": [],
+      "screenshots": [
+        "images/plugins/tmbd/screenshot-1.webp",
+        "images/plugins/tmbd/screenshot-2.webp"
+      ],
       "changelog": [],
       "tags": [
         "TMBD",
@@ -4029,10 +4032,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -4147,6 +4146,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4171,7 +4174,7 @@
       "githubStars": 2,
       "githubForks": 2,
       "lastUpdated": "2026-06-05T20:10:27Z",
-      "popularityScore": 5.145,
+      "popularityScore": 5.141,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4214,10 +4217,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -4332,6 +4331,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4356,7 +4359,7 @@
       "githubStars": 12,
       "githubForks": 4,
       "lastUpdated": "2026-09-16T15:28:50Z",
-      "popularityScore": 9.222,
+      "popularityScore": 9.218,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4515,10 +4518,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -4633,6 +4632,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4657,7 +4660,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-11-18T20:45:27Z",
-      "popularityScore": 1.915,
+      "popularityScore": 1.911,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4756,10 +4759,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -4874,6 +4873,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4894,7 +4897,7 @@
       "githubStars": 0,
       "githubForks": 2,
       "lastUpdated": "2025-07-05T08:11:31Z",
-      "popularityScore": 1.703
+      "popularityScore": 1.7
     },
     {
       "id": "enigma2-plugin-blurayplayer",
@@ -4932,10 +4935,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -5050,6 +5049,10 @@
         {
           "date": "2026-12-12",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -5070,7 +5073,7 @@
       "githubStars": 3,
       "githubForks": 5,
       "lastUpdated": "2025-07-10T13:07:00Z",
-      "popularityScore": 5.534
+      "popularityScore": 5.531
     },
     {
       "id": "o4t-4158",
@@ -8556,10 +8559,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-11-12",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-11-13",
           "action": "plugin-updated"
         },
@@ -8673,6 +8672,10 @@
         },
         {
           "date": "2026-12-12",
+          "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-13",
           "action": "plugin-updated"
         }
       ],
