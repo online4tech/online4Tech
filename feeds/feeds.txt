@@ -1,7 +1,7 @@
 100 10754 H 7200 = 36 AA 12 F2 AA 36 AA 8A = 10E = Eutelsat 10B ( 10E ) = 4:2:0 = ICC Exeter v Connacht =  = رجبي = 2026-12-13 15:42 = https://live-feed.net/snap/10.0E/10754000_7200_H_sid1.thumb.4b2ac5a7.jpg
 130 11615 H 9874 = 91 15 FB A1 A4 36 51 2B = Kaufland FIS Ski Jumping World Cup - Titisee-Neustadt (GER) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Titisee Main =  = Kaufland FIS Ski Jumping World Cup = 2026-12-13 15:09 = https://live-feed.net/snap/13.0E/11615000_9875_H_sid1.thumb.db2d12c3.jpg
+130 11070 V 7200 = F2 CF DB 9C 82 83 73 78 = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 = فید.. ورزش های زمستانی - اسکی = FIS Cross-Country World Cup = 2026-12-13 15:02 = https://live-feed.net/snap/13.0E/11071000_7200_V_sid1.thumb.1a4e3179.jpg
 130 11592 H 9875 = 5A DB 05 3A 4A 26 AE 1E = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 hb 13 155a12 main = فید.. ورزش های زمستانی - اسکی = Audi FIS Ski World Cup = 2026-12-13 15:00 = https://live-feed.net/snap/13.0E/11592000_9875_H_sid1.thumb.4a07a6c2.jpg
-130 11070 V 7200 = 6B 94 FD FC E3 41 20 44 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = فید.. ورزش های زمستانی - اسکی = FIS Cross-Country World Cup = 2026-12-13 14:59 = https://live-feed.net/snap/13.0E/11071000_7200_V_sid1.thumb.1a4e3179.jpg
 130 11188 V 9874 = 73 AB 48 66 BC CB 63 EA = Cyclocross (CX) Cycling Competition = HotBird 13F/13G ( 13E ) = 4:2:0 = Cyclocross Main =  = دراجات = 2026-12-13 14:58 = https://live-feed.net/snap/13.0E/11188000_9875_V_sid1.thumb.b6a70c5f.jpg
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV vs Telstar = DUTCH Eredivisie 2026/2027 = 2026-12-13 14:26 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.afc3c84d.jpg
 130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = Hot Bird 13B/13C/13E @ 13.0E ( KU-BAND ) = HotBird 13F/13G ( 13E ) = 4:2:0 = E399 main (OVERON) = Panathinaikos vs. Aris Greek Women's Volley League match. = كرة طائرة = 2026-12-13 13:58 = 
@@ -48,6 +48,9 @@
 30 11596 H 3500 = D0 26 DF D5 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = hd | 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-13 15:34 = 
 400 11133 V 4400 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = hd | 4.2.0 = JMP-02 Main =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-13 15:29 = 
 750 11464 V 7500 = 14 D3 12 F9 13 CC 51 30 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = HD = HOL322 TX1 =  = غير مصنف = 2026-12-13 15:28 = 
+130 12678 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) =  = غير مصنف = 2026-12-13 15:05 = 
+160 12655 V 9600 = AB BA 26 8B DC AE 12 9C = POL-141 ENC1 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-141 ENC1 =  = Betclic 1. Liga = 2026-12-13 15:04 = 
+100 11255 H 7200 = 3E 83 F2 B3 CA 53 9D BA = 10E = Eutelsat 10B ( 10E ) = 4:2:0 = Top10 =  = رجبي = 2026-12-13 15:03 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD =  = غير مصنف = 2026-12-13 14:58 = 
 160 12655 H 9875 = 13 12 AF D4 EC 19 07 0C = German Frauen Bundesliga - Matchday 12 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL U.Berlin-Mainz = Union Berlin vs. Mainz 05 = German Frauen Bundesliga = 2026-12-13 14:52 = 
 30 4000 V 7200 = 7C FF 54 CF 1D B2 BC 8B = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  = غير مصنف = 2026-12-13 14:40 = 
@@ -122,12 +125,12 @@
 70 11081 V 7500 = A4 B6 C8 22 F3 D7 A1 6B = Italian Womens Serie A - Matchday 9 = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 494 MAIN = Roma vs. Inter Milan = Italian Womens Serie A = 2026-12-12 15:43 = 
 160 12555 H 7200 = AA BB 20 85 26 12 12 4A = Portuguese Liga 2 - Matchday 14 = Eutelsat 16D ( 16E ) = 4:2:0 = E-285 MAIN = Penafiel vs. Leixões = Portuguese Liga 2 = 2026-12-12 15:24 = 
 1005 3946 H 7200 = D1 21 2E 20 01 FF EE EE = ISU SPEED SKATING WORLD CUP, Stavanger, Norway = AsiaSat 5 ( 100.5E ) = 4:2:0 = GCUK Enc 08 =  = ISU SPEED SKATING WORLD CUP, Stavanger, Norway = 2026-12-12 15:11 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 15:02 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3057293b.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 15:02 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a7dc571f.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 15:02 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ad276d14.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 15:02 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 15:07 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3057293b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 15:07 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a7dc571f.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 15:07 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ad276d14.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 15:07 = 
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - الاتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 100 3905 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 =  = فید مشترک لالیگا اسپانیا🇪🇸 = 2026-12-13 14:51 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 15:02 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 15:02 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 15:02 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 15:07 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 15:07 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 15:07 = 
