@@ -123,13 +123,13 @@
 1005 3946 H 7200 = D1 21 2E 20 01 FF EE EE = ISU SPEED SKATING WORLD CUP, Stavanger, Norway = AsiaSat 5 ( 100.5E ) = 4:2:0 = GCUK Enc 08 =  = ISU SPEED SKATING WORLD CUP, Stavanger, Norway = 2026-12-12 15:11 = 
 420 10969 V 7500 = BE 26 EC D0 E9 FC 22 07 = 42 E = Türksat 3A/4A/5B/6A ( 42E ) =  =  = 4:2;2 = كرة قدم تركية = 2026-12-12 15:00 = 
 160 11171 H 7199 = B2 79 5C 87 8E A6 A3 D7 = FIFA U-17 World Cup Qatar 2026, Final = Eutelsat 16D ( 16E ) = 4:2:0 = QAT037 B = Spain U-17 vs Italy U-17 = FIFA U-17 World Cup Qatar 2026, Final = 2026-12-12 14:59 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 14:56 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3057293b.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 14:56 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a7dc571f.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 14:56 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ad276d14.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 14:56 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 14:57 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3057293b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 14:57 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.a7dc571f.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 14:57 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.ad276d14.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 14:57 = 
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - اتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 100 3905 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = اتلتیکو دِ مادرید🆚️والنسیا = فید مشترک لالیگا اسپانیا🇪🇸 = 2026-12-13 14:51 = 
 260 11113 H 6200 = 61 11 88 FA 79 82 29 24 = 📡🏁فید مسابقات بین‌المللی دریفت آزاد لیوا ۲۰۲۷ ابوظبی🇦🇪 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 02 - Chain A = Telegram | @hacksatfeed = 🏁فید مسابقات بین‌المللی دریفت آزاد لیوا ۲۰۲۷ ابوظبی🇦🇪 = 2026-12-12 18:50 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 14:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 14:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 14:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 14:57 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 14:57 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 14:57 = 
