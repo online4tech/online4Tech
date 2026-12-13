@@ -23,9 +23,9 @@
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV vs Telstar = DUTCH Eredivisie 2026/2027 = 2026-12-13 14:26 = 
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira vs. Lopes = فنون قتالية MMA = 2026-12-12 13:20 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.15d18038.jpg
 31 10978 H 7500 = 3E 1B 04 5D 51 23 13 87 = LNH Starligue.France = ( 3.1E ) = 4:2:0 = NANTES PRIV = Nantes vs PSG = كرة يد = 2026-12-13 18:33 = 
+130 12583 V 7200 = DB 91 92 FE 1C 5A A2 18 = ATROMITOS VS OSFP = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS OSFP = ATROMITOS VS OSFP = غير مصنف = 2026-12-13 18:16 = https://live-feed.net/snap/13.0E/12583000_7200_V_sid1.thumb.117f9c77.jpg
 130 12583 V 7199 = 8D AC B8 F1 67 08 0D 7C = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = IRAKLIS VS ARIS = POT Iraklis vs Aris Thessaloniki = Greece Super League = 2026-12-13 18:16 = 
 216 11651 H 6666 = 56 DE BA EE 26 13 12 4B = 21.6E = ( 21.6E ) = 4:2:0 = INTER DIRTY UK PERPIGNAN VS ZEBRE =  = رجبي = 2026-12-13 18:14 = 
-130 12583 V 7200 = DB 91 92 FE 1C 5A A2 18 = ATROMITOS VS OSFP = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS OSFP = ATROMITOS VS OSFP = غير مصنف = 2026-12-13 18:11 = https://live-feed.net/snap/13.0E/12583000_7200_V_sid1.thumb.117f9c77.jpg
 160 12655 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-141 ENC1 =  = Ekstraklasa League (Polska Football) = 2026-12-13 16:34 = 
 420 11677 V 7500 = A3 C9 E3 4F 39 59 2F C1 = Umraniyespor v Batman Petrolspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-13 16:29 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD =  = كرة قدم بريطانية = 2026-12-13 16:28 = 
@@ -57,6 +57,7 @@
 260 12630 V 7500 = FE ED CD B8 BB AD 03 6B = Premier League Egypt = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cleopatra = Petrojet - Pyramids = Premier League Egypt = 2026-12-10 16:52 = 
 305 11091 V 3600 = FE ED CD B8 BB AD 03 6B = Fréq: 11091 - V - 3600 = Arabsat ( 30.5E ) = 4:2:0 = unnamed-1 = Asyut Petrol vs Zed = Premier League Egypt = 2026-12-10 16:51 = 
 260 12608 H 5000 = 20 76 20 B6 76 20 76 0C = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4.2.0 = KUW-003M =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-13 18:22 = 
+160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN =  = كرة طائرة = 2026-12-13 18:11 = 
 160 10973 V 9601 = AB BA 26 8B DC AE 12 9C = POL49 EN1 Katowice = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Katowice = PKO BP Ekstraklasa - match: GKS Katowice - Wisła Kraków = كرة قدم بولندية = 2026-12-13 18:10 = 
 3590 11491 V 6900 = 80 92 45 57 38 27 61 C0 = ATV Broadcast Solutions | H264 | 25FPS | 4:2:0 = SAT : Intelsat 10-02 1.0°W | Ku-Band = 4:2:0 = ATV Broadcast Solutions | H264 | 25FPS | 4:2:0 =  = غير مصنف = 2026-12-13 18:04 = 
 390 12633 V 7200 = D8 5A 99 CB E5 FF 61 45 = Provider: overon = Hellas Sat 4 ( 39E ) = 4:2:0 = E399 MAIN = PAOK vs Olympiacos = Greece Super League,Round 14 = 2026-12-13 17:58 = 
@@ -110,11 +111,10 @@
 130 10849 H 7200 = BC 20 26 02 12 12 CB EF = E 095 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  = كرة طائرة = 2026-12-12 18:20 = 
 160 11102 H 7199 = NO KEY = BOXING, Fight Night Challenge (FNC) = Eutelsat 16D ( 16E ) = 4:2:0 = TV MARKIZA =  = ملاكمة = 2026-12-12 18:17 = 
 160 12546 H 7200 = NO KEY = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 387 Main =  = فنون قتالية MMA = 2026-12-12 18:16 = 
-3590 11472 V 8021 = 14 D2 12 F8 12 CC 31 0F = 1W = ( 1W ) = HD = HOL324 MAIN | Newslive.nl =  = JUPILER PRO LEAGUE = 2026-12-12 18:13 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 18:11 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.cca4ada5.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 18:11 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.93992689.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 18:11 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.1280e91f.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 18:11 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-13 18:16 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.cca4ada5.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-13 18:16 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.93992689.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-13 18:16 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.1280e91f.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-13 18:16 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 =  = غير مصنف = 2026-12-13 17:53 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟آرسنال - بورنموث = لیگ برتر انگلیس = 2026-12-13 17:16 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
@@ -124,6 +124,6 @@
 260 11133 V 4400 = 95 41 68 3E 79 82 33 2E = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main = 🌟الوحده - الاتحاد کلبا = لیگ امارات = 2026-12-13 14:56 = 
 305 11596 H 3500 = D0 26 DF D5 BC CD FA 83 = جام حذفی عراق = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = 🌟الناصریه - الحسین بغداد = جام حذفی عراق = 2026-12-13 14:53 = 
 100 3905 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید مشترک لالیگا اسپانیا🇪🇸 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 =  = فید مشترک لالیگا اسپانیا🇪🇸 = 2026-12-13 14:51 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 18:11 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 18:11 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 18:11 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-13 18:16 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-13 18:16 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-13 18:16 = 
