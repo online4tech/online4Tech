@@ -6,8 +6,9 @@
 130 11083 V 14400 = C1 18 36 0F BC 98 C7 1B = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi19GNVE_Buli6 = 📊 4:2:2 ⚠️ | 5.22 Mb/s =  = 2026-12-12 18:45 = 
 160 11172 H 7200 = B2 79 5C 87 8E A6 A3 D7 = 📡⚽️فید فینال جام جهانی زیر ۱۷ سال🌏 = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 M = ایتالیا🇮🇹🆚️🇪🇸اسپانیا =  = 2026-12-12 16:34 = 
 31 10959 H 7499 = 51 3B 68 F4 8C 30 5E 1A = AFC Champions League Elite = ( 3.1E ) = 4:2:0 = bein Sport = الاهلی عربستان 🆚 شباب الاهلی امارات =  = 2026-12-08 16:25 = 
+1005 4164 H 7200 = 12 1F FE 2F AD CC 84 FD = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-13 07:46 = 
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 06:21 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0D 1A 33 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  =  = 2026-12-13 07:06 = 
 100 11267 V 7200 = 34 AB 12 F1 AB 34 AB 8A = 📊 4:2:0 | 12.75 Mb/s = Eutelsat 10B ( 10E ) = 4:2:0 = ICC Bristol Bears v Munster =  =  = 2026-12-13 00:36 = 
 130 11647 H 7200 = E9 3F 22 4A 84 8B B2 C1 = 🔴 Offline Feed 🔴 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = 📊 4:2:0 | 13.68 Mb/s =  = 2026-12-12 22:09 = 
 100 11284 V 7200 = 32 AA 12 EE AA 32 AA 86 = 🔴 Offline Feed 🔴 = Eutelsat 10B ( 10E ) = 4:2:0 = UKI-1798 Newcastle Red Bulls v Castres = 📊 4:2:0 | 14.41 Mb/s =  = 2026-12-12 21:41 = 
@@ -43,6 +44,6 @@
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 = ⛸⛸ =  = 2026-12-12 12:04 = 
 420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Bandırma Bordo - Fenerbahçe =  = 2026-12-12 12:02 = 
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = T-Mobile Arena, Las Vegas, Nevada =  = 2026-12-12 12:00 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 06:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 06:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 06:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  =  = 2026-12-13 07:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  =  = 2026-12-13 07:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  =  = 2026-12-13 07:06 = 
