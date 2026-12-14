@@ -1,5 +1,5 @@
-130 11068 H 7199 = 72 4C 9D 5B B4 35 46 2F = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = AFC Ajax vs SC Cambuur = Dutch Eredivisie = 2026-12-14 18:41 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.52e74094.jpg
-130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-14 17:57 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.f0396317.jpg
+130 11068 H 7199 = 72 4C 9D 5B B4 35 46 2F = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = AFC Ajax vs SC Cambuur = Dutch Eredivisie = 2026-12-14 18:41 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.32d9d62b.jpg
+130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-14 17:57 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.9ab239f5.jpg
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-14 16:21 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-14 15:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aaf1e63b.jpg
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Dolg said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = EHF Euro Women: Montenegro W vs Romania W = Europe = 2026-12-14 19:29 = 
@@ -53,13 +53,12 @@
 1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = USA NFL, Week 14, RedZone = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-13 19:50 = 
 1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = USA NFL, Week 14, Cincinnati Bengals vs Kansas City Chiefs = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 = Cincinnati Bengals vs Kansas City Chiefs = كرة قدم أمريكية NFL = 2026-12-13 19:48 = 
 282 12623 H 7500 = NO KEY = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = Gigatel HD =  = Cup = 2026-12-13 19:31 = 
-160 12718 H 5000 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = NB I: Dabas vs. NEKA = كرة يد = 2026-12-13 19:28 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 19:24 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.7489f08e.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 19:24 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.2a9b74b8.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 19:24 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.c551a509.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 19:24 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 19:29 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.4efd932c.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 19:29 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.2b38567b.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 19:29 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.4e6e96ed.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 19:29 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 19:24 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 19:24 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 19:24 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 19:29 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 19:29 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 19:29 = 
