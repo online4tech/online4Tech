@@ -85,4 +85,40 @@
  });
 })();
 </script>
-<script id="o4t-latest-copy">(function(){document.addEventListener('click',async function(e){var b=e.target.closest('[data-copy-cmd]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copyCmd);b.textContent='تم نسخ الأمر ✓';}catch(_){b.textContent='تعذر النسخ';}setTimeout(function(){b.textContent='نسخ أمر التثبيت';},2200);});})();</script></body></html>
+<script id="o4t-latest-copy">(function(){document.addEventListener('click',async function(e){var b=e.target.closest('[data-copy-cmd]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copyCmd);b.textContent='تم نسخ الأمر ✓';}catch(_){b.textContent='تعذر النسخ';}setTimeout(function(){b.textContent='نسخ أمر التثبيت';},2200);});})();</script>
+<script id="o4t-plugin-image-fallback">
+(function(){
+  function esc(value){
+    return String(value).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&apos;");
+  }
+  function makeFallback(img){
+    if(!img || img.dataset.o4tFallback==="1") return;
+    img.dataset.o4tFallback="1";
+    var card=img.closest(".card");
+    var title=(card && card.querySelector("h2") && card.querySelector("h2").textContent || img.alt || "إضافة Enigma2").trim().slice(0,64);
+    var icon=(card && card.querySelector(".symbol") && card.querySelector(".symbol").textContent || "🧩").trim();
+    var svg='<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102d49"/><stop offset="1" stop-color="#07111f"/></linearGradient><radialGradient id="r"><stop stop-color="#1688c7" stop-opacity=".55"/><stop offset="1" stop-color="#1688c7" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="675" fill="url(#g)"/><circle cx="950" cy="140" r="360" fill="url(#r)"/><path d="M0 540 Q300 390 600 540 T1200 500 V675 H0Z" fill="#0b2034"/><path d="M0 570 Q300 420 600 570 T1200 530" fill="none" stroke="#2b83b8" stroke-opacity=".55" stroke-width="3"/><rect x="42" y="42" width="1116" height="591" rx="34" fill="none" stroke="#3a6688" stroke-width="3"/><circle cx="600" cy="235" r="112" fill="#153c5c" stroke="#4b9bc6" stroke-width="4"/><text x="600" y="275" text-anchor="middle" font-size="118">'+esc(icon)+'</text><text x="600" y="440" text-anchor="middle" direction="rtl" font-family="Tahoma,Arial,sans-serif" font-size="42" font-weight="700" fill="#f4f8ff">'+esc(title)+'</text><text x="600" y="515" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" letter-spacing="5" fill="#75d5ff">ONLINE4TECH · ENIGMA2 PLUGIN</text><circle cx="600" cy="570" r="7" fill="#ff3b45"/></svg>';
+    img.src="data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
+    img.classList.add("plugin-logo-fallback");
+  }
+  function watch(img){
+    if(!img || !img.matches("img.plugin-logo")) return;
+    img.addEventListener("error",function(){makeFallback(img)},{once:true});
+    if(img.complete && img.naturalWidth===0) makeFallback(img);
+  }
+  document.querySelectorAll("img.plugin-logo").forEach(watch);
+  window.addEventListener("error",function(event){
+    if(event.target instanceof HTMLImageElement && event.target.matches("img.plugin-logo")) makeFallback(event.target);
+  },true);
+  new MutationObserver(function(records){
+    records.forEach(function(record){
+      record.addedNodes.forEach(function(node){
+        if(node.nodeType!==1) return;
+        if(node.matches && node.matches("img.plugin-logo")) watch(node);
+        if(node.querySelectorAll) node.querySelectorAll("img.plugin-logo").forEach(watch);
+      });
+    });
+  }).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+</body></html>
