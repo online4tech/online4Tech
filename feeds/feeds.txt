@@ -2,8 +2,8 @@
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main =  = كأس العالم = 2026-12-14 17:32 = https://live-feed.net/snap/16.0E/11154000_7200_H_sid1.thumb.a4bec4ae.jpg
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-14 16:21 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-14 15:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.1d8daa33.jpg
-260 12629 V 7500 = DE DF AF 6C C0 FE 01 BF = Cleopatra = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cleopatra = Premier League: Smouha vs. Zamalek = كرة قدم مصرية = 2026-12-14 17:48 = 
 130 11068 H 7199 = 72 4C 9D 5B B4 35 46 2F = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = AFC Ajax vs SC Cambuur = Dutch Eredivisie = 2026-12-13 20:18 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.d0ff7686.jpg
+260 12630 V 7498 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cleopatra (Service Provider) = Smouha - Zamalek = Egypt Premier League = 2026-12-14 17:48 = 
 216 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = About: FIFA U-17 World Cup 2026 - FINAL = Eutelsat 21B @ 21.6°E = 4:2:0 = WDL Doha WF = Spain U-17 vs. Italy U-17 (beIN MENA Reporters Feed) = About: FIFA U-17 World Cup 2026 = 2026-12-14 17:46 = 
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Vanspor FK vs Erokspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-14 17:00 = 
 830 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders vs Dubai Capitals​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-14 15:59 = 
@@ -73,15 +73,14 @@
 130 12583 V 7199 = DB 91 92 FE 1C 5A A2 18 = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS OSFP = APS Atromitos Athinon vs Olympiacos FC = Greece Super League = 2026-12-13 16:46 = 
 216 11651 H 6666 = 56 DE BA EE 26 13 12 4B = 21.6E = ( 21.6E ) = 4:2:0 = INTER DIRTY UK PERPIGNAN VS ZEBRE =  = رجبي = 2026-12-13 16:44 = 
 160 12643 H 9875 = 13 12 AF D4 EC 19 07 0C = German Frauen Bundesliga - Matchday 12 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Freibg-Wolfsbg = Freiburg vs. Wolfsburg = German Frauen Bundesliga = 2026-12-13 16:43 = 
-460 3943 V 7200 = NO KEY = 46E = AzerSpace 1 ( 46E ) = 4:2:0 =  =  = كريكيت = 2026-12-13 16:39 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 16:37 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.8e70d922.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 16:37 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.59971fef.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 16:37 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.6326f62c.jpg
-160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL044 TVN24 SZC = Eutelsat 16D ( 16E ) = 4:2:0 = POL044 TVN24 SZC =  = غير مصنف = 2026-12-14 16:37 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.3e6603f6.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 16:37 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 16:43 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.8e70d922.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 16:43 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.59971fef.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 16:43 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.6326f62c.jpg
+160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL044 TVN24 SZC = Eutelsat 16D ( 16E ) = 4:2:0 = POL044 TVN24 SZC =  = غير مصنف = 2026-12-14 16:43 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.3e6603f6.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 16:43 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 16:37 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 16:37 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 16:37 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 16:43 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 16:43 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 16:43 = 
