@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-13 17:06 UTC",
+ "generated": "2026-12-14 18:40 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 342,
+   "with_epg": 247,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     70,
+     71,
      117
     ],
     "OSN": [
-     25,
+     0,
      47
     ],
     "Rotana": [
@@ -25,18 +25,18 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 333,
+   "with_epg": 242,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     63,
+     64,
      116
     ],
     "OSN": [
-     25,
+     0,
      61
     ],
     "Rotana": [
@@ -47,7 +47,7 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 119,
+   "with_epg": 79,
    "groups": {
     "MBC": [
      20,
@@ -58,7 +58,7 @@
      18
     ],
     "OSN": [
-     15,
+     0,
      33
     ],
     "Rotana": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8356,
-   "from": "20261211",
-   "to": "20261214"
+   "programmes": 8467,
+   "from": "20261212",
+   "to": "20261215"
   },
   "beinsports.com": {
    "channels": 54,
-   "programmes": 3700,
-   "from": "20261213",
-   "to": "20261215"
+   "programmes": 4672,
+   "from": "20261214",
+   "to": "20261216"
   },
   "elcinema.com": {
-   "channels": 150,
-   "programmes": 3483,
-   "from": "20261213",
-   "to": "20261214"
+   "channels": 102,
+   "programmes": 2193,
+   "from": "20261214",
+   "to": "20261215"
   },
   "osn.com": {
-   "channels": 137,
-   "programmes": 16861,
-   "from": "20261212",
-   "to": "20261214"
+   "channels": 0,
+   "programmes": 0,
+   "from": "",
+   "to": ""
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 1042,
-   "from": "20261212",
-   "to": "20261214"
+   "programmes": 1058,
+   "from": "20261213",
+   "to": "20261215"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 5755,
-   "from": "20261212",
-   "to": "20261215"
+   "programmes": 6079,
+   "from": "20261213",
+   "to": "20261216"
   }
  }
 }
