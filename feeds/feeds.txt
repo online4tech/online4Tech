@@ -1,5 +1,5 @@
-130 11068 H 7199 = 72 4C 9D 5B B4 35 46 2F = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = AFC Ajax vs SC Cambuur = Dutch Eredivisie = 2026-12-14 18:41 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.32d9d62b.jpg
-130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-14 17:57 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.9ab239f5.jpg
+130 11068 H 7199 = 72 4C 9D 5B B4 35 46 2F = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = AFC Ajax vs SC Cambuur = Dutch Eredivisie = 2026-12-14 18:41 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.5b91da4f.jpg
+130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = Dutch Eredivisie - Matchday 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = AZ Alkmaar vs. NEC Nijmegen = Dutch Eredivisie = 2026-12-14 17:57 = https://live-feed.net/snap/13.0E/11058000_7200_H_sid1.thumb.d0bc0078.jpg
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-14 16:21 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-14 15:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aaf1e63b.jpg
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = Al Ahly - Asyut Petroleum = Egypt Premier League = 2026-12-14 20:43 = 
@@ -10,6 +10,7 @@
 390 11467 H 5000 = 20 34 20 74 34 20 34 88 = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Kuwait SC - Al-Fahaheel SC = Kuwait Premier League = 2026-12-14 18:23 = 
 216 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = About: FIFA U-17 World Cup 2026 - FINAL = Eutelsat 21B @ 21.6°E = 4:2:0 = WDL Doha WF = Spain U-17 vs. Italy U-17 (beIN MENA Reporters Feed) = About: FIFA U-17 World Cup 2026 = 2026-12-14 17:46 = 
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Vanspor FK vs Erokspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-14 17:00 = 
+216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = ( 21.6E ) = 4:2:0 = Main SAUDI065 = Al-Saqer FC - Al-Zulfi FC = Saudi First Division League = 2026-12-14 16:24 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV vs Telstar = DUTCH Eredivisie 2026/2027 = 2026-12-14 11:01 = 
 1005 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Espanyol vs Celta Vigo = LaLiga, Round 16 = 2026-12-14 10:32 = 
 1005 3975 V 7499 = 9D 70 FD 0A 2C 4F 2A A5 = Teams: Buffalo Bills vs Green Bay Packers (@ Lambeau Field) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Buffalo Bills vs Green Bay Packers = كرة قدم أمريكية NFL = 2026-12-14 04:45 = 
@@ -33,10 +34,8 @@
 360 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 36D ( 36E ) = 4.2.0 | HD = OB-HD1 =  = غير مصنف = 2026-12-14 17:08 = 
 750 11178 H 7500 = FE ED 20 0B 26 FE ED 11 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = ABS 2/2A ( 75E ) = 4.2.0 | HD = JOR-011-A =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-14 17:00 = 
 31 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = Main SAUDI065 =  = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = 2026-12-14 16:42 = 
-216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) = 4.2.0 = Main SAUDI065 =  = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = 2026-12-14 16:24 = 
 830 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders vs Dubai Capitals​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-14 15:59 = 
 255 11150 V 4400 = 28 8A 56 08 69 55 B8 76 = AL Dhafra Festival. UAE = ( 25.5E ) = 4:2:0 = SNG 05 -Chain B =  = أخبار/يوروفيجن = 2026-12-14 15:59 = 
-305 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = Arabsat ( 30.5E ) = 4:2:0 = Main SAUDI065 = Al-Saqer FC - Al-Zulfi FC = Saudi First Division League = 2026-12-14 15:41 = 
 305 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Council of Ministers = Arabsat ( 30.5E ) = 4:2:0 = OB-HD1 =  = غير مصنف = 2026-12-14 15:38 = 
 305 11178 H 7500 = FE ED 20 0B 26 FE ED 11 = TV SHOW . Ethical Guidance via Artificial Intelligence. KSA = Arabsat ( 30.5E ) = 4:2:0 = JOR-011-A =  = أخبار/يوروفيجن = 2026-12-14 15:30 = 
 160 11596 H 3500 = F5 26 DF FA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = KSC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-14 14:29 = 
@@ -51,13 +50,12 @@
 216 11582 H 5000 = FE ED 13 FE 12 20 26 58 = Union Touarga = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-13 20:42 = 
 50 11139 V 4400 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 5E ) = 4:2:0 = SNG 02 - Chain A =  = رياضة محركات = 2026-12-13 20:01 = 
 1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = USA NFL, Week 14, RedZone = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-13 19:50 = 
-1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = USA NFL, Week 14, Cincinnati Bengals vs Kansas City Chiefs = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 = Cincinnati Bengals vs Kansas City Chiefs = كرة قدم أمريكية NFL = 2026-12-13 19:48 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 19:44 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.af654406.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 19:44 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.2b38567b.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 19:44 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.4e6e96ed.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 19:44 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 19:49 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.226e170b.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 19:49 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.7cef7284.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 19:49 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.096d114e.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 19:49 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 19:44 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 19:44 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 19:44 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 19:49 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 19:49 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 19:49 = 
