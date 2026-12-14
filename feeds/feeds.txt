@@ -27,6 +27,7 @@
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-12 12:04 = 
 70 11120 V 5000 = 37 C4 2E 29 07 C5 55 21 = 7E = Eutelsat 7C ( 7E ) = HD = ITA_907_B =  = غير مصنف = 2026-12-10 18:51 = 
 130 11088 V 7200 = F0 67 C9 20 2E BB 16 FF = FIFA Women's Champions Cup 2027 - Round 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN = FAR Rabat W vs. Naegohyang = FIFA Women's Champions Cup 2027 = 2026-12-10 18:44 = 
+1005 3975 V 7499 = 9D 70 FD 0A 2C 4F 2A A5 = Teams: Buffalo Bills vs Green Bay Packers (@ Lambeau Field) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Buffalo Bills vs Green Bay Packers = كرة قدم أمريكية NFL = 2026-12-14 03:15 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-13 22:12 = 
 0 3875 H 7200 = AC DC 20 A8 26 07 12 3F = Ses 14 47w =  = 4:2:0 = .MUNDIAL DE CLUBES VOLEY FEMININ =  = كرة طائرة = 2026-12-13 21:51 = 
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante UD vs Deportivo Alavés = LaLiga, Round 16 = 2026-12-13 21:35 = 
@@ -91,11 +92,11 @@
 160 11180 H 7500 = AB BA 20 85 25 20 26 6B = AdmiralBet ABA League = Eutelsat 16D ( 16E ) = 4:2:0 = Main = BC Dubai vs Perspektiva Ilirija = AdmiralBet ABA League = 2026-12-13 11:10 = 
 130 11061 V 7199 = B1 49 2F 29 F0 A9 A9 42 = FIS FREESTYLE SKI WORLD CUP 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA864 A FIS (Service Provider) =  = FIS FREESTYLE SKI WORLD CUP 2026 = 2026-12-13 10:10 = 
 130 10820 V 7198 = 6B 26 5B EC 78 D8 91 E1 = Hot Bird 13B/13C/13E @ 13.0E ( KU-BAND ) = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 (Globecast Asia) =  = ريشة طائرة = 2026-12-13 09:37 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 03:14 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 03:19 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
 260 11126 V 4400 = 28 8A 56 08 69 55 B8 76 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-MAIN = 🌟یونایتد - الجزیره = لیگ امارات = 2026-12-13 17:13 = 
 305 11601 H 3500 = D1 26 DF D6 BC CD FA 83 = جام حذفی عراق = Arabsat ( 30.5E ) = 4:2:0 = JECOR 01 = 🌟نفت بصره - الجیش = جام حذفی عراق = 2026-12-13 17:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 03:14 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 03:14 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 03:14 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 03:19 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 03:19 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 03:19 = 
