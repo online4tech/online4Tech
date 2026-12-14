@@ -738,6 +738,14 @@
     "type": "Plugin"
   },
   {
+    "title": "AstroSky — بلجن الفلك والسماء",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "AutoTimer",
     "description": "إنشاء تسجيلات تلقائية اعتمادًا على قواعد البحث في دليل البرامج الإلكتروني.",
     "url": "https://online4tech.github.io/online4Tech/plugins/autotimer.html",
