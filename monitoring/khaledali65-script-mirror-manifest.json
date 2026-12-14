@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:59:30Z",
+  "generatedAt": "2026-12-14T17:27:19Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3460,6 +3460,16 @@
       "digest": "sha256:39cb0352a1bec14ca37247266aa5639a89e1481904e90220f69cb05ff99567a4",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/39cb0352a1be-Channels-PLUGIN-TiviHome.sh",
       "mirroredAt": "2026-12-12T16:55:23Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Toolscript/TOOL-Abertis.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "TOOL-Abertis.sh",
+      "size": 102,
+      "digest": "sha256:823e52ab48a8795f9c5ed194463c6a618c12e6bf7d3c1a4dea3838ead97ea94a",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/823e52ab48a8-Channels-TOOL-Abertis.sh",
+      "mirroredAt": "2026-12-14T17:27:19Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]

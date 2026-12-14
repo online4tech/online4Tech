@@ -1,8 +1,8 @@
 # تقرير نقل سكريبتات وأوامر Telnet إلى Online4Tech
 
-- الملفات الجديدة المنقولة في هذه الجولة: 0
+- الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 346
+- إجمالي الملفات في الفهرس: 347
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -308,6 +308,7 @@
 | KhaledAli65/Channels | SKIN-ThamerNavyBlue.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/818307a4cc7b-Channels-SKIN-ThamerNavyBlue.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-xdreamy.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/6484c92376ce-Channels-SKIN-xdreamy.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-youchie.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/92347fce22e8-Channels-SKIN-youchie.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | TOOL-Abertis.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/823e52ab48a8-Channels-TOOL-Abertis.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | TOOL-Arabic_ATV_7.6.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/26b8550c25bf-Channels-TOOL-Arabic_ATV_7.6.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | TOOL-BackToScratch.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/70efcba05ace-Channels-TOOL-BackToScratch.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | TOOL-BackupSettings.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/e62267ff3146-Channels-TOOL-BackupSettings.sh) | مراجعة يدوية مطلوبة |
