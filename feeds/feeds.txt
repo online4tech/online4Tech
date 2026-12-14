@@ -58,14 +58,12 @@
 130 11646 H 7199 = F3 83 2E A4 AA 03 48 F5 = Liga ACB = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB = Hereda San Pablo Burgos vs Barça Basket = Liga ACB = 2026-12-13 19:07 = 
 130 10809 H 7200 = 20 A0 81 41 FF F2 BE AF = PAOK VS PAO = HotBird 13F/13G ( 13E ) = 4:2:0 = PAOK VS PAO = Super League: PAOK vs. Panathinaikos = كرة قدم يونانية/قبرصية = 2026-12-13 18:47 = 
 100 10754 H 7199 = 36 CC 12 14 CC 36 CC CE = European Rugby Champions Cup = Eutelsat 10B ( 10E ) = 4:2:0 = ICC Racing 92 v Gloucester = Racing 92 vs Gloucester = European Rugby Champions Cup = 2026-12-13 18:43 = 
-160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN = SuperLega: Milano vs. Piacenza = كرة طائرة = 2026-12-13 18:11 = 
-160 10973 V 9601 = AB BA 26 8B DC AE 12 9C = POL49 EN1 Katowice = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Katowice = PKO BP Ekstraklasa - match: GKS Katowice - Wisła Kraków = كرة قدم بولندية = 2026-12-13 18:10 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 18:09 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.b20f8451.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 18:09 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.80bea915.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 18:09 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.131f8ec3.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 18:09 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 18:14 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.b20f8451.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 18:14 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.80bea915.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 18:14 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.131f8ec3.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 18:14 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 18:09 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 18:09 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 18:09 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 18:14 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 18:14 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 18:14 = 
