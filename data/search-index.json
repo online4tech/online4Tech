@@ -1301,6 +1301,14 @@
     "type": "Plugin"
   },
   {
+    "title": "LukaConnect v1.4.0 — بلجن الأفلام والمسلسلات",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "Mawaqit",
     "description": "إضافة Mawaqit لعرض مواقيت الصلاة. سكربت المصدر يحذف مجلد الإضافة السابق قبل فك الأرشيف؛ راجع التوافق وخذ نسخة احتياطية.",
     "url": "https://online4tech.github.io/online4Tech/plugins/mawaqit.html",
