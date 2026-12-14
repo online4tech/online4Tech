@@ -762,6 +762,14 @@
     "type": "Plugin"
   },
   {
+    "title": "BouquetMakerXtream v1.845 — بلجن باقات IPTV",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "BoxPirates Panel CamManager",
     "description": "مدير كامات من فريق BoxPirates لجهازك الإنيجما2 — من لوحة واحدة تشغّل الكام وتوقّفه وتبدّل بين الكامات بضغطة واحدة، من غير أوامر كل مرة.",
     "url": "https://online4tech.github.io/online4Tech/plugins/boxpirates-cammanager.html",
