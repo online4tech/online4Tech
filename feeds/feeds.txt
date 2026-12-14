@@ -8,6 +8,7 @@
 160 10985 V 9600 = AB BA 26 8B DC AE 12 9C = POL-033 out 1 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out 1 = Division 1: Chrobry Glogow vs. S. Rzeszow = كرة قدم بولندية = 2026-12-14 18:29 = https://live-feed.net/snap/16.0E/10986000_9600_V_sid333.thumb.6a108411.jpg
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main =  = كأس العالم = 2026-12-14 17:32 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-14 15:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aaf1e63b.jpg
+31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD = كريستال پالاس ضد منچستر يونايتد = كرة قدم بريطانية = 2026-12-13 22:20 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-14 22:38 = 
 1005 3866 H 7200 = AA BB 12 77 34 20 26 7A = Field Hockey = AsiaSat 5 ( 100.5E ) = 4:2:0 = GC Encoder 3 =  = غير مصنف = 2026-12-14 21:31 = 
 305 11089 V 3500 = DC CE AD 57 58 DC 02 36 = BDR 1 (3.6 = Arabsat ( 30.5E ) = 4:2:0 = BDR 1 (3.6 = Egyptian Basketball: Al Ahly SC vs. Zamalek SC = كرة سلة = 2026-12-14 21:22 = 
@@ -24,6 +25,7 @@
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = Liga Portugal 2, Round 14, Feirense vs União de Leiria = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Feirense vs União de Leiria = Liga Portugal 2, Round 14 = 2026-12-12 12:28 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
+31 10969 H 7499 = 82 29 C6 71 5A D7 DF 10 = AFC Champions League Elite = ( 3.1E ) = 4:2:0 = Service1 = الاهلی عربستان ضد شباب الاهلی امارات = AFC Champions League Elite = 2026-12-08 16:25 = 
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  = Liga Portugal 2 = 2026-12-14 22:40 = 
 70 11123 V 7200 = 14 50 05 69 07 CC EE C1 = Super Saiyan said: = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 494 MAIN = Group C: Barletta vs. Sorrento = كرة قدم إيطالية = 2026-12-14 22:24 = 
 390 12633 V 7200 = AB CD AB 23 CD 12 34 13 = GCR100 = Hellas Sat 4 ( 39E ) = 4:2:0 = GCR100 = PAOK vs Olympiacos = أخبار/يوروفيجن = 2026-12-14 22:02 = 
@@ -38,13 +40,14 @@
 215 11480 V 3200 = NO KEY = 21.5E = Eutelsat 21B ( 21.5E ) = 4:2:0 = Service 01 =  = غير مصنف = 2026-12-14 14:12 = 
 305 11596 H 3500 = F5 26 DF FA BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = KSC3 =  = كرة قدم الشرق الأوسط = 2026-12-14 12:59 = 
 830 4036 V 5000 = NO KEY = Vijay Hazare Trophy 2026/27 = ( 83E ) = 4:2:0 = Vijay Hazare DF-1 Main Bengaluru =  = كريكيت = 2026-12-14 12:50 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 22:47 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3d827349.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 22:47 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3ffb8ce1.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 22:47 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.de979dce.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 22:47 = 
-100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 =  = غير مصنف = 2026-12-14 22:39 = 
-1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
-210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 22:47 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 22:47 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 22:47 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 22:49 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3d827349.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 22:49 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3ffb8ce1.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 22:49 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.de979dce.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 22:49 = 
+100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس ضد مونزا = سری آ ایتالیا🇮🇹 = 2026-12-14 22:39 = 
+1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 = اسپانیول ضد سلتاویگو = لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
+30 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = Eutelsat 3B ( 3E ) = 4:2:0 = QAT_030_1 = السد ضد الریان = فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
+0 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 =  = 4:2:0 = QAT 029-ENC-1 = السد ضد الریان = فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 22:49 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 22:49 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 22:49 = 
