@@ -1132,6 +1132,14 @@
     "type": "Plugin"
   },
   {
+    "title": "Foreca One Weather v1.4.0 — بلجن الطقس",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "HoloFHD Black",
     "description": "Skin FHD لأجهزة DreamOS. مثبت المصدر يحاول تحديث الحزم ويثبت عدة مكونات Skin إضافية قبل فك الأرشيف؛ راجع الاعتماديات ومساحة التخزين.",
     "url": "https://online4tech.github.io/online4Tech/plugins/holofhd-black.html",
