@@ -9,7 +9,6 @@
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main =  = كأس العالم = 2026-12-14 17:32 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-14 15:01 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.aaf1e63b.jpg
 130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = Hot Bird 13B/13C/13E @ 13.0E ( KU-BAND ) = HotBird 13F/13G ( 13E ) = 4:2:0 = E399 main (OVERON) = Panathinaikos vs. Aris Greek Women's Volley League match. = كرة طائرة = 2026-12-14 21:37 = 
-1005 4133 H 7200 = 35 83 06 BE A3 AE A3 F4 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-14 21:36 = 
 1005 3866 H 7200 = AA BB 12 77 34 20 26 7A = Field Hockey = AsiaSat 5 ( 100.5E ) = 4:2:0 = GC Encoder 3 =  = غير مصنف = 2026-12-14 21:31 = 
 305 11089 V 3500 = DC CE AD 57 58 DC 02 36 = BDR 1 (3.6 = Arabsat ( 30.5E ) = 4:2:0 = BDR 1 (3.6 = Egyptian Basketball: Al Ahly SC vs. Zamalek SC = كرة سلة = 2026-12-14 21:22 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-14 20:49 = 
@@ -24,7 +23,9 @@
 420 11677 V 7500 = A3 C9 E3 4F 39 59 2F C1 = Umraniyespor v Batman Petrolspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-13 16:29 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor - Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
+390 12633 V 7200 = AB CD AB 23 CD 12 34 13 = GCR100 = Hellas Sat 4 ( 39E ) = 4:2:0 = GCR100 = PAOK vs Olympiacos = أخبار/يوروفيجن = 2026-12-14 22:02 = 
 70 11123 V 7200 = NO KEY = ITA494 CW ?????????? = Eutelsat 7C ( 7E ) = 4:2:0 = ITA494 CW ?????????? =  = كرة قدم إيطالية = 2026-12-14 21:48 = 
+1005 4133 H 7200 = 35 83 06 BE A3 AE A3 F4 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-14 21:36 = 
 260 11089 V 3500 = DE DF AF 6C C0 FE 01 BF = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Unamed =  = غير مصنف = 2026-12-14 20:47 = 
 420 11080 V 2501 = AB CD 12 8A 34 56 78 02 = ITALY Feeds RAI  Mediaset (News Sports News TV Shows NOT Live Sports ie NOT Italian Football) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-14 18:48 = 
 400 11150 V 4400 = 28 8A 56 08 69 55 B8 76 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Express AM7 ( 40E ) = 4.2.0 | HD = SNG 05 -Chain B =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-14 17:29 = 
@@ -33,21 +34,19 @@
 360 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 36D ( 36E ) = 4.2.0 | HD = OB-HD1 =  = غير مصنف = 2026-12-14 17:08 = 
 750 11178 H 7500 = FE ED 20 0B 26 FE ED 11 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = ABS 2/2A ( 75E ) = 4.2.0 | HD = JOR-011-A =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-14 17:00 = 
 830 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders vs Dubai Capitals​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-14 15:59 = 
-255 11150 V 4400 = 28 8A 56 08 69 55 B8 76 = AL Dhafra Festival. UAE = ( 25.5E ) = 4:2:0 = SNG 05 -Chain B =  = أخبار/يوروفيجن = 2026-12-14 15:59 = 
 305 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Council of Ministers = Arabsat ( 30.5E ) = 4:2:0 = OB-HD1 =  = غير مصنف = 2026-12-14 15:38 = 
-305 11178 H 7500 = FE ED 20 0B 26 FE ED 11 = TV SHOW . Ethical Guidance via Artificial Intelligence. KSA = Arabsat ( 30.5E ) = 4:2:0 = JOR-011-A =  = أخبار/يوروفيجن = 2026-12-14 15:30 = 
 160 11596 H 3500 = F5 26 DF FA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = KSC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-14 14:29 = 
 215 11480 V 3200 = NO KEY = 21.5E = Eutelsat 21B ( 21.5E ) = 4:2:0 = Service 01 =  = غير مصنف = 2026-12-14 14:12 = 
 305 11596 H 3500 = F5 26 DF FA BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = KSC3 =  = كرة قدم الشرق الأوسط = 2026-12-14 12:59 = 
 830 4036 V 5000 = NO KEY = Vijay Hazare Trophy 2026/27 = ( 83E ) = 4:2:0 = Vijay Hazare DF-1 Main Bengaluru =  = كريكيت = 2026-12-14 12:50 = 
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = غير مصنف = 2026-12-14 11:01 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-13 22:12 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 21:59 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3d827349.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 21:59 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3ffb8ce1.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 21:59 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.de979dce.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 21:59 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 22:04 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.3d827349.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = غير مصنف = 2026-12-14 22:04 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.3ffb8ce1.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 22:04 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.de979dce.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 22:04 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 =  = فید لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 210 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = 🛰 Eutelsat 21.0°E = 4:2:0 = QAT_030_1 =  = فید فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 21:59 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 21:59 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 21:59 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 22:04 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 22:04 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 22:04 = 
