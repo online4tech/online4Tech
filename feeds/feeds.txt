@@ -2,6 +2,8 @@
 160 12510 H 7200 = 53 D3 DC 02 6C 47 9B 4E = ITA 491 TR F1A9 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN = SuperLega: Milano vs. Piacenza = كرة طائرة = 2026-12-13 19:00 = 
 130 10809 H 7200 = 20 A0 81 41 FF F2 BE AF = PAOK VS PAO = HotBird 13F/13G ( 13E ) = 4:2:0 = PAOK VS PAO = Super League: PAOK vs. Panathinaikos = كرة قدم يونانية/قبرصية = 2026-12-13 18:57 = 
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-13 14:52 = 
+130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = غير مصنف = 2026-12-14 12:58 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.0d2014f1.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = غير مصنف = 2026-12-14 12:58 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.decc069c.jpg
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV vs Telstar = DUTCH Eredivisie 2026/2027 = 2026-12-14 11:01 = 
 1005 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Espanyol vs Celta Vigo = LaLiga, Round 16 = 2026-12-14 10:32 = 
 1005 3975 V 7499 = 9D 70 FD 0A 2C 4F 2A A5 = Teams: Buffalo Bills vs Green Bay Packers (@ Lambeau Field) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Buffalo Bills vs Green Bay Packers = كرة قدم أمريكية NFL = 2026-12-14 04:45 = 
@@ -12,10 +14,7 @@
 130 10818 H 7200 = E3 7F F9 5B 1D 01 19 37 = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed = EHF Euro Women: Netherlands W vs. Sweden W = Europe = 2026-12-13 20:53 = 
 130 11647 H 7200 = E9 3F 22 4A 84 8B B2 C1 = Fi12_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = Breogan vs Real Madrid = كرة سلة = 2026-12-13 19:28 = 
 420 11647 V 7500 = 18 BE 43 19 92 30 A2 64 = TUR 142 = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 142 = 1. Lig: Sariyer vs. Bursaspor = كرة قدم تركية = 2026-12-13 19:05 = 
-160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Betclic 1. Liga = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 = Arka Gdynia vs OKS Odra Opole = Betclic 1. Liga = 2026-12-13 18:54 = 
 100 10754 H 7199 = 36 CC 12 14 CC 36 CC CE = European Rugby Champions Cup = Eutelsat 10B ( 10E ) = 4:2:0 = ICC Racing 92 v Gloucester = Racing 92 vs Gloucester = European Rugby Champions Cup = 2026-12-13 18:43 = 
-130 12592 V 7200 = 20 26 AB F1 CD 20 27 14 = Medialink CRO-024/1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = ZAD vs VIE = ABA Admiral League = 2026-12-13 17:58 = 
-100 11246 H 7200 = 6A 94 A3 A1 DB 64 0E 4D = 10E = Eutelsat 10B ( 10E ) = 4:2:0 = ITA =  = رجبي = 2026-12-13 17:04 = 
 130 11635 V 7200 = 08 58 9D FD 14 69 F8 75 = POR 21 = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Portugeuese Volleyball Women: SC Braga vs. Lexos SC = كرة طائرة = 2026-12-13 16:50 = 
 420 11677 V 7500 = A3 C9 E3 4F 39 59 2F C1 = Umraniyespor v Batman Petrolspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-13 16:29 = 
 830 4010 V 7200 = 77 16 8E 1B 49 AB 47 3B = International League T20 2026, Dubai, Desert Vipers vs Gulf Giants = ( 83E ) = 4:2:0 = ILT20 M leage = Desert Vipers vs Gulf Giants = International League T20 2026, Dubai = 2026-12-13 16:08 = 
@@ -39,18 +38,21 @@
 3520 12607 V 4305 = DA B2 ED 79 1E 38 AE 04 = 8W = ( 8W ) = HD = NLFLEV_HOL-328A | FLEVOSAT.NL =  = رياضات شتوية = 2026-12-13 19:13 = 
 216 11591 H 4000 = FE ED 13 FE 12 20 26 58 = WAC = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-13 19:07 = 
 130 11646 H 7199 = F3 83 2E A4 AA 03 48 F5 = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  = كرة سلة = 2026-12-13 19:07 = 
+160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Betclic 1. Liga = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 = Arka Gdynia vs OKS Odra Opole = Betclic 1. Liga = 2026-12-13 18:54 = 
 305 11126 H 3750 = 01 23 45 69 67 89 01 F1 = Syrian League = Arabsat ( 30.5E ) = 4:2:0 = SNG MK2 | H264 | 25FPS | 4:2:0 =  = Syrian League = 2026-12-13 18:51 = 
 160 10973 V 9601 = AB BA 26 8B DC AE 12 9C = POL49 EN1 Katowice = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Katowice = PKO BP Ekstraklasa - match: GKS Katowice - Wisła Kraków = كرة قدم بولندية = 2026-12-13 18:10 = 
 3590 11491 V 6900 = 80 92 45 57 38 27 61 C0 = ATV Broadcast Solutions | H264 | 25FPS | 4:2:0 = SAT : Intelsat 10-02 1.0°W | Ku-Band = 4:2:0 = ATV Broadcast Solutions | H264 | 25FPS | 4:2:0 =  = غير مصنف = 2026-12-13 18:04 = 
 390 12633 V 7200 = D8 5A 99 CB E5 FF 61 45 = Provider: overon = Hellas Sat 4 ( 39E ) = 4:2:0 = E399 MAIN = PAOK vs Olympiacos = Greece Super League,Round 14 = 2026-12-13 17:58 = 
 216 11659 H 6666 = DA 15 BE AD 26 13 12 4B = 21.6E = ( 21.6E ) = 4:2:0 = INTER DIRTY UK EPCR RACING9 =  = رجبي = 2026-12-13 17:55 = 
 3520 12691 V 7200 = NO KEY = 8W = ( 8W ) = HD = INTER DIRTY BDX/STOR | ADVALEM TDF =  = EUROPEAN RUGBY CHAMPIONS CUP = 2026-12-13 17:50 = 
+130 12592 V 7200 = 20 26 AB F1 CD 20 27 14 = Medialink CRO-024/1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = ZAD vs VIE = ABA Admiral League = 2026-12-13 17:39 = 
 31 11666 H 7200 = FE ED 13 FE 12 20 26 58 = 3.1E = ( 3.1E ) = 4:2:0 = MRC-008-LONGINES-MAIN =  = فروسية = 2026-12-13 17:35 = 
 130 11198 V 9875 = B6 CD 55 D8 FA 05 D4 D3 = Hoffenheim v Bayern Munich = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi10_GNVE_BULI_8 =  = German 1. Bundesliga = 2026-12-13 17:33 = 
 282 12507 H 9598 = 93 1C 7C 2B 1A AC CA 90 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = G22 via 1 =  = LIGA ENDESA = 2026-12-13 17:32 = 
 160 12630 V 7199 = 13 57 AB 15 CD 24 68 59 = ICE Hockey Skalica v Martin 04/12/2026 = Eutelsat 16D ( 16E ) = 4:2:0 = TIPOS2_SKALICA-MARTIN =  = غير مصنف = 2026-12-13 17:15 = 
 31 10978 H 7500 = 3E 1B 04 5D 51 23 13 87 = LNH Starligue.France = ( 3.1E ) = 4:2:0 = NANTES PRIV = Nantes vs PSG = كرة يد = 2026-12-13 17:03 = 
 192 11650 V 9600 = D3 95 11 79 12 20 26 58 = FIS Titisee-Neustadt = Astra 1N/1P ( 19.2E ) = 4:2:2 = FIS Titisee-Neustadt =  = FIS Ski Jumping World Cup Titisee-Neustadt = 2026-12-13 17:02 = 
+100 11246 H 7200 = 6A 94 A3 A1 DB 64 0E 4D = 10E = Eutelsat 10B ( 10E ) = 4:2:0 = ITA =  = رجبي = 2026-12-13 16:56 = 
 305 12608 H 5000 = 20 76 20 B6 76 20 76 0C = Kuwait Premier League = Arabsat ( 30.5E ) = 4:2:0 = KUW-003M = Al Sulaibikhat SC - Al-Tadamon SC = Kuwait Premier League = 2026-12-13 16:52 = 
 160 11169 H 7199 = D1 6D 94 D2 6F 10 1E 9D = FIFA U-17 World Cup Qatar 2026, Final = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Spain U-17 vs Italy U-17 = FIFA U-17 World Cup Qatar 2026, Final = 2026-12-13 16:49 = 
 130 12583 V 7199 = DB 91 92 FE 1C 5A A2 18 = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS OSFP = APS Atromitos Athinon vs Olympiacos FC = Greece Super League = 2026-12-13 16:46 = 
@@ -85,9 +87,9 @@
 130 11188 V 9874 = 73 AB 48 66 BC CB 63 EA = Cyclocross (CX) Cycling Competition = HotBird 13F/13G ( 13E ) = 4:2:0 = Cyclocross Main =  = دراجات = 2026-12-13 13:28 = 
 390 12512 H 9597 = NO KEY = YSM 019 01 & YSM 019 02 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-13 13:19 = 
 830 4000 V 7200 = 7C FF 54 CF 1D B2 BC 8B = International League T20 2026, Abu Dhabi, MI Emirates vs Dubai Capitals = ( 83E ) = 4:2:0 = ILT20 M LEAGE = MI Emirates vs Dubai Capitals = International League T20 2026, Abu Dhabi = 2026-12-13 13:10 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 12:53 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0E 1A 34 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-14 12:58 = 
 10 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = فيد..لیگ برتر انگلیس = ( 1E ) = 4:2:0 = beIN SPORTS HD = 🌟کاونتری سیتی × استون ویلا = فيد..لیگ برتر انگلیس = 2026-12-13 19:02 = 
 260 11143 V 4400 = 92 21 72 25 20 76 54 F3 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = 🌟الظفره - النصر = لیگ امارات = 2026-12-13 17:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 12:53 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 12:53 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 12:53 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-14 12:58 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-14 12:58 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-14 12:58 = 
