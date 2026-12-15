@@ -11,17 +11,17 @@
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 18:16 = 
 130 11198 V 9600 = 54 C1 23 38 A1 64 1A 1F = E-447 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = سی‌ئی اروپا × مالاگا = كرة قدم إسبانية = 2026-12-15 17:50 = 
 130 11685 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TUR 143 A = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Champions League Women: Galatasaray W × Voluntari W = دوري أبطال أوروبا = 2026-12-15 17:43 = https://live-feed.net/snap/13.0E/11686000_7200_H_sid1.thumb.a8fdfa62.jpg
-130 11618 V 8460 = 38 31 3C A5 0E 1E 9E CA = POL-058_ch1 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = Club World Championship: Jakarta Bhayangkara (Ina) × Al Ahly (Egy) = كرة طائرة = 2026-12-15 17:23 = https://live-feed.net/snap/13.0E/11619000_8460_V_sid1.thumb.9d00f813.jpg
 305 11093 V 3600 = DE DF AF 6C C0 FE 02 C0 = Egy OB HD4 = Arabsat ( 30.5E ) = 4:2:0 = Egy OB HD4 = Premier League: El Gouna × Abu Qir Semad = كرة قدم مصرية = 2026-12-15 17:15 = 
 1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 16:13 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 15:50 = 
 215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) = Al Bukiryah × Jeddah = Saudi Arabia Division 1 = 2026-12-15 15:49 = 
-70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-15 13:35 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.42ff3b7e.jpg
+70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-15 13:35 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.b7e46ab6.jpg
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira × Lopes = فنون قتالية MMA = 2026-12-15 05:01 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.5d4b144f.jpg
 130 10826 H 7200 = D1 21 5E 50 84 FF DA 5D = Champions Hockey League, HC Davos vs Adler Mannheim = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-HCD-MAN = HC Davos × Adler Mannheim = Champions Hockey League = 2026-12-15 19:36 = 
 130 10814 H 7200 = D1 21 5E 50 84 FF DA 5D = Champions Hockey League, Skellefteå AIK vs Fribourg-Gottéron = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SWE-SKE-FRI = Skellefteå AIK × Fribourg-Gottéron = Champions Hockey League = 2026-12-15 19:27 = 
-130 10826 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SUI-HCD-MAN = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-HCD-MAN =  = غير مصنف = 2026-12-15 18:50 = https://live-feed.net/snap/13.0E/10826000_9700_H_sid30009.thumb.7241912f.jpg
+130 10826 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SUI-HCD-MAN = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-HCD-MAN =  = غير مصنف = 2026-12-15 19:00 = https://live-feed.net/snap/13.0E/10826000_9700_H_sid30009.thumb.7241912f.jpg
 100 10728 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN =  = غير مصنف = 2026-12-15 17:59 = 
+130 11618 V 8460 = 38 31 3C A5 0E 1E 9E CA = POL-058_ch1 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = Club World Championship: Jakarta Bhayangkara (Ina) × Al Ahly (Egy) = كرة طائرة = 2026-12-15 17:23 = 
 130 10829 V 7200 = 01 19 F9 13 1D E3 7F 7F = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = غير مصنف = 2026-12-15 15:51 = 
 160 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:37 = 
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = USA NFL, Week 14, Jacksonville Jaguars vs Pittsburgh Steelers = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Jacksonville Jaguars × Pittsburgh Steelers = كرة قدم أمريكية NFL = 2026-12-15 07:22 = 
@@ -42,11 +42,11 @@
 130 12553 H 7199 = AA BB 20 85 26 12 14 4C = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Felgueiras × Torreense = الدوري البرتغالي الدرجة الثانية = 2026-12-14 20:07 = 
 1005 3866 H 7200 = AA BB 12 77 34 20 26 7A = HOCKEY VALENCIA = AsiaSat 5 ( 100.5E ) = 4:2:0 = GC Encoder 3 =  = غير مصنف = 2026-12-14 20:01 = 
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = الأهلي × Asyut Petroleum = الدوري المصري الممتاز = 2026-12-14 19:13 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 18:50 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.fd3417ad.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 18:50 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.1bd3a229.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 18:50 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.d6aec41d.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 18:50 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 19:00 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.ef5ca27c.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 19:00 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.664e5822.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 19:00 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.d6aec41d.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 19:00 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس × مونزا = الدوري الإيطالي = 2026-12-14 22:39 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 18:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 18:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 18:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 19:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 19:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 19:00 = 
