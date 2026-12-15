@@ -1,9 +1,9 @@
 130 10846 V 7200 = D1 21 5E 50 79 FF 55 CD = ITA-415 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = EHF Euro Women: Romania W × Spain W = بطولة أوروبا لكرة اليد = 2026-12-15 16:40 = https://live-feed.net/snap/13.0E/10848000_7200_V_sid1.thumb.8566597d.jpg
 130 10819 V 7200 = D1 21 5E 50 79 FF 45 BD = POL-142 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = EHF Euro Women: Netherlands W × Poland W = بطولة أوروبا لكرة اليد = 2026-12-15 16:37 = https://live-feed.net/snap/13.0E/10820000_7200_V_sid1.thumb.4a46710a.jpg
-100 10728 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN =  = غير مصنف = 2026-12-15 17:59 = https://live-feed.net/snap/10.0E/10728000_7200_V_sid101.thumb.8925dea5.jpg
 130 11096 H 9700 = D1 21 5E 50 84 FF DD 60 = Hockey Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-CZE-PAR-BER =  = دوري أبطال أوروبا = 2026-12-15 17:57 = https://live-feed.net/snap/13.0E/11096000_9700_H_sid1.thumb.6c8e5672.jpg
 130 10829 V 7200 = 01 19 F9 13 1D E3 7F 7F = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = غير مصنف = 2026-12-15 15:51 = https://live-feed.net/snap/13.0E/10830000_7200_V_sid1.thumb.de5d8d2e.jpg
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira × Lopes = فنون قتالية MMA = 2026-12-15 05:01 = https://live-feed.net/snap/13.0E/11068000_7200_H_sid1.thumb.e739b564.jpg
+100 10728 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN =  = غير مصنف = 2026-12-15 17:59 = 
 1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 16:13 = 
 130 11608 V 8460 = AF 8C 8C C7 B9 D1 C8 52 = POL-040-POLSAT = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Club World Championship: Volei Renata (Bra) × Ziraat Bankasi (Tur) = كرة طائرة = 2026-12-15 16:07 = https://live-feed.net/snap/13.0E/11609000_8460_V_sid1.thumb.f75bc95b.jpg
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 15:50 = 
@@ -34,14 +34,14 @@
 160 10985 V 9600 = AB BA 26 8B DC AE 12 9C = POL-033 out 1 = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out 1 = Division 1: Chrobry Glogow × S. Rzeszow = كرة قدم بولندية = 2026-12-14 18:29 = 
 160 12655 H 9875 = 14 12 CA F0 AF 14 65 28 = FFBL Leverkusen = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Leverkusen = Bundesliga Women: Bayer Leverkusen W × Koln W = الدوري الألماني = 2026-12-14 18:22 = 
 70 11080 V 2501 = AB CD 12 8A 34 56 78 02 = 7E = Eutelsat 7C ( 7E ) = HD = ENC2 S3 MPEG4 HD | EITOWERS =  = كرة قدم إيطالية = 2026-12-14 17:18 = 
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 16:55 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.9a1253b0.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 16:55 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.76d6524a.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 16:55 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.21a77d7e.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 16:55 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 17:00 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.9a1253b0.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 17:00 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.76d6524a.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 17:00 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.21a77d7e.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 17:00 = 
 160 12675 H 2930 = FF AC C7 72 72 02 3B AF = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = Service 24h =  = غير مصنف = 2026-12-15 16:07 = 
 160 11005 V 7500 = 77 93 52 5C 99 08 86 27 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL047 TVN WAW =  = غير مصنف = 2026-12-15 15:31 = 
 160 10977 V 4800 = AB BA 26 8B DC AE 12 9C = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-077 ENC-1 =  = غير مصنف = 2026-12-15 15:31 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس × مونزا = الدوري الإيطالي = 2026-12-14 22:39 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 16:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 16:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 16:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 17:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 17:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 17:00 = 
