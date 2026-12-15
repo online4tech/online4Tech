@@ -2,7 +2,7 @@
 
 - الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 347
+- إجمالي الملفات في الفهرس: 348
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -148,6 +148,7 @@
 | KhaledAli65/Channels | PLUGIN-AIsubtitle.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/d50efe4e0dbd-Channels-PLUGIN-AIsubtitle.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Ansite_quran.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/0dd697dd75d8-Channels-PLUGIN-Ansite_quran.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Arabicsavior.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a37a085c8c40-Channels-PLUGIN-Arabicsavior.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PLUGIN-AudioPulse.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/04e8f85e84d5-Channels-PLUGIN-AudioPulse.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-AutoDcwKeyAdd.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/4695c9c8ebfb-Channels-PLUGIN-AutoDcwKeyAdd.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Autofullbackup.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/8950a61e5cc2-Channels-PLUGIN-Autofullbackup.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-AutoResolution.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c38188dde0e7-Channels-PLUGIN-AutoResolution.sh) | مراجعة يدوية مطلوبة |
