@@ -6,6 +6,7 @@
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = الأهلي × Asyut Petroleum = الدوري المصري الممتاز = 2026-12-14 20:09 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 15:50 = 
 215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) = Al Bukiryah × Jeddah = Saudi Arabia Division 1 = 2026-12-15 15:49 = 
+1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 14:43 = 
 130 11618 V 8450 = 38 31 3C A5 0E 1E 9E CA = POL-058_ch1 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 =  = غير مصنف = 2026-12-15 12:38 = 
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = USA NFL, Week 14, Jacksonville Jaguars vs Pittsburgh Steelers = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Jacksonville Jaguars × Pittsburgh Steelers = كرة قدم أمريكية NFL = 2026-12-15 07:22 = 
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  = الدوري البرتغالي الدرجة الثانية = 2026-12-15 00:10 = 
@@ -34,14 +35,14 @@
 305 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Council of Ministers = Arabsat ( 30.5E ) = 4:2:0 = OB-HD1 =  = غير مصنف = 2026-12-14 15:38 = 
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Vanspor FK vs Erokspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-14 15:30 = 
 216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = ( 21.6E ) = 4:2:0 = Main SAUDI065 = Al-Saqer FC × Al-Zulfi FC = دوري الدرجة الأولى السعودي = 2026-12-14 14:54 = 
-130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:40 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.3440fad2.jpg
-130 11052 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:40 = https://live-feed.net/snap/13.0E/11052000_4938_H_sid1.thumb.3929e768.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 14:40 = 
+130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:45 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.3440fad2.jpg
+130 11052 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:45 = https://live-feed.net/snap/13.0E/11052000_4938_H_sid1.thumb.3929e768.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 14:45 = 
 160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL029 TVN24 GDA =  = أخبار = 2026-12-15 12:39 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس × مونزا = الدوري الإيطالي = 2026-12-14 22:39 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 = اسپانیول × سلتاویگو = الدوري الإسباني = 2026-12-14 16:33 = 
 30 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = Eutelsat 3B ( 3E ) = 4:2:0 = QAT_030_1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
 0 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 =  = 4:2:0 = QAT 029-ENC-1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 14:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 14:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 14:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 14:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 14:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 14:45 = 
