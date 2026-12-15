@@ -34,14 +34,15 @@
 830 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders × Dubai Capitals​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-14 15:59 = 
 305 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Council of Ministers = Arabsat ( 30.5E ) = 4:2:0 = OB-HD1 =  = غير مصنف = 2026-12-14 15:38 = 
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Vanspor FK vs Erokspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-14 15:30 = 
-130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 15:10 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.98edccf1.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 15:10 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.71606fe5.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 15:10 = 
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 15:15 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.757dc73d.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 15:15 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.660d562c.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 15:15 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.71606fe5.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 15:15 = 
 160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = 🔴 Offline Feed 🔴 = Eutelsat 16D ( 16E ) = 4:2:0 = POL029 TVN24 GDA =  = أخبار = 2026-12-15 12:39 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس × مونزا = الدوري الإيطالي = 2026-12-14 22:39 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 = اسپانیول × سلتاویگو = الدوري الإسباني = 2026-12-14 16:33 = 
 30 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = Eutelsat 3B ( 3E ) = 4:2:0 = QAT_030_1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
 0 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 =  = 4:2:0 = QAT 029-ENC-1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 15:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 15:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 15:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 15:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 15:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 15:15 = 
