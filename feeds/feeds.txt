@@ -1,9 +1,9 @@
+130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira vs. Lopes = فنون قتالية MMA = 2026-12-15 05:01 = 
+130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-15 04:58 = 
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Dolg said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = EHF Euro Women: Montenegro W vs Romania W = Europe = 2026-12-14 20:21 = 
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = Al Ahly - Asyut Petroleum = Egypt Premier League = 2026-12-14 20:09 = 
-130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-14 19:56 = 
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = Liverpool vs Leeds = Premier League = 2026-12-14 14:51 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD = كريستال پالاس ضد منچستر يونايتد = كرة قدم بريطانية = 2026-12-13 22:20 = 
-130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira vs. Lopes = فنون قتالية MMA = 2026-12-13 20:18 = 
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  = Liga Portugal 2 = 2026-12-15 00:10 = 
 305 11089 V 3500 = DC CE AD 57 58 DC 02 36 = BDR 1 (3.6 = Arabsat ( 30.5E ) = 4:2:0 = BDR 1 (3.6 = Egyptian Basketball: Al Ahly SC vs. Zamalek SC = كرة سلة = 2026-12-14 21:22 = 
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  = ISU Grand Prix of Figure Skating Final 2026, Chongqing, China = 2026-12-14 20:49 = 
@@ -33,11 +33,11 @@
 305 11596 H 3500 = F5 26 DF FA BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = KSC3 =  = كرة قدم الشرق الأوسط = 2026-12-14 12:59 = 
 830 4036 V 5000 = NO KEY = Vijay Hazare Trophy 2026/27 = ( 83E ) = 4:2:0 = Vijay Hazare DF-1 Main Bengaluru =  = كريكيت = 2026-12-14 12:50 = 
 1005 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = LaLiga, Round 16 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Espanyol vs Celta Vigo = LaLiga, Round 16 = 2026-12-14 09:02 = 
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 03:29 = 
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 03:39 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس ضد مونزا = سری آ ایتالیا🇮🇹 = 2026-12-14 22:39 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 = اسپانیول ضد سلتاویگو = لالیگا اسپانیا🇪🇸 = 2026-12-14 16:33 = 
 30 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = Eutelsat 3B ( 3E ) = 4:2:0 = QAT_030_1 = السد ضد الریان = فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
 0 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 =  = 4:2:0 = QAT 029-ENC-1 = السد ضد الریان = فینال جام داخلی قطر🏆🇶🇦 = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 03:29 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 03:29 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 03:29 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 03:39 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 03:39 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 03:39 = 
