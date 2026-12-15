@@ -37,7 +37,7 @@
 130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-15 04:58 = 
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  = الدوري البرتغالي الدرجة الثانية = 2026-12-15 00:10 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD = كريستال پالاس × منچستر يونايتد = كرة قدم بريطانية = 2026-12-13 22:20 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-15 22:45 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-15 22:57 = 
 280 12690 V 7200 = NO KEY = 28E = ( 28E ) =  = E340 MAIN = Copa del Rey: Zaragoza × برشلونة = غير مصنف = 2026-12-15 22:04 = 
 260 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  = غير مصنف = 2026-12-15 21:00 = 
 750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-15 20:51 = 
@@ -47,15 +47,15 @@
 130 11083 H 7200 = NO KEY = Champions Hockey League , Frölunda HC vs Kölner Haie = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-GER-KOL-FHC = Frölunda HC × Kölner Haie = Champions Hockey League = 2026-12-15 18:02 = 
 130 11685 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TUR 143 A = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Champions League Women: Galatasaray W × Voluntari W = دوري أبطال أوروبا = 2026-12-15 17:31 = 
 1180 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Telkom 3S ( 118E ) = 4.2.0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:19 = 
-130 10814 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SWE-SKE-FRI = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SWE-SKE-FRI =  = غير مصنف = 2026-12-15 22:49 = https://live-feed.net/snap/13.0E/10814000_9700_H_sid30002.thumb.d7617752.jpg
-130 10826 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SUI-HCD-MAN = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-HCD-MAN =  = غير مصنف = 2026-12-15 22:49 = https://live-feed.net/snap/13.0E/10826000_9700_H_sid30009.thumb.21998218.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 22:49 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.fa7c2e49.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 22:49 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.ff100c8d.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 22:49 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.460b295f.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 22:49 = 
+130 10814 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SWE-SKE-FRI = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SWE-SKE-FRI =  = غير مصنف = 2026-12-15 23:00 = https://live-feed.net/snap/13.0E/10814000_9700_H_sid30002.thumb.d7617752.jpg
+130 10826 H 9700 = D1 21 5E 50 84 FF DA 5D = CHL-SUI-HCD-MAN = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SUI-HCD-MAN =  = غير مصنف = 2026-12-15 23:00 = https://live-feed.net/snap/13.0E/10826000_9700_H_sid30009.thumb.21998218.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 23:00 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.fa7c2e49.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 23:00 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.ff100c8d.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 23:00 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.460b295f.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 23:00 = 
 0 11615 H 9600 = 11 5A C1 2C 34 58 A1 2D = Spain - Copa del Rey: =  = 4:2:0 = G22 via 2 = Spain × Copa del Rey = غير مصنف = 2026-12-15 19:53 = 
 0 11635 V 9600 = 11 5A C1 2C 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = E336 Via1 = برشلونة × رئال زاراگوزا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-15 19:16 = 
 100 12705 H 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Man City v Bradford = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 22:49 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 22:49 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 22:49 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 23:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 23:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 23:00 = 
