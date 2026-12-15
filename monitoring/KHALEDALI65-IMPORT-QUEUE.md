@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-14T17:26:42.910600+00:00
-- الملفات الجديدة بعد منع التكرار: 587
+- وقت الإنشاء: 2026-12-15T21:42:22.758866+00:00
+- الملفات الجديدة بعد منع التكرار: 588
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,10 +10,10 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 207 |
-| manual_security_review_never_execute | 328 |
+| manual_model_review | 208 |
+| manual_security_review_never_execute | 329 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 30 |
+| model_matched_needs_archive_validation | 29 |
 
 ## العناصر المرشحة
 
@@ -28,24 +28,23 @@
 | backup | manual_model_review | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | غير محدد | 4,472 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | غير محدد | 1,430 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_vix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_vix.tar.gz) | غير محدد | 2,470 bytes | KhaledAli65/Backup |
-| backup | model_matched_needs_archive_validation | [01_openpli-10.0-multiboxse-14122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openpli-10.0-multiboxse-14122026.zip) | Novaler SE | 204,510,207 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [01_openbh-6.0.005-novaler4kse_15122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openbh-6.0.005-novaler4kse_15122026.zip) | Novaler 4K | 273,074,891 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [01_openvix-6.9.008-vuduo4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/01_openvix-6.9.008-vuduo4kse_14122026.zip) | Vu+ Duo 4K SE | 258,658,994 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [01_openvix-6.9.008-vuuno4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_openvix-6.9.008-vuuno4kse_14122026.zip) | Vu+ Uno 4K SE | 254,549,076 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_egami-11.0-r23-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_egami-11.0-r23-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 285,765,393 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_openatv-8.0.1-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/02_openatv-8.0.1-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE | 297,665,775 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [02_openatv-8.1.0.beta-novaler4kse-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/02_openatv-8.1.0.beta-novaler4kse-09122026.zip) | Novaler 4K | 273,777,566 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [02_openvix-6.9.009-novaler4kse_15122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/02_openvix-6.9.009-novaler4kse_15122026.zip) | Novaler 4K | 224,986,196 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_egami-11.0-r23-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/03_egami-11.0-r23-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE | 290,455,231 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_HDSatelite-0.8.0-novalerse_05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/03_HDSatelite-0.8.0-novalerse_05122026.zip) | Novaler SE | 348,819,121 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_openbh-6.0.005-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_openbh-6.0.005-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 235,396,611 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [04_egami-11.0-r23-novaler4kse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/04_egami-11.0-r23-novaler4kse-26112026.zip) | Novaler 4K | 277,461,631 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [04_openbh-6.0.005-vuduo4kse-02122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/04_openbh-6.0.005-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE | 242,876,694 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [04_openpli-10.0-multiboxse-14122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/04_openpli-10.0-multiboxse-14122026.zip) | Novaler SE | 204,510,207 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [04_PurE2-7.6-vuuno4kse_03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE | 306,250,553 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [05_openatv-8.0.1-vuuno4kse-27112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_openatv-8.0.1-vuuno4kse-27112026.zip) | Vu+ Uno 4K SE | 316,083,865 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [05_openpli-9.2-release-multiboxse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openpli-9.2-release-multiboxse-26112026.zip) | Novaler SE | 176,799,202 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [06_openspa-8.7.003-novalerse-10112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/06_openspa-8.7.003-novalerse-10112026.zip) | Novaler SE | 265,020,291 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [07_OpenBh-6.0-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/07_OpenBh-6.0-multiboxse_06112026.zip) | Novaler SE | 223,147,791 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [08_OpenViX-6.9-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/08_OpenViX-6.9-multiboxse_06112026.zip) | Novaler SE | 235,364,816 bytes | KhaledAli65/books |
-| backup | model_matched_needs_archive_validation | [09_PurE2-7.6-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/09_PurE2-7.6-multiboxse_06112026.zip) | Novaler SE | 250,219,774 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [05_openatv-8.1.0.beta-novaler4kse-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/05_openatv-8.1.0.beta-novaler4kse-09122026.zip) | Novaler 4K | 273,777,566 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [06_egami-11.0-r23-novaler4kse-26112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/06_egami-11.0-r23-novaler4kse-26112026.zip) | Novaler 4K | 277,461,631 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [07_openspa-8.7.003-novalerse-10112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/07_openspa-8.7.003-novalerse-10112026.zip) | Novaler SE | 265,020,291 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [08_PurE2-7.6-multiboxse_06112026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/08_PurE2-7.6-multiboxse_06112026.zip) | Novaler SE | 250,219,774 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [10_novalerSE_corvoboys_slot5.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/10_novalerSE_corvoboys_slot5.zip) | Novaler SE | 116,524,864 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [egami-11.0-r23-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/egami-11.0-r23-novaler4k-07122026.zip) | Novaler 4K | 257,184,782 bytes | KhaledAli65/books |
 | backup | manual_model_review | [HD_Satelit-0.8.0-KhaledAli-12122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/HD_Satelit-0.8.0-KhaledAli-12122026.zip) | غير محدد | 401,767,547 bytes | KhaledAli65/books |
@@ -53,6 +52,7 @@
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-09122026.zip) | غير محدد | 327,491,471 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-11122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip) | غير محدد | 375,973,482 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-13122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-13122026.zip) | غير محدد | 388,007,365 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli_15122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_15122026.zip) | غير محدد | 394,963,613 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | Novaler 4K | 260,678,872 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-novaler4kpro-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/OpenATV-8.0.1-novaler4kpro-09122026.zip) | غير محدد | 302,296,384 bytes | KhaledAli65/books |
 | backup | manual_model_review | [openatv-8.0.1-novaler4kpro_recovery_emmc.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | غير محدد | 17,152,323 bytes | KhaledAli65/books |
@@ -385,6 +385,7 @@
 | script | manual_security_review_never_execute | [PLUGIN-AIsubtitle.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AIsubtitle.sh) | غير محدد | 4,456 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Ansite_quran.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Ansite_quran.sh) | غير محدد | 2,593 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Arabicsavior.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Arabicsavior.sh) | غير محدد | 123 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [PLUGIN-AudioPulse.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AudioPulse.sh) | غير محدد | 277 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-AutoDcwKeyAdd.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AutoDcwKeyAdd.sh) | غير محدد | 2,600 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Autofullbackup.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Autofullbackup.sh) | غير محدد | 2,647 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-AutoResolution.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AutoResolution.sh) | غير محدد | 2,598 bytes | KhaledAli65/Channels |
@@ -587,7 +588,7 @@
 | script | manual_security_review_never_execute | [SKIN-MohammedSkin.sh](https://github.com/KhaledAli65/skins/releases/download/Enigma2/SKIN-MohammedSkin.sh) | غير محدد | 3,499 bytes | KhaledAli65/skins |
 | script | manual_security_review_never_execute | [e2multiboot_engine.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/e2multiboot_engine.sh) | غير محدد | 2,540 bytes | KhaledAli65/Slot |
 | script | manual_security_review_never_execute | [install-feed.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/install-feed.sh) | غير محدد | 1,537 bytes | KhaledAli65/Slot |
-| text_or_command | manual_content_review_never_execute | [backup-se.txt](https://raw.githubusercontent.com/KhaledAli65/Backup/main/backup-se.txt) | غير محدد | 3,520 bytes | KhaledAli65/Backup |
+| text_or_command | manual_content_review_never_execute | [backup-se.txt](https://raw.githubusercontent.com/KhaledAli65/Backup/main/backup-se.txt) | غير محدد | 3,370 bytes | KhaledAli65/Backup |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/Backup/main/README.md) | غير محدد | 8 bytes | KhaledAli65/Backup |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/books/main/README.md) | غير محدد | 22 bytes | KhaledAli65/books |
 | text_or_command | manual_content_review_never_execute | [whitelist.txt](https://raw.githubusercontent.com/KhaledAli65/books/main/whitelist.txt) | غير محدد | 90 bytes | KhaledAli65/books |
