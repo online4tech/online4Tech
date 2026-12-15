@@ -1,10 +1,10 @@
 160 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:37 = https://live-feed.net/snap/16.0E/11180000_7200_H_sid1.thumb.5d360931.jpg
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-15 13:35 = https://live-feed.net/snap/7.0E/10762000_30000_H_sid1.thumb.1045d9fa.jpg
-130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira × Lopes = فنون قتالية MMA = 2026-12-15 05:01 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.28f00085.jpg
-130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-15 04:58 = https://live-feed.net/snap/13.0E/11059000_7200_H_sid1.thumb.a1f147a9.jpg
+130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC 335 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Oliveira × Lopes = فنون قتالية MMA = 2026-12-15 05:01 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.cf9d22e7.jpg
+130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-15 04:58 = https://live-feed.net/snap/13.0E/11059000_7200_H_sid1.thumb.3b7caee6.jpg
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Dolg said: = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = EHF Euro Women: Montenegro W × Romania W = بطولة أوروبا لكرة اليد = 2026-12-14 20:21 = 
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = الأهلي × Asyut Petroleum = الدوري المصري الممتاز = 2026-12-14 20:09 = 
-160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL029 TVN24 GDA = Eutelsat 16D ( 16E ) = 4:2:0 = POL029 TVN24 GDA =  = أخبار = 2026-12-15 14:15 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.9ef2f2e5.jpg
+160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = POL029 TVN24 GDA = Eutelsat 16D ( 16E ) = 4:2:0 = POL029 TVN24 GDA =  = أخبار = 2026-12-15 14:20 = https://live-feed.net/snap/16.0E/10996000_7500_V_sid1.thumb.9ef2f2e5.jpg
 130 11618 V 8450 = 38 31 3C A5 0E 1E 9E CA = POL-058_ch1 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 =  = غير مصنف = 2026-12-15 12:38 = 
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = USA NFL, Week 14, Jacksonville Jaguars vs Pittsburgh Steelers = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Jacksonville Jaguars × Pittsburgh Steelers = كرة قدم أمريكية NFL = 2026-12-15 07:22 = 
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  = الدوري البرتغالي الدرجة الثانية = 2026-12-15 00:10 = 
@@ -17,6 +17,7 @@
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = Liga Portugal 2, Round 14, Feirense vs União de Leiria = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Feirense × União de Leiria = الدوري البرتغالي الدرجة الثانية = 2026-12-12 12:28 = 
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Hot Bird 13B/13C/13E @ 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 =  = ريشة طائرة = 2026-12-12 12:11 = 
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Sivasspor × Fatih Karagümrük S.K. = كرة قدم تركية = 2026-12-12 12:07 = 
+215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Main SAUDI065 (Service Provider) = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) =  = كرة قدم سعودية = 2026-12-15 14:19 = 
 1180 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Telkom 3S ( 118E ) = 4.2.0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:19 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-14 22:38 = 
 70 11123 V 7200 = 14 50 05 69 07 CC EE C1 = Super Saiyan said: = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 494 MAIN = Group C: Barletta × Sorrento = كرة قدم إيطالية = 2026-12-14 22:24 = 
@@ -33,14 +34,13 @@
 305 11094 V 3600 = FD CC AD 76 22 AE 59 29 = Council of Ministers = Arabsat ( 30.5E ) = 4:2:0 = OB-HD1 =  = غير مصنف = 2026-12-14 15:38 = 
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Vanspor FK vs Erokspor = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 = كرة قدم تركية = 2026-12-14 15:30 = 
 216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = ( 21.6E ) = 4:2:0 = Main SAUDI065 = Al-Saqer FC × Al-Zulfi FC = دوري الدرجة الأولى السعودي = 2026-12-14 14:54 = 
-130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:15 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.c4dc6111.jpg
-130 11046 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:15 = https://live-feed.net/snap/13.0E/11046000_4938_H_sid1.thumb.18ac9c78.jpg
-130 11052 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:15 = https://live-feed.net/snap/13.0E/11052000_4938_H_sid1.thumb.45a936a6.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 14:15 = 
+130 11040 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:20 = https://live-feed.net/snap/13.0E/11040000_4938_H_sid1.thumb.05427bef.jpg
+130 11046 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-15 14:20 = https://live-feed.net/snap/13.0E/11046000_4938_H_sid1.thumb.f77602c0.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 0F 1A 35 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-15 14:20 = 
 100 3895 H 3750 = 8C 95 5E 7F 81 D7 CD 25 = 📡⚽️فید سری آ ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 = یوونتوس × مونزا = الدوري الإيطالي = 2026-12-14 22:39 = 
 1000 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = 📡⚽️فید لالیگا اسپانیا🇪🇸 = : Asiasat 100.0°E = 4:2:2 = OVERON 1 = اسپانیول × سلتاویگو = الدوري الإسباني = 2026-12-14 16:33 = 
 30 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 = Eutelsat 3B ( 3E ) = 4:2:0 = QAT_030_1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
 0 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام داخلی قطر🏆🇶🇦 =  = 4:2:0 = QAT 029-ENC-1 = السد × الریان = كأس قطر = 2026-12-14 16:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 14:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 14:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 14:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-15 14:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-15 14:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-15 14:20 = 
