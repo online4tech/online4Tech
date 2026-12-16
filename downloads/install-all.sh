@@ -68,8 +68,11 @@ rm -f /tmp/o4t-channels.tar.gz
 install_pkg "EPG-1.10.0" "$RAW/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.10.0_all.$EXT"
 # 5) Toolkit (الكيت) v1.4.0 - ipk only
 install_pkg "Toolkit-1.4.0" "$RAW/claude-ipk/main/releases/toolkit/enigma2-plugin-extensions-online4techtoolkit_1.4.0_all.ipk"
-# 6) Portal / Control Center (البوابة) v2.9.1 - ipk only
-install_pkg "Portal-2.9.1" "$RAW/webcontrol1/main/dist/enigma2-plugin-extensions-onlinewebcontrol_all.ipk"
+# 6) Portal / WebControl (البوابة) - official installer
+say "تثبيت Portal ..."
+if wget -qO- https://raw.githubusercontent.com/online4tech/webcontrol1/main/install.sh | sh; then
+  echo "[OK] Portal"; OK="$OK Portal"
+else echo "[FAIL] Portal"; FAIL="$FAIL Portal"; fi
 
 say "النتيجة / Result"
 echo "Installed OK:$OK"
