@@ -50,12 +50,20 @@ echo "Backup: $BKDIR"
 
 RAW="https://raw.githubusercontent.com/online4tech"
 
-# 1) Panel 7.5 Gold
-install_pkg "Panel-7.5" "$RAW/Online4Tech-Panel1/main/enigma2-plugin-extensions-online4tech_7.5_all.$EXT"
+# 1) Panel (official installer)
+say "تثبيت Panel ..."
+if wget -q --no-check-certificate -O - https://raw.githubusercontent.com/online4tech/Online4Tech-Panel1/panel-v2/install.sh | sh; then
+  echo "[OK] Panel"; OK="$OK Panel"
+else echo "[FAIL] Panel"; FAIL="$FAIL Panel"; fi
 # 2) Feeds v1.0.44
 install_pkg "Feeds-1.0.44" "$RAW/Online4Tech-Feeds/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.44_all.$EXT"
-# 3) Channels v1.3.2 (hosted base64-encoded)
-install_pkg "Channels-1.3.2" "$RAW/online4Tech/main/downloads/enigma2-plugin-extensions-online4techchannels_1.3.2_all.$EXT.b64" b64
+# 3) Channels v1.4.1 (latest tarball, extracts to /usr/lib/enigma2/...)
+say "تثبيت Channels-1.4.1 ..."
+if dl "$RAW/online4Tech/main/downloads/Online4TechChannels.tar.gz" /tmp/o4t-channels.tar.gz \
+   && tar -xzf /tmp/o4t-channels.tar.gz -C /; then
+  echo "[OK] Channels-1.4.1"; OK="$OK Channels-1.4.1"
+else echo "[FAIL] Channels-1.4.1"; FAIL="$FAIL Channels-1.4.1"; fi
+rm -f /tmp/o4t-channels.tar.gz
 # 4) EPG v1.10.0
 install_pkg "EPG-1.10.0" "$RAW/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.10.0_all.$EXT"
 # 5) Toolkit (الكيت) v1.4.0 - ipk only
