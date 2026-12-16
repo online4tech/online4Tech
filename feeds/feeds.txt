@@ -39,12 +39,12 @@
 1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 14:43 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 14:20 = 
 215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) = Al Bukiryah × Jeddah = Saudi Arabia Division 1 = 2026-12-15 14:19 = 
-70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 07:05 = 
+70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 07:10 = 
 0 11615 H 9600 = 11 5A C1 2C 34 58 A1 2D = Spain - Copa del Rey: =  = 4:2:0 = G22 via 2 = Spain × Copa del Rey = غير مصنف = 2026-12-15 19:53 = 
 0 11635 V 9600 = 11 5A C1 2C 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = E336 Via1 = برشلونة × رئال زاراگوزا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-15 19:16 = 
 130 3966 V 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = BT_SES_20_SDI (SES) = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
 100 12705 H 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Man City v Bradford = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-15 13:35 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 07:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 07:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 07:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 07:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 07:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 07:10 = 
