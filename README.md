@@ -26,6 +26,12 @@
   <a href="https://wa.me/201092978131">💬 تواصل واتساب</a>
   &nbsp;•&nbsp;
   <a href="https://www.facebook.com/ahmad.m.romeh/">📘 فيسبوك</a>
+  &nbsp;•&nbsp;
+  <a href="https://t.me/Online4tech">📡 تيليجرام</a>
+  &nbsp;•&nbsp;
+  <a href="https://sllr.co/online4tech">🛍️ المتجر</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/dreamb0xman">📸 إنستجرام</a>
 </p>
 
 ---
@@ -66,6 +72,12 @@
 أنا **أحمد رميح**، مهتم ومتخصص في أجهزة Enigma2 وخدماتها الفنية. من خلال **Online4Tech**، بسعى لتسهيل وصول المستخدمين لملفات القنوات والباك أب والبلجنات والشروحات، وتقديم محتوى عملي يساعدهم على استخدام أجهزتهم بشكل أفضل.
 
 يسعدني استقبال استفساراتكم وملاحظاتكم واقتراحاتكم لتطوير الموقع والخدمات.
+
+## 🆕 أحدث شغلنا
+
+- 📡 **Online4Tech Feeds** — فيدات ساتلايت لايف بمفاتيح BISS لأجهزة Enigma2، بتتحدث باستمرار.
+- 🧩 **أحدث البلجنات** — كل بلجن جديد بصورته وأمر التثبيت: https://online4tech.github.io/online4Tech/plugins.html#latest-plugins
+- 🌐 **الموقع** — التحميلات والشروحات وصور الأنظمة: https://online4tech.github.io/online4Tech/
 
 ## 📲 تواصل مع أحمد رميح
 
