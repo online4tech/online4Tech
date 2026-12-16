@@ -44,6 +44,7 @@
 130 10829 V 7200 = 01 19 F9 13 1D E3 7F 7F = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = غير مصنف = 2026-12-15 15:51 = 
 130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = IMG 2 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-15 03:31 = https://live-feed.net/snap/13.0E/11067000_7200_H_sid1.thumb.26270073.jpg
 260 11094 V 3600 = DE DF AF 6C C0 FE 03 C1 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 | HD = OB-HD1 =  = غير مصنف = 2026-12-16 18:11 = 
+130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = Copa del Rey, Round of 32, CD Castellón vs Albacete Balompié = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A_ B = CD Castellón × Albacete Balompié = كرة قدم إسبانية = 2026-12-16 17:45 = 
 215 11007 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) =  = unname =  = دوري روشن السعودي = 2026-12-16 17:25 = 
 216 11007 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) =  = unname =  = Saudi Arabia Division 1 = 2026-12-16 15:55 = 
 30 11578 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = SAU-0165 =  = دوري روشن السعودي = 2026-12-16 15:12 = 
@@ -67,15 +68,15 @@
 130 11083 H 7200 = NO KEY = Champions Hockey League , Frölunda HC vs Kölner Haie = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-GER-KOL-FHC = Frölunda HC × Kölner Haie = Champions Hockey League = 2026-12-15 18:02 = 
 160 11125 H 7200 = 22 F6 1A 32 C7 EB 19 CB = VASAS-LPSC = Eutelsat 16D ( 16E ) = 4:2:0 = VASAS-LPSC = Champions League Women: Vasas W × Levallois Paris SC W = دوري أبطال أوروبا = 2026-12-15 17:58 = 
 130 10814 H 7200 = D1 21 5E 50 84 FF DA 5D = Champions Hockey League, Skellefteå AIK vs Fribourg-Gottéron = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-SWE-SKE-FRI = Skellefteå AIK × Fribourg-Gottéron = Champions Hockey League = 2026-12-15 17:57 = 
-70 10763 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  = غير مصنف = 2026-12-16 17:45 = https://live-feed.net/snap/7.0E/10763000_30000_H_sid1.thumb.1ff3497a.jpg
-130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:45 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.80c3ebdd.jpg
-130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:45 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.cb6f1591.jpg
-130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:45 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.51deebdd.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 17:45 = 
+70 10763 H 30000 = D8 94 67 D3 92 39 82 4D = NHL Service-1 = Eutelsat 7C ( 7E ) = 4:2:0 = NHL Service-1 =  = غير مصنف = 2026-12-16 17:50 = https://live-feed.net/snap/7.0E/10763000_30000_H_sid1.thumb.1ff3497a.jpg
+130 11039 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 1 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 1 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:50 = https://live-feed.net/snap/13.0E/11039000_4938_H_sid1.thumb.80c3ebdd.jpg
+130 11045 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 2 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 2 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:50 = https://live-feed.net/snap/13.0E/11045000_4938_H_sid1.thumb.cb6f1591.jpg
+130 11051 H 4938 = 74 86 84 7E B1 7F D2 02 = EBU 3 ENC = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-16 17:50 = https://live-feed.net/snap/13.0E/11051000_4938_H_sid1.thumb.51deebdd.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 17:50 = 
 215 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام بین قاره‌ای فیفا🌍🏆 = Eutelsat 21B ( 21.5E ) = 4:2:0 = QAT036 BACKUP = پاری‌سن ژرمن × ماملودی سانداونز = نهائي كأس = 2026-12-16 13:04 = 
 160 11666 H 6666 = A4 06 42 EC 0D 41 75 C3 = 📡⚽️فید فینال جام بین قاره‌ای فیفا🌍🏆 = Eutelsat 16D ( 16E ) = 4:2:0 = WDL Doha WF = پاری‌سن ژرمن × ماملودی سانداونز = نهائي كأس = 2026-12-16 13:04 = 
 30 11152 H 7200 = D5 E7 82 3E CE 96 4D B1 = 📡⚽️فید فینال جام بین قاره‌ای فیفا🌍🏆 = Eutelsat 3B ( 3E ) = 4:2:0 = Qat037 Main = پاری‌سن ژرمن × ماملودی سانداونز = نهائي كأس = 2026-12-16 13:04 = 
 0 11615 H 9600 = 11 5A C1 2C 34 58 A1 2D = Spain - Copa del Rey: =  = 4:2:0 = G22 via 2 = Spain × Copa del Rey = غير مصنف = 2026-12-15 19:53 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 17:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 17:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 17:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 17:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 17:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 17:50 = 
