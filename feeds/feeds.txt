@@ -1,8 +1,6 @@
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-16 20:04 = 
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Croatia × France = بطولة أوروبا لكرة اليد = 2026-12-16 22:21 = https://live-feed.net/snap/13.0E/10820000_7200_V_sid1.thumb.0d133a52.jpg
 130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = English League Cup - Quarter Final = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = كريستال بالاس × سندرلاند = English League Cup = 2026-12-16 22:21 = https://live-feed.net/snap/13.0E/12698000_7120_H_sid1.thumb.7666ce8d.jpg
-130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = بايرن ميونخ × برشلونة = دوري أبطال أوروبا = 2026-12-16 21:20 = https://live-feed.net/snap/13.0E/11695000_7200_H_sid1.thumb.05aab4ec.jpg
-130 11685 H 7199 = BE 16 20 F4 26 BE 12 F6 = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 = روما × ريال مدريد = دوري أبطال أوروبا = 2026-12-16 21:19 = https://live-feed.net/snap/13.0E/11686000_7200_H_sid1.thumb.f2933ba8.jpg
 130 11630 H 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup (Copa del Rey) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = جيرونا × ديبورتيفو ألافيس = Spanish Cup (Copa del Rey) = 2026-12-16 21:10 = 
 130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = Copa del Rey, Round of 32, CD Castellón vs Albacete Balompié = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A_ B = CD Castellón × Albacete Balompié = كرة قدم إسبانية = 2026-12-16 20:01 = 
 130 10829 V 7200 = FF 91 D0 60 12 1E 37 67 = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = بطولة أوروبا لكرة اليد = 2026-12-16 19:39 = https://live-feed.net/snap/13.0E/10830000_7200_V_sid1.thumb.25837000.jpg
@@ -10,6 +8,8 @@
 160 12523 H 9600 = 51 2C 43 C0 12 EA 12 0E = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = E306 COPA_RAYOMA = Rayo Majadahonda × أوساسونا = Spanish Cup, Copa del Rey = 2026-12-16 23:12 = 
 160 12536 H 9600 = 31 31 20 82 26 52 13 8B = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G19 BU 2 = Arosa × أتلتيكو مدريد = Copa Del Rey = 2026-12-16 22:54 = 
 130 10865 H 7200 = E7 C9 F3 A3 A2 D6 41 B9 = YSM-012 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Eurocup: Jerusalem × San Pablo Burgos = غير مصنف = 2026-12-16 22:23 = 
+130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = بايرن ميونخ × برشلونة = دوري أبطال أوروبا = 2026-12-16 21:20 = 
+130 11685 H 7199 = BE 16 20 F4 26 BE 12 F6 = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 = روما × ريال مدريد = دوري أبطال أوروبا = 2026-12-16 21:19 = 
 100 10727 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN = CS Marítimo × Lusitânia Lourosa = كرة قدم برتغالية = 2026-12-16 21:10 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 21:09 = 
 160 11188 H 9600 = A2 13 44 F9 23 23 32 78 = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = CD Mirandés × Deportivo de La Coruña = Spanish Cup, Copa del Rey = 2026-12-16 21:00 = 
@@ -23,7 +23,6 @@
 130 11186 V 9875 = 12 09 18 33 5B BB 3D 53 = DNK83_M4_enc1_main = HotBird 13F/13G ( 13E ) = 4:2:2 = DNK83_M4_enc1_main = League phase: Koge W × SL Benfica W = غير مصنف = 2026-12-16 15:56 = https://live-feed.net/snap/13.0E/11188000_9875_V_sid1.thumb.20d983fe.jpg
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-16 00:25 = 
 160 12592 H 7200 = EE BB 20 C9 26 12 A5 DD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) =  = E-228 Main =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-16 23:53 = 
-130 12707 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = TKS.TRT.M17 - A = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A =  = غير مصنف = 2026-12-16 23:45 = https://live-feed.net/snap/13.0E/12707000_7200_H_sid1.thumb.d7cca1c3.jpg
 130 12688 H 7200 = 26 AB BA 8B 16 12 20 48 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 3 = إنتر ميلان × آرسنال = دوري أبطال أوروبا = 2026-12-16 23:38 = 
 130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = Eurojackpot KNVB Beker - KNVB Dutch Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = PSV × SBV Vitesse = Eurojackpot KNVB Beker = 2026-12-16 23:22 = 
 160 12511 H 9600 = 50 A1 C1 B2 34 11 5A 9F = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = E357 S.AND-VALEN = Sant Andreu × فالنسيا = Copa Del Rey = 2026-12-16 23:07 = 
@@ -80,10 +79,9 @@
 1005 4146 H 7200 = NO KEY = ASEAN Club Championship, BORNEO VS RATCHABURI FC = AsiaSat 5 ( 100.5E ) = 4:2:0 = SHOPEE CUP BORNEO VS RATCHABURI FC = BORNEO × RATCHABURI FC = ASEAN Club Championship, BORNEO VS RATCHABURI FC = 2026-12-16 10:28 = 
 830 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = TATA IPL Auction 2027 = ( 83E ) = 4:2:0 = CLEAN FEED =  = كريكيت = 2026-12-16 09:42 = 
 1005 3971 V 15000 = NO KEY = ABB FIA Formula E World Championship = AsiaSat 5 ( 100.5E ) = 4:2:0 = FOME_AS5_1080p =  = ABB FIA Formula E World Championship = 2026-12-16 09:23 = 
-130 11609 V 8460 = AF 8C 8C C7 B9 D1 C8 52 = POL-040-POLSAT = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  = غير مصنف = 2026-12-16 23:45 = https://live-feed.net/snap/13.0E/11609000_8460_V_sid1.thumb.94996a18.jpg
-130 12602 V 7200 = 04 7A DF 5D 5F AA 01 0A = Medialink CRO-025/1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-025/1 =  = غير مصنف = 2026-12-16 23:45 = https://live-feed.net/snap/13.0E/12602000_7200_V_sid1.thumb.999f6ca8.jpg
-130 12679 H 7200 = 16 12 20 48 26 AB CD 9E = B 191 DGI = HotBird 13F/13G ( 13E ) = 4:2:0 = B 191 DGI =  = غير مصنف = 2026-12-16 23:45 = https://live-feed.net/snap/13.0E/12679000_7200_H_sid191.thumb.39db7c62.jpg
-70 11778 H 30000 = CA 11 FE D9 0C 11 1A 37 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 23:45 = 
+130 11609 V 8460 = AF 8C 8C C7 B9 D1 C8 52 = POL-040-POLSAT = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  = غير مصنف = 2026-12-16 23:50 = https://live-feed.net/snap/13.0E/11609000_8460_V_sid1.thumb.94996a18.jpg
+130 12602 V 7200 = 04 7A DF 5D 5F AA 01 0A = Medialink CRO-025/1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-025/1 =  = غير مصنف = 2026-12-16 23:50 = https://live-feed.net/snap/13.0E/12602000_7200_V_sid1.thumb.999f6ca8.jpg
+70 11778 H 30000 = CA 11 FE D9 0C 11 1A 37 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 23:50 = 
 130 12512 H 9600 = 50 A1 C1 B2 34 11 5A 9F = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = E357 = سن آندرو × والنسیا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-16 21:44 = 
 100 12706 H 7120 = 53 11 AD 11 DC 32 52 60 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Liverpool v Bournemouth = ليفربول × بورنموث = EFL Cup = 2026-12-16 21:34 = 
 1005 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = 📡⚽️فید جام EFL Carabao Cup انگلیس 🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = ساندرلند × کریستال پالاس = جام EFL Carabao Cup انگلیس 🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-16 20:55 = 
@@ -91,6 +89,7 @@
 160 11173 H 4938 = E5 80 40 A5 1C 4E ED 57 = 📊 4:2:0 | 10.22 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = MNE-001 main =  = غير مصنف = 2026-12-16 20:43 = 
 160 11655 H 9600 = 12 C7 15 EE 36 54 31 BB = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = Eutelsat 16D ( 16E ) = 4:2:0 = A1Pro Via1 = ردیس × رئال سوسیداد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-16 19:44 = 
 0 11187 H 9600 = A2 13 44 F9 23 23 32 78 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 1 = اتلتیکو دِ مادرید × آروسا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-16 19:35 = 
+130 12707 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📊 4:2:0 | 13.63 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A =  = غير مصنف = 2026-12-16 19:04 = 
 0 11685 H 7200 = BE 16 20 F4 26 BE 12 F6 = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 1 = رئال مادرید🇪🇸 × 🇮🇹آ اس رُم = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-16 19:00 = 
 0 11695 H 7200 = 12 AB CD 8A 26 16 20 5C = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 2 = اینترمیلان🇮🇹 × 🏴󠁧󠁢󠁥󠁮󠁧󠁿آرسنال = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-16 18:55 = 
 130 12552 H 7200 = 16 12 CA F2 BA 20 26 00 = 🏀 = HotBird 13F/13G ( 13E ) = 4:2:0 = *unnamed-1* =  = غير مصنف = 2026-12-16 18:49 = 
@@ -98,6 +97,6 @@
 31 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = WDL Doha WF = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 160 10998 V 10000 = 77 93 52 5C 99 08 86 27 = 📊 4:2:0 | 21.10 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = POL022 TVN24 WAW p1 ASI =  = أخبار = 2026-12-16 18:31 = 
 0 10857 H 7200 = 26 CA FE EE 16 20 12 48 = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 6 = پاری‌سن ژرمن🇫🇷 × 🇮🇹یوونتوس = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-16 17:17 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 23:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 23:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 23:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 23:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 23:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 23:50 = 
