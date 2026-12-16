@@ -57,20 +57,17 @@ if wget -q --no-check-certificate -O - https://raw.githubusercontent.com/online4
 else echo "[FAIL] Panel"; FAIL="$FAIL Panel"; fi
 # 2) Feeds v1.0.44
 install_pkg "Feeds-1.0.44" "$RAW/Online4Tech-Feeds/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.44_all.$EXT"
-# 3) Channels v1.4.1 (latest tarball, extracts to /usr/lib/enigma2/...)
-say "تثبيت Channels-1.4.1 ..."
-if dl "$RAW/online4Tech/main/downloads/Online4TechChannels.tar.gz" /tmp/o4t-channels.tar.gz \
-   && tar -xzf /tmp/o4t-channels.tar.gz -C /; then
-  echo "[OK] Channels-1.4.1"; OK="$OK Channels-1.4.1"
-else echo "[FAIL] Channels-1.4.1"; FAIL="$FAIL Channels-1.4.1"; fi
-rm -f /tmp/o4t-channels.tar.gz
+# 3) Channels v1.3.2 CLEAN (hosted base64-encoded; v1.4.1 held - sources unclean)
+install_pkg "Channels-1.3.2" "$RAW/online4Tech/main/downloads/enigma2-plugin-extensions-online4techchannels_1.3.2_all.$EXT.b64" b64
 # 4) EPG v1.10.0
 install_pkg "EPG-1.10.0" "$RAW/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.10.0_all.$EXT"
 # 5) Toolkit (الكيت) v1.4.0 - ipk only
 install_pkg "Toolkit-1.4.0" "$RAW/claude-ipk/main/releases/toolkit/enigma2-plugin-extensions-online4techtoolkit_1.4.0_all.ipk"
-# 6) Portal / WebControl (البوابة) - official installer
+# 6) Portal / WebControl (البوابة)
 say "تثبيت Portal ..."
-if wget -qO- https://raw.githubusercontent.com/online4tech/webcontrol1/main/install.sh | sh; then
+if [ "$EXT" = "deb" ]; then
+  install_pkg "Portal" "$RAW/webcontrol1/main/dist/enigma2-plugin-extensions-onlinewebcontrol_all.deb"
+elif opkg install --force-reinstall https://raw.githubusercontent.com/online4tech/webcontrol1/main/dist/enigma2-plugin-extensions-onlinewebcontrol_all.ipk; then
   echo "[OK] Portal"; OK="$OK Portal"
 else echo "[FAIL] Portal"; FAIL="$FAIL Portal"; fi
 
