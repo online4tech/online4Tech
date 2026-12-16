@@ -9,9 +9,9 @@
 130 11087 V 7200 = 13 11 AA CE CC 20 23 0F = E115 G65 Via 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = Eurocup: Manresa × Bahcesehir Kol. = غير مصنف = 2026-12-15 19:54 = 
 130 11634 V 9600 = 11 5A C1 2C 34 58 A1 2D = E336 Via 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = E336 Via 1 = Copa del Rey: Zaragoza × برشلونة = كرة قدم إسبانية = 2026-12-15 19:49 = 
 130 11603 H 9600 = 11 5A C1 2C 34 58 A1 2D = G22 via 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = G22 via 1 = Copa del Rey: Zaragoza × برشلونة = كرة قدم إسبانية = 2026-12-15 19:16 = 
+130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-16 11:40 = 
 1005 4007 H 7200 = 21 21 BC FE 35 63 A5 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = PHTTSC-001-1 =  = غير مصنف = 2026-12-16 10:54 = 
 1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASEAN Club Championship, Công An Hồ Chí Minh City vs Kuching City = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = Công An Hồ Chí Minh City × Kuching City = ASEAN Club Championship = 2026-12-16 10:39 = 
-130 11058 H 7200 = 72 4C 9D 5B B4 35 61 4A = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-16 10:10 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-16 00:27 = 
 160 12593 H 7200 = FF 56 12 67 51 CC BB D8 = Medialink CRO-025/1 = Eutelsat 16D ( 16E ) = 4:2:0 = Medialink CRO-025/1 = Champions League: Reggiana × Unicaja = دوري أبطال أوروبا = 2026-12-15 21:30 = 
 1005 3966 V 7119 = 12 43 CC 21 DC 24 11 11 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_20_SDI (SES) = مانشستر سيتي × Bradford City = كرة قدم بريطانية = 2026-12-15 21:21 = 
@@ -27,6 +27,7 @@
 130 10829 V 7200 = 01 19 F9 13 1D E3 7F 7F = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = غير مصنف = 2026-12-15 15:51 = 
 160 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:37 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD = كريستال پالاس × منچستر يونايتد = كرة قدم بريطانية = 2026-12-13 22:20 = 
+30 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = CLEAN FEED =  = غير مصنف = 2026-12-16 11:12 = 
 1005 4146 H 7200 = NO KEY = ASEAN Club Championship, BORNEO VS RATCHABURI FC = AsiaSat 5 ( 100.5E ) = 4:2:0 = SHOPEE CUP BORNEO VS RATCHABURI FC = BORNEO × RATCHABURI FC = ASEAN Club Championship, BORNEO VS RATCHABURI FC = 2026-12-16 10:28 = 
 830 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = TATA IPL Auction 2027 = ( 83E ) = 4:2:0 = CLEAN FEED =  = كريكيت = 2026-12-16 09:42 = 
 1005 3971 V 15000 = NO KEY = ABB FIA Formula E World Championship = AsiaSat 5 ( 100.5E ) = 4:2:0 = FOME_AS5_1080p =  = ABB FIA Formula E World Championship = 2026-12-16 09:23 = 
@@ -44,11 +45,11 @@
 1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 14:43 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 14:20 = 
 215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) = Al Bukiryah × Jeddah = Saudi Arabia Division 1 = 2026-12-15 14:19 = 
-70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 10:30 = 
+70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 10:35 = 
 0 11615 H 9600 = 11 5A C1 2C 34 58 A1 2D = Spain - Copa del Rey: =  = 4:2:0 = G22 via 2 = Spain × Copa del Rey = غير مصنف = 2026-12-15 19:53 = 
 0 11635 V 9600 = 11 5A C1 2C 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = E336 Via1 = برشلونة × رئال زاراگوزا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-15 19:16 = 
 130 3966 V 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = BT_SES_20_SDI (SES) = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
 100 12705 H 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Man City v Bradford = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 10:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 10:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 10:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 10:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 10:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 10:35 = 
