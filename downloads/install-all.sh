@@ -57,8 +57,8 @@ if wget -q --no-check-certificate -O - https://raw.githubusercontent.com/online4
 else echo "[FAIL] Panel"; FAIL="$FAIL Panel"; fi
 # 2) Feeds v1.0.44
 install_pkg "Feeds-1.0.44" "$RAW/Online4Tech-Feeds/main/downloads/enigma2-plugin-extensions-online4techfeeds_1.0.44_all.$EXT"
-# 3) Channels v1.3.2 CLEAN (hosted base64-encoded; v1.4.1 held - sources unclean)
-install_pkg "Channels-1.3.2" "$RAW/online4Tech/main/downloads/enigma2-plugin-extensions-online4techchannels_1.3.2_all.$EXT.b64" b64
+# 3) Channels v1.4.1 CLEAN (hosted base64-encoded; 11 lists cleaned, zero rescan)
+install_pkg "Channels-1.4.1" "$RAW/online4Tech/main/downloads/enigma2-plugin-extensions-online4techchannels_1.4.1_all.$EXT.b64" b64
 # 4) EPG v1.10.0
 install_pkg "EPG-1.10.0" "$RAW/online4Tech/main/Online4TechEPG/dist/enigma2-plugin-extensions-online4techepg_1.10.0_all.$EXT"
 # 5) Toolkit (الكيت) v1.4.0 - ipk only
