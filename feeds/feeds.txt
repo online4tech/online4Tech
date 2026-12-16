@@ -25,6 +25,7 @@
 130 10829 V 7200 = 01 19 F9 13 1D E3 7F 7F = POL 142 Interview Feed = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed =  = غير مصنف = 2026-12-15 15:51 = 
 160 11180 H 7200 = 36 8B 5F 20 83 65 55 3D = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 13:37 = 
 31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = 3.1E = ( 3.1E ) = 4:2:0 = beIN SPORTS HD = كريستال پالاس × منچستر يونايتد = كرة قدم بريطانية = 2026-12-13 22:20 = 
+1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASEAN Club Championship = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) =  = ASEAN Club Championship = 2026-12-16 09:09 = 
 280 12690 V 7200 = NO KEY = 28E = ( 28E ) =  = E340 MAIN = Copa del Rey: Zaragoza × برشلونة = غير مصنف = 2026-12-15 22:04 = 
 130 11608 V 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Club World Championship: Volei Renata (Bra) × Ziraat Bankasi (Tur) = كرة طائرة = 2026-12-15 20:38 = 
 305 11125 H 3750 = 01 23 45 69 67 89 01 F1 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = SNG MK2 =  = كرة سلة = 2026-12-15 19:21 = 
@@ -39,12 +40,12 @@
 1005 3860 V 30000 = 36 8B 5F 20 83 65 55 3D = 2026 Dakar Rally (Saudi Arabia) = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi01 =  = رياضة محركات = 2026-12-15 14:43 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A (TEC CON) = ضمك × Al Raed = Saudi Arabia Division 1 = 2026-12-15 14:20 = 
 215 10987 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 15 = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 (Service Provider) = Al Bukiryah × Jeddah = Saudi Arabia Division 1 = 2026-12-15 14:19 = 
-70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 09:05 = 
+70 11778 H 30000 = CA 11 FE D9 0C 10 1A 36 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-16 09:10 = 
 0 11615 H 9600 = 11 5A C1 2C 34 58 A1 2D = Spain - Copa del Rey: =  = 4:2:0 = G22 via 2 = Spain × Copa del Rey = غير مصنف = 2026-12-15 19:53 = 
 0 11635 V 9600 = 11 5A C1 2C 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = E336 Via1 = برشلونة × رئال زاراگوزا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-15 19:16 = 
 130 3966 V 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = BT_SES_20_SDI (SES) = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
 100 12705 H 7120 = 12 43 CC 21 DC 24 11 11 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Man City v Bradford = منچسترسیتی × بردفورد = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-15 17:32 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-15 13:35 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 09:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 09:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 09:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-16 09:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-16 09:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-16 09:10 = 
