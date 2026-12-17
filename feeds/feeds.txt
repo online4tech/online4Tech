@@ -24,6 +24,7 @@
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-15 17:20 = 
+216 11689 H 7200 = A1 B2 20 73 26 C3 D4 BD = UAE-Qatar Super Shield = ( 21.6E ) = 4:2:0 = QAT_039 M_ = Al Ain FC × Al Sadd SC = كرة قدم الشرق الأوسط = 2026-12-17 17:53 = 
 255 11133 V 4400 = 14 63 78 EF 74 73 69 50 = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al Ain FC × Al Sadd SC = كرة قدم الشرق الأوسط = 2026-12-17 17:48 = 
 3590 11462 V 11243 = AB CD F3 6B 11 17 12 3A = 1W = ( 1W ) = HD = NL2Sat KNVB MAIN | 2SAT EUROPE =  = DUTCH CUP = 2026-12-17 17:48 = 
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-17 17:45 = 
@@ -77,6 +78,6 @@
 130 10800 H 7200 = 15 44 FF 58 45 A1 2C 12 = 🏀 = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Utena =  = غير مصنف = 2026-12-16 18:49 = 
 31 10987 H 7500 = 25 6B FA 8A CD 57 4A 6E = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = beIN SPORTS = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 31 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = WDL Doha WF = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 17:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 17:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 17:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 17:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 17:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 17:55 = 
