@@ -3,6 +3,7 @@
 130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = Copa del Rey, Round of 32, CD Castellón vs Albacete Balompié = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A_ B = CD Castellón × Albacete Balompié = كرة قدم إسبانية = 2026-12-16 20:01 = 
 130 11630 H 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup (Copa del Rey) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = جيرونا × ديبورتيفو ألافيس = Spanish Cup (Copa del Rey) = 2026-12-16 19:57 = 
 130 10809 H 7200 = 20 A0 81 41 FF F2 BE AF = PAOK VS PAO = HotBird 13F/13G ( 13E ) = 4:2:0 = PAOK VS PAO = Super League: PAOK × Panathinaikos = كرة قدم يونانية/قبرصية = 2026-12-16 18:49 = 
+1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = TP : 4146 H 7200 = AsiaSat 5 ( 100.5E ) = 4:2:0 = DSNG1-1(Main) = ASEAN Club Championship (PKR Svay Rieng × Lion City Sailors) = ASEAN Club Championship, BORNEO VS RATCHABURI FC = 2026-12-17 09:52 = 
 130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = Eurojackpot KNVB Beker - KNVB Dutch Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = PSV × SBV Vitesse = Eurojackpot KNVB Beker = 2026-12-17 03:05 = 
 130 11058 H 7200 = AA 8A C2 F6 58 D2 D8 02 = Dutch Cup (KNVB Beker) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = GVVV × Feyenoord = Knvb Cup = 2026-12-17 03:04 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-17 02:00 = 
@@ -32,7 +33,6 @@
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-15 17:20 = 
-1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = TP : 4146 H 7200 = AsiaSat 5 ( 100.5E ) = 4:2:0 = DSNG1-1(Main) = ASEAN Club Championship (PKR Svay Rieng × Lion City Sailors) = ASEAN Club Championship, BORNEO VS RATCHABURI FC = 2026-12-17 08:22 = 
 3592 11475 V 11245 = AB CD F3 6B 18 16 12 40 = NL2Sat KNVB M = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = NL2Sat KNVB M = KNVB Beker: Hoek × AZ Alkmaar = كرة قدم هولندية = 2026-12-16 22:46 = 
 160 12638 V 7200 = NO KEY = Provider: Net 1 = Eutelsat 16D ( 16E ) = 4:2:0 = ITA81 =  = Eurocup Men,Group B,Round 10 = 2026-12-16 22:41 = 
 130 11081 H 7200 = NO KEY = FTA = HotBird 13F/13G ( 13E ) = 4:2:0 = D-312 Path 1 = Champions League Women: Suhl W × Budowlani Lodz W = دوري أبطال أوروبا = 2026-12-16 22:26 = 
@@ -68,7 +68,7 @@
 1005 4007 H 7200 = 21 21 BC FE 35 63 A5 3D = ASEAN Club Championship, Manila Digger FC vs Buriram United = AsiaSat 5 ( 100.5E ) = 4:2:0 = PHTTSC-001-1 = Manila Digger FC × Buriram United = ASEAN Club Championship = 2026-12-16 09:24 = 
 1005 3971 V 15000 = NO KEY = ABB FIA Formula E World Championship = AsiaSat 5 ( 100.5E ) = 4:2:0 = FOME_AS5_1080p =  = ABB FIA Formula E World Championship = 2026-12-16 09:23 = 
 1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASEAN Club Championship, Công An Hồ Chí Minh City vs Kuching City = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = Công An Hồ Chí Minh City × Kuching City = ASEAN Club Championship = 2026-12-16 09:09 = 
-70 11778 H 30000 = CA 11 FE D9 0C 11 1A 37 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-17 08:30 = 
+70 11778 H 30000 = CA 11 FE D9 0C 11 1A 37 = 1 = Eutelsat 7C ( 7E ) =  = 1 =  = غير مصنف = 2026-12-17 08:35 = 
 130 12512 H 9600 = 50 A1 C1 B2 34 11 5A 9F = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = HotBird 13F/13G ( 13E ) = 4:2:0 = E357 = سن آندرو × والنسیا = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-16 21:44 = 
 100 12706 H 7120 = 53 11 AD 11 DC 32 52 60 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = Eutelsat 10B ( 10E ) = 4:2:0 = Pitch Carabao Liverpool v Bournemouth = ليفربول × بورنموث = EFL Cup = 2026-12-16 21:34 = 
 1005 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = 📡⚽️فید جام EFL Carabao Cup انگلیس 🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = ساندرلند × کریستال پالاس = جام EFL Carabao Cup انگلیس 🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-16 20:55 = 
@@ -84,6 +84,6 @@
 31 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = WDL Doha WF = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 160 10998 V 10000 = 77 93 52 5C 99 08 86 27 = 📊 4:2:0 | 21.10 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = POL022 TVN24 WAW p1 ASI =  = أخبار = 2026-12-16 18:31 = 
 0 10857 H 7200 = 26 CA FE EE 16 20 12 48 = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 6 = پاری‌سن ژرمن🇫🇷 × 🇮🇹یوونتوس = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-16 17:17 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 08:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 08:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 08:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 08:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 08:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 08:35 = 
