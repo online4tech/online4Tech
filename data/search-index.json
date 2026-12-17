@@ -5155,6 +5155,14 @@
     "type": "Page"
   },
   {
+    "title": "LukaTV v1.0.4 — مشغّل اشتراكات IPTV",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "MagicPanelMax",
     "description": "تحميل وتثبيت MagicPanelMax لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/magicpanelmax/index.html",
