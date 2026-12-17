@@ -31,6 +31,7 @@
 420 12679 V 10000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Fleetwood v Everton Backup =  = غير مصنف = 2026-12-17 19:26 = 
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-17 19:18 = 
 31 11462 V 11243 = AB CD F3 6B 11 17 12 3A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Eutelsat 3C ( 3.1E ) = HD =  =  = الدوري الهولندي = 2026-12-17 19:18 = 
+160 11186 H 9600 = 31 31 20 82 26 52 13 8B = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = E306 COPA_GRANAD = Granada × Athletic Club = Spanish Cup, Copa del Rey = 2026-12-17 19:17 = 
 130 11074 V 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BUL007 M35 Main (TV1) =  = غير مصنف = 2026-12-17 19:15 = 
 130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = بايرن ميونخ × برشلونة = دوري أبطال أوروبا = 2026-12-17 19:15 = 
 130 11652 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = UKI-027 - 1 M33 (INA TV) =  = غير مصنف = 2026-12-17 19:13 = 
@@ -39,7 +40,6 @@
 130 11602 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = DNK-83 M26_MAIN_enc1 (CM5000e) =  = غير مصنف = 2026-12-17 19:12 = 
 130 11590 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = F489 M25 FED A M =  = غير مصنف = 2026-12-17 19:11 = 
 160 11133 H 7199 = C2 A5 C1 28 34 58 A1 2D = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 2 = Real Ávila × ريال مدريد = Copa Del Rey = 2026-12-17 19:04 = 
-160 11188 H 9600 = A2 13 44 F9 23 23 32 78 = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = CD Mirandés × Deportivo de La Coruña = Spanish Cup, Copa del Rey = 2026-12-17 19:03 = 
 305 11596 H 3500 = A2 26 DF A7 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 =  = كرة قدم الشرق الأوسط = 2026-12-17 19:01 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = F419_MAIN = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN =  = غير مصنف = 2026-12-17 19:00 = 
 255 11133 V 4400 = 14 63 78 EF 74 73 69 50 = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al Ain FC × Al Sadd SC = كرة قدم الشرق الأوسط = 2026-12-17 17:48 = 
@@ -81,6 +81,6 @@
 160 12604 V 7610 = 67 3D 5B FF 08 AD F2 A7 = Provider: DSNG 5 = Eutelsat 16D ( 16E ) = 4:2:0 = ROU-031-1 =  = CEV Cup Women,1/16 Finals,1st Match = 2026-12-16 19:26 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 19:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 19:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 19:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 19:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 19:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 19:20 = 
