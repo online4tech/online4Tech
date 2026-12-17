@@ -33,6 +33,8 @@
 160 12536 H 9600 = 34 AA A2 80 13 23 32 68 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E330 Main =  = غير مصنف = 2026-12-17 20:53 = 
 160 11133 H 7199 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 2 =  = غير مصنف = 2026-12-17 20:34 = 
 30 11596 H 3500 = A2 26 DF A7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-17 20:31 = 
+130 11068 H 7199 = 27 ED 53 67 44 E4 11 39 = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = Hapoel-ZalgirisB =  = Euroleague = 2026-12-17 20:09 = 
+130 12553 H 7199 = 17 12 20 49 26 FA CA EA = Taça de Portugal = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-17 20:08 = 
 130 11095 H 14398 = BA DA 25 B9 87 DA FA 5B = UEFA Conference League = HotBird 13F/13G ( 13E ) = 4:2:2 = F503/7.4/MONACO/MAIN = موناكو × Lincoln Red Imps = UEFA Conference League = 2026-12-17 19:58 = 
 1005 3860 V 30000 = 26 2A 3C 8C 15 67 AA 26 = Spanish Cup, Copa del Rey, Cadiz CF vs. Gijon = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi09_GNVE = Cadiz CF × Gijon = Spanish Cup, Copa del Rey = 2026-12-17 19:48 = 
 1005 3888 V 9875 = 34 AA A2 80 13 23 32 68 = Spanish Cup, Copa del Rey, FC Andorra vs CD Tenerife = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi03 = FC Andorra × CD Tenerife = Spanish Cup, Copa del Rey = 2026-12-17 19:45 = 
@@ -80,6 +82,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 20:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 20:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 20:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 20:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 20:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 20:10 = 
