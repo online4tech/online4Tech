@@ -1,7 +1,5 @@
 160 11186 H 9600 = 31 31 20 82 26 52 13 8B = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E306 COPA_GRANAD = Granada × Athletic Club = Spanish Cup, Copa del Rey = 2026-12-17 20:47 = 
 130 11675 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = Club World Championship: Ziraat Bankasi (Tur) × Sirjan (Irn) = كرة طائرة = 2026-12-17 18:04 = 
-160 11175 H 9600 = 26 2A 3C 8C 15 67 AA 26 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = M3SATCOM FEED MAIN = Copa del Rey: Cadiz CF × Gijon = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 20:58 = 
-160 12536 H 9600 = 34 AA A2 80 13 23 32 68 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E330 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 20:53 = 
 130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = بايرن ميونخ × برشلونة = دوري أبطال أوروبا = 2026-12-17 20:45 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-17 20:30 = 
 160 11162 H 9600 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 20:25 = 
@@ -31,9 +29,11 @@
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-15 17:20 = 
+160 11175 H 9600 = 26 2A 3C 8C 15 67 AA 26 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = M3SATCOM FEED MAIN = Copa del Rey: Cadiz CF × Gijon = غير مصنف = 2026-12-17 20:58 = 
+160 12536 H 9600 = 34 AA A2 80 13 23 32 68 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E330 Main =  = غير مصنف = 2026-12-17 20:53 = 
 160 11133 H 7199 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 2 =  = غير مصنف = 2026-12-17 20:34 = 
 30 11596 H 3500 = A2 26 DF A7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-17 20:31 = 
-130 11095 H 14398 = BA DA 25 B9 87 DA FA 5B = F503/7.4/MONACO/MAIN = HotBird 13F/13G ( 13E ) = 4:2:2 = F503/7.4/MONACO/MAIN =  = غير مصنف = 2026-12-17 19:58 = 
+130 11095 H 14398 = BA DA 25 B9 87 DA FA 5B = UEFA Conference League = HotBird 13F/13G ( 13E ) = 4:2:2 = F503/7.4/MONACO/MAIN = موناكو × Lincoln Red Imps = UEFA Conference League = 2026-12-17 19:58 = 
 1005 3860 V 30000 = 26 2A 3C 8C 15 67 AA 26 = Spanish Cup, Copa del Rey, Cadiz CF vs. Gijon = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi09_GNVE = Cadiz CF × Gijon = Spanish Cup, Copa del Rey = 2026-12-17 19:48 = 
 1005 3888 V 9875 = 34 AA A2 80 13 23 32 68 = Spanish Cup, Copa del Rey, FC Andorra vs CD Tenerife = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi03 = FC Andorra × CD Tenerife = Spanish Cup, Copa del Rey = 2026-12-17 19:45 = 
 420 12679 V 10000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Fleetwood v Everton Backup =  = غير مصنف = 2026-12-17 19:26 = 
@@ -72,10 +72,14 @@
 70 11165 H 7200 = NO KEY = BKT EuroCup = Eutelsat 7C ( 7E ) = 4:2:0 = BIH-003-2| H264 | 25FPS | 4:2:0 =  = BKT EuroCup = 2026-12-16 21:08 = 
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Croatia × France = بطولة أوروبا لكرة اليد = 2026-12-16 20:51 = 
 130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = English League Cup - Quarter Final = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = كريستال بالاس × سندرلاند = English League Cup = 2026-12-16 20:51 = 
+1005 12536 H 9600 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = E330 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
+0 3888 V 9875 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = GVA_Fi03 = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
+1005 11175 H 9600 = 26 2A 3C 8C 15 67 AA 26 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = M3SATCOM FEED MAIN = کادیز × اسپورتینگ خیرون = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:57 = 
+0 3860 V 30000 = 26 2A 3C 8C 15 67 AA 26 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = Fi09_GNVE = کادیز × اسپورتینگ خیرون = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:57 = 
 160 11152 H 9600 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = Eutelsat 16D ( 16E ) = 4:2:0 = G19 BU 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 20:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 20:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 20:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 20:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 20:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 20:05 = 
