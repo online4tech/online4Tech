@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T13:28:54.489159+00:00",
+  "generated_at": "2026-12-17T08:27:33.467823+00:00",
   "owner": "KhaledAli65",
   "repositories_scanned": 11,
-  "matching_release_assets": 825,
+  "matching_release_assets": 826,
   "assets": [
     {
       "repository": "KhaledAli65/Backup",
@@ -1472,30 +1472,6 @@
       "release": "Twin",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
       "published_at": "2026-10-24T11:07:59Z",
-      "asset": "OpenATV-8.0.1-KhaledAli-09122026.zip",
-      "size": 327491471,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-09122026.zip",
-      "content_type": "application/octet-stream",
-      "source_type": "release_asset"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "repository_url": "https://github.com/KhaledAli65/books",
-      "release": "Twin",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
-      "asset": "OpenATV-8.0.1-KhaledAli-11122026.zip",
-      "size": 375973482,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip",
-      "content_type": "application/octet-stream",
-      "source_type": "release_asset"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "repository_url": "https://github.com/KhaledAli65/books",
-      "release": "Twin",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
       "asset": "OpenATV-8.0.1-KhaledAli-13122026.zip",
       "size": 388007365,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-13122026.zip",
@@ -1511,6 +1487,18 @@
       "asset": "OpenATV-8.0.1-KhaledAli-16122026.zip",
       "size": 411944414,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-16122026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "repository_url": "https://github.com/KhaledAli65/books",
+      "release": "Twin",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "asset": "OpenATV-8.0.1-KhaledAli-17122026.zip",
+      "size": 398316371,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-17122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1655,6 +1643,18 @@
       "asset": "05_PurE2-7.6-vuduo4kse_02122026.zip",
       "size": 310708553,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/05_PurE2-7.6-vuduo4kse_02122026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "repository_url": "https://github.com/KhaledAli65/books",
+      "release": "Vuduo4kse",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuduo4kse",
+      "published_at": "2026-03-26T05:46:43Z",
+      "asset": "hdsatelit-0.8.0-vuduo4kse-17122026.zip",
+      "size": 355253380,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/hdsatelit-0.8.0-vuduo4kse-17122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1907,6 +1907,18 @@
       "asset": "05_openatv-8.0.1-vuuno4kse-27112026.zip",
       "size": 316083865,
       "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_openatv-8.0.1-vuuno4kse-27112026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "repository_url": "https://github.com/KhaledAli65/books",
+      "release": "Vuuno4kse",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
+      "published_at": "2026-03-26T11:11:35Z",
+      "asset": "hdsatelit-0.8.0-vuuno4kse-17122026.zip",
+      "size": 336387598,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/hdsatelit-0.8.0-vuuno4kse-17122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -9080,7 +9092,7 @@
       "release_url": "https://github.com/KhaledAli65/Slot/releases/tag/v1.0.0",
       "published_at": "2026-07-14T12:10:31Z",
       "asset": "BootLogoSwapper_ATV.tar.gz",
-      "size": 1057915,
+      "size": 1016753,
       "download_url": "https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_ATV.tar.gz",
       "content_type": "application/gzip",
       "source_type": "release_asset"
