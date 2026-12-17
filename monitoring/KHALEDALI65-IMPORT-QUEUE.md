@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-16T13:29:31.516506+00:00
-- الملفات الجديدة بعد منع التكرار: 588
+- وقت الإنشاء: 2026-12-17T08:28:05.505820+00:00
+- الملفات الجديدة بعد منع التكرار: 589
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,10 +10,10 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 208 |
+| manual_model_review | 207 |
 | manual_security_review_never_execute | 329 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 29 |
+| model_matched_needs_archive_validation | 31 |
 
 ## العناصر المرشحة
 
@@ -49,10 +49,11 @@
 | backup | model_matched_needs_archive_validation | [egami-11.0-r23-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/egami-11.0-r23-novaler4k-07122026.zip) | Novaler 4K | 257,184,782 bytes | KhaledAli65/books |
 | backup | manual_model_review | [HD_Satelit-0.8.0-KhaledAli-12122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/HD_Satelit-0.8.0-KhaledAli-12122026.zip) | غير محدد | 401,767,547 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-novaler4k-05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/hdsatelit-0.8.0-novaler4k-05122026.zip) | Novaler 4K | 340,902,594 bytes | KhaledAli65/books |
-| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-09122026.zip) | غير محدد | 327,491,471 bytes | KhaledAli65/books |
-| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-11122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-11122026.zip) | غير محدد | 375,973,482 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-vuduo4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/hdsatelit-0.8.0-vuduo4kse-17122026.zip) | Vu+ Duo 4K SE | 355,253,380 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-vuuno4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/hdsatelit-0.8.0-vuuno4kse-17122026.zip) | Vu+ Uno 4K SE | 336,387,598 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-13122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-13122026.zip) | غير محدد | 388,007,365 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-16122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-16122026.zip) | غير محدد | 411,944,414 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-17122026.zip) | غير محدد | 398,316,371 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-07122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | Novaler 4K | 260,678,872 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-novaler4kpro-09122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/OpenATV-8.0.1-novaler4kpro-09122026.zip) | غير محدد | 302,296,384 bytes | KhaledAli65/books |
 | backup | manual_model_review | [openatv-8.0.1-novaler4kpro_recovery_emmc.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | غير محدد | 17,152,323 bytes | KhaledAli65/books |
@@ -220,7 +221,7 @@
 | backup | manual_model_review | [backupflash.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/backupflash.tar.gz) | غير محدد | 1,075,841 bytes | KhaledAli65/Slot |
 | backup | manual_model_review | [bootlogokids.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/bootlogokids.tar.gz) | غير محدد | 4,704,079 bytes | KhaledAli65/Slot |
 | backup | manual_model_review | [bootlogoswap.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/bootlogoswap.tar.gz) | غير محدد | 1,269,551 bytes | KhaledAli65/Slot |
-| backup | manual_model_review | [BootLogoSwapper_ATV.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_ATV.tar.gz) | غير محدد | 1,057,915 bytes | KhaledAli65/Slot |
+| backup | manual_model_review | [BootLogoSwapper_ATV.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_ATV.tar.gz) | غير محدد | 1,016,753 bytes | KhaledAli65/Slot |
 | backup | manual_model_review | [BootLogoSwapper_Egami.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_Egami.tar.gz) | غير محدد | 1,164,214 bytes | KhaledAli65/Slot |
 | backup | manual_model_review | [BootLogoSwapper_OBH.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_OBH.tar.gz) | غير محدد | 1,044,331 bytes | KhaledAli65/Slot |
 | backup | manual_model_review | [BootLogoSwapper_PLI.tar.gz](https://github.com/KhaledAli65/Slot/releases/download/v1.0.0/BootLogoSwapper_PLI.tar.gz) | غير محدد | 1,205,880 bytes | KhaledAli65/Slot |
