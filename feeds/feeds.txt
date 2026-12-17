@@ -33,7 +33,8 @@
 160 12536 H 9600 = 34 AA A2 80 13 23 32 68 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E330 Main =  = غير مصنف = 2026-12-17 20:53 = 
 160 11133 H 7199 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 2 =  = غير مصنف = 2026-12-17 20:34 = 
 30 11596 H 3500 = A2 26 DF A7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-17 20:31 = 
-1005 3888 V 9875 = 34 AA A2 80 13 23 32 68 = GVA_Fi03 = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi03 =  = كرة قدم إسبانية = 2026-12-17 19:45 = 
+1005 3860 V 30000 = 26 2A 3C 8C 15 67 AA 26 = Spanish Cup, Copa del Rey, Cadiz CF vs. Gijon = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi09_GNVE = Cadiz CF × Gijon = Spanish Cup, Copa del Rey = 2026-12-17 19:48 = 
+1005 3888 V 9875 = 34 AA A2 80 13 23 32 68 = Spanish Cup, Copa del Rey, FC Andorra vs CD Tenerife = AsiaSat 5 ( 100.5E ) = 4:2:0 = GVA_Fi03 = FC Andorra × CD Tenerife = Spanish Cup, Copa del Rey = 2026-12-17 19:45 = 
 420 12679 V 10000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Fleetwood v Everton Backup =  = غير مصنف = 2026-12-17 19:26 = 
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-17 19:18 = 
 31 11462 V 11243 = AB CD F3 6B 11 17 12 3A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Eutelsat 3C ( 3.1E ) = HD =  =  = الدوري الهولندي = 2026-12-17 19:18 = 
@@ -70,11 +71,10 @@
 70 11165 H 7200 = NO KEY = BKT EuroCup = Eutelsat 7C ( 7E ) = 4:2:0 = BIH-003-2| H264 | 25FPS | 4:2:0 =  = BKT EuroCup = 2026-12-16 21:08 = 
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Croatia × France = بطولة أوروبا لكرة اليد = 2026-12-16 20:51 = 
 130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = English League Cup - Quarter Final = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = كريستال بالاس × سندرلاند = English League Cup = 2026-12-16 20:51 = 
-130 11685 H 7199 = BE 16 20 F4 26 BE 12 F6 = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 = روما × ريال مدريد = دوري أبطال أوروبا = 2026-12-16 19:49 = 
 160 11152 H 9600 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = Eutelsat 16D ( 16E ) = 4:2:0 = G19 BU 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 19:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 19:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 19:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 19:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 19:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 19:50 = 
