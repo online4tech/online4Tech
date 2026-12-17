@@ -1,4 +1,5 @@
 130 11675 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = Club World Championship: Ziraat Bankasi (Tur) × Sirjan (Irn) = كرة طائرة = 2026-12-17 18:04 = 
+130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-18 00:53 = 
 1005 3860 V 29998 = C2 A5 C1 28 34 58 A1 2D = Spanish Cup, Copa del Rey = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2204, SID: 12 @ GVA_Fi08 (EUROVISION SA) = Real Ávila × ريال مدريد = Copa Del Rey = 2026-12-17 23:57 = 
 100 10718 V 7200 = 4D E1 B5 E3 3C F2 A9 D7 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 2 MN = Benfica × Tondela = Taca de Portugal = 2026-12-17 23:46 = 
 130 11082 H 7199 = E0 2F FC 0B ED 12 17 16 = Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA832 = Numia Vero Volley Milano × Fenerbahce = دوري أبطال أوروبا = 2026-12-17 23:28 = 
@@ -31,7 +32,6 @@
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
-130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-15 17:20 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-17 23:25 = 
 305 11667 V 3670 = FA ED BC A3 FA AD EF 99 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = Egy OB HD4 =  = غير مصنف = 2026-12-17 23:00 = 
 0 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = 28.2e =  = 4:2:2 = Fleetwood v Everton Main =  = League Cup = 2026-12-17 22:54 = 
@@ -72,6 +72,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 00:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 00:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 00:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 00:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 00:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 00:55 = 
