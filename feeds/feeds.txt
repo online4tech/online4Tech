@@ -1,5 +1,3 @@
-130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = Copa del Rey, Round of 32, CD Castellón vs Albacete Balompié = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A_ B = CD Castellón × Albacete Balompié = كرة قدم إسبانية = 2026-12-16 20:01 = 
-130 11630 H 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup (Copa del Rey) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = جيرونا × ديبورتيفو ألافيس = Spanish Cup (Copa del Rey) = 2026-12-16 19:57 = 
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-16 19:23 = 
 1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASEAN Club Championship, Công An Hồ Chí Minh City vs Kuching City = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = Công An Hồ Chí Minh City × Kuching City = ASEAN Club Championship = 2026-12-17 12:08 = 
 1005 4007 H 7200 = AB 21 E1 AD 49 C2 32 3D = TP : 4007 H 7200 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Shopee Cup = ASEAN Club Championship (Shan United × Port FC) = ASEAN Club Championship = 2026-12-17 11:50 = 
@@ -13,11 +11,11 @@
 160 12536 H 9600 = 31 31 20 82 26 52 13 8B = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G19 BU 2 = Arosa × أتلتيكو مدريد = Copa Del Rey = 2026-12-16 21:24 = 
 130 10847 H 7200 = 21 00 BE DF BE 16 12 E6 = ENC 4 = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 4 = League phase: Koge W × SL Benfica W = غير مصنف = 2026-12-16 21:16 = 
 130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = English League Cup - Quarter Final = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Carabao Crystal P v Sunderland = كريستال بالاس × سندرلاند = English League Cup = 2026-12-16 20:51 = 
+130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = Copa del Rey, Round of 32, CD Castellón vs Albacete Balompié = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A_ B = CD Castellón × Albacete Balompié = كرة قدم إسبانية = 2026-12-16 20:01 = 
+130 11630 H 9600 = C1 34 11 06 5A 58 A1 53 = Spanish Cup (Copa del Rey) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = جيرونا × ديبورتيفو ألافيس = Spanish Cup (Copa del Rey) = 2026-12-16 19:57 = 
 130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = بايرن ميونخ × برشلونة = دوري أبطال أوروبا = 2026-12-16 19:50 = 
 130 11685 H 7199 = BE 16 20 F4 26 BE 12 F6 = UEFA Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 = روما × ريال مدريد = دوري أبطال أوروبا = 2026-12-16 19:49 = 
-100 10727 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN = CS Marítimo × Lusitânia Lourosa = كرة قدم برتغالية = 2026-12-16 19:40 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
-160 11188 H 9600 = A2 13 44 F9 23 23 32 78 = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = CD Mirandés × Deportivo de La Coruña = Spanish Cup, Copa del Rey = 2026-12-16 19:30 = 
 130 11062 V 9875 = 0E EC E0 DA A3 42 FA DF = ITA548 UWCL M1 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA548 UWCL M1 Main = League phase: AS Roma W × Real Madrid W = غير مصنف = 2026-12-16 19:00 = 
 130 10809 H 7200 = 20 A0 81 41 FF F2 BE AF = PAOK VS PAO = HotBird 13F/13G ( 13E ) = 4:2:0 = PAOK VS PAO = Super League: PAOK × Panathinaikos = كرة قدم يونانية/قبرصية = 2026-12-16 18:49 = 
 830 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = International League T20 2026 = ( 83E ) = 4:2:0 = ILT20 M LEAGE = Abu Dhabi Knight Riders × Dubai Capitals​G-Sat 83.0°E C BAND = International League T20 2026 = 2026-12-16 18:45 = 
@@ -46,7 +44,9 @@
 3570 12678 V 10000 = 54 AA CA C8 13 C6 BC 95 = 3W = ( 3W ) = 4:2:0 = liv v bourn sat feed =  = English League Cup = 2026-12-16 20:03 = 
 70 11172 H 7200 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = دوري أبطال أوروبا = 2026-12-16 19:41 = 
 130 11654 H 9600 = 12 C7 15 EE 36 54 31 BB = Spanish Cup (Copa del Rey) - Round of 32 = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 = Reus Reddis × ريال سوسيداد = Copa Del Rey = 2026-12-16 19:40 = 
+100 10727 V 7199 = D5 C1 5E F4 F7 6A B3 14 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN = CS Marítimo × Lusitânia Lourosa = كرة قدم برتغالية = 2026-12-16 19:40 = 
 305 11094 V 3600 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = egy-0131 = المصري × Ghazl El Mahallah = الدوري المصري الممتاز = 2026-12-16 19:38 = 
+160 11188 H 9600 = A2 13 44 F9 23 23 32 78 = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = CD Mirandés × Deportivo de La Coruña = Spanish Cup, Copa del Rey = 2026-12-16 19:30 = 
 282 12524 H 7200 = NO KEY = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = E340 Main | Service Provider =  = دوري أبطال أوروبا = 2026-12-16 19:29 = 
 160 12604 V 7610 = 67 3D 5B FF 08 AD F2 A7 = Provider: DSNG 5 = Eutelsat 16D ( 16E ) = 4:2:0 = ROU-031-1 =  = CEV Cup Women,1/16 Finals,1st Match = 2026-12-16 19:26 = 
 70 11102 V 7200 = 20 26 A9 EF 97 1A CA 7B = Provider: POLSAT = Eutelsat 7C ( 7E ) = 4:2:0 = POL-068_ch1 =  = دوري أبطال أوروبا = 2026-12-16 19:12 = 
@@ -65,6 +65,7 @@
 130 11612 H 9875 = 8F CE D0 2D 78 62 1C F6 = Fi12_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = League phase: Servette Geneve FC W × Paris FC W = غير مصنف = 2026-12-16 15:22 = 
 216 10998 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAU-45A = Al Akhdood Club × Al Jeel​ = Saudi Arabia Division 1 = 2026-12-16 14:32 = 
 160 12602 H 7200 = A1 B2 20 73 26 C3 D4 BD = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ =  = كأس العالم = 2026-12-16 12:57 = 
+70 10762 H 30000 = C7 26 18 05 93 84 81 98 = 📊 4:2:0 | 8.06 Mb/s = Eutelsat 7C ( 7E ) = 4:2:0 = ESPN EMEA Service-6 =  = غير مصنف = 2026-12-17 11:56 = 
 160 11005 V 7500 = 77 93 52 5C 99 08 86 27 = 📊 4:2:0 | 15.91 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = POL039 TVN24 KRK =  = أخبار = 2026-12-17 11:50 = 
 160 10996 V 7500 = 77 93 52 5C 99 08 86 27 = 📊 4:2:0 | 15.50 Mb/s = Eutelsat 16D ( 16E ) = 4:2:0 = POL019 TVN KRK =  = غير مصنف = 2026-12-17 11:50 = 
 130 11052 H 4938 = 74 86 84 7E B1 7F D2 02 = 📊 4:2:0 | 10.10 Mb/s = HotBird 13F/13G ( 13E ) = 4:2:0 = EBU 3 ENC =  = أخبار أوروبية (EBU) = 2026-12-17 11:44 = 
@@ -82,6 +83,6 @@
 130 10800 H 7200 = 15 44 FF 58 45 A1 2C 12 = 🏀 = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Utena =  = غير مصنف = 2026-12-16 18:49 = 
 31 10987 H 7500 = 25 6B FA 8A CD 57 4A 6E = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = beIN SPORTS = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 31 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = WDL Doha WF = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 11:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 11:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 11:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-17 12:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-17 12:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-17 12:00 = 
