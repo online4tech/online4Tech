@@ -4227,6 +4227,14 @@
     "type": "Tutorial"
   },
   {
+    "title": "TiviEPG v1.0.6 — ربط دليل البرامج بضغطة واحدة",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "أو اختار القسم اللي محتاجه",
     "description": "فهرس شروحات Online4Tech لأجهزة Enigma2: ملفات القنوات، تركيب الباك أب، إعدادات الدايسك، AJPanel والتحكم من الموبايل.",
     "url": "https://online4tech.github.io/online4Tech/tutorials.html",
