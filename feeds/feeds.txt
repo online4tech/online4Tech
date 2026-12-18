@@ -35,6 +35,7 @@
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 1130 11130 V 8800 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Palapa D ( 113E ) = 4.2.2 = UAE074-M =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-18 18:58 = 
+130 11071 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  =  =  = غير مصنف = 2026-12-18 18:55 = 
 70 11131 V 7200 = 4C 3D 68 F1 07 CC EC BF = 7E = Eutelsat 7C ( 7E ) = HD = ITA81 | Net 1 =  = كرة قدم إيطالية = 2026-12-18 18:45 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = Bundesliga = 2026-12-18 18:43 = 
 130 11612 H 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = TUR-041 MAIN (Alamiya) =  = غير مصنف = 2026-12-18 18:39 = 
@@ -87,6 +88,6 @@
 0 12680 V 10000 = 54 A1 CA BF 16 C6 BC 98 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 =  = 4:2:0 = Fleetwood v Everton Backup = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 1005 12536 H 9600 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = E340 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
 0 3888 V 9875 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = GVA_Fi03 = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 18:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 18:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 18:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 18:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 18:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 18:55 = 
