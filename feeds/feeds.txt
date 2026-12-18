@@ -31,11 +31,14 @@
 30 4010 V 7200 = E5 B4 EB 84 FB CD C4 8C = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  = غير مصنف = 2026-12-18 16:55 = 
 30 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 3B ( 3E ) = 4:2:0 =  =  = غير مصنف = 2026-12-18 16:50 = 
 750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = ABS 2/2A ( 75E ) = hd | 4.2.0 = SNG MK2 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-18 16:25 = 
+130 11609 V 7200 = NO KEY = Fréq: 11609 - V - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi10_GNVE =  = غير مصنف = 2026-12-18 16:08 = 
+70 11169 H 15000 = NO KEY = CW : FTA = Eutelsat 7C ( 7E ) = 4:2:0 = BBC CFS Backup| H264 | 4:2:0 =  = غير مصنف = 2026-12-18 16:06 = 
+160 12656 V 7200 = 7F 1D 9E 3A 4A 5D 28 CF = SLQ-008 PGM_1 = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_1 =  = غير مصنف = 2026-12-18 16:06 = 
 160 12638 V 7200 = 7F 1D 9E 3A 4A 5D 28 CF = FRBEIN_ENC_03 = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_03 = Coupe de France: Pontarlier × St Etienne = كرة قدم فرنسية = 2026-12-18 16:02 = 
 390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Qadsia SC × Al-Sahel SC = دوري ممتاز = 2026-12-18 15:56 = 
 130 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 15:52 = 
 70 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-18 15:32 = 
-31 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11666 - H - 7200 = Eutelsat 3B @ 3.1° East = 4:2:0 = MRC-003 /MAIN =  = غير مصنف = 2026-12-18 15:20 = 
+31 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11666 - H - 7200 = Eutelsat 3B @ 3.1° East = 4:2:0 = MRC-003 /MAIN =  = دوري أبطال أفريقيا = 2026-12-18 15:20 = 
 305 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Syrian Premier League = Arabsat ( 30.5E ) = 4:2:0 = SNG MK2 = Homs Al Fidaa SC × Al-Wahda SC = دوري ممتاز = 2026-12-18 14:55 = 
 1005 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 14:22 = 
 3352 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = Alcomsat 1 at 24.8°W = ( 24.8W ) = 4:2:0 = EPTV @ DSNG001 =  = كرة قدم أفريقية = 2026-12-18 14:02 = 
@@ -85,6 +88,6 @@
 160 11165 H 9600 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 16:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 16:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 16:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 16:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 16:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 16:10 = 
