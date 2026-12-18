@@ -28,6 +28,7 @@
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 130 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 15:52 = 
 70 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-18 15:32 = 
+305 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Syrian Premier League = Arabsat ( 30.5E ) = 4:2:0 = SNG MK2 = Homs Al Fidaa SC × Al-Wahda SC = دوري ممتاز = 2026-12-18 14:55 = 
 1005 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 14:22 = 
 3352 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = Alcomsat 1 at 24.8°W = ( 24.8W ) = 4:2:0 = EPTV @ DSNG001 =  = كرة قدم أفريقية = 2026-12-18 14:02 = 
 260 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Main =  = غير مصنف = 2026-12-18 14:02 = 
@@ -78,6 +79,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 14:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 14:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 14:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 14:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 14:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 14:55 = 
