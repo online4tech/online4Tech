@@ -91,12 +91,11 @@
 130 11082 H 7199 = E0 2F FC 0B ED 12 17 16 = Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA832 = Numia Vero Volley Milano × Fenerbahce = دوري أبطال أوروبا = 2026-12-17 21:58 = 
 130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = TP: 12678 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Crewe Alexandra v Salford = Crewe Alexandra × Salford City = كرة قدم بريطانية = 2026-12-17 21:30 = 
 1005 3966 V 7120 = 21 34 DD 32 CC 32 45 43 = TP: 3966 V 7120 = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_20_SDI = Fleetwood Town × إيفرتون = كرة قدم بريطانية = 2026-12-17 21:23 = 
-100 10727 V 7200 = C1 F5 7A 30 E6 9D B3 36 = U.D. Leiria - FC Porto = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN = U.D. Leiria × FC Porto = كرة قدم برتغالية = 2026-12-17 20:55 = 
 160 11635 V 9875 = 19 59 3F B1 99 F4 2A B7 = 📡⚽️فید بوندسلیگا آلمان🇩🇪 = Eutelsat 16D ( 16E ) = 4:2:2 = Muenchen - Bremen BU = بایرن مونیخ × وردربرمن = بوندسلیگا آلمان🇩🇪 = 2026-12-18 19:27 = 
 30 10980 H 3600 = 20 25 AE F3 EA 52 02 3E = 📡⚽️فید بوندسلیگا آلمان🇩🇪 = Eutelsat 3B ( 3E ) = 4:2:0 = F7-2 4.5MH = بایرن مونیخ × وردربرمن = بوندسلیگا آلمان🇩🇪 = 2026-12-18 19:27 = 
 0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
 0 11600 H 7120 = A3 6B A2 B0 29 BD 10 F6 = 📡🤼فید مسابقات One Fight Friday =  = 4:2:0 = One Friday Fight 183 =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11211 V 9875 = A3 B4 77 CE A9 F0 01 9A = 📡⚽️فید قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = Fi12_GNVE =  = قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 14:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 20:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 20:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 20:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 20:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 20:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 20:55 = 
