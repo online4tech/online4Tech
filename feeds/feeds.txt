@@ -7,6 +7,7 @@
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-18 14:11 = 
 160 11135 H 7199 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = MRC006A Main =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-18 21:59 = 
 216 11651 H 6666 = 56 EE 67 AB BD AC 99 02 = 21.6E = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER =  = كرة قدم فرنسية = 2026-12-18 21:48 = 
+130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-18 21:30 = 
 160 12528 H 7199 = F5 12 47 4E 37 93 F1 BB = France - Pro D2 = Eutelsat 16D ( 16E ) = 4:2:0 = F512 OYONNAX main = US Oyonnax × Colomiers Rugby = رجبي = 2026-12-18 21:15 = 
 130 11599 H 7119 = 12 34 AA F0 FF 67 89 EF = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch PREM RUGBY - Newcastle = Newcastle Red Bulls × Bath Rugby = رجبي = 2026-12-18 21:12 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:51 = 
@@ -14,7 +15,6 @@
 130 11637 H 7200 = 48 CF 46 5D 30 67 4F E6 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = Espérance ST × Petro de Luanda = CAF Champions League = 2026-12-18 20:35 = 
 160 12594 H 7199 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = CHL-CZE-PAR-BER =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-18 20:30 = 
 216 11666 H 6666 = 56 EE 67 AB BD AC 99 02 = جام حذفی فرانسه = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER = 🌟سنت اتین × پونتارلیر = جام حذفی فرانسه = 2026-12-18 20:27 = 
-130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-18 19:27 = 
 160 12593 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: Ahly Tripoli × Durban City = كأس الكونفدرالية الأفريقية = 2026-12-18 18:49 = 
 420 10969 V 7500 = BD 2B A1 89 70 BC DE 0A = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Trabzonspor BK × Galatasaray S.K. = كرة سلة = 2026-12-18 18:46 = 
 420 10978 V 7500 = F1 6E FD 5C F1 BE 9E 4D = TFF 1. Lig = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Bursaspor × Ümraniyespor = كرة قدم تركية = 2026-12-18 18:45 = 
@@ -95,6 +95,6 @@
 0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
 0 11600 H 7120 = A3 6B A2 B0 29 BD 10 F6 = 📡🤼فید مسابقات One Fight Friday =  = 4:2:0 = One Friday Fight 183 =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11211 V 9875 = A3 B4 77 CE A9 F0 01 9A = 📡⚽️فید قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = Fi12_GNVE =  = قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 14:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 21:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 21:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 21:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 21:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 21:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 21:30 = 
