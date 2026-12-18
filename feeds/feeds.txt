@@ -1,3 +1,4 @@
+130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA Women's Champions League (UWCL) Draw = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = دوري أبطال أوروبا = 2026-12-18 13:12 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-18 02:23 = 
 1005 4189 V 9875 = AE EE 74 10 1F 55 97 0B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  = غير مصنف = 2026-12-18 13:43 = 
 130 11654 H 9874 = F7 53 61 AB 52 34 77 FD = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157E12 CLEAN =  = كأس العالم = 2026-12-18 13:42 = 
@@ -5,7 +6,6 @@
 160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:2 = Service-1 CLEAN FEED =  = رياضات شتوية = 2026-12-18 13:19 = 
 160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = كأس العالم = 2026-12-18 13:17 = 
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 13:15 = 
-130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA Women's Champions League (UWCL) Draw = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = دوري أبطال أوروبا = 2026-12-18 13:12 = 
 1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = Teams: San Francisco 49ers vs Los Angeles Chargers (@ SoFi Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 (Provider ID: SES USA) = San Francisco 49ers × Los Angeles Chargers = كرة قدم أمريكية NFL = 2026-12-18 04:49 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-18 00:55 = 
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-17 19:42 = 
@@ -25,8 +25,8 @@
 282 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  = غير مصنف = 2026-12-18 00:24 = 
 305 11667 V 3670 = FA ED BC A3 FA AD EF 99 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = Egy OB HD4 =  = غير مصنف = 2026-12-17 23:00 = 
 0 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = 28.2e =  = 4:2:2 = Fleetwood v Everton Main =  = League Cup = 2026-12-17 22:54 = 
-1005 3860 V 29998 = C2 A5 C1 28 34 58 A1 2D = Spanish Cup, Copa del Rey = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2204, SID: 12 @ GVA_Fi08 (EUROVISION SA) = Real Ávila × ريال مدريد = Copa Del Rey = 2026-12-17 22:27 = 
-100 10718 V 7200 = 4D E1 B5 E3 3C F2 A9 D7 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 2 MN = Benfica × Tondela = Taca de Portugal = 2026-12-17 22:16 = 
+1005 3860 V 29998 = C2 A5 C1 28 34 58 A1 2D = Spanish Cup, Copa del Rey = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2204, SID: 12 @ GVA_Fi08 (EUROVISION SA) = Real Ávila CF × ريال مدريد = Spanish Cup, Copa del Rey = 2026-12-17 22:27 = 
+100 10718 V 7200 = 4D E1 B5 E3 3C F2 A9 D7 = Taça de Portugal = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 2 MN = S.L. Benfica × C.D. Tondela = كرة قدم برتغالية = 2026-12-17 22:16 = 
 130 11082 H 7199 = E0 2F FC 0B ED 12 17 16 = Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA832 = Numia Vero Volley Milano × Fenerbahce = دوري أبطال أوروبا = 2026-12-17 21:58 = 
 130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = TP: 12678 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Crewe Alexandra v Salford = Crewe Alexandra × Salford City = كرة قدم بريطانية = 2026-12-17 21:30 = 
 1005 3966 V 7120 = 21 34 DD 32 CC 32 45 43 = TP: 3966 V 7120 = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_20_SDI = Fleetwood Town × إيفرتون = كرة قدم بريطانية = 2026-12-17 21:23 = 
@@ -53,6 +53,7 @@
 420 10958 V 7500 = 16 2D E5 28 6E B3 BD DE = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Sariyer = كرة قدم تركية = 2026-12-17 15:33 = 
 305 11084 V 3600 = AB CD EF 67 32 89 89 44 = Jetour Unit 27 = Arabsat ( 30.5E ) = 4:2:0 = Jetour Unit 27 = Division 1: Atlas × Chabeb Batroun = كرة سلة = 2026-12-17 15:22 = 
 305 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-17 13:10 = 
+0 12680 H 7200 = BB CD 54 DC 51 CA AD C8 = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 1 =  = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 12:40 = 
 3570 12690 H 7120 = 21 34 DD 32 CC 32 45 43 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = ( 3W ) = 4:2:0 = Pitch Carabao Fleetwood v Everton = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 0 12680 V 10000 = 54 A1 CA BF 16 C6 BC 98 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 =  = 4:2:0 = Fleetwood v Everton Backup = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 1005 12536 H 9600 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = E340 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
@@ -64,6 +65,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 12:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 12:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 12:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 12:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 12:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 12:45 = 
