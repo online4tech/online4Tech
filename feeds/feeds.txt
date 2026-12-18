@@ -1,10 +1,10 @@
+130 12602 V 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 20:52 = 
 130 11646 H 7200 = 48 CF 46 5D 30 67 4F E6 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC 11 = شباب بلوزداد × Maniema Union = CAF Confederation Cup = 2026-12-18 20:38 = 
 160 12629 V 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = Line Broadcasting Line 1 =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-18 19:06 = 
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = 2. Bundesliga = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 4.5MH = FC Nürnberg × VfL Osnabrück = الدوري الألماني = 2026-12-18 19:04 = 
 130 11590 H 7119 = B4 6B B2 D1 29 AD 10 E6 = ONE Friday Fights 183 & The Inner Circle 43 = HotBird 13F/13G ( 13E ) = 4:2:0 = One Fight X Feed =  = فنون قتالية MMA = 2026-12-18 15:49 = 
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-18 14:11 = 
-130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-18 02:23 = 
-130 12602 V 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 20:52 = 
+130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Unname =  = غير مصنف = 2026-12-18 20:51 = 
 130 12583 V 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/DIRTY MAIN = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 20:49 = 
 130 11637 H 7200 = 48 CF 46 5D 30 67 4F E6 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = Espérance ST × Petro de Luanda = CAF Champions League = 2026-12-18 20:35 = 
 160 12594 H 7199 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = CHL-CZE-PAR-BER =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-18 20:30 = 
@@ -32,6 +32,7 @@
 160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = كأس العالم = 2026-12-18 13:17 = 
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 13:15 = 
 1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = Teams: San Francisco 49ers vs Los Angeles Chargers (@ SoFi Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 (Provider ID: SES USA) = San Francisco 49ers × Los Angeles Chargers = كرة قدم أمريكية NFL = 2026-12-18 04:49 = 
+130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-18 02:23 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-18 00:55 = 
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-17 19:42 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
@@ -39,9 +40,8 @@
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
-160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 160 12520 H 7200 = F5 77 47 B3 39 93 F1 BD = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4.2.0 =  =  = غير مصنف = 2026-12-18 21:01 = 
-130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Unname =  = غير مصنف = 2026-12-18 20:51 = 
+160 12647 V 7200 = 7F 1D 9E 3A 4A 5D 28 CF = SLQ-008 PGM_2 = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_2 = Play Offs: Norway W × France W = غير مصنف = 2026-12-18 20:24 = 
 160 12655 H 9875 = 18 12 BE E8 AD 16 18 DB = FFBL Eintr.Frankfurt = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Eintr.Frankfurt = Bundesliga Women: Eintracht Frankfurt W × Freiburg W = الدوري الألماني = 2026-12-18 20:20 = 
 216 11651 H 6666 = 56 EE 67 AB BD AC 99 02 = 21.6E = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER =  = كرة قدم فرنسية = 2026-12-18 20:18 = 
 70 11061 V 14400 = F5 76 47 B2 42 23 F1 56 = 7E = Eutelsat 7C ( 7E ) = HD = PRINCIPAL BRIVE VS SOYAUX =  = رجبي = 2026-12-18 20:17 = 
@@ -90,9 +90,10 @@
 100 10727 V 7200 = C1 F5 7A 30 E6 9D B3 36 = U.D. Leiria - FC Porto = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN = U.D. Leiria × FC Porto = كرة قدم برتغالية = 2026-12-17 20:55 = 
 70 11120 V 5001 = AB 97 5D 9F 07 C7 2C FA = vakula said: = Eutelsat 7C ( 7E ) = HD = ITA 889 A =  = أخبار/يوروفيجن = 2026-12-17 20:43 = 
 70 11169 H 9700 = BA 11 21 EC DF AA 22 AB = 7E = Eutelsat 7C ( 7E ) = HD = OTE 1 | OTE =  = WOMEN'S CHALLENGE CUP = 2026-12-17 20:32 = 
+216 11666 H 6666 = 56 EE 67 AB BD AC 99 02 = Coupe de France = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER = CA Pontarlier × AS Saint-Étienne = غير مصنف = 2026-12-18 20:23 = 
 0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
 0 11600 H 7120 = A3 6B A2 B0 29 BD 10 F6 = 📡🤼فید مسابقات One Fight Friday =  = 4:2:0 = One Friday Fight 183 =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11211 V 9875 = A3 B4 77 CE A9 F0 01 9A = 📡⚽️فید قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = Fi12_GNVE =  = قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 14:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 20:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 20:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 20:20 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 20:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 20:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 20:25 = 
