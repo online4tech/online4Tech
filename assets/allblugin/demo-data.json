@@ -363,7 +363,7 @@
       "id": "backup",
       "label": "النسخ الاحتياطية",
       "icon": "💾",
-      "count": 166,
+      "count": 167,
       "subcategories": [
         {
           "id": "dreambox",
@@ -445,7 +445,7 @@
             {
               "id": "novaler-pro",
               "label": "Novaler Pro",
-              "count": 64
+              "count": 65
             },
             {
               "id": "novaler-4k",
@@ -14130,6 +14130,39 @@
       },
       "mirroredAt": "2026-12-13T16:01:19Z",
       "mirrorDigest": "sha256:959ccbffb7cf30edab5268aa4b7f1a8f628bed160258c55314c41d45cbd84569"
+    },
+    {
+      "id": 4545,
+      "name": "Novaler Pro — OpenATV 8.0.1 multiboxpro 17122026.zip",
+      "category": "backup",
+      "subcategory": "novaler-pro",
+      "group": "Novaler",
+      "description": "نسخة باك أب OpenATV 8.0.1 multiboxpro 17122026.zip مخصصة لجهاز Novaler Pro فقط. تم اختبار سلامة الأرشيف وCRC قبل إضافتها. راجع موديل الجهاز قبل الاستعادة.",
+      "version": "OpenATV 8.0.1 multiboxpro 17122026.zip",
+      "date": "24 مارس 2026",
+      "downloads": 0,
+      "keywords": "Novaler Pro OpenATV 8.0.1 multiboxpro 17122026.zip النسخ الاحتياطية Enigma2",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/09d176268ccb-OpenATV-8.0.1-multiboxpro_17122026.zip",
+      "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/09d176268ccb-OpenATV-8.0.1-multiboxpro_17122026.zip",
+      "icon": "💾",
+      "compatibility": "Novaler Pro فقط",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/09d176268ccb-OpenATV-8.0.1-multiboxpro_17122026.zip",
+      "originalSourceUrl": "https://github.com/KhaledAli65/books/releases/download/Novalerpro/OpenATV-8.0.1-multiboxpro_17122026.zip",
+      "sourceRepo": "KhaledAli65/books",
+      "sourceAssetName": "OpenATV-8.0.1-multiboxpro_17122026.zip",
+      "sourceFileSize": 379434184,
+      "sourceDigest": "sha256:09d176268ccbd78f9863966ea535bb3d6add02cbf82977c8805a0fe943af98d1",
+      "sourceReleaseTag": "Novalerpro",
+      "archiveValidation": {
+        "format": "zip",
+        "crc": "passed",
+        "members": 4,
+        "uncompressedBytes": 379433684,
+        "checkedAt": "2026-12-18T08:17:03Z"
+      },
+      "mirroredAt": "2026-12-18T08:17:03Z",
+      "mirrorDigest": "sha256:09d176268ccbd78f9863966ea535bb3d6add02cbf82977c8805a0fe943af98d1"
     }
   ]
 }
