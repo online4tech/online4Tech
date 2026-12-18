@@ -11,8 +11,9 @@
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
+130 11642 H 9874 = E5 5F 45 89 AF 32 AB 8C = ITA 491 157C12 BACK UP = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157C12 BACK UP =  = رياضات شتوية = 2026-12-18 12:10 = 
 160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:2 = Service-1 CLEAN FEED =  = رياضات شتوية = 2026-12-18 11:49 = 
-160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = DIRTY FEED = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = رياضات شتوية = 2026-12-18 11:47 = 
+160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = كأس العالم = 2026-12-18 11:47 = 
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 11:45 = 
 130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = Fi11_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = غير مصنف = 2026-12-18 11:42 = 
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  = غير مصنف = 2026-12-18 00:30 = 
@@ -32,7 +33,6 @@
 130 11074 V 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BUL007 M35 Main (TV1) =  = غير مصنف = 2026-12-17 19:15 = 
 130 11693 H 7199 = 1E 6B 12 9B 6D D1 6A A8 = Champions League Women = HotBird 13F/13G ( 13E ) = 4:2:0 = M 21-A = Eczacibasi × Scandicci = دوري أبطال أوروبا = 2026-12-17 19:15 = 
 130 11652 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = UKI-027 - 1 M33 (INA TV) =  = غير مصنف = 2026-12-17 19:13 = 
-130 11640 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL120 M32 main (CM5000) =  = غير مصنف = 2026-12-17 19:13 = 
 130 11614 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = CRO-24 M27 MAIN (Media Link) =  = غير مصنف = 2026-12-17 19:12 = 
 130 11602 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = DNK-83 M26_MAIN_enc1 (CM5000e) =  = غير مصنف = 2026-12-17 19:12 = 
 130 11590 H 9874 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = F489 M25 FED A M =  = غير مصنف = 2026-12-17 19:11 = 
@@ -62,6 +62,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 12:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 12:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 12:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 12:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 12:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 12:10 = 
