@@ -5131,6 +5131,14 @@
     "type": "Page"
   },
   {
+    "title": "Levi45 Addons Panel — بانل إضافات Enigma2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Enigma2",
+    "type": "Page"
+  },
+  {
     "title": "LinuxSat Panel",
     "description": "تحميل وتثبيت LinuxSat Panel لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/linuxsat-panel/index.html",
@@ -5486,6 +5494,14 @@
     "title": "TiViMate | Online4Tech",
     "description": "تحميل وتثبيت TiViMate لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/tivimate/index.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "TiviMateE2 — مشغّل IPTV بواجهة عصرية",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -7449,6 +7465,14 @@
     "category": "ملفات",
     "brand": "Online4Tech",
     "type": "Page"
+  },
+  {
+    "title": "Luka-FHD — سكين FHD لأجهزة Enigma2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "ملفات",
+    "brand": "Enigma2",
+    "type": "Tools"
   },
   {
     "title": "Maxy-FHD — OpenATV",
