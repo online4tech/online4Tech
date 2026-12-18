@@ -1,5 +1,4 @@
-130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA Women's Champions League (UWCL) Draw = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = دوري أبطال أوروبا = 2026-12-18 13:12 = 
-130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Maccabi Tel Aviv × Kauno Žalgiris = كرة قدم هولندية = 2026-12-18 02:23 = 
+130 11057 H 7199 = B7 E0 9A 31 7D 7D 24 1E = IMG 1 EU (Eurovision Services) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU (Eurovision Services) = Maccabi Tel Aviv × Kauno Žalgiris = IMG 1 EU (Eurovision Services) = 2026-12-18 14:06 = 
 130 11211 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA Women's Champions League (UWCL) Draw = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE =  = دوري أبطال أوروبا = 2026-12-18 14:46 = 
 1005 4007 H 7119 = 4C BE 69 73 05 CF 88 5C = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = NT_Service-1, =  = فنون قتالية MMA = 2026-12-18 14:39 = 
 420 12578 H 2480 = NO KEY = uyd34 said: = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  = غير مصنف = 2026-12-18 14:36 = 
@@ -21,11 +20,13 @@
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
+160 11187 H 7199 = 48 CF 46 5D 30 67 4F E6 = CAF African Champions League - Matchday 3 = Eutelsat 16D ( 16E ) = 4:2:0 = Egyptian TV = بيراميدز × Al Hilal Omdurman = CAF Champions League = 2026-12-18 14:07 = 
 3352 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = Alcomsat 1 at 24.8°W = ( 24.8W ) = 4:2:0 = EPTV @ DSNG001 =  = كرة قدم أفريقية = 2026-12-18 14:02 = 
 160 11151 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup – Cortina d’Ampezzo, Italy. = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 =  = كأس العالم = 2026-12-18 14:02 = 
 260 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Main =  = غير مصنف = 2026-12-18 14:02 = 
 1005 4115 H 7200 = 18 12 F1 1B 1A B2 2B F7 = RUS 046 (M) = AsiaSat 5 ( 100.5E ) = 4:2:0 = RUS 046 (M) =  = غير مصنف = 2026-12-18 13:59 = 
 30 11128 V 4399 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Eutelsat 3B ( 3E ) = 4.2.0 = JMP-02 Bckp =  = غير مصنف = 2026-12-18 13:43 = 
+130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = دوري أبطال أوروبا = 2026-12-18 13:12 = 
 255 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = FEI Group VII Endurance Championship = Badr 5/7/8 ( 25.5E ) = 4:2:0 = Main =  = FEI Group VII Endurance Championship = 2026-12-18 12:32 = 
 255 11128 V 4399 = 95 41 68 3E 79 82 33 2E = 25.5E = ( 25.5E ) = 4:2:0 = JMP-02 Bckp =  = فروسية = 2026-12-18 12:13 = 
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  = غير مصنف = 2026-12-18 00:30 = 
@@ -59,7 +60,6 @@
 130 11675 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = Club World Championship: Ziraat Bankasi (Tur) × Sirjan (Irn) = كرة طائرة = 2026-12-17 16:34 = 
 420 10958 V 7500 = 16 2D E5 28 6E B3 BD DE = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Sariyer = كرة قدم تركية = 2026-12-17 15:33 = 
 305 11084 V 3600 = AB CD EF 67 32 89 89 44 = Jetour Unit 27 = Arabsat ( 30.5E ) = 4:2:0 = Jetour Unit 27 = Division 1: Atlas × Chabeb Batroun = كرة سلة = 2026-12-17 15:22 = 
-0 12680 H 7200 = BB CD 54 DC 51 CA AD C8 = 📡⚽️فید لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = ENC 1 =  = لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 12:40 = 
 3570 12690 H 7120 = 21 34 DD 32 CC 32 45 43 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = ( 3W ) = 4:2:0 = Pitch Carabao Fleetwood v Everton = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 0 12680 V 10000 = 54 A1 CA BF 16 C6 BC 98 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 =  = 4:2:0 = Fleetwood v Everton Backup = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 1005 12536 H 9600 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = E340 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
@@ -71,6 +71,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 14:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 14:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 14:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 14:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 14:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 14:10 = 
