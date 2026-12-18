@@ -5,6 +5,7 @@
 160 11187 H 7199 = 48 CF 46 5D 30 67 4F E6 = CAF African Champions League - Matchday 3 = Eutelsat 16D ( 16E ) = 4:2:0 = Egyptian TV = بيراميدز × Al Hilal Omdurman = CAF Champions League = 2026-12-18 15:37 = 
 160 11151 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup – Cortina d’Ampezzo, Italy. = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 =  = كأس العالم = 2026-12-18 15:32 = 
 1005 4115 H 7200 = 18 12 F1 1B 1A B2 2B F7 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = RUS 046 (M) =  = Dushanbe World Judo Masters 2026 = 2026-12-18 15:29 = 
+830 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = ( 83E ) = 4:2:0 = ILT20 M LEAGUE = Dubai Capitals × MI Emirates = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = 2026-12-18 15:25 = 
 130 11211 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA Women's Champions League (UWCL) Draw = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE =  = دوري أبطال أوروبا = 2026-12-18 14:46 = 
 1005 4007 H 7119 = 4C BE 69 73 05 CF 88 5C = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = NT_Service-1, =  = فنون قتالية MMA = 2026-12-18 14:39 = 
 420 12578 H 2480 = NO KEY = uyd34 said: = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  = غير مصنف = 2026-12-18 14:36 = 
@@ -19,7 +20,6 @@
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-18 00:55 = 
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-17 19:42 = 
 160 11186 H 9600 = NO KEY = Spanish Cup, Copa del Rey = Eutelsat 16D ( 16E ) = 4:2:0 = E306 COPA_GRANAD = Granada × Athletic Club = Spanish Cup, Copa del Rey = 2026-12-17 19:41 = 
-830 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = ( 83E ) = 4:2:0 = ILT20 M LEAGUE = Dubai Capitals × MI Emirates = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = 2026-12-17 15:15 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 31 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup (Wednesday 16 December) = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup (Wednesday 16 December) = 2026-12-16 18:42 = 
@@ -28,7 +28,7 @@
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
 130 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 15:52 = 
 70 12705 H 4167 = AB 18 12 D5 20 26 CD 13 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-18 15:32 = 
-31 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11666 - H - 7200 = Eutelsat 3B @ 3.1° East = 4:2:0 = MRC-003 /MAIN =  = كرة قدم أفريقية = 2026-12-18 15:20 = 
+31 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11666 - H - 7200 = Eutelsat 3B @ 3.1° East = 4:2:0 = MRC-003 /MAIN =  = غير مصنف = 2026-12-18 15:20 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) =  = POL-142 Main =  = كرة يد = 2026-12-18 15:06 = 
 305 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Syrian Premier League = Arabsat ( 30.5E ) = 4:2:0 = SNG MK2 = Homs Al Fidaa SC × Al-Wahda SC = دوري ممتاز = 2026-12-18 14:55 = 
 1005 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 14:22 = 
@@ -67,7 +67,6 @@
 130 11668 H 8460 = 38 31 3C A5 0E 1E 9E CA = TP: 11668 H 8460 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = Al Ahli SC × Sada Cruzeiro = كرة طائرة = 2026-12-17 16:48 = 
 130 11675 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = Club World Championship: Ziraat Bankasi (Tur) × Sirjan (Irn) = كرة طائرة = 2026-12-17 16:34 = 
 420 10958 V 7500 = 16 2D E5 28 6E B3 BD DE = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Sariyer = كرة قدم تركية = 2026-12-17 15:33 = 
-305 11084 V 3600 = AB CD EF 67 32 89 89 44 = Jetour Unit 27 = Arabsat ( 30.5E ) = 4:2:0 = Jetour Unit 27 = Division 1: Atlas × Chabeb Batroun = كرة سلة = 2026-12-17 15:22 = 
 0 11600 H 7120 = A3 6B A2 B0 29 BD 10 F6 = 📡🤼فید مسابقات One Fight Friday =  = 4:2:0 = One Friday Fight 183 =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11211 V 9875 = A3 B4 77 CE A9 F0 01 9A = 📡⚽️فید قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = Fi12_GNVE =  = قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 14:11 = 
 3570 12690 H 7120 = 21 34 DD 32 CC 32 45 43 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = ( 3W ) = 4:2:0 = Pitch Carabao Fleetwood v Everton = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
@@ -81,6 +80,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 15:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 15:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 15:20 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 15:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 15:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 15:25 = 
