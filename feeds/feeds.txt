@@ -11,6 +11,8 @@
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = G20 Miami Summit 2026 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Poolfeed: SRT to Gal 19 =  = أخبار/يوروفيجن = 2026-12-15 17:22 = 
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = G.D. Chaves × FC Porto B = كرة قدم برتغالية = 2026-12-15 17:21 = 
+160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = 16E = Eutelsat 16D ( 16E ) = 4:2:2 = Service-1 CLEAN FEED =  = رياضات شتوية = 2026-12-18 11:45 = 
+130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = Fi11_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  = غير مصنف = 2026-12-18 11:42 = 
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  = غير مصنف = 2026-12-18 00:30 = 
 282 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  = غير مصنف = 2026-12-18 00:24 = 
 305 11667 V 3670 = FA ED BC A3 FA AD EF 99 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = Egy OB HD4 =  = غير مصنف = 2026-12-17 23:00 = 
@@ -39,19 +41,14 @@
 255 11133 V 4400 = 14 63 78 EF 74 73 69 50 = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al Ain FC × Al Sadd SC = كرة قدم الشرق الأوسط = 2026-12-17 17:48 = 
 3590 11462 V 11243 = AB CD F3 6B 11 17 12 3A = 1W = ( 1W ) = HD = NL2Sat KNVB MAIN | 2SAT EUROPE =  = DUTCH CUP = 2026-12-17 17:48 = 
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-17 17:45 = 
-390 12636 H 2500 = 11 33 44 88 AA CC DD 53 = Antena Group DSNG 4 ROU-014 | 4:2:0 = Hellas Sat 4 ( 39E ) = 4:2:0 = Antena Group DSNG 4 ROU-014 | 4:2:0 =  = غير مصنف = 2026-12-17 17:42 = 
 160 10985 V 9601 = NO KEY = FTA = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Gliwice =  = Swimming: Polish Short Course Championships = 2026-12-17 17:38 = 
 420 11487 V 6799 = NO KEY = 42.0°E = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 =  =  = مناسبات دينية = 2026-12-17 17:36 = 
 390 11461 H 5000 = 20 77 20 B7 77 20 77 0E = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-003 MAIN = Al-Arabi SC × Al-Salmiya SC = دوري ممتاز = 2026-12-17 17:23 = 
 130 11668 H 8460 = 38 31 3C A5 0E 1E 9E CA = TP: 11668 H 8460 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = Al Ahli SC × Sada Cruzeiro = كرة طائرة = 2026-12-17 16:48 = 
 130 11675 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = Super Saiyan said: = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = Club World Championship: Ziraat Bankasi (Tur) × Sirjan (Irn) = كرة طائرة = 2026-12-17 16:34 = 
-130 11086 V 9875 = 68 C1 E5 0E 77 07 2B A9 = ITA198 UWCL M3 BCKP = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA198 UWCL M3 BCKP = League phase: Inter W × Arsenal W = غير مصنف = 2026-12-17 16:21 = 
 420 10958 V 7500 = 16 2D E5 28 6E B3 BD DE = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Sariyer = كرة قدم تركية = 2026-12-17 15:33 = 
 305 11084 V 3600 = AB CD EF 67 32 89 89 44 = Jetour Unit 27 = Arabsat ( 30.5E ) = 4:2:0 = Jetour Unit 27 = Division 1: Atlas × Chabeb Batroun = كرة سلة = 2026-12-17 15:22 = 
-160 11189 H 7200 = 86 7C BC BE FF DD 68 44 = ita390 = Eutelsat 16D ( 16E ) = 4:2:0 = ita390 =  = كأس العالم = 2026-12-17 14:24 = 
 305 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-17 13:10 = 
-130 12539 H 9875 = 94 B6 85 CF D1 CB FA 96 = ITA 491 B5G12 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5G12 MAIN = Alpine Skiing: Val Gardena / Groeden: Downhill × Men (Italy) = رياضات شتوية = 2026-12-17 12:32 = 
-130 12551 H 9875 = D4 BD D0 61 22 76 E0 78 = ITA 491 B5K12 CLEAN = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5K12 CLEAN = Alpine Skiing: Val Gardena / Groeden: Downhill × Men (Italy) = رياضات شتوية = 2026-12-17 12:31 = 
 3570 12690 H 7120 = 21 34 DD 32 CC 32 45 43 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = ( 3W ) = 4:2:0 = Pitch Carabao Fleetwood v Everton = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 0 12680 V 10000 = 54 A1 CA BF 16 C6 BC 98 = 📡⚽️فید جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 =  = 4:2:0 = Fleetwood v Everton Backup = اورتون × فلیتوود = جام EFL Carabao Cup انگلیس🏆🏴󠁧󠁢󠁥󠁮󠁧󠁿 = 2026-12-17 21:33 = 
 1005 12536 H 9600 = 34 AA A2 80 13 23 32 68 = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:0 = E340 Main = آندورا × تِنِریف = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:59 = 
@@ -63,6 +60,6 @@
 0 11135 H 7200 = C2 A5 C1 28 34 58 A1 2D = 📡⚽️فید جام کوپا دل‌ری اسپانیا🏆🇪🇸 =  = 4:2:0 = G22 via 2 = رئال آویلا × ريال مدريد = جام کوپا دل‌ری اسپانیا🏆🇪🇸 = 2026-12-17 19:20 = 
 260 11133 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر چلنج کاپ امارات-قطر = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟 العين امارات × السدقطر = غير مصنف = 2026-12-17 18:34 = 
 210 11689 H 7199 = A1 B2 20 73 26 C3 D4 BD = سوپر چلنج کاپ امارات-قطر = ( 21E ) =  = QAT_039 M_ = 🌟الشمال قطر × شباب الاهلی امارات = غير مصنف = 2026-12-17 18:30 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 11:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 11:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 11:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 11:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 11:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 11:45 = 
