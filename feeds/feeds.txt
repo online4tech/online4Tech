@@ -1,10 +1,10 @@
+130 12611 V 7199 = AB BA 18 7D 12 20 26 58 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Académica Coimbra vs AVS = الدوري البرتغالي الدرجة الثانية = 2026-12-18 23:05 = 
 130 12602 V 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 20:52 = 
 130 11646 H 7200 = 48 CF 46 5D 30 67 4F E6 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC 11 = شباب بلوزداد × Maniema Union = CAF Confederation Cup = 2026-12-18 20:38 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = Bundesliga = 2026-12-18 20:26 = 
 160 12629 V 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = Line Broadcasting Line 1 =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-18 19:06 = 
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = 2. Bundesliga = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 4.5MH = FC Nürnberg × VfL Osnabrück = الدوري الألماني = 2026-12-18 19:04 = 
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-18 14:11 = 
-130 12611 V 7199 = AB BA 18 7D 12 20 26 58 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Académica Coimbra vs AVS = الدوري البرتغالي الدرجة الثانية = 2026-12-18 23:05 = 
 130 11590 H 7119 = 32 98 A9 73 92 24 80 36 = English Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch WBA v Sheff United = West Bromwich Albion × Sheffield United = English Championship = 2026-12-18 23:01 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-18 23:00 = 
 130 11599 H 7119 = 12 34 AA F0 FF 67 89 EF = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch PREM RUGBY - Newcastle = Newcastle Red Bulls × Bath Rugby = رجبي = 2026-12-18 22:42 = 
@@ -92,11 +92,10 @@
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  = غير مصنف = 2026-12-18 00:30 = 
 282 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  = غير مصنف = 2026-12-18 00:24 = 
 305 11667 V 3670 = FA ED BC A3 FA AD EF 99 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = Egy OB HD4 =  = غير مصنف = 2026-12-17 23:00 = 
-0 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = 28.2e =  = 4:2:2 = Fleetwood v Everton Main =  = League Cup = 2026-12-17 22:54 = 
 0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
 130 11591 H 7120 = B4 6B B2 D1 29 AD 10 E6 = 📡🤼فید مسابقات One Fight Friday = HotBird 13F/13G ( 13E ) = 4:2:0 = One Fight X Feed =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11600 H 7120 = A3 6B A2 B0 29 BD 10 F6 = 📡🤼فید مسابقات One Fight Friday =  = 4:2:0 = One Friday Fight 183 =  = 🤼فید مسابقات One Fight Friday = 2026-12-18 14:46 = 
 0 11211 V 9875 = A3 B4 77 CE A9 F0 01 9A = 📡⚽️فید قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 =  = 4:2:0 = Fi12_GNVE =  = قرعه کشی لیگ قهرمانان بانوان اروپا🇪🇺 = 2026-12-18 14:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 22:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 22:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 22:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-18 22:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-18 22:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-18 22:55 = 
