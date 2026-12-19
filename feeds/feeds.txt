@@ -1,5 +1,6 @@
 160 11163 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11163- H - 7200 = Eutelsat 16D ( 16E ) = 4:2:0 = Service1 = SC Zamalek🇪🇬 × Young Africains🇹🇿 = دوري أبطال أفريقيا = 2026-12-19 17:42 = 
 160 11153 H 7200 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = LK ENC11 = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-19 17:42 = 
+160 10980 H 3600 = 20 25 AE F3 EA 52 02 3E = German 1. Bundesliga = Eutelsat 16D ( 16E ) = 4:2:0 = F1-2 4.5MH = لايبزيغ × بوروسيا دورتموند = الدوري الألماني = 2026-12-19 17:36 = 
 130 11600 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11600 - H - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi10_GNVE = Premiero De Agosto🇦🇴 × ASKO🇹🇬 = كأس الكونفدرالية الأفريقية = 2026-12-19 17:35 = 
 130 12511 V 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE CHAMBLY = Limonest FC × Annecy FC = كرة قدم فرنسية = 2026-12-19 16:54 = 
 130 12526 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F-509/ CDF ORLEAN = St Pryvé St Hilaire FC × US Orléans = كرة قدم فرنسية = 2026-12-19 16:52 = 
@@ -7,7 +8,6 @@
 130 11622 V 9874 = DC 04 42 22 DD 74 C9 1A = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-19 17:53 = 
 100 11246 H 7199 = CC AA 26 9C 26 AC 26 F8 = PFL NCB = Eutelsat 10B ( 10E ) = 4:2:0 = PFL NCB =  = فنون قتالية MMA = 2026-12-19 17:38 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 51 3A = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Excelsior × AZ Alkmaar = الدوري الهولندي = 2026-12-19 17:37 = 
-160 10980 H 3600 = 20 25 AE F3 EA 52 02 3E = German 1. Bundesliga = Eutelsat 16D ( 16E ) = 4:2:0 = F1-2 4.5MH = لايبزيغ × بوروسيا دورتموند = الدوري الألماني = 2026-12-19 17:36 = 
 160 12555 H 7199 = AA BB 20 85 26 12 19 51 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD = E-285 MAIN =  = غير مصنف = 2026-12-19 16:54 = 
 130 12610 V 7500 = AC DE 32 BC 1A 56 EF 5F = OER/F504/1/COUPE DE FRANCE = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE =  = كرة قدم فرنسية = 2026-12-19 16:49 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A = 🌟الجزيره × الغرافه = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 16:48 = 
@@ -117,9 +117,9 @@
 160 12593 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: Ahly Tripoli × Durban City = كأس الكونفدرالية الأفريقية = 2026-12-18 17:31 = 
 255 11130 V 8800 = 95 41 68 3E 79 82 33 2E = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:2 = UAE074-M = Al Ain FC × السد = كرة قدم الشرق الأوسط = 2026-12-18 17:28 = 
 130 11628 H 7199 = 28 5C 4C D0 DC 26 C9 CB = FIS Snowboard Alpine World Cup,Men Parallel Giant Slalom from Carezza (Italy) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = كأس العالم = 2026-12-18 17:03 = 
-130 12544 H 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_01 = OGC Nice × تولوز = كرة قدم فرنسية = 2026-12-18 17:00 = 
+10 10977 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = ( 1E ) = 4:2:0 = INTER CLEAN CDF CO LES ULI = 🌟لس اولیس × سنت اوئن = جام حذفی فرانسه = 2026-12-19 16:57 = 
 10 10987 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = ( 1E ) = 4:2:0 = Privatif = 🌟مون پولیه × تامپونز = جام حذفی فرانسه = 2026-12-19 16:54 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 16:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 16:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 16:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 17:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 17:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 17:00 = 
