@@ -2,11 +2,11 @@
 31 10969 H 7500 = 82 29 C6 71 5A D7 DF 10 = فید پریمیر لیگ = ( 3.1E ) = 4:2:0 = Service1 = برنتفورد × نیوکاسل = پریمیر لیگ = 2026-12-19 08:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = Portugal football = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-19 12:31 = 
+31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = برينتفورد × نيوكاسل يونايتد = الدوري الإنجليزي الممتاز = 2026-12-19 12:23 = 
 130 11636 V 7200 = 36 62 88 20 3F 76 8F 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = كأس العالم = 2026-12-19 12:21 = 
 1005 4106 H 7200 = AB 83 99 C7 28 78 37 D7 = Super Saiyan said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = ILT20 B leag =  = UIM F1H2O World Championship = 2026-12-19 11:43 = 
 130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = Eurojackpot KNVB Beker - KNVB Dutch Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = PSV × SBV Vitesse = Eurojackpot KNVB Beker = 2026-12-19 11:39 = 
 1005 4190 V 9874 = AE EE 74 10 1F 55 97 0B = PMT PID: 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = Figure Skating Artistic Skating SPEED SKATING Dance on Ice × KU BANDC BAND = تزلج فني = 2026-12-19 08:30 = 
-31 10960 H 7500 = 51 3B 68 F4 8C 30 5E 1A = 3.1East = ( 3.1E ) = 4:2:0 = beIN SPORTS = CAF Champions League: Esperance Tunis (Tun) × Petro Atletico (Ang) = دوري أبطال أفريقيا = 2026-12-19 08:03 = 
 130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = TP: 12678 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Crewe Alexandra v Salford = Crewe Alexandra × Salford City = كرة قدم بريطانية = 2026-12-19 06:14 = 
 1005 3966 V 7119 = B2 C5 D3 4A E6 F4 A7 81 = Main Card: Ricardo Bravo vs Bampara Kouyate = AsiaSat 5 ( 100.5E ) = 4:2:0 = TLCAT-002-1 (Provider ID: National Telecom) = Main Card: Ricardo Bravo × Bampara Kouyate = فنون قتالية MMA = 2026-12-19 05:46 = 
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Basketball Euroleague Olympiacos - Partizan = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = Basketball Euroleague Olympiacos = 2026-12-19 01:19 = 
@@ -24,6 +24,7 @@
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 12:58 = 
+130 11086 V 9874 = 94 B6 85 CF D1 CB FA 96 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP =  = كأس العالم = 2026-12-19 12:21 = 
 130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = World - Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  = World - Club World Championship = 2026-12-19 12:13 = 
 130 11684 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) =  = غير مصنف = 2026-12-19 12:01 = 
 160 11150 H 9874 = C0 FD A8 65 54 FF DA 2D = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 CLEAN FEED =  = كأس العالم = 2026-12-19 11:59 = 
@@ -86,6 +87,6 @@
 255 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = FEI Group VII Endurance Championship = Badr 5/7/8 ( 25.5E ) = 4:2:0 = Main =  = FEI Group VII Endurance Championship = 2026-12-18 12:32 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 12:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 12:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 12:20 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 12:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 12:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 12:25 = 
