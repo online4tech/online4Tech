@@ -1,6 +1,10 @@
 name: Import release assets to Online4Tech
 
 on:
+  schedule:
+    # Daily auto-import of all backup tags (03:17 UTC, after the legacy Vuuno4kse-only 02:17 run).
+    - cron: '17 3 * * *'
+
   workflow_dispatch:
     inputs:
       source_tag:
@@ -27,7 +31,32 @@ permissions:
   contents: write
 
 jobs:
+  prepare-matrix:
+    name: Prepare import matrix
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - name: Select scheduled tags or the manual input
+        id: matrix
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_SOURCE_TAG: ${{ inputs.source_tag }}
+          INPUT_CATEGORY: ${{ inputs.category }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            matrix='{"include":[{"source_tag":"Twin","category":"backups"},{"source_tag":"Novalerpro","category":"backups"},{"source_tag":"Novalerse","category":"backups"},{"source_tag":"Vuduo4kse","category":"backups"},{"source_tag":"Novaler4k","category":"backups"},{"source_tag":"Vuultimo4k","category":"backups"},{"source_tag":"Vuduo4k","category":"backups"},{"source_tag":"Vuuno4kse","category":"backups"},{"source_tag":"Vuuno4k","category":"backups"},{"source_tag":"Vusolo4k","category":"backups"},{"source_tag":"Vuzero","category":"backups"},{"source_tag":"Picon","category":"picons"}]}'
+          else
+            matrix="$(jq -cn --arg source_tag "$INPUT_SOURCE_TAG" --arg category "$INPUT_CATEGORY" '{include: [{source_tag: $source_tag, category: $category}]}')"
+          fi
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
   import-release:
+    name: Import ${{ matrix.source_tag }} (${{ matrix.category }})
+    needs: prepare-matrix
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.prepare-matrix.outputs.matrix) }}
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -35,8 +64,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
-          SOURCE_TAG: ${{ inputs.source_tag }}
-          CATEGORY: ${{ inputs.category }}
+          SOURCE_TAG: ${{ matrix.source_tag }}
+          CATEGORY: ${{ matrix.category }}
           ASSET_NAME_FILTER: ${{ inputs.asset_name }}
         shell: bash
         run: |
