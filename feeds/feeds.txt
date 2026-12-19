@@ -1,6 +1,8 @@
 1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = 2026-27 Laliga MD17 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = فالنسيا × إسبانيول = الدوري الإسباني = 2026-12-19 10:17 = 
 31 10969 H 7500 = 82 29 C6 71 5A D7 DF 10 = فید پریمیر لیگ = ( 3.1E ) = 4:2:0 = Service1 = برنتفورد × نیوکاسل = پریمیر لیگ = 2026-12-19 08:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = Portugal football = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-19 12:31 = 
+130 11636 V 7200 = 36 62 88 20 3F 76 8F 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = كأس العالم = 2026-12-19 12:21 = 
 1005 4106 H 7200 = AB 83 99 C7 28 78 37 D7 = Super Saiyan said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = ILT20 B leag =  = UIM F1H2O World Championship = 2026-12-19 11:43 = 
 130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = Eurojackpot KNVB Beker - KNVB Dutch Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = PSV × SBV Vitesse = Eurojackpot KNVB Beker = 2026-12-19 11:39 = 
 1005 4190 V 9874 = AE EE 74 10 1F 55 97 0B = PMT PID: 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = Figure Skating Artistic Skating SPEED SKATING Dance on Ice × KU BANDC BAND = تزلج فني = 2026-12-19 08:30 = 
@@ -21,12 +23,11 @@
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
+100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 12:58 = 
 3570 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ABS-3A 3W = ( 3W ) = 4:2:0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 11:28 = 
 420 11686 V 7500 = 87 2E 56 0B E3 4C 57 86 = TUR-125-A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-125-A = 1. Lig: Kayserispor × Boluspor = كرة قدم تركية = 2026-12-19 11:26 = 
 420 10968 V 7500 = A3 55 ED E5 6D 8F 42 3E = E333 M = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E333 M = Super Lig: Korfez Basket × Bursaspor = الدوري التركي = 2026-12-19 11:06 = 
-130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = Portugal football = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-19 11:01 = 
 420 10978 V 7500 = C9 DD 2D D3 C3 7B 18 56 = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Super Lig: Petkim Spor × Karsiyaka = الدوري التركي = 2026-12-19 10:52 = 
-130 11636 V 7200 = 36 62 88 20 3F 76 8F 44 = ITA315 B = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 B =  = كأس العالم = 2026-12-19 10:51 = 
 130 11693 H 7200 = AB 83 99 C7 28 78 37 D7 = ILT20 B leage = HotBird 13F/13G ( 13E ) = 4:2:0 = ILT20 B leage =  = UIM F1H2O World Championship = 2026-12-19 09:00 = 
 130 10840 H 9875 = E0 95 26 9B 12 20 19 4B = Main = HotBird 13F/13G ( 13E ) = 4:2:0 = Main =  = غير مصنف = 2026-12-19 02:46 = 
 70 11039 V 7200 = F6 42 47 7F 41 93 F1 C5 = 7E = Eutelsat 7C ( 7E ) = HD = F642-val | F642-val =  = رجبي = 2026-12-18 22:01 = 
@@ -84,6 +85,6 @@
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 11:45 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:35 = 
