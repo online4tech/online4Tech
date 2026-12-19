@@ -8,6 +8,7 @@
 130 11622 V 9874 = DC 04 42 22 DD 74 C9 1A = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-19 17:53 = 
 100 11246 H 7199 = CC AA 26 9C 26 AC 26 F8 = PFL NCB = Eutelsat 10B ( 10E ) = 4:2:0 = PFL NCB =  = فنون قتالية MMA = 2026-12-19 17:38 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 51 3A = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Excelsior × AZ Alkmaar = الدوري الهولندي = 2026-12-19 17:37 = 
+130 12706 H 7120 = 32 99 BC 87 25 32 33 8A = English Championship - Matchday 22 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Southampton v Blackburn = Southampton × Blackburn Rovers = تشامبيونشيب إنجلترا = 2026-12-19 17:01 = 
 160 12555 H 7199 = AA BB 20 85 26 12 19 51 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD = E-285 MAIN =  = غير مصنف = 2026-12-19 16:54 = 
 130 12610 V 7500 = AC DE 32 BC 1A 56 EF 5F = OER/F504/1/COUPE DE FRANCE = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE =  = كرة قدم فرنسية = 2026-12-19 16:49 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A = 🌟الجزيره × الغرافه = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 16:48 = 
@@ -18,7 +19,6 @@
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = URC = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  = رجبي = 2026-12-19 16:24 = 
 360 12516 V 7200 = 18 12 F1 1B 1A B2 2B F7 = RUS 046 = Eutelsat 36B/36C @ 36.0°East = 4:2:0 = RUS 046 =  = World Judo Masters 2026 = 2026-12-19 16:23 = 
 305 11084 V 4000 = 15 96 55 00 A1 50 4B 3C = Grapefruit = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = Premier League: Al Ansar × Nejmeh SC = كرة قدم الشرق الأوسط = 2026-12-19 16:21 = 
-100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 16:20 = 
 31 10987 H 7500 = AC DE 32 BC 1A 56 EF 5F = 3.1E = ( 3.1E ) = 4:2:0 = Privatif = Coupe de France: Montpellier × Tamponnaise = كرة قدم فرنسية = 2026-12-19 16:05 = 
 160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = UCI Cyclo-cross World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  = كأس العالم = 2026-12-19 15:30 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-19 15:27 = 
@@ -46,10 +46,10 @@
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-17 19:42 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
+360 12656 H 7200 = 04 34 F1 29 6F B7 BA E0 = vakula said: = ( 36E ) = 4:2:2 = ITA =  = كرة قدم إيطالية = 2026-12-19 17:00 = 
 420 12637 V 7700 = AB CD 64 DC 12 AA BB 77 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = فنون قتالية MMA = 2026-12-19 16:42 = 
 685 12605 H 7200 = NO KEY = 68.5E = ( 68.5E ) =  =  =  = كرة قدم أفريقية = 2026-12-19 16:39 = 
 130 11100 H 7200 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_MENA_01 =  = غير مصنف = 2026-12-19 16:38 = 
-130 12706 H 7120 = 32 99 BC 87 25 32 33 8A = English Championship - Matchday 22 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Southampton v Blackburn = Southampton × Blackburn Rovers = تشامبيونشيب إنجلترا = 2026-12-19 16:35 = 
 685 12614 H 7200 = NO KEY = 68.5E = ( 68.5E ) =  =  = South Africa × England = كريكيت = 2026-12-19 16:34 = 
 31 10977 H 7500 = AC DE 32 BC 1A 56 EF 5F = 3.1E = ( 3.1E ) = 4:2:0 = INTER CLEAN CDF CO LES ULI = Coupe de France: Les Ulis × St Ouen = كرة قدم فرنسية = 2026-12-19 16:03 = 
 70 11042 V 9600 = 04 34 F1 29 6F B7 BA E0 = ITA CAM1 = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Serie B: L.R. Vicenza × Sudtirol = كرة قدم إيطالية = 2026-12-19 15:53 = 
@@ -74,6 +74,7 @@
 3590 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = 1W = ( 1W ) = HD = Unnamed =  = فروسية = 2026-12-19 13:15 = 
 70 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = 7E = Eutelsat 7C ( 7E ) = HD = ITA PGM | Service Provider =  = كرة قدم إيطالية = 2026-12-19 13:06 = 
 130 11590 H 7200 = FF 35 44 78 B6 06 7C 38 = Service1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 = ريد أروز × Singida Black Stars = CAF Confederation Cup = 2026-12-19 13:04 = 
+100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 12:58 = 
 70 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = 7E = Eutelsat 7C ( 7E ) = HD = LNR UK LYON VS TOULON TOP 14 | 3bis =  = رجبي = 2026-12-19 12:30 = 
 160 12656 H 9875 = 19 12 BB E6 ED 20 12 1F = FFBL FC KÃ¶ln = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC KÃ¶ln = Bundesliga Women: Koln W × Stuttgart W = الدوري الألماني = 2026-12-19 12:27 = 
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = Premier League = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = برينتفورد × نيوكاسل يونايتد = الدوري الإنجليزي الممتاز = 2026-12-19 12:23 = 
@@ -116,10 +117,9 @@
 160 12629 V 7200 = 13 57 AB 15 CD 24 68 59 = Line Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 = Line Broadcasting Line 1 =  = غير مصنف = 2026-12-18 17:36 = 
 160 12593 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: Ahly Tripoli × Durban City = كأس الكونفدرالية الأفريقية = 2026-12-18 17:31 = 
 255 11130 V 8800 = 95 41 68 3E 79 82 33 2E = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:2 = UAE074-M = Al Ain FC × السد = كرة قدم الشرق الأوسط = 2026-12-18 17:28 = 
-130 11628 H 7199 = 28 5C 4C D0 DC 26 C9 CB = FIS Snowboard Alpine World Cup,Men Parallel Giant Slalom from Carezza (Italy) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = كأس العالم = 2026-12-18 17:03 = 
 10 10977 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = ( 1E ) = 4:2:0 = INTER CLEAN CDF CO LES ULI = 🌟لس اولیس × سنت اوئن = جام حذفی فرانسه = 2026-12-19 16:57 = 
 10 10987 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = ( 1E ) = 4:2:0 = Privatif = 🌟مون پولیه × تامپونز = جام حذفی فرانسه = 2026-12-19 16:54 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 17:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 17:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 17:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 17:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 17:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 17:05 = 
