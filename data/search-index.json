@@ -1034,6 +1034,15 @@
     "type": "Plugin"
   },
   {
+    "title": "enigma2-m3u-server",
+    "description": "M3U / XMLEPG server for Enigma2 / Openwebif",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-m3u-server.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin",
+    "status": "v1.8.0"
+  },
+  {
     "title": "enigma2-plugin-blurayplayer",
     "description": "Enigma2 plugin to play Blu-ray videos",
     "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-plugin-blurayplayer.html",
