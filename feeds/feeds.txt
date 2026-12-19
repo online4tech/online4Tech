@@ -28,7 +28,6 @@
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Basketball Euroleague Olympiacos - Partizan = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = Basketball Euroleague Olympiacos = 2026-12-19 01:19 = 
 130 11194 V 7199 = 16 8E 41 E5 64 86 DC C6 = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_07 = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 23:01 = 
 130 11590 H 7119 = 32 98 A9 73 92 24 80 36 = English Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch WBA v Sheff United = West Bromwich Albion × Sheffield United = تشامبيونشيب إنجلترا = 2026-12-18 22:58 = 
-130 12611 V 7199 = AB BA 18 7D 12 20 26 58 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Académica Coimbra vs AVS = الدوري البرتغالي الدرجة الثانية = 2026-12-18 22:54 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 130 12602 V 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = US Oberlauterbach Eberbach × RC Strasbourg = كرة قدم فرنسية = 2026-12-18 20:22 = 
 130 11087 V 7200 = AD BA 11 78 12 EF BB BC = F560 SPARE = HotBird 13F/13G ( 13E ) = 4:2:0 = F560 SPARE = Premiere Ligue Women: Marseille × Montpellier = كرة قدم فرنسية = 2026-12-18 18:07 = 
@@ -78,6 +77,7 @@
 130 10840 H 9875 = E0 95 26 9B 12 20 19 4B = Main = HotBird 13F/13G ( 13E ) = 4:2:0 = Main =  = Abu Dhabi 2026 World Endurance Championship = 2026-12-19 02:46 = 
 70 11039 V 7200 = F6 42 47 7F 41 93 F1 C5 = 7E = Eutelsat 7C ( 7E ) = HD = F642-val | F642-val =  = رجبي = 2026-12-18 22:01 = 
 70 11120 V 5001 = 3D 92 0E DD 07 CB FB CD = vakula said: = Eutelsat 7C ( 7E ) = HD = RAI ITA99 A =  = ملاكمة = 2026-12-18 21:58 = 
+130 12611 V 7199 = AB BA 18 7D 12 20 26 58 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Académica Coimbra vs AVS = الدوري البرتغالي الدرجة الثانية = 2026-12-18 21:35 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-18 21:30 = 
 130 11599 H 7119 = 12 34 AA F0 FF 67 89 EF = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch PREM RUGBY - Newcastle = Newcastle Red Bulls × Bath Rugby = رجبي = 2026-12-18 21:12 = 
 130 11061 V 7199 = F6 72 EE 56 01 0D F1 FF = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_10 = Stade Bordelais × لوريان = كرة قدم فرنسية = 2026-12-18 20:58 = 
@@ -113,6 +113,6 @@
 390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Qadsia SC × Al-Sahel SC = دوري ممتاز = 2026-12-18 15:56 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:35 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:35 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:35 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:40 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:40 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:40 = 
