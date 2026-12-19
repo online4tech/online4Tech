@@ -1,4 +1,5 @@
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = 2026-27 Laliga MD17 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = فالنسيا × إسبانيول = الدوري الإسباني = 2026-12-19 07:10 = 
 130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = TP: 12678 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Crewe Alexandra v Salford = Crewe Alexandra × Salford City = كرة قدم بريطانية = 2026-12-19 06:14 = 
 1005 3966 V 7119 = B2 C5 D3 4A E6 F4 A7 81 = Main Card: Ricardo Bravo vs Bampara Kouyate = AsiaSat 5 ( 100.5E ) = 4:2:0 = TLCAT-002-1 (Provider ID: National Telecom) = Main Card: Ricardo Bravo × Bampara Kouyate = فنون قتالية MMA = 2026-12-19 05:46 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-19 01:19 = 
@@ -18,7 +19,6 @@
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
-1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = 2026-27 Laliga MD17 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = فالنسيا × إسبانيول = الدوري الإسباني = 2026-12-19 05:40 = 
 130 10840 H 9875 = E0 95 26 9B 12 20 19 4B = Main = HotBird 13F/13G ( 13E ) = 4:2:0 = Main =  = غير مصنف = 2026-12-19 02:46 = 
 70 11039 V 7200 = F6 42 47 7F 41 93 F1 C5 = 7E = Eutelsat 7C ( 7E ) = HD = F642-val | F642-val =  = رجبي = 2026-12-18 22:01 = 
 70 11120 V 5001 = 3D 92 0E DD 07 CB FB CD = vakula said: = Eutelsat 7C ( 7E ) = HD = RAI ITA99 A =  = ملاكمة = 2026-12-18 21:58 = 
@@ -76,6 +76,6 @@
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 11:45 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
 0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 06:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 06:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 06:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 06:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 06:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 06:35 = 
