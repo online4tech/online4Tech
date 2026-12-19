@@ -6,6 +6,7 @@
 130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Zawiercie × الأهلي = Club World Championship = 2026-12-19 16:45 = 
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = URC = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  = رجبي = 2026-12-19 16:24 = 
 130 12526 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F-509/ CDF ORLEAN = St Pryvé St Hilaire FC × US Orléans = كرة قدم فرنسية = 2026-12-19 16:15 = 
+31 10987 H 7500 = AC DE 32 BC 1A 56 EF 5F = 3.1E = ( 3.1E ) = 4:2:0 = Privatif = Coupe de France: Montpellier × Tamponnaise = كرة قدم فرنسية = 2026-12-19 16:05 = 
 160 12611 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 12611 - H - 7200 = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main =  = دوري أبطال أفريقيا = 2026-12-19 15:41 = 
 160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = UCI Cyclo-cross World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  = كأس العالم = 2026-12-19 15:30 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-19 15:27 = 
@@ -34,6 +35,7 @@
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 16:48 = 
 420 12637 V 7700 = AB CD 64 DC 12 AA BB 77 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = فنون قتالية MMA = 2026-12-19 16:42 = 
+31 10977 H 7500 = AC DE 32 BC 1A 56 EF 5F = 3.1E = ( 3.1E ) = 4:2:0 = INTER CLEAN CDF CO LES ULI = Coupe de France: Les Ulis × St Ouen = كرة قدم فرنسية = 2026-12-19 16:03 = 
 70 11042 V 9600 = 04 34 F1 29 6F B7 BA E0 = ITA CAM1 = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Serie B: L.R. Vicenza × Sudtirol = كرة قدم إيطالية = 2026-12-19 15:53 = 
 260 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 03- Chain A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 15:50 = 
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = F577 COUPE DE FRANCE LIMONE = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = Coupe de France: Limonest × Annecy = كرة قدم فرنسية = 2026-12-19 15:29 = 
@@ -107,11 +109,12 @@
 160 12593 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: Ahly Tripoli × Durban City = كأس الكونفدرالية الأفريقية = 2026-12-18 17:31 = 
 255 11130 V 8800 = 95 41 68 3E 79 82 33 2E = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:2 = UAE074-M = Al Ain FC × السد = كرة قدم الشرق الأوسط = 2026-12-18 17:28 = 
 130 11628 H 7199 = 28 5C 4C D0 DC 26 C9 CB = FIS Snowboard Alpine World Cup,Men Parallel Giant Slalom from Carezza (Italy) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = كأس العالم = 2026-12-18 17:03 = 
+130 12544 H 7500 = BD FE 43 FE 2A CC D6 CC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_01 = OGC Nice × تولوز = كرة قدم فرنسية = 2026-12-18 17:00 = 
 255 11133 V 4400 = 95 41 68 3E 79 82 33 2E = UAE-Qatar Super Shield ( 18 December) = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al Ain FC × Al Sadd SC = كرة قدم الشرق الأوسط = 2026-12-18 16:30 = 
 130 11609 V 7200 = NO KEY = Fréq: 11609 - V - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi10_GNVE =  = دوري أبطال أوروبا = 2026-12-18 16:08 = 
 70 11169 H 15000 = NO KEY = CW : FTA = Eutelsat 7C ( 7E ) = 4:2:0 = BBC CFS Backup| H264 | 4:2:0 =  = غير مصنف = 2026-12-18 16:06 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 16:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 16:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 16:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 16:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 16:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 16:05 = 
