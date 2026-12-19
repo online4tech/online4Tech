@@ -35,6 +35,7 @@
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 15:52 = 
 260 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 03- Chain A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 15:50 = 
+305 11084 V 4000 = 15 96 55 00 A1 50 4B 3C = Grapefruit = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = Premier League: Al Ansar × Nejmeh SC = كرة قدم الشرق الأوسط = 2026-12-19 15:07 = 
 305 12602 H 5000 = 20 07 20 47 07 20 07 2E = Event = Arabsat ( 30.5E ) = 4:2:0 = Event =  = غير مصنف = 2026-12-19 15:01 = 
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = URC = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  = رجبي = 2026-12-19 14:54 = 
 216 11651 H 6666 = AC DE 32 BC 1A 56 EF 5F = DEFAULT = Eutelsat 21B @ 21.6°East = 4:2:0 = DEFAULT =  = كرة قدم فرنسية = 2026-12-19 14:50 = 
@@ -44,8 +45,8 @@
 130 11109 H 7199 = NO KEY = English Premier League - Round of 16 = HotBird 13F/13G ( 13E ) = 4:2:0 = Adhoc Enc 2.3 = مانشستر سيتي × هال سيتي = الدوري الإنجليزي الممتاز = 2026-12-19 14:42 = 
 100 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = HD =  =  = غير مصنف = 2026-12-19 14:36 = 
 160 12643 H 9875 = 19 12 BB E6 ED 20 12 1F = FFBL FC = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC = Bundesliga Women: 1.FC Nurnberg W × Werder Bremen W = الدوري الألماني = 2026-12-19 14:25 = 
-255 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 07 - CHAIN A = Al-Rayyan × Al-Wahda FC = Qatar-UAE Super Cup = 2026-12-19 14:22 = 
-255 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 03- Chain A = Al-Rayyan × Al-Wahda FC = Qatar-UAE Super Cup = 2026-12-19 14:20 = 
+255 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 07 - CHAIN A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 14:22 = 
+255 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 03- Chain A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 14:20 = 
 420 11677 V 7500 = 2F DC 34 3F 83 94 6A 81 = TUR 143 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = 1. Lig: Erokspor × Bandirmaspor = كرة قدم تركية = 2026-12-19 14:13 = 
 420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-19 14:00 = 
 192 11560 V 7200 = D4 61 20 55 26 19 12 51 = D461 Rostock = Astra 1N/1P ( 19.2E ) = 4:2:2 = D461 Rostock = 3. Liga: Hansa Rostock × Preussen Munster = كرة قدم ألمانية = 2026-12-19 13:59 = 
@@ -103,6 +104,6 @@
 390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Qadsia SC × Al-Sahel SC = دوري ممتاز = 2026-12-18 15:56 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:10 = 
