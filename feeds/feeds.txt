@@ -128,6 +128,6 @@
 130 12610 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 130 12511 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE CHAMBLY =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 22:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 22:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 22:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 23:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 23:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 23:00 = 
