@@ -84,9 +84,8 @@
 130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = TP: 12679 H 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK × Uni Opole = كرة طائرة = 2026-12-18 12:34 = 
 255 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = FEI Group VII Endurance Championship = Badr 5/7/8 ( 25.5E ) = 4:2:0 = Main =  = FEI Group VII Endurance Championship = 2026-12-18 12:32 = 
 130 11654 H 9874 = F7 53 61 AB 52 34 77 FD = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157E12 CLEAN =  = كأس العالم = 2026-12-18 12:12 = 
-130 11642 H 9874 = E5 5F 45 89 AF 32 AB 8C = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157C12 BACK UP =  = كأس العالم = 2026-12-18 12:10 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 12:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 12:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 12:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 12:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 12:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 12:10 = 
