@@ -13,7 +13,7 @@
 216 11582 H 5000 = FE ED 19 04 12 20 26 58 = Ittihad Tanger = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-19 20:14 = 
 130 11061 V 7198 = DC 4D E1 0A 40 C2 94 96 = FRBEIN_ENC_09 (EUROVISION SA) = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_09 (EUROVISION SA) =  = FRBEIN_ENC_09 (EUROVISION SA) = 2026-12-19 20:08 = 
 130 11656 H 7199 = FA D6 10 E0 47 20 4F B6 = FIS Snowboard Alpine World Cup – Cortina d'Ampezzo 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390b =  = كأس العالم = 2026-12-19 20:03 = 
-130 12544 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F563/1/POISSY COUPE DE FRANCE = France × Coupe de France = كرة قدم فرنسية = 2026-12-19 19:38 = 
+130 12544 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F563/1/POISSY COUPE DE FRANCE = Racing Club de France × لوهافر = كرة قدم فرنسية = 2026-12-19 19:38 = 
 130 11608 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F511/ CDF CHATEAUBRIANT = Chateaubriant × Stade Brestois = كرة قدم فرنسية = 2026-12-19 19:33 = 
 130 11646 H 8020 = 64 11 AE 23 7E 0B 6C F5 = Fi18_GNVE (EBUER) = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi18_GNVE (EBUER) =  = غير مصنف = 2026-12-19 19:30 = 
 130 12583 V 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F503/CDF MD32 AUXERRE INTER DIRTY MAIN = US Cosne × AJ Auxerre = كرة قدم فرنسية = 2026-12-19 19:01 = 
@@ -125,6 +125,6 @@
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
 360 12516 V 7200 = 18 12 F1 1B 1A B2 2B F7 = World Judo Masters ۲۰۲۶ = ( 36E ) = 4:2:0 = RUS 046 =  = World Judo Masters ۲۰۲۶ = 2026-12-19 16:23 = 
 216 11666 H 6666 = 56 EE 67 AB BD AC 99 02 = Coupe de France = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER = CA Pontarlier × AS Saint-Étienne = غير مصنف = 2026-12-18 20:23 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 20:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 20:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 20:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 20:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 20:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 20:05 = 
