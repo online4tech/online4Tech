@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-19T07:57:29Z
-- النسخ الجديدة في هذه الجولة: 8
-- إجمالي النسخ المنشورة بروابط Online4Tech: 174
+- وقت التنفيذ: 2026-12-19T21:07:30Z
+- النسخ الجديدة في هذه الجولة: 0
+- إجمالي النسخ المنشورة بروابط Online4Tech: 220
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -185,3 +185,49 @@
 | 09_PurE2-7.6-multiboxpro_21112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/959ccbffb7cf-09_PurE2-7.6-multiboxpro_21112026.zip) | Novaler Pro فقط |
 | 10_openHDF-8.0-multiboxpro_09112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/162c73ea7a94-10_openHDF-8.0-multiboxpro_09112026.zip) | Novaler Pro فقط |
 | 11_Teamblue-8.0-multiboxpro_08112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups/8f20e62eb42c-11_Teamblue-8.0-multiboxpro_08112026.zip) | Novaler Pro فقط |
+| HD_Satelit-0.8.0-KhaledAli_19122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/HD_Satelit-0.8.0-KhaledAli_19122026.zip) | Twin Starnet فقط |
+| OpenATV-8.0.1-KhaledAli-16122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/OpenATV-8.0.1-KhaledAli-16122026.zip) | Twin Starnet فقط |
+| OpenATV-8.0.1-KhaledAli-17122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/OpenATV-8.0.1-KhaledAli-17122026.zip) | Twin Starnet فقط |
+| OpenATV-8.0.1-KhaledAli_19122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/OpenATV-8.0.1-KhaledAli_19122026.zip) | Twin Starnet فقط |
+| OpenBh-6.0-KhaledAli_19122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/OpenBh-6.0-KhaledAli_19122026.zip) | Twin Starnet فقط |
+| OpenViX-6.9-KhaledAli_19122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-twin/OpenViX-6.9-KhaledAli_19122026.zip) | Twin Starnet فقط |
+| 01_OpenATV-8.1.0_beta-novaler4kpro_18122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/01_OpenATV-8.1.0_beta-novaler4kpro_18122026.zip) | Novaler Pro فقط |
+| 02_OpenSPA-8.7-novaler4kpro_18122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/02_OpenSPA-8.7-novaler4kpro_18122026.zip) | Novaler Pro فقط |
+| 03_HD_Satelit-0.8.0-novaler4kpro_18122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/03_HD_Satelit-0.8.0-novaler4kpro_18122026.zip) | Novaler Pro فقط |
+| 04_OpenATV-8.0.1-multiboxpro_17122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/04_OpenATV-8.0.1-multiboxpro_17122026.zip) | Novaler Pro فقط |
+| 05_OpenBh-6.0-multiboxpro_13122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/05_OpenBh-6.0-multiboxpro_13122026.zip) | Novaler Pro فقط |
+| 06_OpenViX-6.9-multiboxpro_13122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/06_OpenViX-6.9-multiboxpro_13122026.zip) | Novaler Pro فقط |
+| 07_EGAMI-11.0-multiboxpro_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/07_EGAMI-11.0-multiboxpro_04122026.zip) | Novaler Pro فقط |
+| 08_OpenPLi-wrynose-multiboxpro_24112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/08_OpenPLi-wrynose-multiboxpro_24112026.zip) | Novaler Pro فقط |
+| 09_PurE2-7.6-multiboxpro_21112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/09_PurE2-7.6-multiboxpro_21112026.zip) | Novaler Pro فقط |
+| 10_openHDF-8.0-multiboxpro_09112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/10_openHDF-8.0-multiboxpro_09112026.zip) | Novaler Pro فقط |
+| 11_Teamblue-8.0-multiboxpro_08112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/11_Teamblue-8.0-multiboxpro_08112026.zip) | Novaler Pro فقط |
+| 12_Hyperion-X3-novalerpro_18102026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/12_Hyperion-X3-novalerpro_18102026.zip) | Novaler Pro فقط |
+| openatv-8.0.1-novaler4kpro_recovery_emmc.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerpro/openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | Novaler Pro فقط |
+| 01_openbh-6.0.005-novaler4kse_15122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/01_openbh-6.0.005-novaler4kse_15122026.zip) | Novaler SE فقط |
+| 02_openvix-6.9.009-novaler4kse_15122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/02_openvix-6.9.009-novaler4kse_15122026.zip) | Novaler SE فقط |
+| 03_HDSatelite-0.8.0-novalerse_05122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/03_HDSatelite-0.8.0-novalerse_05122026.zip) | Novaler SE فقط |
+| 04_openpli-10.0-multiboxse-14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/04_openpli-10.0-multiboxse-14122026.zip) | Novaler SE فقط |
+| 05_openatv-8.1.0.beta-novaler4kse-09122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/05_openatv-8.1.0.beta-novaler4kse-09122026.zip) | Novaler SE فقط |
+| 06_egami-11.0-r23-novaler4kse-26112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/06_egami-11.0-r23-novaler4kse-26112026.zip) | Novaler SE فقط |
+| 07_openspa-8.7.003-novalerse-10112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/07_openspa-8.7.003-novalerse-10112026.zip) | Novaler SE فقط |
+| 08_PurE2-7.6-multiboxse_06112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/08_PurE2-7.6-multiboxse_06112026.zip) | Novaler SE فقط |
+| 10_novalerSE_corvoboys_slot5.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novalerse/10_novalerSE_corvoboys_slot5.zip) | Novaler SE فقط |
+| 01_hdsatelit-0.8.0-vuduo4kse-17122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/01_hdsatelit-0.8.0-vuduo4kse-17122026.zip) | Vu+ Duo 4K SE فقط |
+| 02_openvix-6.9.008-vuduo4kse_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/02_openvix-6.9.008-vuduo4kse_14122026.zip) | Vu+ Duo 4K SE فقط |
+| 03_openatv-8.0.1-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/03_openatv-8.0.1-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 04_egami-11.0-r23-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/04_egami-11.0-r23-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 05_openbh-6.0.005-vuduo4kse-02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/05_openbh-6.0.005-vuduo4kse-02122026.zip) | Vu+ Duo 4K SE فقط |
+| 06_PurE2-7.6-vuduo4kse_02122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4kse/06_PurE2-7.6-vuduo4kse_02122026.zip) | Vu+ Duo 4K SE فقط |
+| PurE2-7.6-novaler4k_07122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/PurE2-7.6-novaler4k_07122026.zip) | Novaler 4K فقط |
+| egami-11.0-r23-novaler4k-07122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/egami-11.0-r23-novaler4k-07122026.zip) | Novaler 4K فقط |
+| hdsatelit-0.8.0-novaler4k-05122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/hdsatelit-0.8.0-novaler4k-05122026.zip) | Novaler 4K فقط |
+| openatv-8.0.1-novaler4k-07122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/openatv-8.0.1-novaler4k-07122026.zip) | Novaler 4K فقط |
+| openbh-6.0.005-novaler4k_07122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/openbh-6.0.005-novaler4k_07122026.zip) | Novaler 4K فقط |
+| openspa-8.7.003-novaler4k-07122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-novaler4k/openspa-8.7.003-novaler4k-07122026.zip) | Novaler 4K فقط |
+| PurE2-7.6-vuultimo4k_04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/PurE2-7.6-vuultimo4k_04122026.zip) | Vu+ Ultimo 4K فقط |
+| egami-11.0-r23-vuultimo4k-03122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/egami-11.0-r23-vuultimo4k-03122026.zip) | Vu+ Ultimo 4K فقط |
+| openatv-8.0.1-vuultimo4k-04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openatv-8.0.1-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K فقط |
+| openbh-6.0.005-vuultimo4k-04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openbh-6.0.005-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K فقط |
+| openvix-6.9.008-vuultimo4k_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openvix-6.9.008-vuultimo4k_14122026.zip) | Vu+ Ultimo 4K فقط |
+| openvix-6.9.007-vuduo4k_19112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4k/openvix-6.9.007-vuduo4k_19112026.zip) | Vu+ Duo 4K فقط |
