@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T10:19:05.074Z",
-  "pluginsScanned": 85,
+  "generatedAt": "2026-12-19T09:51:35.800Z",
+  "pluginsScanned": 86,
   "imagesDownloaded": 89,
   "imagesUpdated": 0,
   "placeholdersGenerated": 0,
@@ -373,6 +373,11 @@
     {
       "plugin": "alternative-softcam-manager",
       "repository": "emilnabil/download-plugins",
+      "reason": "No approved logo/icon file found"
+    },
+    {
+      "plugin": "enigma2-m3u-server",
+      "repository": "flamingspaz/enigma2-m3u-server",
       "reason": "No approved logo/icon file found"
     }
   ],
