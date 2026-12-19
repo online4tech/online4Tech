@@ -21,7 +21,7 @@
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
-130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = غير مصنف = 2026-12-19 10:59 = 
+130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = Portugal football = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-19 11:01 = 
 420 10978 V 7500 = C9 DD 2D D3 C3 7B 18 56 = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Super Lig: Korfez Basket × Bursaspor = الدوري التركي = 2026-12-19 10:52 = 
 130 11636 V 7200 = 36 62 88 20 3F 76 8F 44 = ITA315 B = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 B =  = كأس العالم = 2026-12-19 10:51 = 
 130 11693 H 7200 = AB 83 99 C7 28 78 37 D7 = ILT20 B leage = HotBird 13F/13G ( 13E ) = 4:2:0 = ILT20 B leage =  = UIM F1H2O World Championship = 2026-12-19 09:00 = 
@@ -82,6 +82,6 @@
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 11:45 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:05 = 
