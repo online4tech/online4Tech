@@ -5,13 +5,13 @@
 160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = UCI Cyclo-cross World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  = كأس العالم = 2026-12-19 15:30 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-19 15:27 = 
 130 11622 V 9874 = DC 04 42 22 DD 74 C9 1A = FIS Cross-Country World Cup, Switzerland = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-19 15:19 = 
+130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Zawiercie × الأهلي = Club World Championship = 2026-12-19 15:15 = 
 282 12642 H 7200 = 19 12 FA 25 BE 11 05 D4 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Hoffenheim | rt1.tv =  = الدوري الألماني = 2026-12-19 14:58 = 
 160 12510 H 7200 = 48 CF 46 5D 30 67 4F E6 = TUN-009 MAIN = Eutelsat 16D ( 16E ) = 4:2:0 = TUN-009 MAIN = CAF Champions League: Esperance Tunis (Tun) × Petro Atletico (Ang) = دوري أبطال أفريقيا = 2026-12-19 14:53 = 
 216 11666 H 6666 = AC DE 32 BC 1A 56 EF 5F = FRBEIN_ENC_01 = Eutelsat 21B @ 21.6°East = 4:2:0 = FRBEIN_ENC_01 = CA Pontarlier × AS Saint-Étienne = كرة قدم فرنسية = 2026-12-19 14:49 = 
 130 11075 V 9874 = D4 BD D0 61 22 76 E0 78 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128C12 CLEAN =  = كأس العالم = 2026-12-19 13:57 = 
 30 10960 H 7500 = 51 3B 68 F4 8C 30 5E 1A = beIN SPORTS = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORTS = CAF Champions League: Esperance Tunis (Tun) × Petro Atletico (Ang) = دوري أبطال أفريقيا = 2026-12-19 13:53 = 
 130 11086 V 9874 = 94 B6 85 CF D1 CB FA 96 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP =  = كأس العالم = 2026-12-19 13:51 = 
-130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = World - Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  = World - Club World Championship = 2026-12-19 13:43 = 
 160 11150 H 9874 = C0 FD A8 65 54 FF DA 2D = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 CLEAN FEED =  = كأس العالم = 2026-12-19 13:29 = 
 160 11162 H 9874 = 44 D7 82 9D A8 10 C8 80 = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = كأس العالم = 2026-12-19 13:24 = 
 160 12518 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup – Cortina d’Ampezzo, Italy. = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 =  = كأس العالم = 2026-12-19 13:22 = 
@@ -32,9 +32,11 @@
 130 11108 H 7200 = 9F 37 FD D3 16 FB 84 95 = Stoiximan Super League, Round 7, APS Atromitos Athinon vs AEK Athens = HotBird 13F/13G ( 13E ) = 4:2:0 = ATROMITOS VS AEK = APS Atromitos Athinon × AEK Athens = Stoiximan Super League, Round 7 = 2026-12-17 19:42 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
-305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 15:52 = 
 260 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 03- Chain A =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-19 15:50 = 
+420 11650 V 7500 = FE 17 27 3C EC 95 3B BC = Tur 144 M = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = Tur 144 M = 1. Lig: Karagumruk × Bodrumspor = كرة قدم تركية = 2026-12-19 15:14 = 
+3520 12637 V 7700 = AB CD 64 DC 12 AA BB 77 = 8W = ( 8W ) = HD = S6-feed1 | Adtec Digital 1 =  = فنون قتالية MMA = 2026-12-19 15:12 = 
+305 11089 V 3600 = AD EF BC 58 FD CD FB C5 = ERTU SD1 2 = Arabsat ( 30.5E ) = 4:2:0 = ERTU SD1 2 =  = Egyptian 2nd league = 2026-12-19 15:11 = 
 305 11084 V 4000 = 15 96 55 00 A1 50 4B 3C = Grapefruit = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = Premier League: Al Ansar × Nejmeh SC = كرة قدم الشرق الأوسط = 2026-12-19 15:07 = 
 305 12602 H 5000 = 20 07 20 47 07 20 07 2E = Event = Arabsat ( 30.5E ) = 4:2:0 = Event =  = غير مصنف = 2026-12-19 15:01 = 
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = URC = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  = رجبي = 2026-12-19 14:54 = 
@@ -104,6 +106,6 @@
 390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Kuwait Premier League = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Qadsia SC × Al-Sahel SC = دوري ممتاز = 2026-12-18 15:56 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 15:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 15:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 15:15 = 
