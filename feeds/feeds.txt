@@ -47,10 +47,13 @@
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 390 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = Hellas Sat 3/4 ( 39E ) = hd = E399 MAIN =  = غير مصنف = 2026-12-19 19:47 = 
 31 3973 H 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3C ( 3.1E ) = 4:2:0 = CMR 04 MA =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-19 19:36 = 
-130 11185 V 7200 = FF 35 44 78 B6 06 7C 38 = GVA_Fi07 = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi07 =  = كرة قدم أفريقية = 2026-12-19 19:20 = 
+216 11592 H 7200 = FF 35 44 78 B6 06 7C 38 = MRC-002-MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MRC-002-MAIN = FAR Rabat × Azam = CAF Confederation Cup = 2026-12-19 19:25 = 
+130 12698 H 7119 = B4 B7 12 7D C2 66 77 9F = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Nhampton v exeter = Northampton Saints × Exeter Chiefs = رجبي = 2026-12-19 19:22 = 
+130 11185 V 7200 = FF 35 44 78 B6 06 7C 38 = GVA_Fi07 = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi07 = CAF Champions League: Berkane (Mar) × Simba (Tan) = دوري أبطال أفريقيا = 2026-12-19 19:20 = 
+130 11194 V 7200 = FF 35 44 78 B6 06 7C 38 = CC101 = HotBird 13F/13G ( 13E ) = 4:2:0 = CC101 = FAR Rabat × Azam = CAF Confederation Cup = 2026-12-19 19:19 = 
 130 10801 H 7199 = 57 74 F7 C2 31 7D DC 8A = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = ASTERAS VS PAOK = Asteras Aktor × PAOK = Greece Super League = 2026-12-19 19:18 = 
-130 11646 H 7199 = FF 35 44 78 B6 06 7C 38 = GVA_Fi04 = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi04 =  = كرة قدم أفريقية = 2026-12-19 19:16 = 
-130 11616 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service-1 =  = كرة قدم أفريقية = 2026-12-19 19:15 = 
+130 11646 H 7199 = FF 35 44 78 B6 06 7C 38 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi04 = Maghreb As De Fès × Horoya = دوري أبطال أفريقيا = 2026-12-19 19:16 = 
+130 11616 H 7200 = FF 35 44 78 B6 06 7C 38 = Service-1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service-1 = Durban City × الأهلي السعودي = CAF Confederation Cup = 2026-12-19 19:15 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC-1 (RTBF) =  = غير مصنف = 2026-12-19 19:08 = 
 0 12650 H 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. =  = 4:2:0 = ALG 005 =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-19 18:50 = 
 255 11495 V 5832 = 12 34 56 9C 78 94 56 62 = 25.5E = ( 25.5E ) = 4:2:0 = Service 01 =  = كرة قدم أفريقية = 2026-12-19 18:49 = 
@@ -124,6 +127,6 @@
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
 360 12516 V 7200 = 18 12 F1 1B 1A B2 2B F7 = World Judo Masters ۲۰۲۶ = ( 36E ) = 4:2:0 = RUS 046 =  = World Judo Masters ۲۰۲۶ = 2026-12-19 16:23 = 
 216 11666 H 6666 = 56 EE 67 AB BD AC 99 02 = Coupe de France = ( 21.6E ) = 4:2:0 = DIRTY PONTARLIER = CA Pontarlier × AS Saint-Étienne = غير مصنف = 2026-12-18 20:23 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 19:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 19:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 19:20 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 19:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 19:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 19:25 = 
