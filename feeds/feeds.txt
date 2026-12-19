@@ -12,7 +12,6 @@
 160 11187 H 7199 = AD BA 11 78 12 EF BB BC = Première Ligue, Féminine = Eutelsat 16D ( 16E ) = 4:2:0 = F-510 PL OL main = OL Lyonnes × FC Fleury 91 = كرة قدم فرنسية = 2026-12-19 21:57 = 
 160 12647 H 7200 = A1 B2 C3 16 D4 E1 AA 5F = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 452 MAIN san marino =  = رياضة محركات = 2026-12-19 21:54 = 
 282 12629 H 15000 = BA 53 D1 DE 4C D5 E1 02 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 = DAZN Main Belfast =  = ملاكمة = 2026-12-19 21:43 = 
-130 11078 V 7199 = 7A 51 6E 39 CC 3A 44 4A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE =  = غير مصنف = 2026-12-19 21:40 = 
 130 11185 V 7200 = FF 35 44 78 B6 06 7C 38 = GVA_Fi07 = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi07 = CAF Champions League: Berkane (Mar) × Simba (Tan) = دوري أبطال أفريقيا = 2026-12-19 21:22 = 
 130 11635 V 9874 = 26 33 AF 08 7B 67 9B 7D = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:2 | HD =  =  = الدوري الألماني = 2026-12-19 20:56 = 
 130 12698 H 7119 = B4 B7 12 7D C2 66 77 9F = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Nhampton v exeter = Northampton Saints × Exeter Chiefs = رجبي = 2026-12-19 20:52 = 
@@ -66,6 +65,7 @@
 70 10958 H 7200 = F4 94 47 CF 64 A3 F2 F9 = blejac said: = Eutelsat 7C ( 7E ) =  =  = Stade Francais × تولوز = رجبي = 2026-12-19 22:02 = 
 420 12661 V 4800 = NO KEY = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC MAIN =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-19 21:43 = 
 3020 3725 H 5000 = NO KEY = Antena: 2.40 mts. de malla = Feed Intelsat 21/58°W =  =  =  = غير مصنف = 2026-12-19 21:42 = 
+130 11078 V 7199 = 7A 51 6E 39 CC 3A 44 4A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE =  = غير مصنف = 2026-12-19 21:40 = 
 0 11495 V 5832 = 12 34 56 9C 78 94 56 62 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. =  = 4.2.0 = Service 01 =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-19 20:19 = 
 3520 12661 V 4800 = NO KEY = 8W = ( 8W ) = HD = STAR AC MAIN =  = أخبار/يوروفيجن = 2026-12-19 20:13 = 
 390 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = Hellas Sat 3/4 ( 39E ) = hd = E399 MAIN =  = غير مصنف = 2026-12-19 19:47 = 
@@ -126,6 +126,6 @@
 130 12610 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 130 12511 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE CHAMBLY =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 22:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 22:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 22:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 22:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 22:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 22:30 = 
