@@ -1,8 +1,8 @@
+1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = 2026-27 Laliga MD17 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = فالنسيا × إسبانيول = الدوري الإسباني = 2026-12-19 10:17 = 
 31 10969 H 7500 = 82 29 C6 71 5A D7 DF 10 = فید پریمیر لیگ = ( 3.1E ) = 4:2:0 = Service1 = برنتفورد × نیوکاسل = پریمیر لیگ = 2026-12-19 08:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = بايرن ميونخ × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 1005 4190 V 9874 = AE EE 74 10 1F 55 97 0B = PMT PID: 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2048, SID: 1 @ CNSSTC-01 main (Service Provider) = Figure Skating Artistic Skating SPEED SKATING Dance on Ice × KU BANDC BAND = تزلج فني = 2026-12-19 08:30 = 
 31 10960 H 7500 = 51 3B 68 F4 8C 30 5E 1A = 3.1East = ( 3.1E ) = 4:2:0 = beIN SPORTS = CAF Champions League: Esperance Tunis (Tun) × Petro Atletico (Ang) = دوري أبطال أفريقيا = 2026-12-19 08:03 = 
-1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = 2026-27 Laliga MD17 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = فالنسيا × إسبانيول = الدوري الإسباني = 2026-12-19 07:10 = 
 130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = TP: 12678 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Crewe Alexandra v Salford = Crewe Alexandra × Salford City = كرة قدم بريطانية = 2026-12-19 06:14 = 
 1005 3966 V 7119 = B2 C5 D3 4A E6 F4 A7 81 = Main Card: Ricardo Bravo vs Bampara Kouyate = AsiaSat 5 ( 100.5E ) = 4:2:0 = TLCAT-002-1 (Provider ID: National Telecom) = Main Card: Ricardo Bravo × Bampara Kouyate = فنون قتالية MMA = 2026-12-19 05:46 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 49 32 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-19 01:19 = 
@@ -80,7 +80,6 @@
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Men's Ski Cross = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  = رياضات شتوية = 2026-12-18 11:45 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-0 11656 H 7500 = BD FE 43 FE 2A CC D6 CC = فید..فوتبال =  = 4:2:0 = DEFAULT =  = غير مصنف = 2026-12-18 18:45 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 10:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 10:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 10:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 10:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 10:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 10:20 = 
