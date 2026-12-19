@@ -24,13 +24,15 @@
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = omid1348 said: = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 Main = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = كأس العالم = 2026-12-16 18:44 = 
 305 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egypt Premier League - Round 11 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed = Al Qanah × الاتحاد = الدوري المصري الممتاز = 2026-12-15 19:45 = 
 100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 12:58 = 
+160 11162 H 9874 = 44 D7 82 9D A8 10 C8 80 = FIS Alpine Ski World Cup – Women's Super-G. = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  = كأس العالم = 2026-12-19 11:54 = 
+160 12518 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup – Cortina d’Ampezzo, Italy. = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 =  = كأس العالم = 2026-12-19 11:52 = 
 420 11659 V 7500 = 22 92 77 2B 98 13 6E 19 = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Batman Petrolspor × Antalyaspor = كرة قدم تركية = 2026-12-19 11:37 = 
 3570 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ABS-3A 3W = ( 3W ) = 4:2:0 = ITV Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 11:28 = 
 420 11686 V 7500 = 87 2E 56 0B E3 4C 57 86 = TUR-125-A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-125-A = 1. Lig: Kayserispor × Boluspor = كرة قدم تركية = 2026-12-19 11:26 = 
 420 10968 V 7500 = A3 55 ED E5 6D 8F 42 3E = E333 M = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E333 M = Super Lig: Korfez Basket × Bursaspor = الدوري التركي = 2026-12-19 11:06 = 
 420 10978 V 7500 = C9 DD 2D D3 C3 7B 18 56 = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Super Lig: Petkim Spor × Karsiyaka = الدوري التركي = 2026-12-19 10:52 = 
 130 11693 H 7200 = AB 83 99 C7 28 78 37 D7 = ILT20 B leage = HotBird 13F/13G ( 13E ) = 4:2:0 = ILT20 B leage =  = UIM F1H2O World Championship = 2026-12-19 09:00 = 
-130 10840 H 9875 = E0 95 26 9B 12 20 19 4B = Main = HotBird 13F/13G ( 13E ) = 4:2:0 = Main =  = غير مصنف = 2026-12-19 02:46 = 
+130 10840 H 9875 = E0 95 26 9B 12 20 19 4B = Main = HotBird 13F/13G ( 13E ) = 4:2:0 = Main =  = Abu Dhabi 2026 World Endurance Championship = 2026-12-19 02:46 = 
 70 11039 V 7200 = F6 42 47 7F 41 93 F1 C5 = 7E = Eutelsat 7C ( 7E ) = HD = F642-val | F642-val =  = رجبي = 2026-12-18 22:01 = 
 70 11120 V 5001 = 3D 92 0E DD 07 CB FB CD = vakula said: = Eutelsat 7C ( 7E ) = HD = RAI ITA99 A =  = ملاكمة = 2026-12-18 21:58 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-18 21:30 = 
@@ -83,6 +85,6 @@
 130 11642 H 9874 = E5 5F 45 89 AF 32 AB 8C = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157C12 BACK UP =  = كأس العالم = 2026-12-18 12:10 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 11:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 11:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 11:55 = 
