@@ -898,6 +898,14 @@
     "type": "Plugin"
   },
   {
+    "title": "CiefpBackup v1.0 — نسخ احتياطي لمفاتيح وإعدادات البلجنات",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Backups"
+  },
+  {
     "title": "CineView FHD MLA",
     "description": "ثيم FHD مع مثبت ذكي يحدد عائلة الصورة ويتحقق من إصدار Python وملف IPK ببصمة SHA256 قبل التثبيت. مدعوم حسب السكربت: OpenATV وEGAMI وPurE2 وOpenBH وOpenViX وOp…",
     "url": "https://online4tech.github.io/online4Tech/plugins/cineview-fhd-mla.html",
@@ -7626,6 +7634,14 @@
     "category": "ملفات",
     "brand": "Vu+",
     "type": "Page"
+  },
+  {
+    "title": "Xtream2Audio — تحويل قنوات Xtream لصوتيات",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Channels"
   },
   {
     "title": "أجهزة Dreambox",
