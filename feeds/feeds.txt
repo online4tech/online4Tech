@@ -34,6 +34,8 @@
 260 11137 V 3500 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 | 4:2:2 = JMP-UAE-01 =  = غير مصنف = 2026-12-19 14:46 = 
 420 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  = غير مصنف = 2026-12-19 14:45 = 
 100 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = HD =  =  = غير مصنف = 2026-12-19 14:36 = 
+420 11677 V 7500 = 2F DC 34 3F 83 94 6A 81 = TUR 143 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = 1. Lig: Erokspor × Bandirmaspor = كرة قدم تركية = 2026-12-19 14:13 = 
+160 12611 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 12611 - H - 7200 = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main =  = دوري أبطال أفريقيا = 2026-12-19 14:11 = 
 160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = UCI Cyclo-cross World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  = كأس العالم = 2026-12-19 14:00 = 
 420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-19 14:00 = 
 192 11560 V 7200 = D4 61 20 55 26 19 12 51 = D461 Rostock = Astra 1N/1P ( 19.2E ) = 4:2:2 = D461 Rostock = 3. Liga: Hansa Rostock × Preussen Munster = كرة قدم ألمانية = 2026-12-19 13:59 = 
@@ -97,6 +99,6 @@
 1005 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = ONE Friday Fights 183 & The Inner Circle 43, Lumpinee Stadium, Bangkok = AsiaSat 5 ( 100.5E ) = 4:2:0 = One Friday Fight 183 =  = فنون قتالية MMA = 2026-12-18 14:22 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 14:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 14:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 14:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 14:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 14:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 14:15 = 
