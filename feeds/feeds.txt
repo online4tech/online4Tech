@@ -35,6 +35,8 @@
 420 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  = غير مصنف = 2026-12-19 14:45 = 
 100 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = HD =  =  = غير مصنف = 2026-12-19 14:36 = 
 420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-19 14:00 = 
+192 11560 V 7200 = D4 61 20 55 26 19 12 51 = D461 Rostock = Astra 1N/1P ( 19.2E ) = 4:2:2 = D461 Rostock = 3. Liga: Hansa Rostock × Preussen Munster = كرة قدم ألمانية = 2026-12-19 13:59 = 
+160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-19 13:57 = 
 130 11622 V 9874 = DC 04 42 22 DD 74 C9 1A = FIS Cross-Country World Cup, Switzerland = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-19 13:49 = 
 3590 11489 V 7200 = NO KEY = 1W = ( 1W ) = HD = SDI I/P 1 Slot 3 input 1A =  = PREMIERSHIP = 2026-12-19 13:22 = 
 255 11137 V 3500 = 95 41 68 3E 79 82 33 2E = FEI Group VII Endurance Championship = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 =  = FEI Group VII Endurance Championship = 2026-12-19 13:16 = 
@@ -95,6 +97,6 @@
 160 11151 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = IBSF Bobsleigh & Skeleton World Cup – Cortina d’Ampezzo, Italy. = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 =  = كأس العالم = 2026-12-18 14:02 = 
 1005 3840 H 30000 = CB 49 3D 51 1C CF 6F 5A = 📡⚽️فید لالیگا اسپانیا🇪🇸 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = راسینگ سانتاندر × سِویا = الدوري الإسباني = 2026-12-19 10:13 = 
 130 12593 V 7500 = BD FE 43 FE 2A CC D6 CC = ⚽️ = HotBird 13F/13G ( 13E ) = 4:2:0 = F634/STRASBOURG/PRIVATIF MAIN =  = غير مصنف = 2026-12-18 20:24 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 13:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 13:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 13:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-19 14:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-19 14:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-19 14:00 = 
