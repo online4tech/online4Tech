@@ -528,6 +528,38 @@
     "type": "Page"
   },
   {
+    "title": "💾NovalerNovaler 4Kعرض الباك أب ←",
+    "description": "Online4Tech — تحميل ملفات قنوات Enigma2 والملفات التقنية من مكتبة Online4Tech المنظمة.",
+    "url": "https://online4tech.github.io/online4Tech/devices/model.html?device=novaler-4k",
+    "category": "أجهزة",
+    "brand": "Enigma2",
+    "type": "Device"
+  },
+  {
+    "title": "💾NovalerNovaler Proعرض الباك أب ←",
+    "description": "Online4Tech — تحميل ملفات قنوات Enigma2 والملفات التقنية من مكتبة Online4Tech المنظمة.",
+    "url": "https://online4tech.github.io/online4Tech/devices/model.html?device=novaler-4k-pro",
+    "category": "أجهزة",
+    "brand": "Enigma2",
+    "type": "Device"
+  },
+  {
+    "title": "💾NovalerNovaler SEعرض الباك أب ←",
+    "description": "Online4Tech — تحميل ملفات قنوات Enigma2 والملفات التقنية من مكتبة Online4Tech المنظمة.",
+    "url": "https://online4tech.github.io/online4Tech/devices/model.html?device=novaler-4k-se",
+    "category": "أجهزة",
+    "brand": "Enigma2",
+    "type": "Device"
+  },
+  {
+    "title": "💾TwinTwin Starnetعرض الباك أب ←",
+    "description": "Online4Tech — تحميل ملفات قنوات Enigma2 والملفات التقنية من مكتبة Online4Tech المنظمة.",
+    "url": "https://online4tech.github.io/online4Tech/devices/model.html?device=twin-starnet",
+    "category": "أجهزة",
+    "brand": "Enigma2",
+    "type": "Device"
+  },
+  {
     "title": "📘 الشروحات",
     "description": "Online4Tech — مكتبة أجهزة Vu+ وDreambox، استعرض موديلات الأجهزة في كروت واضحة.",
     "url": "https://online4tech.github.io/online4Tech/index.html",
@@ -7657,6 +7689,14 @@
     "url": "https://online4tech.github.io/online4Tech/downloads.html#downloads",
     "category": "ملفات",
     "brand": "Dreambox",
+    "type": "Page"
+  },
+  {
+    "title": "أجهزة Novaler وTwin",
+    "description": "Online4Tech — تحميل ملفات قنوات Enigma2 والملفات التقنية من مكتبة Online4Tech المنظمة.",
+    "url": "https://online4tech.github.io/online4Tech/downloads.html#downloads",
+    "category": "ملفات",
+    "brand": "Online4Tech",
     "type": "Page"
   },
   {
