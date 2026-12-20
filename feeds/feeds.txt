@@ -7,7 +7,7 @@
 192 11648 V 7200 = NO KEY = More ski jumping from Engelberg: = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  = رياضات شتوية = 2026-12-20 16:47 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-20 16:45 = 
 160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:39 = 
-130 12592 V 7500 = DE F3 25 F6 AD 67 BC D0 = French Cup (Coupe de France) - 9th Round (Round of 64) = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  = French Cup (Coupe de France) = 2026-12-20 16:37 = 
+130 12592 V 7500 = DE F3 25 F6 AD 67 BC D0 = French Cup (Coupe de France) - 9th Round (Round of 64) = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN = Riviera × موناكو = Coupe de France = 2026-12-20 16:37 = 
 160 12631 H 9875 = 82 64 81 67 76 91 64 6B = 16.0°East = Eutelsat 16D ( 16E ) = 4:2:2 = KUW-001 Main = Super Cup: Al Qadsiah × Al Ahli SC = كرة قدم سعودية = 2026-12-20 16:36 = 
 130 11645 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fi20_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi20_GNVE = 🌟الاهلی مصر × راجا کازابلانکا مغرب = كرة قدم أفريقية = 2026-12-20 16:36 = 
 130 12602 V 7500 = DE F3 25 F6 AD 67 BC D0 = FRBEIN_ENC_02 = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = Valenciennes × ليل = Coupe de France = 2026-12-20 16:33 = 
@@ -45,6 +45,7 @@
 260 11137 V 3500 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 =  = غير مصنف = 2026-12-20 17:16 = 
 420 11525 H 7200 = 12 34 AB F1 CD 20 26 13 = CROATIAN FOOTBALL at 16°E 10°E 7°E..... = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-20 17:15 = 
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-20 17:07 = 
+130 12583 V 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F503/CDF MD32 AUXERRE INTER DIRTY MAIN = US Cosne × AJ Auxerre = كرة قدم فرنسية = 2026-12-20 17:01 = 
 216 11192 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup - Round 3 = SAT : Eutelsat 21.6°E | Ku-Band = 4:2:0 = E-100 MAIN | 4:2:0 = Real Bamako × Black Bulls = CAF Confederation Cup = 2026-12-20 16:55 = 
 420 11163 V 7200 = 3E 83 F2 B3 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = Top10 =  = غير مصنف = 2026-12-20 16:55 = 
 30 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  = غير مصنف = 2026-12-20 16:53 = 
@@ -111,12 +112,10 @@
 20 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = Greek Super League 1 - Matchday 15 = ( 2E ) =  = E399 MAIN = Asteras Tripolis × PAOK = Greek Super League 1 = 2026-12-19 18:17 = 
 130 12544 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F563/1/POISSY COUPE DE FRANCE = Racing Club de France × لوهافر = كرة قدم فرنسية = 2026-12-19 18:08 = 
 130 11608 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F511/ CDF CHATEAUBRIANT = Chateaubriant × Stade Brestois = كرة قدم فرنسية = 2026-12-19 18:03 = 
-130 12583 V 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F503/CDF MD32 AUXERRE INTER DIRTY MAIN = US Cosne × AJ Auxerre = كرة قدم فرنسية = 2026-12-19 17:31 = 
 130 12689 H 7119 = C3 42 56 5B C2 36 C6 BE = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Leicester v Sale = Leicester Tigers × Sale Sharks = رجبي = 2026-12-19 17:06 = 
-360 12656 H 7200 = 04 34 F1 29 6F B7 BA E0 = vakula said: = ( 36E ) = 4:2:2 = ITA =  = كرة قدم إيطالية = 2026-12-19 17:00 = 
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 17:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 17:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 17:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 17:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 17:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 17:05 = 
