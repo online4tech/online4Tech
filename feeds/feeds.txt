@@ -1,7 +1,7 @@
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 17:58 = 
+1005 3840 H 30000 = A6 15 94 4F 20 36 9D F3 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 = خيتافي × ليفانتي = الدوري الإسباني = 2026-12-20 18:17 = 
 160 12643 H 9875 = 20 12 CC FE DB 14 93 82 = German Frauen Bundesliga - Week 13 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Hamburg SV = هامبورغ × بايرن ميونخ = الدوري الألماني = 2026-12-20 18:12 = 
 160 12529 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup = Eutelsat 16D ( 16E ) = 4:2:0 = CC01 = Al Ahly FC × Raja Club Athletic = كأس الكونفدرالية الأفريقية = 2026-12-20 17:33 = 
-1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo × أتلتيكو مدريد = كرة قدم إسبانية = 2026-12-20 13:34 = 
 130 12583 V 7500 = NO KEY = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 18:31 = 
 130 11636 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fréq: 11636 - H - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 18:18 = 
 390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Arabia - Super Cup = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-001 B = النصر السعودي × Al Kholood = Saudi Arabia - Super Cup = 2026-12-20 18:12 = 
@@ -110,8 +110,7 @@
 130 10801 H 7199 = 57 74 F7 C2 31 7D DC 8A = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = ASTERAS VS PAOK = Asteras Aktor × PAOK = Greece Super League = 2026-12-19 19:18 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC-1 (RTBF) =  = غير مصنف = 2026-12-19 19:08 = 
 216 11582 H 5000 = FE ED 19 04 12 20 26 58 = Ittihad Tanger = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-19 18:44 = 
-20 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = Greek Super League 1 - Matchday 15 = ( 2E ) =  = E399 MAIN = Asteras Tripolis × PAOK = Greek Super League 1 = 2026-12-19 18:17 = 
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 18:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 18:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 18:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 18:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 18:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 18:20 = 
