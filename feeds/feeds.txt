@@ -41,6 +41,7 @@
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 70 12706 H 6666 = AB CD 20 98 12 20 26 58 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-20 18:49 = 
+130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-20 18:44 = 
 3592 10982 V 7500 = 15 D3 12 FA 20 CC 41 2D = DAZN MULTI = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = DAZN MULTI = Union St.-Gilloise × Club Brugge = الدوري البلجيكي = 2026-12-20 18:40 = 
 215 11192 H 7199 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 21B ( 21.5E ) = 4:2:0 =  =  = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations Other CAF) 10°E 7°E etc..etc.. = 2026-12-20 18:25 = 
 30 11596 H 3500 = D1 26 DF D6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-20 18:20 = 
@@ -103,14 +104,12 @@
 130 11635 V 9874 = 26 33 AF 08 7B 67 9B 7D = Teams : RB Leipzig Dortmund = HotBird 13F/13G ( 13E ) = 4:2:2 =  = لايبزيغ × بوروسيا دورتموند = الدوري الألماني = 2026-12-19 19:26 = 
 130 12698 H 7119 = B4 B7 12 7D C2 66 77 9F = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Nhampton v exeter = Northampton Saints × Exeter Chiefs = رجبي = 2026-12-19 19:22 = 
 130 10801 H 7199 = 57 74 F7 C2 31 7D DC 8A = Greece Super League = HotBird 13F/13G ( 13E ) = 4:2:0 = ASTERAS VS PAOK = Asteras Aktor × PAOK = Greece Super League = 2026-12-19 19:18 = 
-130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC-1 (RTBF) =  = غير مصنف = 2026-12-19 19:08 = 
-216 11582 H 5000 = FE ED 19 04 12 20 26 58 = Ittihad Tanger = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-19 18:44 = 
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
 390 12632 H 9875 = 82 64 81 67 76 91 64 6B = 📡⚽️فید سوپرکاپ عربستان🏆🇸🇦 = Hellas Sat 4 ( 39E ) = 4:2:2 = KUW-001  Main = النصر × الخلود = غير مصنف = 2026-12-20 16:36 = 
 100 11460 H 10000 = 20 88 20 C8 88 20 88 30 = 📡⚽️فید سوپرکاپ عربستان🏆🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = KUW-001 B = النصر × الخلود = غير مصنف = 2026-12-20 16:36 = 
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 18:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 18:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 18:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 18:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 18:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 18:45 = 
