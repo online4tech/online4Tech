@@ -22,7 +22,6 @@
 3520 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = 8W = ( 8W ) = HD = STAR AC MAIN =  = أخبار/يوروفيجن = 2026-12-20 01:41 = 
 3592 11498 V 8020 = 15 D2 12 F9 19 CC 19 FE = HOL324 MAIN = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = HOL324 MAIN = Jupiler Pro League: Charleroi × Genk = كرة قدم بلجيكية = 2026-12-19 22:41 = 
 70 10958 H 7200 = F4 94 47 CF 64 A3 F2 F9 = blejac said: = Eutelsat 7C ( 7E ) =  =  = Stade Francais × تولوز = رجبي = 2026-12-19 22:02 = 
-130 11079 H 7200 = 7A 51 6E 39 CC 3A 44 4A = changkhongocnghech said: = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = Saint-Pierre Milizac × Paris Saint-Germain = كرة قدم فرنسية = 2026-12-19 21:47 = 
 3020 3725 H 5000 = NO KEY = Antena: 2.40 mts. de malla = Feed Intelsat 21/58°W =  =  =  = غير مصنف = 2026-12-19 21:42 = 
 160 12511 V 7199 = C8 F1 E6 9F B4 D2 93 19 = Kickboxing, ENFUSION #167 & #168 = Eutelsat 16D ( 16E ) = 4:2:0 = ENFUSION =  = ملاكمة = 2026-12-19 21:22 = 
 216 11651 H 6666 = DE CF 45 F2 32 BA 98 84 = 21.6E = ( 21.6E ) = 4:2:0 = OER/F32/2 =  = كرة قدم فرنسية = 2026-12-19 20:54 = 
@@ -30,6 +29,7 @@
 160 11187 H 7199 = AD BA 11 78 12 EF BB BC = Première Ligue, Féminine = Eutelsat 16D ( 16E ) = 4:2:0 = F-510 PL OL main = OL Lyonnes × FC Fleury 91 = كرة قدم فرنسية = 2026-12-19 20:27 = 
 160 12647 H 7200 = A1 B2 C3 16 D4 E1 AA 5F = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 452 MAIN san marino =  = رياضة محركات = 2026-12-19 20:24 = 
 282 12629 H 15000 = BA 53 D1 DE 4C D5 E1 02 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 = DAZN Main Belfast =  = ملاكمة = 2026-12-19 20:13 = 
+130 11078 V 7199 = 7A 51 6E 39 CC 3A 44 4A = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = Saint-Pierre Milizac × Paris Saint-Germain = كرة قدم فرنسية = 2026-12-19 20:10 = 
 130 11635 V 9874 = 26 33 AF 08 7B 67 9B 7D = Teams : RB Leipzig Dortmund = HotBird 13F/13G ( 13E ) = 4:2:2 =  = لايبزيغ × بوروسيا دورتموند = الدوري الألماني = 2026-12-19 19:26 = 
 216 11592 H 7200 = FF 35 44 78 B6 06 7C 38 = MRC-002-MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MRC-002-MAIN = CAF Confederation Cup: FAR Rabat (Mar) × Azam (Tan) = كأس الكونفدرالية الأفريقية = 2026-12-19 19:25 = 
 130 12698 H 7119 = B4 B7 12 7D C2 66 77 9F = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Nhampton v exeter = Northampton Saints × Exeter Chiefs = رجبي = 2026-12-19 19:22 = 
@@ -116,6 +116,6 @@
 130 12511 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE CHAMBLY =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C8 13 = سوپر جام قطر/اما ات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A = 🌟الجزيره × الغرافه = سوپر جام قطر/اما ات = 2026-12-19 16:46 = 
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 03:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 03:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 03:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 03:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 03:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 03:20 = 
