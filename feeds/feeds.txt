@@ -6,13 +6,13 @@
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 16:58 = 
 192 11648 V 7200 = NO KEY = More ski jumping from Engelberg: = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  = رياضات شتوية = 2026-12-20 16:47 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-20 16:45 = 
-130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Al Ahly Cairo × Foolad Sirjan Iranian = Club World Championship = 2026-12-20 16:41 = 
 160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:39 = 
 130 12592 V 7500 = DE F3 25 F6 AD 67 BC D0 = French Cup (Coupe de France) - 9th Round (Round of 64) = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  = French Cup (Coupe de France) = 2026-12-20 16:37 = 
 160 12631 H 9875 = 82 64 81 67 76 91 64 6B = 16.0°East = Eutelsat 16D ( 16E ) = 4:2:2 = KUW-001 Main = Super Cup: Al Qadsiah × Al Ahli SC = كرة قدم سعودية = 2026-12-20 16:36 = 
 130 11645 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fi20_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi20_GNVE = 🌟الاهلی مصر × راجا کازابلانکا مغرب = كرة قدم أفريقية = 2026-12-20 16:36 = 
 130 12602 V 7500 = DE F3 25 F6 AD 67 BC D0 = FRBEIN_ENC_02 = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_02 = Valenciennes × ليل = Coupe de France = 2026-12-20 16:33 = 
 100 11247 H 7199 = DB AC 02 89 21 CD EF DD = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL INTER LYON VS NANCY COUPE DE FRANCE = ليون × Nancy = Coupe de France = 2026-12-20 16:30 = 
+130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Al Ahly Cairo × Foolad Sirjan Iranian = Club World Championship = 2026-12-20 16:06 = 
 282 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Stuttgart | rt1.tv =  = الدوري الألماني = 2026-12-20 15:55 = 
 160 12630 V 7199 = BD EF 20 CC 12 FF FA 0B = FRBEIN_ENC_08 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_08 (EUROVISION SA) =  = FRBEIN_ENC_08 (EUROVISION SA) = 2026-12-20 15:42 = 
 130 11622 V 9874 = 9D 61 9C 9A EC 56 20 62 = Women’s Ski Jumping: World Cup Event in Engelberg = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-20 15:36 = 
@@ -117,6 +117,6 @@
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 16:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 16:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 16:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 17:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 17:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 17:00 = 
