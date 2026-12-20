@@ -4,6 +4,7 @@
 192 11648 V 7200 = NO KEY = More ski jumping from Engelberg: = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  = رياضات شتوية = 2026-12-20 16:47 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-20 16:45 = 
 100 11247 H 7199 = DB AC 02 89 21 CD EF DD = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL INTER LYON VS NANCY COUPE DE FRANCE = ليون × Nancy = Coupe de France = 2026-12-20 16:30 = 
+130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
 130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Al Ahly Cairo × Foolad Sirjan Iranian = Club World Championship = 2026-12-20 16:06 = 
 282 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Stuttgart | rt1.tv =  = الدوري الألماني = 2026-12-20 15:55 = 
 160 12630 V 7199 = BD EF 20 CC 12 FF FA 0B = FRBEIN_ENC_08 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_08 (EUROVISION SA) =  = FRBEIN_ENC_08 (EUROVISION SA) = 2026-12-20 15:42 = 
@@ -37,11 +38,11 @@
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-20 17:07 = 
 420 11163 V 7200 = 3E 83 F2 B3 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = Top10 =  = غير مصنف = 2026-12-20 16:55 = 
 30 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  = غير مصنف = 2026-12-20 16:53 = 
+130 11637 H 7199 = FF 35 44 78 B6 06 7C 38 = CAF Confederation Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 16:29 = 
 160 12511 V 7198 = 13 57 AB 15 CD 24 68 59 = Teams : = Eutelsat 16D ( 16E ) = 4:2:0 = CHL-CZE-PAR-BER =  = غير مصنف = 2026-12-20 16:24 = 
 3300 11679 V 7200 = NO KEY = Copa de la Reina = ( 30W ) = 4:2:0 = A1Pro Via1 | 4:2:0 =  = غير مصنف = 2026-12-20 16:15 = 
 160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:13 = 
 130 11645 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fi20_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi20_GNVE =  = كرة قدم أفريقية = 2026-12-20 16:07 = 
-130 11636 H 7199 = E2 2C 15 23 C5 77 66 A2 = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = Service 1 =  = كرة قدم أفريقية = 2026-12-20 16:07 = 
 160 12529 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup = Eutelsat 16D ( 16E ) = 4:2:0 = CC01 = Al Ahly FC × Raja Club Athletic = كأس الكونفدرالية الأفريقية = 2026-12-20 16:03 = 
 130 11212 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC11 = Wiliete × Nouadhibou = CAF Champions League = 2026-12-20 16:01 = 
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = CAF Confederation Cup = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 15:56 = 
@@ -109,6 +110,6 @@
 685 12614 H 7200 = NO KEY = 68.5E = ( 68.5E ) =  =  = South Africa × England = كريكيت = 2026-12-19 16:34 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 16:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 16:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 16:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 16:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 16:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 16:30 = 
