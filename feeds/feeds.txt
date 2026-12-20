@@ -98,10 +98,9 @@
 160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = UCI Cyclo-cross World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  = كأس العالم = 2026-12-19 14:00 = 
 192 11560 V 7200 = D4 61 20 55 26 19 12 51 = D461 Rostock = Astra 1N/1P ( 19.2E ) = 4:2:2 = D461 Rostock = 3. Liga: Hansa Rostock × Preussen Munster = كرة قدم ألمانية = 2026-12-19 13:59 = 
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN = LDLC ASVEL Lyon-Villeurbanne × BC Dubai = EuroLeague = 2026-12-19 13:57 = 
-130 12678 H 7120 = 7E E7 C4 29 62 92 97 8B = Pitch Birmingham v West Ham = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Birmingham v West Ham = Birmingham City × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-19 13:53 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 13:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 13:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 13:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 13:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 13:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 13:55 = 
