@@ -1,4 +1,5 @@
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 17:58 = 
+1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 21:46 = 
 130 12525 H 7200 = 20 12 AA DC BB 20 26 01 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = 🌟 إستريلا آمادورا × ماريتيمو = كرة قدم برتغالية = 2026-12-20 20:39 = 
 160 12655 H 9875 = 20 12 CC FE DB 14 93 82 = FFBL = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Bundesliga Women: RB Leipzig W × Hoffenheim W = الدوري الألماني = 2026-12-20 20:33 = 
 130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = USM Alger × CS Sfaxien = CAF Confederation Cup = 2026-12-20 20:28 = 
@@ -8,7 +9,6 @@
 160 12643 H 9875 = 20 12 CC FE DB 14 93 82 = German Frauen Bundesliga - Week 13 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Hamburg SV = هامبورغ × بايرن ميونخ = الدوري الألماني = 2026-12-20 18:12 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 22:00 = 
 130 12611 V 7199 = AB BA 20 85 12 20 26 58 = Liga Una Seguros = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Sporting de Espinho × Sporting CP = Liga Una Seguros = 2026-12-20 21:58 = 
-1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 21:46 = 
 1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-20 20:50 = 
 1005 3974 V 7500 = 27 4B 2D 9F 59 57 8F 3F = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  = كرة قدم أمريكية NFL = 2026-12-20 20:49 = 
 1005 3984 V 7500 = F7 C9 85 45 3B B4 29 18 = USA NFL, Week 15, Carolina Panthers vs Cincinnati Bengals = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 = Carolina Panthers × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-20 20:48 = 
@@ -29,7 +29,6 @@
 160 12529 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup = Eutelsat 16D ( 16E ) = 4:2:0 = CC01 = Al Ahly FC × Raja Club Athletic = كأس الكونفدرالية الأفريقية = 2026-12-20 17:33 = 
 130 11212 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC11 = Wiliete × Nouadhibou = CAF Champions League = 2026-12-20 17:31 = 
 192 11648 V 7200 = NO KEY = More ski jumping from Engelberg: = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  = رياضات شتوية = 2026-12-20 16:47 = 
-160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:39 = 
 130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = Club World Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = Al Ahly Cairo × Foolad Sirjan Iranian = Club World Championship = 2026-12-20 16:06 = 
 282 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Stuttgart | rt1.tv =  = الدوري الألماني = 2026-12-20 15:55 = 
 160 12630 V 7199 = BD EF 20 CC 12 FF FA 0B = FRBEIN_ENC_08 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_08 (EUROVISION SA) =  = FRBEIN_ENC_08 (EUROVISION SA) = 2026-12-20 15:42 = 
@@ -79,6 +78,7 @@
 255 11139 V 4400 = 33 93 72 38 24 73 69 00 = Qatar-UAE Super Cup = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al Jazira Club × Al-Gharafa SC = Qatar-UAE Super Cup = 2026-12-20 16:39 = 
 130 11654 H 7120 = 7A 03 F1 6E 01 1E E7 06 = Pitch Prem Rugby Bristol v = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Bristol v = Premiership Women: Leicester Tigers W × Bristol W = رجبي = 2026-12-20 16:35 = 
 3300 11679 V 7200 = NO KEY = Copa de la Reina = ( 30W ) = 4:2:0 = A1Pro Via1 | 4:2:0 =  = غير مصنف = 2026-12-20 16:15 = 
+160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:13 = 
 130 11645 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fi20_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi20_GNVE = Colombe Sportiv Du Dja Et Lobo × Orlando Pirates = دوري أبطال أفريقيا = 2026-12-20 16:07 = 
 31 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = CAF Confederation Cup = Eutelsat 3B @ 3.1° East = 4:2:0 = beIN SPORT = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 15:56 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 (Associated Press) =  = About SuperCup from Kuwait (feed for Al Ekhbariya TV) = 2026-12-20 15:52 = 
@@ -117,6 +117,6 @@
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 20:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 20:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 20:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 20:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 20:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 20:50 = 
