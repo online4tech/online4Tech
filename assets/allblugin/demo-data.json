@@ -577,7 +577,8 @@
       "sourceReleaseTag": "dreambox-one-gemini42-20261219",
       "id": 4601,
       "subcategory": "dm-two",
-      "compatibility": "Dreambox DM TWO UHD"
+      "compatibility": "Dreambox DM TWO UHD",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz"
     },
     {
       "name": "Online4Tech-DreamboxONE-Gemini4.2-2026-12-19",
@@ -597,7 +598,8 @@
       "sourceReleaseTag": "dreambox-one-gemini42-20261219",
       "id": 4600,
       "subcategory": "dm-one",
-      "compatibility": "Dreambox DM ONE UHD"
+      "compatibility": "Dreambox DM ONE UHD",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz"
     },
     {
       "id": 1,
@@ -4128,7 +4130,7 @@
       "downloads": 0,
       "keywords": "IPAudioPro Audio zKhadiri Enigma2 بلجن",
       "icon": "🎬",
-      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-ipaudiopro",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipaudiopro/65580ca53f0f-ipaudiopro-installer.sh",
       "installCommand": "wget https://raw.githubusercontent.com/emilnabil/ipaudiopro/refs/heads/main/ipaudiopro.sh -O - | /bin/sh",
       "command": "wget -qO /tmp/ipaudiopro-installer.sh https://github.com/online4tech/online4Tech/releases/download/online4tech-ipaudiopro/65580ca53f0f-ipaudiopro-installer.sh && sh /tmp/ipaudiopro-installer.sh",
       "compatibility": "يختار حسب معمارية الجهاز وإصدار Python، ويطلب اختيار FF عند تعدد النسخ",
@@ -4136,7 +4138,7 @@
       "originalSourceUrl": "https://github.com/emilnabil/ipaudiopro",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipaudiopro/65580ca53f0f-ipaudiopro-installer.sh",
       "repoUrl": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-ipaudiopro",
-      "detailUrl": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-ipaudiopro",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-ipaudiopro/65580ca53f0f-ipaudiopro-installer.sh",
       "sourceRepo": "emilnabil/ipaudiopro",
       "packageName": "enigma2-plugin-extensions-ipaudiopro",
       "packageVariants": 45
@@ -15453,14 +15455,16 @@
       "icon": "💾",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip",
       "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
-      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "detailUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip",
       "compatibility": "Vu+ Zero 4K فقط",
-      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip",
       "sourceRepo": "KhaledAli65/novaler",
       "sourceAssetName": "openvix-6.9.008-vuzero4k_14122026.zip",
       "sourceFileSize": 256101849,
       "sourceDigest": "sha256:490292a5ed79f40c8cc248666804ce20ea23be459b6de7eb91d1f02fc97c8c8d",
-      "sourceReleaseTag": "Zero4k"
+      "sourceReleaseTag": "Zero4k",
+      "originalSourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "originalDetailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k"
     }
   ]
 }
