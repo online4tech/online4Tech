@@ -104,7 +104,7 @@ jobs:
               ("egami-11.0-r23-vuzero4k-25112026.zip", "EGAMI 11.0 R23"),
               ("openatv-8.0.1-vuzero4k-25112026.zip", "OpenATV 8.0.1"),
               ("openbh-6.0.005-vuzero4k-25112026.zip", "OpenBH 6.0.005"),
-              ("openvix-6.9.007-vuzero4k_25112026.zip", "OpenViX 6.9.007"),
+              ("openvix-6.9.008-vuzero4k_14122026.zip", "OpenViX 6.9.008"),
               ("PurE2-7.6-vuzero4k_25112026.zip", "PurE2 7.6"),
           ]
           by_name = {a["name"]: a for a in assets}
@@ -132,7 +132,7 @@ jobs:
                   "group": "Vu+",
                   "description": f"صورة نظام {version} بملف {filename}، مخصصة لجهاز Vu+ Zero 4K فقط. تأكد من تطابق الموديل قبل التفليش.",
                   "version": version,
-                  "date": "2026-11-25",
+                  "date": f"{filename[-8:-4]}-{filename[-10:-8]}-{filename[-12:-10]}",
                   "downloads": 0,
                   "keywords": f"Vu+ Zero 4K {version} {source_repo} صور أنظمة النسخ الاحتياطية Enigma2",
                   "icon": "💾",
