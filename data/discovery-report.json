@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -10,9 +10,9 @@
   ],
   "plugins_found": 130,
   "valid_repositories": 17,
-  "plugins_added": 1,
-  "plugins_updated": 16,
-  "duplicates_skipped": 4,
+  "plugins_added": 0,
+  "plugins_updated": 17,
+  "duplicates_skipped": 6,
   "failed_sources": [
     {
       "source": "digiteng/xtra",
@@ -71,9 +71,7 @@
       "error": "GitHub API HTTP 404: /repos/emilnabil/download-plugins/tree/main/skins-for-dreambox"
     }
   ],
-  "added": [
-    "enigma2-m3u-server"
-  ],
+  "added": [],
   "updated": [
     "ajpanel",
     "arabicsavior",
@@ -81,7 +79,6 @@
     "footonsat",
     "raedquicksignal",
     "xtreamity",
-    "weather-plugin",
     "tmdb",
     "openwebif",
     "ajpanel-menu1",
@@ -90,7 +87,9 @@
     "xstreamity",
     "ipaudio",
     "extra-plugins-python3",
-    "enigma2-plugin-blurayplayer"
+    "enigma2-plugin-blurayplayer",
+    "enigma2-m3u-server",
+    "weather-plugin"
   ],
   "catalog_total": 86,
   "limits": {
