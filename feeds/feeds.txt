@@ -10,8 +10,8 @@
 130 11060 V 7199 = 48 58 C7 67 4B 27 65 D7 = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = RC Lens × US Reipertswiller = كرة قدم فرنسية = 2026-12-20 22:38 = 
 130 12611 V 7199 = AB BA 20 85 12 20 26 58 = Liga Una Seguros = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Sporting de Espinho × Sporting CP = Liga Una Seguros = 2026-12-20 21:58 = 
 130 11109 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) = 4:2:0 = Service_MENA_10 (Globecast) = Athinon × AEK Athens = غير مصنف = 2026-12-20 21:51 = 
-1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-20 20:50 = 
-1005 3974 V 7500 = 27 4B 2D 9F 59 57 8F 3F = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  = كرة قدم أمريكية NFL = 2026-12-20 20:49 = 
+1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = USA NFL, Week 15, RedZone INSTANT HIGHLIGHTS = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-20 20:50 = 
+1005 3974 V 7500 = 27 4B 2D 9F 59 57 8F 3F = USA NFL, Week 15, Houston Texans vs Jacksonville Jaguars = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 = Houston Texans × Jacksonville Jaguars = كرة قدم أمريكية NFL = 2026-12-20 20:49 = 
 1005 3984 V 7500 = F7 C9 85 45 3B B4 29 18 = USA NFL, Week 15, Carolina Panthers vs Cincinnati Bengals = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 = Carolina Panthers × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-20 20:48 = 
 1005 3993 V 7500 = A7 D6 8A 07 BA BC 25 9B = USA NFL, Week 15, New York Giants vs Cleveland Browns = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 = New York Giants × Cleveland Browns = كرة قدم أمريكية NFL = 2026-12-20 20:47 = 
 160 12537 H 7200 = B2 60 7E 90 F3 33 A8 CE = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 452 MAIN F1E9 =  = كرة طائرة = 2026-12-20 20:37 = 
@@ -43,7 +43,7 @@
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = UCI Cyclo-cross World Cup Koksijde = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  = كأس العالم = 2026-12-20 13:28 = 
 160 10984 V 9600 = AB BA 26 8B DC AE 12 9C = Broadcast of the Holy Mass from the Cathedral of St = Eutelsat 16D ( 16E ) = 4:2:2 = POL-111 =  = مناسبات دينية = 2026-12-20 10:34 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = Go Ahead Eagles × Ajax Amsterdam = الدوري الهولندي = 2026-12-20 07:38 = 
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax [ 15:45pm UK Time kick-off ] = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = Go Ahead Eagles × Ajax Amsterdam = الدوري الهولندي = 2026-12-20 07:38 = 
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = Main Card: Devin Haney vs Liam Paro = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-2 (Provider ID: GCA) = Main Card: Devin Haney × Liam Paro = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 = 2026-12-20 05:18 = 
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = Trofeo de Campeones = Eutelsat 10B ( 10E ) = 4:2:0 = AFD = Club Atlético River Plate × Club Atlético Belgrano = كرة قدم أمريكا الجنوبية = 2026-12-20 02:48 = 
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = DAZN, Cacace vs. Ball = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = Cacace × Ball = ملاكمة = 2026-12-20 01:41 = 
@@ -51,6 +51,8 @@
 160 12656 H 7200 = F6 D4 B1 7B A8 E9 23 B4 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = SUI25 HD 1 =  = تنس = 2026-12-20 00:04 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
+1005 3975 H 7499 = 29 FC 28 4D 68 35 DB 78 = Teams: New York Jets vs Arizona Cardinals (@ State Farm Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 (Provider ID: SES USA) = New York Jets × Arizona Cardinals = كرة قدم أمريكية NFL = 2026-12-20 23:29 = 
+130 11058 H 7199 = 72 4C 9D 5B B4 35 59 42 = Dutch Weekly Eredivise Highlights = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = كرة قدم هولندية = 2026-12-20 23:26 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-20 23:11 = 
 160 11601 H 3500 = D2 26 DF D7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = SNG1_IQB =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-20 21:44 = 
 305 11601 H 3500 = D2 26 DF D7 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB =  = كرة قدم الشرق الأوسط = 2026-12-20 20:14 = 
@@ -105,13 +107,12 @@
 160 11175 H 9874 = EE 4D B7 F2 BA 58 5B 6D = ITA 491 128E12 DIRTY BACK UP = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP =  = كأس العالم = 2026-12-20 10:37 = 
 160 11152 V 7200 = 6A 66 4A 1A 7A 4A 84 48 = TVS UE1 HD Sendeweg1 = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 = Alpine Skiing: Alta Badia: Giant Slalom × Men (Italy) = رياضات شتوية = 2026-12-20 10:34 = 
 3590 11462 V 6974 = EF 44 AA DD BF 11 1B EB = 1W = ( 1W ) = HD = Flavia-9A =  = رياضات شتوية = 2026-12-20 10:05 = 
-130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = : IMG 1 EU (Eurovision Services) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 06:01 = 
 420 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC MAIN =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-20 03:11 = 
 3520 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = 8W = ( 8W ) = HD = STAR AC MAIN =  = أخبار/يوروفيجن = 2026-12-20 01:41 = 
 30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 23:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 23:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 23:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 23:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 23:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 23:30 = 
