@@ -96,10 +96,9 @@
 305 11089 V 3600 = AD EF BC 58 FD CD FB C5 = ERTU SD1 2 = Arabsat ( 30.5E ) = 4:2:0 = ERTU SD1 2 =  = Egyptian 2nd league = 2026-12-19 15:11 = 
 305 11084 V 4000 = 15 96 55 00 A1 50 4B 3C = Grapefruit = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = Premier League: Al Ansar × Nejmeh SC = كرة قدم الشرق الأوسط = 2026-12-19 15:07 = 
 160 12643 H 9875 = 19 12 BB E6 ED 20 12 1F = FFBL FC NÃ¼rnberg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC NÃ¼rnberg = Bundesliga Women: 1.FC Nurnberg W × Werder Bremen W = الدوري الألماني = 2026-12-19 14:25 = 
-255 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 03- Chain A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 14:20 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 14:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 14:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 14:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 14:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 14:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 14:20 = 
