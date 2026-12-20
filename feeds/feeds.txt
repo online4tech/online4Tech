@@ -101,9 +101,8 @@
 3590 11489 V 7200 = NO KEY = 1W = ( 1W ) = HD = SDI I/P 1 Slot 3 input 1A =  = PREMIERSHIP = 2026-12-19 13:22 = 
 255 11137 V 3500 = 95 41 68 3E 79 82 33 2E = FEI Group VII Endurance Championship = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 =  = FEI Group VII Endurance Championship = 2026-12-19 13:16 = 
 3590 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = 1W = ( 1W ) = HD = Unnamed =  = فروسية = 2026-12-19 13:15 = 
-70 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = 7E = Eutelsat 7C ( 7E ) = HD = ITA PGM | Service Provider =  = كرة قدم إيطالية = 2026-12-19 13:06 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
 100 3904 H 3750 = C1 18 36 0F BC 98 C7 1B = نیمه نهایی سوپر جام عربستان  🇸🇦 = Eutelsat 10B ( 10E ) =  = SIGNAL 5 = 🌟القادسية × الاهلی جده = نیمه نهایی سوپر جام عربستان 🇸🇦 = 2026-12-19 18:31 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 13:05 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 13:05 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 13:05 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 13:10 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 13:10 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 13:10 = 
