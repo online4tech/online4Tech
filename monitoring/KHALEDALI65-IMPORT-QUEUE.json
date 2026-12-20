@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T21:08:13.178838+00:00",
-  "source_scan_at": "2026-12-19T21:07:38.994953+00:00",
+  "generated_at": "2026-12-20T08:11:40.768821+00:00",
+  "source_scan_at": "2026-12-20T08:10:45.990671+00:00",
   "total_new_candidates": 557,
   "summary": {
-    "manual_model_review": 198,
-    "model_matched_needs_archive_validation": 8,
+    "manual_model_review": 199,
+    "model_matched_needs_archive_validation": 7,
     "metadata_and_architecture_review_required": 3,
     "manual_security_review_never_execute": 329,
     "manual_content_review_never_execute": 19
@@ -199,6 +199,17 @@
       "subcategory": "vu-uno4kse",
       "model": "Vu+ Uno 4K SE",
       "group": "Vu+"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.0.1-KhaledAli_20122026.zip",
+      "size": 406599265,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
     },
     {
       "repository": "KhaledAli65/books",
@@ -411,20 +422,6 @@
       "published_at": "",
       "type": "backup",
       "status": "manual_model_review"
-    },
-    {
-      "repository": "KhaledAli65/novaler",
-      "release": "Zero4k",
-      "asset": "openvix-6.9.008-vuzero4k_14122026.zip",
-      "size": 256101849,
-      "download_url": "https://github.com/KhaledAli65/novaler/releases/download/Zero4k/openvix-6.9.008-vuzero4k_14122026.zip",
-      "release_url": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
-      "published_at": "2026-08-07T08:32:43Z",
-      "type": "backup",
-      "status": "model_matched_needs_archive_validation",
-      "subcategory": "vu-zero4k",
-      "model": "Vu+ Zero 4K",
-      "group": "Vu+"
     },
     {
       "repository": "KhaledAli65/novaler",

@@ -1,6 +1,6 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-19T21:08:13.178838+00:00
+- وقت الإنشاء: 2026-12-20T08:11:40.768821+00:00
 - الملفات الجديدة بعد منع التكرار: 557
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
@@ -10,10 +10,10 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 198 |
+| manual_model_review | 199 |
 | manual_security_review_never_execute | 329 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 8 |
+| model_matched_needs_archive_validation | 7 |
 
 ## العناصر المرشحة
 
@@ -34,6 +34,7 @@
 | backup | model_matched_needs_archive_validation | [04_openbh-6.0.005-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_openbh-6.0.005-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 235,396,611 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [05_PurE2-7.6-vuuno4kse_03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE | 306,250,553 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [06_openatv-8.0.1-vuuno4kse-27112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_openatv-8.0.1-vuuno4kse-27112026.zip) | Vu+ Uno 4K SE | 316,083,865 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.0.1-KhaledAli_20122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip) | غير محدد | 406,599,265 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
 | backup | manual_model_review | [00_openATV-8.0.1-dm520-internal.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/00_openATV-8.0.1-dm520-internal.zip) | غير محدد | 132,659,549 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [01_OpenPLI-GCC-16.2-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/01_OpenPLI-GCC-16.2-dm520-11122026.zip) | غير محدد | 262,140,113 bytes | KhaledAli65/Dreambox |
@@ -53,7 +54,6 @@
 | backup | manual_model_review | [Khaled_inline_Backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Khaled_inline_Backup.tar.gz) | غير محدد | 11,810 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [KhaledUninstaller.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/KhaledUninstaller.tar.gz) | غير محدد | 11,702 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [metrix_poster.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/metrix_poster.tar.gz) | غير محدد | 394,837 bytes | KhaledAli65/novaler |
-| backup | model_matched_needs_archive_validation | [openvix-6.9.008-vuzero4k_14122026.zip](https://github.com/KhaledAli65/novaler/releases/download/Zero4k/openvix-6.9.008-vuzero4k_14122026.zip) | Vu+ Zero 4K | 256,101,849 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [Vu_Backup_Downloader.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Vu_Backup_Downloader.tar.gz) | غير محدد | 11,728 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [piconCrypt.tar.gz](https://raw.githubusercontent.com/KhaledAli65/picons/main/piconCrypt.tar.gz) | غير محدد | 460,581 bytes | KhaledAli65/picons |
 | backup | manual_model_review | [piconProv.tar.gz](https://raw.githubusercontent.com/KhaledAli65/picons/main/piconProv.tar.gz) | غير محدد | 9,839,955 bytes | KhaledAli65/picons |
