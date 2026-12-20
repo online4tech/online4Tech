@@ -8,27 +8,62 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Download, clean, repack, upload
+      - name: Download published asset, strip hidden adult services, re-upload
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl -sL -A "Mozilla/5.0" "https://www.mediafire.com/file/wzggk37c0lq9td3/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz.gz/file" -o page.html
-          URL=$(grep -o 'https://download[^"]*' page.html | head -1)
-          curl -L --fail -o original.tar.gz "$URL"
-          mkdir rootfs
-          tar -xzf original.tar.gz -C rootfs --owner=0 --group=0 --numeric-owner || true
-          cd rootfs
-          for f in etc/enigma2/obsidian-api/* etc/enigma2/KareemObsidianDream/* etc/enigma2/ObsidianIPAudio/* etc/tuxbox/config/CCcam.cfg etc/tuxbox/config/SoftCam.Key etc/tuxbox/config/AutoRoll.Key etc/tuxbox/config/ncam.cookies etc/tuxbox/config/ncam.ccache etc/tuxbox/config/ncam.emmcache etc/tuxbox/config/ncam.fs etc/tuxbox/config/ncam.user; do [ -f "$f" ] && : > "$f" || true; done
-          printf '# Online4Tech clean backup - add your own reader here\n' > etc/tuxbox/config/ncam.server
-          printf '[global]\nlogfile = /tmp/ncam.log\n[webif]\nhttpport = 8181\nhttpallowed = 127.0.0.1,192.168.0.0-192.168.255.255\n[dvbapi]\nenabled = 1\nuser = dvbapi\nboxtype = dreambox\n' > etc/tuxbox/config/ncam.conf
-          rm -f etc/shadow- etc/gshadow- etc/dropbear/dropbear_rsa_host_key etc/enigma2/key.pem etc/enigma2/cert.pem etc/enigma2/epg.db etc/enigma2/media.db root/.bash_history root/.python-history etc/enigma2/settings.bak-20261219-display etc/enigma2/settings.bak-20261219-pre-tuner
-          rm -rf var/lib/connman/ethernet_*_cable root/o4t-backup-20261219-netfix
-          sed -i 's/^root:[^:]*:/root::/' etc/shadow
-          : > etc/machine-id
-          printf 'ctrl_interface=/var/run/wpa_supplicant\nupdate_config=1\n' > etc/wpa_supplicant.conf
-          cd ..
-          tar --owner=0 --group=0 --numeric-owner -czf Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz -C rootfs .
+          gh release download dreambox-one-gemini42-20261219 --repo online4tech/online4Tech --pattern 'Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz' --output published.tar.gz
+          ls -lh published.tar.gz
+          cat > clean_backup.py <<'PY'
+          import tarfile, io, re
+          ADULT = re.compile(r"dorcel|brazzers|telesex|mobile sex|sex-kontakte", re.I)
+          def clean_lamedb(data):
+              text = data.decode("utf-8", "surrogateescape")
+              lines = text.split("\n")
+              out, removed, i, in_services = [], [], 0, False
+              while i < len(lines):
+                  line = lines[i]
+                  if line.strip() == "services":
+                      in_services = True; out.append(line); i += 1; continue
+                  if in_services and line.strip() == "end":
+                      in_services = False; out.append(line); i += 1; continue
+                  if in_services and i + 2 < len(lines) and re.match(r"^[0-9a-fA-F]+:[0-9a-fA-F]+:[0-9a-fA-F]+:[0-9a-fA-F]+:", line):
+                      name = lines[i+1]
+                      if ADULT.search(name):
+                          removed.append(name.strip()); i += 3; continue
+                      out.extend(lines[i:i+3]); i += 3; continue
+                  out.append(line); i += 1
+              return "\n".join(out).encode("utf-8", "surrogateescape"), removed
+          def clean_lamedb5(data):
+              text = data.decode("utf-8", "surrogateescape")
+              out, removed = [], []
+              for line in text.split("\n"):
+                  if line.startswith("s:") and ADULT.search(line):
+                      removed.append(line[:80]); continue
+                  out.append(line)
+              return "\n".join(out).encode("utf-8", "surrogateescape"), removed
+          count = 0; report = {}
+          with tarfile.open("published.tar.gz", "r|gz") as tin, tarfile.open("Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz", "w|gz", compresslevel=6) as tout:
+              for member in tin:
+                  count += 1
+                  name = member.name.lstrip("./")
+                  if name in ("etc/enigma2/lamedb", "etc/enigma2/lamedb5") and member.isfile():
+                      data = tin.extractfile(member).read()
+                      cleaned, removed = (clean_lamedb if name.endswith("lamedb") else clean_lamedb5)(data)
+                      report[name] = removed
+                      member.size = len(cleaned)
+                      tout.addfile(member, io.BytesIO(cleaned))
+                  elif member.isfile():
+                      tout.addfile(member, tin.extractfile(member))
+                  else:
+                      tout.addfile(member)
+          print("members:", count)
+          for k, v in report.items():
+              print(k, "removed", len(v))
+          assert count == 34362, count
+          PY
+          python3 clean_backup.py
           gzip -t Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz
           ls -lh Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz
           sha256sum Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz
