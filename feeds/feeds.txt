@@ -113,11 +113,10 @@
 70 10958 H 7200 = F4 94 47 CF 64 A3 F2 F9 = blejac said: = Eutelsat 7C ( 7E ) =  =  = Stade Francais × تولوز = رجبي = 2026-12-19 22:02 = 
 3020 3725 H 5000 = NO KEY = Antena: 2.40 mts. de malla = Feed Intelsat 21/58°W =  =  =  = غير مصنف = 2026-12-19 21:42 = 
 160 12511 V 7199 = C8 F1 E6 9F B4 D2 93 19 = Kickboxing, ENFUSION #167 & #168 = Eutelsat 16D ( 16E ) = 4:2:0 = ENFUSION =  = ملاكمة = 2026-12-19 21:22 = 
-130 10866 H 7199 = D1 B8 E4 6D F6 C7 29 E6 = Greek Women's Water Polo League (WPL) = HotBird 13F/13G ( 13E ) = 4:2:0 = TANDBERG = Panathinaikos × ANO Glyfada = Greek Women's Water Polo League (WPL) = 2026-12-19 20:36 = 
 30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 20:35 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 20:35 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 20:35 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 20:40 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 20:40 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 20:40 = 
