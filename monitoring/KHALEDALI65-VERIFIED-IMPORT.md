@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-19T21:08:16Z
+- وقت التنفيذ: 2026-12-20T08:11:38Z
 - النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 220
+- إجمالي النسخ المنشورة بروابط Online4Tech: 223
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -11,6 +11,8 @@
 
 | الملف | رابط Online4Tech | التوافق |
 |---|---|---|
+| Online4Tech-DreamboxONE-Gemini4.2-2026-12-19 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz) | Dreambox DM TWO UHD |
+| Online4Tech-DreamboxONE-Gemini4.2-2026-12-19 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz) | Dreambox DM ONE UHD |
 | Dreambox Two | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/e9a7fba53b2d-gemini-aio-backup-dreamtwo-20261027_171848.tar.xz) | Dreambox DM TWO UHD فقط |
 | Vu+ Zero 4K | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/bdca625aa91d-openatv-7.5.1-vuzero4k-backup-20260326_by.Rome7.zip) | Vu+ Zero 4K فقط |
 | Vu+ Uno | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/963370be28eb-egami-11.0.r21-vuuno4kse-backup-20260822_BY.Rome7.zip) | Vu+ Uno 4K SE فقط |
@@ -231,3 +233,4 @@
 | openbh-6.0.005-vuultimo4k-04122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openbh-6.0.005-vuultimo4k-04122026.zip) | Vu+ Ultimo 4K فقط |
 | openvix-6.9.008-vuultimo4k_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openvix-6.9.008-vuultimo4k_14122026.zip) | Vu+ Ultimo 4K فقط |
 | openvix-6.9.007-vuduo4k_19112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4k/openvix-6.9.007-vuduo4k_19112026.zip) | Vu+ Duo 4K فقط |
+| openvix-6.9.008-vuzero4k_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip) | Vu+ Zero 4K فقط |
