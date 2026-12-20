@@ -1,11 +1,18 @@
 1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo × أتلتيكو مدريد = كرة قدم إسبانية = 2026-12-20 13:34 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:08 = 
+282 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Stuttgart | rt1.tv =  = الدوري الألماني = 2026-12-20 15:55 = 
+160 12630 V 7199 = BD EF 20 CC 12 FF FA 0B = FRBEIN_ENC_08 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_08 (EUROVISION SA) =  = FRBEIN_ENC_08 (EUROVISION SA) = 2026-12-20 15:42 = 
+130 11622 V 9874 = 9D 61 9C 9A EC 56 20 62 = Women’s Ski Jumping: World Cup Event in Engelberg = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-20 15:36 = 
+160 12598 V 4936 = 20 10 20 50 25 20 26 6B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  = Bosnia and Herzegovina WWIN Liga BiH = 2026-12-20 15:29 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 15:28 = 
+130 11684 H 7199 = 55 87 BB 97 CA 88 33 85 = GMR - Int = HotBird 13F/13G ( 13E ) = 4:2:0 = GMR - Int = GMR × Int = فروسية = 2026-12-20 15:19 = 
+420 10978 V 7500 = C9 DD 2D D3 C3 7B 18 56 = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Super Lig: Petkim Spor × Karsiyaka = الدوري التركي = 2026-12-20 15:08 = 
+160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = POL-033 out1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-033 out1 =  = مناسبات دينية = 2026-12-20 15:06 = 
 100 11257 H 7199 = DC BA 20 B6 12 AB CD 8A = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL INTER CAST/OM = Olympique Lyonnais × Nancy = كرة قدم فرنسية = 2026-12-20 14:10 = 
 100 11259 V 7199 = AB CD 20 98 12 DC BA A8 = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = نادي باريس × Sochaux = كرة قدم فرنسية = 2026-12-20 13:45 = 
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = UCI Cyclo-cross World Cup Koksijde = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  = كأس العالم = 2026-12-20 13:28 = 
 130 11675 H 7199 = AB CD 20 98 12 FE DC EC = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_INTER = Sable Sur Sarthe × Stade Rennais = كرة قدم فرنسية = 2026-12-20 13:05 = 
 130 11185 V 7200 = A8 99 AB EC EE D4 DA 9C = Fi16_GNVE_basket = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi16_GNVE_basket = ACB: Valencia × Tenerife = كرة سلة = 2026-12-20 12:56 = 
-160 12694 H 2220 = 05 AF 02 B6 BE 24 CD AF = 16.0E = Eutelsat 16D ( 16E ) =  = Quad SOGEL =  = فروسية = 2026-12-20 12:13 = 
 160 10984 V 9600 = AB BA 26 8B DC AE 12 9C = Broadcast of the Holy Mass from the Cathedral of St = Eutelsat 16D ( 16E ) = 4:2:2 = POL-111 =  = مناسبات دينية = 2026-12-20 10:34 = 
 130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - Teams ?? = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) =  = الدوري الهولندي = 2026-12-20 07:38 = 
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Basketball Euroleague Olympiacos - Partizan = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = Basketball Euroleague Olympiacos = 2026-12-20 07:31 = 
@@ -24,19 +31,12 @@
 830 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = ( 83E ) = 4:2:0 = ILT20 M LEAGUE = Dubai Capitals × MI Emirates = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = 2026-12-18 15:25 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
+420 11667 V 7500 = A3 B7 A9 03 B6 33 B0 99 = TUR122B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122B = 1. Lig: Igdir FK × Vanspor FK = كرة قدم تركية = 2026-12-20 14:35 = 
+3592 11498 V 11245 = 20 12 F3 25 11 20 26 57 = NL2Sat HOL311-1 = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = NL2Sat HOL311-1 = Eredivisie Women: Twente W × AZ Alkmaar W = الدوري الهولندي = 2026-12-20 14:35 = 
 160 12655 H 9875 = 20 12 CC FE DB 14 93 82 = FFBL = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Bundesliga Women: RB Leipzig W × Hoffenheim W = الدوري الألماني = 2026-12-20 14:29 = 
-282 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Stuttgart | rt1.tv =  = الدوري الألماني = 2026-12-20 14:25 = 
-160 12630 V 7199 = BD EF 20 CC 12 FF FA 0B = FRBEIN_ENC_08 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 = FRBEIN_ENC_08 (EUROVISION SA) =  = FRBEIN_ENC_08 (EUROVISION SA) = 2026-12-20 14:12 = 
-130 11622 V 9874 = 9D 61 9C 9A EC 56 20 62 = Women’s Ski Jumping: World Cup Event in Engelberg = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = كأس العالم = 2026-12-20 14:06 = 
-160 12598 V 4936 = 20 10 20 50 25 20 26 6B = : BIH007 M (AVC Sarajevo) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = غير مصنف = 2026-12-20 13:59 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-20 13:58 = 
 30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  = غير مصنف = 2026-12-20 13:52 = 
-130 11684 H 7199 = 55 87 BB 97 CA 88 33 85 = GMR - Int = HotBird 13F/13G ( 13E ) = 4:2:0 = GMR - Int = GMR × Int = فروسية = 2026-12-20 13:49 = 
-420 10978 V 7500 = C9 DD 2D D3 C3 7B 18 56 = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Super Lig: Petkim Spor × Karsiyaka = الدوري التركي = 2026-12-20 13:38 = 
-160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = POL-033 out1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-033 out1 =  = مناسبات دينية = 2026-12-20 13:36 = 
 420 11120 V 5000 = 0C 43 25 74 07 CC 91 64 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-20 13:14 = 
 160 10976 H 3600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  =  =  = كرة قدم ألمانية = 2026-12-20 12:40 = 
-3592 11498 V 11245 = 20 12 F3 25 11 20 26 57 = NL2Sat HOL311-1 = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = NL2Sat HOL311-1 = Eredivisie Women: Twente W × AZ Alkmaar W = الدوري الهولندي = 2026-12-20 12:38 = 
 0 11604 H 9600 = NO KEY = 13,0°E = ( 0E ) = 4:2:0 = OER/F38/1/PMU/Ponchateau =  = غير مصنف = 2026-12-20 12:31 = 
 3590 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = 1W = ( 1W ) = HD = HOL324 NL BU | Newslive.nl =  = JUPILER PRO LEAGUE = 2026-12-20 12:22 = 
 130 12610 V 7200 = AA BB 20 85 26 12 20 58 = E-228 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  = كرة قدم برتغالية = 2026-12-20 12:15 = 
@@ -45,6 +45,7 @@
 420 11460 V 6800 = 42 97 00 D9 00 42 97 D9 = TUR-145-B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Sultanlar Ligi Women: Besiktas W × Vakifbank W = كرة طائرة = 2026-12-20 11:42 = 
 0 11462 V 6974 = EF 44 AA DD BF 11 1B EB = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) =  = HD = Flavia-9A =  = غير مصنف = 2026-12-20 11:35 = 
 160 11187 H 9875 = EB F0 11 EC 5B E5 A6 E6 = ITA 491 128C12 CLEAN = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 128C12 CLEAN =  = كأس العالم = 2026-12-20 11:03 = 
+160 12694 H 2220 = 05 AF 02 B6 BE 24 CD AF = 16.0E = Eutelsat 16D ( 16E ) =  = Quad SOGEL =  = فروسية = 2026-12-20 10:43 = 
 160 11175 H 9874 = EE 4D B7 F2 BA 58 5B 6D = ITA 491 128E12 DIRTY BACK UP = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP =  = كأس العالم = 2026-12-20 10:37 = 
 160 11152 V 7200 = 6A 66 4A 1A 7A 4A 84 48 = TVS UE1 HD Sendeweg1 = Eutelsat 16D ( 16E ) = 4:2:0 = TVS UE1 HD Sendeweg1 = Alpine Skiing: Alta Badia: Giant Slalom × Men (Italy) = رياضات شتوية = 2026-12-20 10:34 = 
 3590 11462 V 6974 = EF 44 AA DD BF 11 1B EB = 1W = ( 1W ) = HD = Flavia-9A =  = رياضات شتوية = 2026-12-20 10:05 = 
@@ -100,6 +101,6 @@
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 14:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 14:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 14:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 14:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 14:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 14:35 = 
