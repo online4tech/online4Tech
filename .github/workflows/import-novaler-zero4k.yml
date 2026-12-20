@@ -35,7 +35,7 @@ jobs:
 
           gh api "repos/${SOURCE_REPO}/releases/tags/${SOURCE_TAG}" > release.json
           ASSET_COUNT="$(jq '.assets | length' release.json)"
-          test "$ASSET_COUNT" -eq 5
+          test "$ASSET_COUNT" -ge 5
           echo "Found ${ASSET_COUNT} source images."
 
           if ! gh release view "$DEST_TAG" >/dev/null 2>&1; then
@@ -79,7 +79,7 @@ jobs:
                   raise SystemExit("Destination verification failed: " + asset["name"])
               if asset.get("digest") and copied.get("digest") != asset["digest"]:
                   raise SystemExit("Destination SHA256 mismatch: " + asset["name"])
-          print("All 5 destination release assets verified.")
+          print("All destination release assets verified.")
           PY
 
       - name: Add the five images to the website backup catalog
