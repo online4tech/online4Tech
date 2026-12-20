@@ -7,8 +7,8 @@
 1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-20 19:47 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 19:23 = 
 160 12643 H 9875 = 20 12 CC FE DB 14 93 82 = German Frauen Bundesliga - Week 13 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Hamburg SV = هامبورغ × بايرن ميونخ = الدوري الألماني = 2026-12-20 18:12 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 23:22 = 
 130 11060 V 7199 = 48 58 C7 67 4B 27 65 D7 = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = RC Lens × US Reipertswiller = كرة قدم فرنسية = 2026-12-20 22:38 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 22:00 = 
 130 12611 V 7199 = AB BA 20 85 12 20 26 58 = Liga Una Seguros = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Sporting de Espinho × Sporting CP = Liga Una Seguros = 2026-12-20 21:58 = 
 130 11109 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) = 4:2:0 = Service_MENA_10 (Globecast) = Athinon × AEK Athens = غير مصنف = 2026-12-20 21:51 = 
 1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-20 20:50 = 
@@ -113,6 +113,6 @@
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 22:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 22:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 22:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 22:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 22:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 22:35 = 
