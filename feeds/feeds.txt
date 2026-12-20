@@ -8,8 +8,9 @@
 1005 3840 H 30001 = EE 69 E9 40 0D 06 97 AA = Teams: Celta vs Atlético de Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 4 (Provider ID: Servicios Audiovisuales Ove = Celta × Atlético de Madrid = الدوري الإسباني = 2026-12-20 18:11 = 
 130 12592 V 7500 = DE F3 25 F6 AD 67 BC D0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  = غير مصنف = 2026-12-20 18:07 = 
 160 12511 V 7198 = 13 57 AB 15 CD 24 68 59 = Champions Hockey League = Eutelsat 16D ( 16E ) = 4:2:0 = CHL-CZE-PAR-BER = Dynamo Pardubice × Eisbären Berlin = Champions Hockey League = 2026-12-20 17:54 = 
+130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 17:53 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-20 17:50 = 
 130 11212 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Champions League - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC11 = Wiliete × Nouadhibou = CAF Champions League = 2026-12-20 17:31 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-20 16:58 = 
 192 11648 V 7200 = NO KEY = More ski jumping from Engelberg: = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  = رياضات شتوية = 2026-12-20 16:47 = 
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-20 16:45 = 
 160 11163 H 7200 = E2 2C 15 23 C5 77 66 A2 = EGY023_Main = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = الأهلي × الرجاء الرياضي = CAF Confederation Cup = 2026-12-20 16:39 = 
@@ -29,8 +30,8 @@
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = UCI Cyclo-cross World Cup Koksijde = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  = كأس العالم = 2026-12-20 13:28 = 
 160 10984 V 9600 = AB BA 26 8B DC AE 12 9C = Broadcast of the Holy Mass from the Cathedral of St = Eutelsat 16D ( 16E ) = 4:2:2 = POL-111 =  = مناسبات دينية = 2026-12-20 10:34 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - Teams ?? = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) =  = الدوري الهولندي = 2026-12-20 07:38 = 
-130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Basketball Euroleague Olympiacos - Partizan = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Feyenoord Rotterdam × FC Twente = الدوري الهولندي = 2026-12-20 07:31 = 
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = Go Ahead Eagles × Ajax Amsterdam = الدوري الهولندي = 2026-12-20 07:38 = 
+130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = : IMG 1 EU (Eurovision Services) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 07:31 = 
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = Main Card: Devin Haney vs Liam Paro = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-2 (Provider ID: GCA) = Main Card: Devin Haney × Liam Paro = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 = 2026-12-20 05:18 = 
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = Trofeo de Campeones = Eutelsat 10B ( 10E ) = 4:2:0 = AFD = Club Atlético River Plate × Club Atlético Belgrano = كرة قدم أمريكا الجنوبية = 2026-12-20 02:48 = 
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = DAZN, Cacace vs. Ball = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-1 (GCA) = Cacace × Ball = ملاكمة = 2026-12-20 01:41 = 
@@ -111,6 +112,6 @@
 216 11582 H 5000 = FE ED 19 04 12 20 26 58 = Ittihad Tanger = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-19 18:44 = 
 20 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = Greek Super League 1 - Matchday 15 = ( 2E ) =  = E399 MAIN = Asteras Tripolis × PAOK = Greek Super League 1 = 2026-12-19 18:17 = 
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 17:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 17:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 17:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 17:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 17:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 17:55 = 
