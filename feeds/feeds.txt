@@ -26,7 +26,6 @@
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
 30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  = غير مصنف = 2026-12-20 13:52 = 
 420 11120 V 5000 = 0C 43 25 74 07 CC 91 64 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-20 13:14 = 
-130 11078 V 7200 = DB AC 02 89 21 CD EF DD = Fi13_GNVE = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE =  = غير مصنف = 2026-12-20 12:44 = 
 100 11257 H 7199 = DC BA 20 B6 12 AB CD 8A = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL INTER CAST/OM = Olympique Lyonnais × Nancy = كرة قدم فرنسية = 2026-12-20 12:40 = 
 160 10976 H 3600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  =  =  = كرة قدم ألمانية = 2026-12-20 12:40 = 
 3592 11498 V 11245 = 20 12 F3 25 11 20 26 57 = NL2Sat HOL311-1 = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = NL2Sat HOL311-1 = Eredivisie Women: Twente W × AZ Alkmaar W = الدوري الهولندي = 2026-12-20 12:38 = 
@@ -106,6 +105,6 @@
 130 11590 H 7200 = FF 35 44 78 B6 06 7C 38 = Service1 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 = CAF Confederation Cup: Red Arrows (Zam) × Singida Black Stars (Tan) = كأس الكونفدرالية الأفريقية = 2026-12-19 13:04 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
 100 3904 H 3750 = C1 18 36 0F BC 98 C7 1B = نیمه نهایی سوپر جام عربستان  🇸🇦 = Eutelsat 10B ( 10E ) =  = SIGNAL 5 = 🌟القادسية × الاهلی جده = نیمه نهایی سوپر جام عربستان 🇸🇦 = 2026-12-19 18:31 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 12:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 12:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 12:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 12:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 12:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 12:55 = 
