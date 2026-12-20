@@ -15438,6 +15438,29 @@
       "sourceAssetName": "openvix-6.9.007-vuduo4k_19112026.zip",
       "sourceFileSize": 276576499,
       "sourceReleaseTag": "Vuduo4k"
+    },
+    {
+      "id": 4602,
+      "name": "Vu+ Zero 4K — OpenViX 6.9.008",
+      "category": "backup",
+      "subcategory": "vu-zero4k",
+      "group": "Vu+",
+      "description": "صورة نظام OpenViX 6.9.008 بملف openvix-6.9.008-vuzero4k_14122026.zip، مخصصة لجهاز Vu+ Zero 4K فقط. تأكد من تطابق الموديل قبل التفليش.",
+      "version": "OpenViX 6.9.008",
+      "date": "2026-12-14",
+      "downloads": 0,
+      "keywords": "Vu+ Zero 4K OpenViX 6.9.008 KhaledAli65/novaler صور أنظمة النسخ الاحتياطية Enigma2",
+      "icon": "💾",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip",
+      "guideUrl": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+      "detailUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "compatibility": "Vu+ Zero 4K فقط",
+      "sourceUrl": "https://github.com/KhaledAli65/novaler/releases/tag/Zero4k",
+      "sourceRepo": "KhaledAli65/novaler",
+      "sourceAssetName": "openvix-6.9.008-vuzero4k_14122026.zip",
+      "sourceFileSize": 256101849,
+      "sourceDigest": "sha256:490292a5ed79f40c8cc248666804ce20ea23be459b6de7eb91d1f02fc97c8c8d",
+      "sourceReleaseTag": "Zero4k"
     }
   ]
 }
