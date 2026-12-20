@@ -31,6 +31,7 @@
 830 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = ( 83E ) = 4:2:0 = ILT20 M LEAGUE = Dubai Capitals × MI Emirates = International League T20 2026, Dubai, Dubai Capitals VS MI Emirates = 2026-12-18 15:25 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 31 10969 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Intercontinental Cup = ( 3.1E ) = 4:2:0 = QAT036 BACKUP = Paris Saint-Germain F.C. × Mamelodi Sundowns F.C. = FIFA Intercontinental Cup = 2026-12-16 18:42 = 
+130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Denmark × Netherlands = بطولة أوروبا لكرة اليد = 2026-12-20 15:15 = 
 100 11247 H 7199 = DB AC 02 89 21 CD EF DD = France - Coupe de France = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL INTER LYON VS NANCY COUPE DE FRANCE = ليون × Nancy = Coupe de France = 2026-12-20 15:00 = 
 100 11275 V 7200 = AC BD 02 6B 21 DB AC A8 = F34/3.4/INTER SECOURS VALEN = Eutelsat 10B ( 10E ) = 4:2:0 = F34/3.4/INTER SECOURS VALEN = Valenciennes × ليل = Coupe de France = 2026-12-20 14:59 = 
 420 11686 V 7500 = 30 3B 54 BF F3 49 2C 68 = TKS.TRT.M17 - A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M17 - A = 1. Lig: Igdir FK × Vanspor FK = كرة قدم تركية = 2026-12-20 14:38 = 
@@ -98,12 +99,9 @@
 130 10857 H 7200 = A9 E3 C6 52 D2 F7 15 DE = E 073 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E 073 MAIN = Basket League: Iraklis × Kolossos Rhodes = كرة سلة = 2026-12-19 15:26 = 
 130 10866 H 7200 = C2 F5 A7 5E D1 E9 63 1D = E399 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E399 MAIN = Basket League: Mykonos × AS Karditsas = كرة سلة = 2026-12-19 15:24 = 
 255 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 07 - CHAIN A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 15:18 = 
-420 11650 V 7500 = FE 17 27 3C EC 95 3B BC = Tur 144 M = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = Tur 144 M = 1. Lig: Karagumruk × Bodrumspor = كرة قدم تركية = 2026-12-19 15:14 = 
-3520 12637 V 7700 = AB CD 64 DC 12 AA BB 77 = 8W = ( 8W ) = HD = S6-feed1 | Adtec Digital 1 =  = فنون قتالية MMA = 2026-12-19 15:12 = 
-305 11089 V 3600 = AD EF BC 58 FD CD FB C5 = ERTU SD1 2 = Arabsat ( 30.5E ) = 4:2:0 = ERTU SD1 2 =  = Egyptian 2nd league = 2026-12-19 15:11 = 
 130 11258 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F504/1/FTV CDF PARIS = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 0 11062 V 7200 = AB CD 20 98 12 DC BA A8 = 📡⚽️فید جام Coupe de France🏆🇫🇷 =  = 4:2:0 = Fi11_GNVE = پاریس اف‌سی × سوشاکس = جام Coupe de France🏆🇫🇷 = 2026-12-20 12:26 = 
 60 11667 H 6666 = DE CF 45 F2 32 BA 98 84 = جام حذفی فرانسه (4.2.0) = ( 6E ) = 4:2:0 = FRBEIN_ENC_01 = 🌟پاریسن ژرمن × سن پیر میلیزاک = غير مصنف = 2026-12-19 21:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 15:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 15:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 15:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 15:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 15:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 15:15 = 
