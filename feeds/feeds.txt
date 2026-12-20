@@ -41,12 +41,10 @@
 255 11495 V 5832 = 12 34 56 9C 78 94 56 62 = 25.5E = ( 25.5E ) = 4:2:0 = Service 01 =  = كرة قدم أفريقية = 2026-12-19 18:49 = 
 1005 3840 H 30001 = 0F EF 02 00 6A A7 F8 09 = Teams: CA Osasuna vs Villarreal CF = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 (Provider ID: Servicios Audiovisuales Ove = أوساسونا × فياريال = الدوري الإسباني = 2026-12-19 18:45 = 
 216 11582 H 5000 = FE ED 19 04 12 20 26 58 = Ittihad Tanger = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-19 18:44 = 
-130 11061 V 7198 = DC 4D E1 0A 40 C2 94 96 = FRBEIN_ENC_09 (EUROVISION SA) = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_09 (EUROVISION SA) =  = FRBEIN_ENC_09 (EUROVISION SA) = 2026-12-19 18:38 = 
 130 11656 H 7199 = FA D6 10 E0 47 20 4F B6 = FIS Snowboard Alpine World Cup – Cortina d'Ampezzo 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390b =  = كأس العالم = 2026-12-19 18:33 = 
 20 12634 V 7200 = B2 2E CC AC 58 9A EF E1 = Greek Super League 1 - Matchday 15 = ( 2E ) =  = E399 MAIN = Asteras Tripolis × PAOK = Greek Super League 1 = 2026-12-19 18:17 = 
 130 12544 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F563/1/POISSY COUPE DE FRANCE = Racing Club de France × لوهافر = كرة قدم فرنسية = 2026-12-19 18:08 = 
 130 11608 H 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = F511/ CDF CHATEAUBRIANT = Chateaubriant × Stade Brestois = كرة قدم فرنسية = 2026-12-19 18:03 = 
-130 11646 H 8020 = 64 11 AE 23 7E 0B 6C F5 = Fi18_GNVE (EBUER) = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi18_GNVE (EBUER) =  = غير مصنف = 2026-12-19 18:00 = 
 130 12583 V 7500 = AC DE 32 BC 1A 56 EF 5F = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = GCR/F503/CDF MD32 AUXERRE INTER DIRTY MAIN = US Cosne × AJ Auxerre = كرة قدم فرنسية = 2026-12-19 17:31 = 
 3380 12650 H 7200 = E2 2C 15 23 C5 77 66 A2 = SES 4 (22.0°W) = ( 22W ) = 4:2:0 = ALG 005 =  = كرة قدم أفريقية = 2026-12-19 17:20 = 
 130 12689 H 7119 = C3 42 56 5B C2 36 C6 BE = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Leicester v Sale = Leicester Tigers × Sale Sharks = رجبي = 2026-12-19 17:06 = 
@@ -63,14 +61,12 @@
 130 11600 H 7200 = FF 35 44 78 B6 06 7C 38 = Fréq: 11600 - H - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi10_GNVE =  = كأس الكونفدرالية الأفريقية = 2026-12-19 16:05 = 
 70 11042 V 9600 = 04 34 F1 29 6F B7 BA E0 = ITA CAM1 = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Serie B: L.R. Vicenza × Sudtirol = كرة قدم إيطالية = 2026-12-19 15:53 = 
 130 10857 H 7200 = A9 E3 C6 52 D2 F7 15 DE = E 073 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E 073 MAIN = Basket League: Iraklis × Kolossos Rhodes = كرة سلة = 2026-12-19 15:26 = 
-160 12555 H 7199 = AA BB 20 85 26 12 19 51 = Teams : = Eutelsat 16D ( 16E ) = 4:2:0 = E-285 MAIN =  = غير مصنف = 2026-12-19 15:24 = 
 130 10866 H 7200 = C2 F5 A7 5E D1 E9 63 1D = E399 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = E399 MAIN = Basket League: Mykonos × AS Karditsas = كرة سلة = 2026-12-19 15:24 = 
 255 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 07 - CHAIN A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 15:18 = 
 420 11650 V 7500 = FE 17 27 3C EC 95 3B BC = Tur 144 M = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = Tur 144 M = 1. Lig: Karagumruk × Bodrumspor = كرة قدم تركية = 2026-12-19 15:14 = 
 3520 12637 V 7700 = AB CD 64 DC 12 AA BB 77 = 8W = ( 8W ) = HD = S6-feed1 | Adtec Digital 1 =  = فنون قتالية MMA = 2026-12-19 15:12 = 
 305 11089 V 3600 = AD EF BC 58 FD CD FB C5 = ERTU SD1 2 = Arabsat ( 30.5E ) = 4:2:0 = ERTU SD1 2 =  = Egyptian 2nd league = 2026-12-19 15:11 = 
 305 11084 V 4000 = 15 96 55 00 A1 50 4B 3C = Grapefruit = Arabsat ( 30.5E ) = 4:2:0 = Grapefruit = Premier League: Al Ansar × Nejmeh SC = كرة قدم الشرق الأوسط = 2026-12-19 15:07 = 
-305 12602 H 5000 = 20 07 20 47 07 20 07 2E = Event = Arabsat ( 30.5E ) = 4:2:0 = Event =  = غير مصنف = 2026-12-19 15:01 = 
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = United Rugby Championship = Eutelsat 10B ( 10E ) = 4:2:0 = URC = Zebre × Benetton = United Rugby Championship = 2026-12-19 14:54 = 
 160 12643 H 9875 = 19 12 BB E6 ED 20 12 1F = FFBL FC NÃ¼rnberg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC NÃ¼rnberg = Bundesliga Women: 1.FC Nurnberg W × Werder Bremen W = الدوري الألماني = 2026-12-19 14:25 = 
 255 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Qatar-UAE Super Cup = Badr 5/7/8 ( 25.5E ) = 4:2:0 = SNG 03- Chain A = Al-Jazira × Al-Gharafa = Qatar-UAE Super Cup = 2026-12-19 14:20 = 
@@ -116,6 +112,6 @@
 130 12511 V 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = OER/F504/1/COUPE DE FRANCE CHAMBLY =  = جام حذفی فرانسه = 2026-12-19 16:49 = 
 260 11114 H 6199 = 21 1A 1B 56 29 22 C8 13 = سوپر جام قطر/اما ات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A = 🌟الجزيره × الغرافه = سوپر جام قطر/اما ات = 2026-12-19 16:46 = 
 130 12534 H 7500 = AC DE 32 BC 1A 56 EF 5F = جام حذفی فرانسه = HotBird 13F/13G ( 13E ) = 4:2:0 = F577 COUPE DE FRANCE LIMONE = 🌟 ليمونه × انسی = جام حذفی فرانسه = 2026-12-19 16:44 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 03:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 03:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 03:20 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 03:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 03:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 03:25 = 
