@@ -14,10 +14,10 @@
 130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = USM Alger × CS Sfaxien = CAF Confederation Cup = 2026-12-20 20:28 = 
 420 11659 V 7500 = 39 64 17 B4 55 4E 29 CC = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR1156 Main = Esenler Erokspor × Beşiktaş J.K. = كرة سلة = 2026-12-20 20:21 = 
 216 11659 H 6666 = CC DE 23 CD 18 99 EF A0 = 21.6E = ( 21.6E ) = 4:2:0 = F634/LENS/PRIVATIF MAIN =  = كرة قدم فرنسية = 2026-12-20 20:00 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-20 19:57 = 
 130 12544 H 7199 = 20 26 AB F1 CD 20 27 14 = AdmiralBet ABA League = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = KK Zadar × U-Banca Transilvania Cluj-Napoca = AdmiralBet ABA League = 2026-12-20 19:57 = 
 30 10978 H 7500 = DE F3 25 F6 AD 67 BC D0 = F511/CDF BRESSUIRE = Eutelsat 3B ( 3E ) = 4:2:0 = F511/CDF BRESSUIRE = Coupe de France: Bressuire × Genets = كرة قدم فرنسية = 2026-12-20 19:53 = 
 30 10988 H 7500 = DE F3 25 F6 AD 67 BC D0 = F-509/CDF ST-OMER BEIN = Eutelsat 3B ( 3E ) = 4:2:0 = F-509/CDF ST-OMER BEIN = Coupe de France: Saint-Omer × Besancon = كرة قدم فرنسية = 2026-12-20 19:51 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-20 19:38 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Aris × AEK Athens = الدوري اليوناني = 2026-12-20 19:09 = 
 130 11195 V 7500 = DE F3 25 F6 AD 67 BC D0 = French Cup (Coupe de France) - 9th Round (Round of 64) = HotBird 13F/13G ( 13E ) = 4:2:0 = F512 FLEURY main = Fleury 91 × Concarneau = French Cup (Coupe de France) = 2026-12-20 19:05 = 
 130 11087 V 7199 = DC 2C E9 F1 24 EE 29 3B = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi15_GNVE = Riviera × موناكو = Coupe de France = 2026-12-20 19:03 = 
@@ -119,6 +119,6 @@
 390 12632 H 9875 = 82 64 81 67 76 91 64 6B = 📡⚽️فید سوپرکاپ عربستان🏆🇸🇦 = Hellas Sat 4 ( 39E ) = 4:2:2 = KUW-001  Main = النصر × الخلود = غير مصنف = 2026-12-20 16:36 = 
 100 11460 H 10000 = 20 88 20 C8 88 20 88 30 = 📡⚽️فید سوپرکاپ عربستان🏆🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = KUW-001 B = النصر × الخلود = غير مصنف = 2026-12-20 16:36 = 
 0 11144 V 4400 = 14 63 78 EF 74 73 69 50 = سوپر کاپ قطر /امارات =  = 4:2:0 = JMP-UAE-01 = 🌟السد × العین = غير مصنف = 2026-12-20 16:32 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 19:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 19:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 19:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-20 20:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-20 20:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-20 20:00 = 
