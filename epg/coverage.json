@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-19 08:57 UTC",
+ "generated": "2026-12-20 09:03 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 312,
+   "with_epg": 340,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     61,
+     72,
      117
     ],
     "OSN": [
-     22,
+     25,
      47
     ],
     "Rotana": [
@@ -25,18 +25,18 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 303,
+   "with_epg": 330,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     55,
+     65,
      116
     ],
     "OSN": [
-     22,
+     25,
      61
     ],
     "Rotana": [
@@ -47,18 +47,18 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 114,
+   "with_epg": 116,
    "groups": {
     "MBC": [
      20,
      25
     ],
     "beIN": [
-     8,
+     10,
      18
     ],
     "OSN": [
-     14,
+     15,
      33
     ],
     "Rotana": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8456,
-   "from": "20261217",
-   "to": "20261220"
+   "programmes": 8452,
+   "from": "20261218",
+   "to": "20261221"
   },
   "beinsports.com": {
-   "channels": 0,
-   "programmes": 0,
-   "from": "",
-   "to": ""
+   "channels": 54,
+   "programmes": 4601,
+   "from": "20261220",
+   "to": "20261222"
   },
   "elcinema.com": {
-   "channels": 199,
-   "programmes": 5132,
-   "from": "20261219",
-   "to": "20261220"
+   "channels": 145,
+   "programmes": 3071,
+   "from": "20261220",
+   "to": "20261221"
   },
   "osn.com": {
-   "channels": 39,
-   "programmes": 3685,
-   "from": "20261218",
-   "to": "20261220"
+   "channels": 137,
+   "programmes": 13997,
+   "from": "20261219",
+   "to": "20261221"
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 999,
-   "from": "20261218",
-   "to": "20261220"
+   "programmes": 1017,
+   "from": "20261219",
+   "to": "20261221"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 5157,
-   "from": "20261218",
-   "to": "20261221"
+   "programmes": 5744,
+   "from": "20261219",
+   "to": "20261222"
   }
  }
 }
