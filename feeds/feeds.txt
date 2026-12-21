@@ -1,4 +1,3 @@
-130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:42 = 
 1005 3975 V 7499 = 6C CD CA 03 73 07 A1 1B = Teams: Detroit Lions vs Minnesota Vikings (@ U.S. Bank Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Detroit Lions × Minnesota Vikings = كرة قدم أمريكية NFL = 2026-12-21 05:04 = 
 1005 3944 H 7499 = A5 9C EC 2D 7C C8 D7 1B = Teams: Denver Broncos vs Las Vegas Raiders (@ Allegiant Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 (Provider ID: SES USA) = Denver Broncos × Las Vegas Raiders = كرة قدم أمريكية NFL = 2026-12-21 01:02 = 
 1005 3963 H 7500 = 36 6F FD D2 7E 95 D1 E4 = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  = كرة قدم أمريكية NFL = 2026-12-21 01:02 = 
@@ -19,6 +18,7 @@
 1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-20 18:42 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 17:53 = 
 160 12643 H 9875 = 20 12 CC FE DB 14 93 82 = German Frauen Bundesliga - Week 13 = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Hamburg SV = هامبورغ × بايرن ميونخ = الدوري الألماني = 2026-12-20 17:20 = 
+130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
@@ -94,6 +94,6 @@
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 130 12583 V 7500 = DE F3 25 F6 AD 67 BC D0 = 📡⚽️فید جام Coupe de France 🏆🇫🇷 = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 INTER MAIN = ریویِرا × موناکو = جام Coupe de France 🏆🇫🇷 = 2026-12-20 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 07:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 07:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 07:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 07:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 07:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 07:50 = 
