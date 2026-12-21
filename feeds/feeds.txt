@@ -1,3 +1,4 @@
+216 11007 H 7200 = DD 34 7D 8E 20 FD C2 DF = 21.6E = ( 21.6E ) =  =  =  = دوري الدرجة الأولى السعودي = 2026-12-21 14:57 = 
 1005 3975 V 7499 = 6C CD CA 03 73 07 A1 1B = Teams: Detroit Lions vs Minnesota Vikings (@ U.S. Bank Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Detroit Lions × Minnesota Vikings = كرة قدم أمريكية NFL = 2026-12-21 05:04 = 
 1005 3944 H 7499 = A5 9C EC 2D 7C C8 D7 1B = Teams: Denver Broncos vs Las Vegas Raiders (@ Allegiant Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 (Provider ID: SES USA) = Denver Broncos × Las Vegas Raiders = كرة قدم أمريكية NFL = 2026-12-21 01:02 = 
 1005 3963 H 7500 = 36 6F FD D2 7E 95 D1 E4 = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  = كرة قدم أمريكية NFL = 2026-12-21 01:02 = 
@@ -21,7 +22,6 @@
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
-216 11007 H 7200 = DD 34 7D 8E 20 FD C2 DF = 21.6E = ( 21.6E ) =  =  =  = دوري الدرجة الأولى السعودي = 2026-12-21 13:27 = 
 130 11060 V 7199 = 48 58 C7 67 4B 27 65 D7 = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = RC Lens × US Reipertswiller = كرة قدم فرنسية = 2026-12-20 21:08 = 
 130 12611 V 7199 = AB BA 20 85 12 20 26 58 = Liga Una Seguros = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Sporting de Espinho × Sporting CP = Liga Una Seguros = 2026-12-20 20:28 = 
 305 11601 H 3500 = D2 26 DF D7 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB =  = كرة قدم الشرق الأوسط = 2026-12-20 20:14 = 
@@ -83,6 +83,6 @@
 30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
 260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
 260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 13:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 13:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 13:30 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 13:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 13:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 13:35 = 
