@@ -754,6 +754,14 @@
     "status": "غير محدد"
   },
   {
+    "title": "ArabicSavior v2.9 — بلجن المنقذ لاستعادة العربية",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "ArabicSavior | المنقذ لاستعادة اللغة العربية - Online4Tech",
     "description": "ArabicSavior | المنقذ لاستعادة اللغة العربية - Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/plugins/arabicsavior.html",
@@ -4324,6 +4332,22 @@
     "type": "Tutorial"
   },
   {
+    "title": "chkroot MultiBoot في OpenATV",
+    "description": "ملتي بوت chkroot المدمج في OpenATV: تقسيم فلاش أجهزة eMMC لسلوتات وتشغيل أكتر من صورة بأمان.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/chkroot-multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "chkroot MultiBoot في OpenATV | Online4Tech",
+    "description": "ملتي بوت chkroot المدمج في OpenATV: تقسيم فلاش أجهزة eMMC لسلوتات وتشغيل أكتر من صورة بأمان.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/chkroot-multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "EPG Pro v3.0.0 — دليل برامج ذكي",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
@@ -4348,7 +4372,7 @@
     "type": "Tutorial"
   },
   {
-    "title": "TiviEPG v1.0.6 — ربط دليل البرامج بضغطة واحدة",
+    "title": "TiviEPG v1.0.17 — ربط دليل البرامج بضغطة واحدة",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
     "category": "شروحات",
@@ -4775,6 +4799,22 @@
     "title": "التنزيل من خلال Telnet / SSH",
     "description": "تنزيل ملف القنوات واستعادته على أجهزة Enigma2 مع إرشادات الأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/channel-list.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الخطوات",
+    "description": "الحصول على صوتيات Anis FM المجانية بتوكنك الشخصي وتشغيلها مع بلجن UltraAudio.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/anis-fm-free-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الخطوات",
+    "description": "ملتي بوت chkroot المدمج في OpenATV: تقسيم فلاش أجهزة eMMC لسلوتات وتشغيل أكتر من صورة بأمان.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/chkroot-multiboot.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -5239,6 +5279,22 @@
     "title": "شروحات تانية هتفيدك",
     "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "صوتيات أنيس Anis FM المجانية من تيليجرام",
+    "description": "الحصول على صوتيات Anis FM المجانية بتوكنك الشخصي وتشغيلها مع بلجن UltraAudio.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/anis-fm-free-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "صوتيات أنيس Anis FM المجانية من تيليجرام | Online4Tech",
+    "description": "الحصول على صوتيات Anis FM المجانية بتوكنك الشخصي وتشغيلها مع بلجن UltraAudio.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/anis-fm-free-audio.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -6375,6 +6431,14 @@
     "title": "UltraAudio",
     "description": "تحميل وتثبيت UltraAudio لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/ultraaudio/index.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "UltraAudio v1.0.35 — صوتيات الإنترنت مع القناة",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -8348,6 +8412,14 @@
     "type": "Tools"
   },
   {
+    "title": "Lumen Skin v1.1 — سكين داكن أنيق",
+    "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Tools"
+  },
+  {
     "title": "Maxy-FHD — OpenATV",
     "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/skins.html",
@@ -8391,6 +8463,14 @@
     "title": "MohammedSkin FHD v2.1.145 — سكين سينمائي",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Tools"
+  },
+  {
+    "title": "MohammedSkin FHD v2.1.145 — سكين سينمائي",
+    "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
     "category": "ملفات",
     "brand": "Online4Tech",
     "type": "Tools"
@@ -8930,6 +9010,14 @@
     "category": "ملفات",
     "brand": "Vu+",
     "type": "Backups"
+  },
+  {
+    "title": "🆕 أحدث السكينات",
+    "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Tools"
   },
   {
     "title": "🎨 مكتبة سكينات Enigma2",
