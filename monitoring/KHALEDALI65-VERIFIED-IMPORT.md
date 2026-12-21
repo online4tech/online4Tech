@@ -1,8 +1,8 @@
 # تقرير استيراد ومزامنة النسخ الاحتياطية
 
-- وقت التنفيذ: 2026-12-20T08:11:38Z
+- وقت التنفيذ: 2026-12-21T08:55:05Z
 - النسخ الجديدة في هذه الجولة: 0
-- إجمالي النسخ المنشورة بروابط Online4Tech: 223
+- إجمالي النسخ المنشورة بروابط Online4Tech: 224
 - المرفوضة أو غير المكتملة في هذه الجولة: 0
 
 > الروابط العامة تشير إلى ملفات مستضافة في مستودع Online4Tech. يتم فحص ZIP وCRC وSHA-256 للنسخ التي تمر عبر مستورد الباك أب.
@@ -234,3 +234,4 @@
 | openvix-6.9.008-vuultimo4k_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuultimo4k/openvix-6.9.008-vuultimo4k_14122026.zip) | Vu+ Ultimo 4K فقط |
 | openvix-6.9.007-vuduo4k_19112026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-vuduo4k/openvix-6.9.007-vuduo4k_19112026.zip) | Vu+ Duo 4K فقط |
 | openvix-6.9.008-vuzero4k_14122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/openvix-6.9.008-vuzero4k_14122026.zip) | Vu+ Zero 4K فقط |
+| hdsatelit-0.8.0-vuzero4k-17122026.zip | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-backups-zero4k/hdsatelit-0.8.0-vuzero4k-17122026.zip) | Vu+ Zero 4K فقط |
