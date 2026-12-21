@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -8,12 +8,16 @@
     "\"Vu+ plugin\" in:name,description,readme",
     "\"E2 plugin\" in:name,description,readme"
   ],
-  "plugins_found": 130,
-  "valid_repositories": 17,
+  "plugins_found": 131,
+  "valid_repositories": 16,
   "plugins_added": 0,
-  "plugins_updated": 17,
+  "plugins_updated": 16,
   "duplicates_skipped": 6,
   "failed_sources": [
+    {
+      "source": "ahmadarjan1/enigmaplay-repo",
+      "error": "GitHub API HTTP 403: /repos/ahmadarjan1/enigmaplay-repo"
+    },
     {
       "source": "digiteng/xtra",
       "error": "GitHub API HTTP 404: /repos/digiteng/xtra"
@@ -75,10 +79,10 @@
   "updated": [
     "ajpanel",
     "arabicsavior",
-    "enigmaplay",
     "footonsat",
     "raedquicksignal",
     "xtreamity",
+    "weather-plugin",
     "tmdb",
     "openwebif",
     "ajpanel-menu1",
@@ -88,8 +92,7 @@
     "ipaudio",
     "extra-plugins-python3",
     "enigma2-plugin-blurayplayer",
-    "enigma2-m3u-server",
-    "weather-plugin"
+    "enigma2-m3u-server"
   ],
   "catalog_total": 86,
   "limits": {
