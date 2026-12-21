@@ -1,0 +1,26 @@
+name: Upload backup 20261221
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        required: true
+permissions:
+  contents: write
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download parts, join, verify, release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URLS: ${{ inputs.urls }}
+        run: |
+          set -euo pipefail
+          i=0
+          for u in $URLS; do curl -L --fail -o part-$(printf %02d $i) "$u"; i=$((i+1)); done
+          cat part-* > Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz
+          ls -l Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz
+          echo "9fc7ef2ec7c124b43d1db3030fdd1fc7a764628f3eff26f02ca4f21951ca2d32  Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz" | sha256sum -c -
+          gzip -t Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz
+          gh release upload dreambox-one-gemini42-20261221 Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz --repo online4tech/online4Tech --clobber
