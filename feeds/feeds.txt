@@ -17,7 +17,6 @@
 130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = USM Alger × CS Sfaxien = CAF African Confederation Cup = 2026-12-20 20:02 = 
 30 10978 H 7500 = DE F3 25 F6 AD 67 BC D0 = F511/CDF BRESSUIRE = Eutelsat 3B ( 3E ) = 4:2:0 = F511/CDF BRESSUIRE = Coupe de France: Bressuire × Genets = كرة قدم فرنسية = 2026-12-20 19:53 = 
 30 10988 H 7500 = DE F3 25 F6 AD 67 BC D0 = F-509/CDF ST-OMER BEIN = Eutelsat 3B ( 3E ) = 4:2:0 = F-509/CDF ST-OMER BEIN = Coupe de France: Saint-Omer × Besancon = كرة قدم فرنسية = 2026-12-20 19:51 = 
-130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Norway × Hungary = بطولة أوروبا لكرة اليد = 2026-12-20 19:48 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Aris × AEK Athens = الدوري اليوناني = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
@@ -41,6 +40,7 @@
 420 11659 V 7500 = 39 64 17 B4 55 4E 29 CC = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR1156 Main = Esenler Erokspor × Beşiktaş J.K. = كرة سلة = 2026-12-20 18:51 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-20 18:44 = 
 3592 10982 V 7500 = 15 D3 12 FA 20 CC 41 2D = DAZN MULTI = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = DAZN MULTI = Union St.-Gilloise × Club Brugge = الدوري البلجيكي = 2026-12-20 18:40 = 
+130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Norway × Hungary = بطولة أوروبا لكرة اليد = 2026-12-20 18:32 = 
 216 11651 H 6666 = CC DE 23 CD 18 99 EF A0 = 21.6E = ( 21.6E ) = 4:2:0 = F634/LENS/DIRTY MAIN =  = كرة قدم فرنسية = 2026-12-20 18:30 = 
 130 12544 H 7199 = 20 26 AB F1 CD 20 27 14 = AdmiralBet ABA League = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = KK Zadar × U-Banca Transilvania Cluj-Napoca = AdmiralBet ABA League = 2026-12-20 18:27 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 17:53 = 
@@ -49,8 +49,7 @@
 3352 12706 H 6666 = AB CD 20 98 12 20 26 58 = CAF Confederation Cup - Round 3 = ( 24.8W ) = 4:2:0 = EPTV@DSNG001 | 4:2:0 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 17:19 = 
 420 11459 V 6800 = 42 97 00 D9 00 42 97 D9 = TUR-145-B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Sultanlar Ligi Women: Galatasaray W × THY W = كرة طائرة = 2026-12-20 17:18 = 
 420 11677 V 7500 = 23 33 F0 46 C0 8E EE 3C = TUR 112 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Super Lig: Anadolu Efes × Bahcesehir Kol. = الدوري التركي = 2026-12-20 17:15 = 
-216 11192 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup - Round 3 = SAT : Eutelsat 21.6°E | Ku-Band = 4:2:0 = E-100 MAIN | 4:2:0 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 16:55 = 
 30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 16:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 16:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 16:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 16:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 16:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 16:55 = 
