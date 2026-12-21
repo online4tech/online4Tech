@@ -11,8 +11,8 @@
 
 | الملف | رابط Online4Tech | التوافق |
 |---|---|---|
-| Online4Tech-DreamboxONE-Gemini4.2-2026-12-19 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz) | Dreambox DM TWO UHD |
-| Online4Tech-DreamboxONE-Gemini4.2-2026-12-19 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261219/Online4Tech-DreamboxONE-Gemini4.2-2026-12-19.tar.gz) | Dreambox DM ONE UHD |
+| Online4Tech-DreamboxONE-Gemini4.2-2026-12-21 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261221/Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz) | Dreambox DM TWO UHD |
+| Online4Tech-DreamboxONE-Gemini4.2-2026-12-21 | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/dreambox-one-gemini42-20261221/Online4Tech-DreamboxONE-Gemini4.2-2026-12-21.tar.gz) | Dreambox DM ONE UHD |
 | Dreambox Two | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/e9a7fba53b2d-gemini-aio-backup-dreamtwo-20261027_171848.tar.xz) | Dreambox DM TWO UHD فقط |
 | Vu+ Zero 4K | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/bdca625aa91d-openatv-7.5.1-vuzero4k-backup-20260326_by.Rome7.zip) | Vu+ Zero 4K فقط |
 | Vu+ Uno | [تحميل من Online4Tech](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/963370be28eb-egami-11.0.r21-vuuno4kse-backup-20260822_BY.Rome7.zip) | Vu+ Uno 4K SE فقط |
