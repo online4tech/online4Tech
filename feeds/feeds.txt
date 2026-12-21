@@ -13,13 +13,13 @@
 1005 3975 H 7499 = 29 FC 28 4D 68 35 DB 78 = Teams: New York Jets vs Arizona Cardinals (@ State Farm Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 (Provider ID: SES USA) = New York Jets × Arizona Cardinals = كرة قدم أمريكية NFL = 2026-12-21 00:59 = 
 1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:48 = 
 130 12525 H 7200 = 20 12 AA DC BB 20 26 01 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = 🌟 إستريلا آمادورا × ماريتيمو = كرة قدم برتغالية = 2026-12-20 20:13 = 
-160 12655 H 9875 = 20 12 CC FE DB 14 93 82 = FFBL = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Bundesliga Women: RB Leipzig W × Hoffenheim W = الدوري الألماني = 2026-12-20 20:12 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Aris × AEK Athens = الدوري اليوناني = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
+160 12655 H 9875 = 21 12 AB DE FE 07 12 17 = FFBL Wolfsburg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Wolfsburg = Bundesliga Women: Wolfsburg W × Union Berlin W = الدوري الألماني = 2026-12-21 18:32 = 
 130 11189 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = SAU-032 MAIN (Alamiya) =  = غير مصنف = 2026-12-21 17:02 = 
 216 11007 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) =  =  =  = دوري روشن السعودي = 2026-12-21 14:57 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 (Associated Press) =  = About SuperCup from Kuwait (feed for Al Ekhbariya TV) = 2026-12-21 14:19 = 
@@ -43,8 +43,8 @@
 30 10978 H 7500 = DE F3 25 F6 AD 67 BC D0 = F511/CDF BRESSUIRE = Eutelsat 3B ( 3E ) = 4:2:0 = F511/CDF BRESSUIRE = Coupe de France: Bressuire × Genets = كرة قدم فرنسية = 2026-12-20 18:48 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-20 18:44 = 
 3592 10982 V 7500 = 15 D3 12 FA 20 CC 41 2D = DAZN MULTI = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = DAZN MULTI = Union St.-Gilloise × Club Brugge = الدوري البلجيكي = 2026-12-20 18:40 = 
-130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Norway × Hungary = بطولة أوروبا لكرة اليد = 2026-12-20 18:32 = 
 130 11068 H 7200 = 72 4C 9D 5B B4 35 60 49 = فید.تست📊 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-21 17:46 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 18:30 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 18:30 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 18:30 = 
+160 12655 H 9877 = 20 12 CC FE DB 14 93 82 = بوندسلیگا آلمان بانوان 👱‍♀️ = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Mainz = 🌟ماينز × باير ليلورکوزن = بوندسلیگا آلمان بانوان 👱‍♀️ = 2026-12-20 20:12 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 18:35 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 18:35 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 18:35 = 
