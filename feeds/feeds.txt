@@ -1,4 +1,6 @@
 1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-21 17:01 = 
+420 10977 V 7500 = 94 56 DA C4 9B 82 6D 8A = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Pendikspor = كرة قدم تركية = 2026-12-21 16:49 = 
+420 10958 V 7500 = 50 16 3E A4 C2 22 C2 A6 = TUR-143B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-143B = 1. Lig: Manisa FK × Sariyer = كرة قدم تركية = 2026-12-21 16:46 = 
 216 10998 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) = hd =  =  = دوري روشن السعودي = 2026-12-21 15:19 = 
 216 10989 H 7200 = DD 34 7D 8E 20 11 11 42 = 21.6E = ( 21.6E ) =  =  =  = دوري الدرجة الأولى السعودي = 2026-12-21 15:15 = 
 1005 3975 V 7499 = 6C CD CA 03 73 07 A1 1B = Teams: Detroit Lions vs Minnesota Vikings (@ U.S. Bank Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Detroit Lions × Minnesota Vikings = كرة قدم أمريكية NFL = 2026-12-21 05:04 = 
@@ -22,8 +24,6 @@
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
-420 10958 V 7500 = 50 16 3E A4 C2 22 C2 A6 = TUR-143B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-143B = 1. Lig: Manisa FK × Sariyer = كرة قدم تركية = 2026-12-21 15:29 = 
-420 10977 V 7500 = 94 56 DA C4 9B 82 6D 8A = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Pendikspor = كرة قدم تركية = 2026-12-21 15:13 = 
 216 11007 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) =  =  =  = دوري روشن السعودي = 2026-12-21 14:57 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 (Associated Press) =  = About SuperCup from Kuwait (feed for Al Ekhbariya TV) = 2026-12-21 14:19 = 
 130 10818 H 7120 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = Adhoc Enc 2.1 (Globecast) =  = غير مصنف = 2026-12-21 14:14 = 
@@ -50,9 +50,7 @@
 420 11459 V 6800 = 42 97 00 D9 00 42 97 D9 = TUR-145-B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Sultanlar Ligi Women: Galatasaray W × THY W = كرة طائرة = 2026-12-20 17:18 = 
 420 11677 V 7500 = 23 33 F0 46 C0 8E EE 3C = TUR 112 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Super Lig: Anadolu Efes × Bahcesehir Kol. = الدوري التركي = 2026-12-20 17:15 = 
 216 11192 H 7199 = E2 2C 15 23 C5 77 66 A2 = CAF Confederation Cup - Round 3 = SAT : Eutelsat 21.6°E | Ku-Band = 4:2:0 = E-100 MAIN | 4:2:0 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 16:55 = 
-305 11596 H 3500 = D1 26 DF D6 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-20 16:50 = 
-130 11636 H 7200 = E2 2C 15 23 C5 77 66 A2 = Fréq: 11636 - H - 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 =  = كأس الكونفدرالية الأفريقية = 2026-12-20 16:48 = 
 30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 16:45 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 16:45 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 16:45 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 16:50 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 16:50 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 16:50 = 
