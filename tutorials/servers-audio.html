@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك | Online4Tech</title>
+<meta name="description" content="إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/servers-audio.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك | Online4Tech"><meta property="og:description" content="إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/servers-audio.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/servers-audio/01.jpg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك","description":"إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/servers-audio.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"السيرفرات والصوتيات"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">🔑</span>
+<span class="tutorial-article-kicker">السيرفرات والصوتيات</span>
+<h1>إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</h1><p>إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/servers-audio/01.jpg" alt="إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك" style="width:100%;height:auto;border-radius:16px"></div>
+</header>
+<div class="tutorial-article-content">
+<article dir="rtl" lang="ar">
+  <h1>إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك على Enigma2؟</h1>
+  <p>الشرح ده بيجمع في مكان واحد الطريقة الصح لإضافة <strong>بياناتك الخاصة واشتراكاتك الرسمية بس</strong> على ريسيفر Enigma2 — سواء بيانات كامد (Softcam) عندك بالفعل، أو اشتراك IPTV/Xtream من مزوّدك، أو صوتيات UltraAudio وAnis FM بتوكنك الشخصي. مفيش هنا أي طريقة للحصول على سيرفرات مجانية أو مقرصنة، ومش هننشر أي بيانات حقيقية — كل الأمثلة اللي تحت بأسماء وهمية للتوضيح فقط.</p>
+
+  <h2>أولًا: إيه الفرق بين السيرفر والاشتراك والصوتيات؟</h2>
+  <ul>
+    <li><strong>بيانات السيرفر / الكامد (Softcam):</strong> دي بيانات اتصال خاصة بيك (هوست وبورت ويوزر وباسورد) بتتحط في ملف إعدادات على الريسيفر، والكامد زي NCam أو OSCam أو CCcam هو اللي بيقراها وبيتصل. الريسيفر من غير كامد مفعّل مش هيستخدم البيانات دي حتى لو الملف موجود.</li>
+    <li><strong>اشتراك IPTV / Xtream:</strong> ده اشتراك بث عبر الإنترنت من مزوّدك، بيتضاف جوه بلجن IPTV (زي Xstreamity أو غيره) بهوست ويوزر وباسورد، أو برابط M3U. ده مختلف تمامًا عن ملفات الكامد ومبيتحطش فيها.</li>
+    <li><strong>الصوتيات:</strong> دي تعليق صوتي بديل بيتشغّل فوق صورة القناة اللي انت فاتحها، عن طريق بلجن زي UltraAudio أو خدمة زي Anis FM، وغالبًا بيحتاج توكن شخصي خاص بيك وضبط تأخير الصوت (Audio Delay) عشان يزامن مع الصورة.</li>
+  </ul>
+  <p>القاعدة الذهبية: كل نوع بيانات ليه مكانه. متخلطش بيانات IPTV في ملف كامد، ولا توكن الصوتيات في أي مكان تاني غير البلجن المخصص ليه.</p>
+
+  <h2>ثانيًا: إضافة بياناتك الخاصة للكامد (NCam / OSCam / CCcam)</h2>
+  <p>قبل ما تبدأ: خد نسخة احتياطية من ملفات الإعدادات الحالية، واتأكد إن الكامد نفسه مثبّت على صورتك (Image) من فييد الصورة أو من البانل الرسمي بتاعها. الشرح اللي جاي عن <em>مكان</em> البيانات وتفعيل الكامد، مش عن الحصول على بيانات من أي مصدر.</p>
+
+  <h3>1) مكان ملفات الإعدادات</h3>
+  <ul>
+    <li><strong>NCam:</strong> ملف <code>ncam.server</code> وغالبًا مكانه <code>/etc/tuxbox/config/ncam.server</code> — وفي بعض الصور بيكون جوه مجلد فرعي <code>/etc/tuxbox/config/ncam/</code>. اتأكد من المسار الفعلي على صورتك قبل التعديل.</li>
+    <li><strong>OSCam:</strong> ملف <code>oscam.server</code> في <code>/etc/tuxbox/config/</code> (أو مجلد فرعي باسم الكامد حسب الصورة).</li>
+    <li><strong>CCcam:</strong> ملف <code>CCcam.cfg</code> ومكانه بيختلف حسب الصورة: <code>/etc/CCcam.cfg</code> في صور، و<code>/etc/tuxbox/config/CCcam.cfg</code> في صور تانية.</li>
+  </ul>
+  <p>بتوصل للملفات دي من الكمبيوتر ببرنامج FTP (زي FileZilla) على IP الريسيفر في شبكتك المحلية، أو من مدير الملفات في الريسيفر نفسه. عدّل ببرنامج نصوص بيحفظ بصيغة Unix (LF) زي Notepad++، ومتستخدمش Word أبدًا لأنه بيبوّظ صيغة الملف.</p>
+  <p>شكل البيانات جوه الملف بيكون سطور إعدادات فيها الهوست والبورت واليوزر والباسورد بتوعك — اكتبهم زي ما استلمتهم من مصدرك الرسمي بالحرف، من غير مسافات زيادة في أول السطر أو آخره، ومتغيّرش أي سطر تاني في الملف وانت مش عارف وظيفته. مثال توضيحي بأسماء وهمية فقط:</p>
+  <pre dir="ltr"><code>[reader]
+label = my-own-account
+protocol = cccam
+device = example.com,12345
+user = YOUR_USERNAME
+password = YOUR_PASSWORD</code></pre>
+  <p>ده مجرد شكل عام للتوضيح — الصيغة الدقيقة بتختلف حسب نوع الكامد وإصداره، فراجع توثيق الكامد نفسه أو الإعدادات الافتراضية اللي جت مع صورتك، وحط بياناتك انت مكان القيم الوهمية.</p>
+
+  <h3>2) تفعيل الكامد — GP4 مقابل OpenATV</h3>
+  <p><strong>على DreamOS مع GP4 (Gemini):</strong> افتح BluePanel بالزر الأزرق، واختار <strong>Camd Manager</strong>، ومنه اختار الكامد اللي عايز تشغّله (NCam أو OSCam مثلًا) وفعّله/شغّله، واتأكد إنه متعلّم ككامد افتراضي بيشتغل مع إقلاع الريسيفر.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/01.jpg" alt="شاشة BluePanel في GP4 وفيها أيقونة Camd Manager" loading="lazy">
+    <figcaption>BluePanel في GP4 — من هنا بتدخل Camd Manager لاختيار وتفعيل الكامد.</figcaption>
+  </figure>
+  <p><strong>على OpenATV:</strong> من القائمة ادخل إعدادات Softcam (Softcam Settings / Softcam Setup — مكانها بيختلف بسيط حسب الإصدار، وغالبًا من القائمة الرئيسية أو InfoPanel)، واختار الكامد من خانة <strong>Select Softcam</strong>، وبعدين احفظ بالزر الأخضر واعمل Restart للكامد من نفس الشاشة.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/02.jpg" alt="شاشة Softcam Settings في OpenATV لاختيار الكامد وإعادة تشغيله" loading="lazy">
+    <figcaption>شاشة Softcam Settings في OpenATV — اختيار الكامد وحفظه وإعادة تشغيله.</figcaption>
+  </figure>
+  <p>بعد أي تعديل على ملف الإعدادات، لازم تعمل Restart للكامد (أو إعادة تشغيل كاملة للريسيفر) عشان يقرا البيانات الجديدة — التعديل لوحده من غير إعادة تشغيل مش هيبان أثره.</p>
+
+  <h3>3) التأكد من واجهة الويب (Web Interface)</h3>
+  <p>NCam وOSCam ليهم واجهة ويب بتفتحها من متصفح الكمبيوتر أو الموبايل على شبكتك المحلية بكتابة IP الريسيفر وبورت الواجهة اللي متظبط في إعدادات الكامد عندك. من صفحة الحالة (Status) تقدر تتأكد إن الكامد شغّال وإن الـ Reader بتاعك متصل، من غير ما تبعت بياناتك لحد.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/03.jpg" alt="واجهة ويب OSCam صفحة الحالة بدون أي بيانات سيرفر حقيقية" loading="lazy">
+    <figcaption>واجهة ويب OSCam (صفحة Status) — الصورة للتوضيح ومفيهاش أي بيانات سيرفر حقيقية. واجهة NCam شبهها جدًا في الشكل والتبويبات.</figcaption>
+  </figure>
+  <p>تنبيه مهم: واجهة الويب دي للاستخدام داخل شبكتك المحلية بس. متفتحش بورتها على الإنترنت، ولو الواجهة طلبت يوزر وباسورد خليهم أقوياء ومختلفين عن أي باسورد تاني.</p>
+
+  <h2>ثالثًا: إضافة اشتراك IPTV / Xtream في بلجن</h2>
+  <p>لو عندك اشتراك IPTV رسمي من مزوّدك، إضافته بتكون جوه بلجن IPTV مثبّت على الريسيفر — والمثال اللي في الصور من بلجن Xstreamity، ونفس الفكرة في أغلب البلجنات المشابهة:</p>
+  <ol>
+    <li>افتح البلجن من قائمة البلجنات، واختار <strong>Add Playlist</strong> (إضافة قائمة).</li>
+    <li>اختار نوع الإضافة <strong>Xtream Codes</strong> لو مزوّدك مديك هوست ويوزر وباسورد، أو <strong>M3U</strong> لو مديك رابط قائمة جاهز.</li>
+    <li>اكتب البيانات زي ما استلمتها بالحرف: الهوست (مع البورت لو موجود)، واليوزر، والباسورد. ركّز في الحروف الكبيرة والصغيرة — الباسورد حسّاس ليها.</li>
+    <li>احفظ بالزر الأخضر (Save)، وارجع للقائمة الرئيسية واختار القائمة اللي ضفتها عشان البلجن يحمّل القنوات والأفلام والمسلسلات.</li>
+    <li>لو الاشتراك بيدعم دليل إلكتروني (EPG)، فعّله من إعدادات البلجن أو من قسم EPG جواه عشان يظهر جدول البرامج.</li>
+  </ol>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/04.jpg" alt="القائمة الرئيسية لبلجن Xstreamity وفيها اختيار Add Playlist" loading="lazy">
+    <figcaption>القائمة الرئيسية في Xstreamity — ابدأ من Add Playlist.</figcaption>
+  </figure>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/05.jpg" alt="شاشة إضافة قائمة Xtream Codes وفيها خانات اليوزر والباسورد" loading="lazy">
+    <figcaption>شاشة Add Xtream Codes Playlist — اكتب يوزر وباسورد اشتراكك انت بس، واحفظ بالزر الأخضر.</figcaption>
+  </figure>
+  <p>لو القائمة محمّلتش: راجع الهوست والبورت واليوزر والباسورد حرف حرف، واتأكد إن اشتراكك ساري وإن عدد الاتصالات المسموح بيه مش مستخدم على جهاز تاني في نفس الوقت، وجرّب إعادة تشغيل البلجن قبل ما تغيّر أي إعدادات تانية.</p>
+
+  <h2>رابعًا: الصوتيات — UltraAudio وAnis FM بتوكنك الشخصي</h2>
+  <p>الصوتيات بتشتغل فوق القناة المفتوحة: الصورة من القناة، والصوت من مصدر الصوتيات. عشان التجربة تبقى مظبوطة محتاج حاجتين: توكنك الشخصي، وضبط مزامنة الصوت.</p>
+
+  <h3>UltraAudio</h3>
+  <p>افتح بلجن UltraAudio على الريسيفر، وهتلاقي مكتبة الصوتيات متقسمة مجلدات ومصادر، وجنبها إعدادات البلجن زي اللغة والثيم وبورت صفحة الويب ومستوى صوت التعليق. اختار مصدر الصوتيات المناسب للقناة اللي انت فاتحها، وفعّل كتم الصوت الأصلي (Mute original sound) لو عايز تسمع التعليق بس.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/06.jpg" alt="واجهة بلجن UltraAudio على التلفزيون وفيها مكتبة الصوتيات والإعدادات" loading="lazy">
+    <figcaption>UltraAudio على شاشة التلفزيون — مكتبة الصوتيات على الشمال والإعدادات على اليمين (لوجو القناة مطموس).</figcaption>
+  </figure>
+  <p>ومن موبايلك تقدر تتحكم في نفس الجلسة من صفحة الويب بتاعة البلجن على شبكتك المحلية: مستوى الصوت، واستيراد قوائمك (Import)، وتنظيم المجلدات، وعمل نسخة احتياطية (Backup) واستعادتها (Restore). لو البلجن طلب توكن أو ربط حساب، استخدم التوكن الشخصي بتاعك انت بس ومتشاركهوش مع حد.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/07.jpg" alt="واجهة UltraAudio على الموبايل للتحكم في الصوت والتأخير والمجلدات" loading="lazy">
+    <figcaption>التحكم من الموبايل — الصوت، وتأخير الصورة والصوت، وإدارة المجلدات والاستيراد والنسخ الاحتياطي.</figcaption>
+  </figure>
+
+  <h3>Anis FM</h3>
+  <p>خدمة Anis FM بتعتمد على توكن شخصي بيوصلك من البوت الرسمي بتاع الخدمة. الخطوات العامة: افتح البوت، ابعت أمر البدء، هتوصلك رسالة فيها التوكن بتاعك وأزرار تنزيل القوائم بصيغ مختلفة حسب جهازك ونوع المعالج (زي M3U وM3U8 وJSON وغيرها). نزّل الصيغة المناسبة لبلجن الصوتيات اللي بتستخدمه، واستوردها أو ضيف التوكن في مكانه جوه البلجن زي ما الخدمة موضحة.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/servers-audio/08.jpg" alt="محادثة بوت Anis FM والتوكن مطموس وأزرار تنزيل القوائم ظاهرة" loading="lazy">
+    <figcaption>بوت Anis FM — التوكن مطموس في الصورة، وده بالظبط اللي لازم تعمله في أي سكرين شوت تبعته لحد.</figcaption>
+  </figure>
+
+  <h3>ضبط مزامنة الصوت (Audio Delay)</h3>
+  <ul>
+    <li>لو التعليق <strong>سابق</strong> الصورة (بتسمع الحدث قبل ما تشوفه): زوّد تأخير الصوت (Audio Delay) خطوات صغيرة لحد ما يتزامنوا.</li>
+    <li>لو التعليق <strong>متأخر</strong> عن الصورة: قلّل تأخير الصوت، ولو وصلت للصفر ولسه متأخر جرّب تأخير الصورة (Picture / Timeshift) لو البلجن بيدعمه.</li>
+    <li>ظبّط بخطوات صغيرة (نص ثانية في المرة مثلًا) واستنى ثواني بين كل تعديل والتاني، لأن الإحساس بالمزامنة بيحتاج لحظة عشان يبان.</li>
+    <li>المزامنة ممكن تختلف من قناة لقناة ومن مصدر صوتيات للتاني، فمتستغربش لو احتجت تعديل بسيط كل مرة تغيّر القناة.</li>
+  </ul>
+
+  <h2>خامسًا: تحذيرات خصوصية — اقراها قبل ما تبعت أي سكرين شوت</h2>
+  <ul>
+    <li><strong>متشاركش توكنك أبدًا:</strong> توكن Anis FM أو أي توكن صوتيات هو مفتاح حسابك الشخصي. اللي معاه التوكن يقدر يستخدم اشتراكك، وممكن الخدمة توقفه لو اتستخدم من أكتر من مكان.</li>
+    <li><strong>بيانات السيرفر والاشتراك زي الباسورد بالظبط:</strong> الهوست والبورت واليوزر والباسورد — سواء كامد أو IPTV — متتنشرش في جروبات ولا تعليقات ولا صور.</li>
+    <li><strong>قبل أي سكرين شوت:</strong> راجع الصورة كويس واطمس التوكن واليوزر والباسورد والهوست وأي IP أو بيانات شخصية، زي ما التوكن مطموس في صورة البوت اللي فوق.</li>
+    <li><strong>متفتحش واجهات الويب على الإنترنت:</strong> واجهة NCam/OSCam وصفحة UltraAudio للشبكة المحلية بس، ومتعملش Port Forwarding ليهم على الراوتر.</li>
+    <li><strong>احتفظ بنسخة احتياطية خاصة:</strong> ملفات الإعدادات والتوكنات احفظها في مكان آمن عندك، ومتحطهاش في باك أب هتشاركه أو تنشره — الباك أب اللي بيتنشر لازم يكون نضيف من بياناتك الأول.</li>
+    <li>لو شكيت إن بياناتك اتسربت، غيّر الباسورد أو اطلب توكن جديد من مزوّدك أو الخدمة فورًا، ومتستناش لما الاشتراك يقف.</li>
+  </ul>
+
+  <h2>مشاكل شائعة وحلها بسرعة</h2>
+  <ul>
+    <li><strong>عدّلت الملف ومفيش تغيير:</strong> غالبًا نسيت Restart للكامد، أو عدّلت ملف في مسار غير اللي الكامد بيقرا منه فعلًا على صورتك.</li>
+    <li><strong>الكامد مش ظاهر في القائمة:</strong> اتأكد إنه مثبّت أصلًا من فييد الصورة/البانل، وإنك بتدور في المكان الصح (Camd Manager في GP4، وSoftcam Settings في OpenATV).</li>
+    <li><strong>قائمة IPTV مش بتحمّل:</strong> راجع البيانات حرف حرف، وصلاحية الاشتراك، وحد الاتصالات المتزامنة، واتصال الريسيفر بالإنترنت.</li>
+    <li><strong>الصوتيات مش متزامنة:</strong> العب في Audio Delay بخطوات صغيرة زي ما شرحنا، وجرّب مصدر صوتيات تاني لو المشكلة في مصدر واحد بس.</li>
+    <li><strong>الصوت الأصلي شغال فوق التعليق:</strong> فعّل كتم الصوت الأصلي (Mute original sound) من إعدادات UltraAudio أو اخفض مستوى صوت القناة.</li>
+  </ul>
+
+  <p>الخلاصة: بياناتك الخاصة مكانها ملفات الكامد أو بلجن IPTV أو بلجن الصوتيات حسب نوعها، والتفعيل من Camd Manager في GP4 أو Softcam Settings في OpenATV، والمزامنة من Audio Delay — وكل ده من غير ما بياناتك تطلع بره جهازك وشبكتك. لو وقفت في خطوة، ابعتلنا وصف المشكلة وسكرين شوت <strong>بعد طمس أي بيانات أو توكن</strong>، وهنساعدك خطوة بخطوة.</p>
+</article>
+
+</div>
+<section class="tutorial-related"><h2>شروحات تانية هتفيدك</h2><ul class="tutorial-related-list"><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">💿</span><div><h3><a href="flash-image.html">إزاي تنزّل صورة على Vu+ وDreambox</a></h3><p>تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🛠️</span><div><h3><a href="raw-image-setup.html">إعدادات الصورة الخام من الصفر لحد الاحترافي</a></h3><p>من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🧬</span><div><h3><a href="multiboot.html">إزاي تركّب مالتي بوت Multiboot</a></h3><p>تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">⌨️</span><div><h3><a href="telnet-guide.html">إزاي تتعامل مع تلنت Telnet</a></h3><p>الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.</p></div></li></ul></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>

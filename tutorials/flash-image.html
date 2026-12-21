@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>إزاي تنزّل صورة على Vu+ وDreambox | Online4Tech</title>
+<meta name="description" content="تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/flash-image.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="إزاي تنزّل صورة على Vu+ وDreambox | Online4Tech"><meta property="og:description" content="تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/flash-image.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/flash-image/01.jpg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إزاي تنزّل صورة على Vu+ وDreambox","description":"تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/flash-image.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"الصور والتفليش"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">إزاي تنزّل صورة على Vu+ وDreambox</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">💿</span>
+<span class="tutorial-article-kicker">الصور والتفليش</span>
+<h1>إزاي تنزّل صورة على Vu+ وDreambox</h1><p>تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/flash-image/01.jpg" alt="إزاي تنزّل صورة على Vu+ وDreambox" style="width:100%;height:auto;border-radius:16px"></div>
+</header>
+<div class="tutorial-article-content">
+<h2>إزاي تنزّل صورة (تفليش صورة Enigma2) على Vu+ وDreambox</h2>
+<p>تفليش الصورة يعني تثبيت نظام Enigma2 جديد على الرسيفر من الأول، وده بيحذف الصورة الحالية وإعداداتها. الطريقة بتختلف حسب الجهاز: Dreambox ONE/TWO بيتفلّش من المتصفح عن طريق Recovery، وأجهزة Vu+ بتتفلّش من فلاشة USB، ولو الصورة الحالية شغالة وعايز تحدّث OpenATV من غير فلاشة تقدر تستخدم Flash Online من داخل الصورة نفسها. امشِ على قسم جهازك بس، ومتخلطش بين الطرق.</p>
+
+<h3>قبل ما تبدأ: 3 تحذيرات مهمة</h3>
+<ol>
+<li><strong>صورة الموديل بالظبط:</strong> نزّل الصورة المكتوب عليها اسم موديل جهازك حرفيًا. صورة موديل تاني — حتى لو قريب في الاسم — ممكن ترفض التثبيت أو تسيب الجهاز مش بيقوم.</li>
+<li><strong>متفصلش الكهرباء أبدًا أثناء التفليش:</strong> لا من الفيشة ولا من زرار الباور الخلفي، واستنى لحد ما الجهاز يخلّص ويعمل إعادة تشغيل لوحده أو يطلب منك كده على الشاشة.</li>
+<li><strong>اعمل باك أب قبلها:</strong> التفليش بيمسح الإعدادات وقائمة القنوات والإضافات. احفظ نسخة على فلاشة أو هارد خارجي، مش على ذاكرة الجهاز الداخلية لأنها هتتمسح.</li>
+</ol>
+
+<h3>الخطوة صفر: باك أب للإعدادات (للصور المفتوحة زي OpenATV)</h3>
+<ol>
+<li>وصّل فلاشة أو هارد خارجي بالجهاز واتأكد إنه ظاهر ومتركّب صح.</li>
+<li>افتح <strong>Menu ← Setup ← Software Management</strong>.</li>
+<li>اختار <strong>Backup System Settings</strong> لحفظ الإعدادات وقائمة القنوات، ولو عايز ترجع للصورة كلها زي ما هي اختار <strong>Image Backup</strong>.</li>
+<li>استنى رسالة نجاح الباك أب، ويفضّل تنسخ الملف على الكمبيوتر كمان كنسخة احتياطية تانية.</li>
+</ol>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/01.jpg" alt="قائمة Software Management في OpenATV وفيها Flash Online وBackup System Settings"><figcaption>قائمة Software Management: منها الباك أب (Backup System Settings) ومنها Flash Online.</figcaption></figure>
+
+<h3>أولًا: Dreambox ONE / TWO — التفليش من المتصفح (Recovery)</h3>
+<p>أجهزة Dreambox ONE وTWO مش بتتفلّش بفلاشة USB زي Vu+؛ التثبيت بيتم من صفحة Recovery اللي الجهاز نفسه بيفتحها على الشبكة، وبتدخلها من متصفح الكمبيوتر. هتحتاج كابل شبكة واصل بين الجهاز والراوتر، وصورة بصيغة <code>.tar.xz</code> أو <code>.tar.gz</code> خاصة بموديلك بالظبط.</p>
+<ol>
+<li>وصّل الجهاز بالراوتر بكابل شبكة، واتأكد إن الكمبيوتر على نفس الشبكة.</li>
+<li>ادخل وضع Recovery بإحدى الطرق دي:
+<ul>
+<li>من الريموت: <strong>Menu ← Standby/Restart ← Recovery Mode</strong>.</li>
+<li>من زرار الباور: اقفل الجهاز من الزرار الخلفي، وبعدين شغّله وافضل دايس على زرار الباور الأمامي لحد ما اللمبة تنبض بألوان مختلفة وتثبت على الأحمر.</li>
+<li>بأمر Telnet/SSH وانت داخل على الجهاز: اكتب <code>to-the-rescue</code> واضغط Enter، والجهاز هيعيد التشغيل ويدخل Recovery لوحده.</li>
+</ul>
+</li>
+<li>هيظهر عنوان الجهاز على شاشة التلفزيون؛ افتح العنوان ده في متصفح الكمبيوتر (زي <code>http://dreamone</code> أو <code>http://dreamtwo</code> أو عنوان IP اللي ظهر). لو فتحت واجهة Enigma2 العادية بدل صفحة Recovery، حدّث الصفحة بـ <code>Ctrl+F5</code> عشان الكاش.</li>
+<li>من صفحة Rescue Loader اختار <strong>Firmware upload</strong>.</li>
+</ol>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/02.jpg" alt="صفحة Dreambox Rescue Loader وفيها زرار Firmware upload"><figcaption>صفحة Rescue Loader الرئيسية — اختار Firmware upload. (الصورة لموديل Dreambox أقدم كمثال، والأزرار نفسها في ONE/TWO.)</figcaption></figure>
+<ol start="5">
+<li>اضغط <strong>Browse</strong> واختار ملف الصورة من الكمبيوتر.</li>
+<li><strong>شيل علامة الصح</strong> من <strong>Backup current settings before flashing</strong> ومن <strong>Restore settings after flashing</strong>، عشان تبدأ على نضيف ومتسحبش إعدادات قديمة ممكن تبوّظ الصورة الجديدة.</li>
+<li>اضغط <strong>Go!</strong> واستنى لحد ما الرفع والتثبيت يخلصوا تمامًا — ممكن ياخدوا كذا دقيقة، ومتقفلش صفحة المتصفح ومتفصلش الكهرباء.</li>
+<li>لما يخلّص، اضغط <strong>Click here to reboot</strong>، والجهاز هيقوم بالصورة الجديدة على معالج الإعداد لأول مرة.</li>
+</ol>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/03.jpg" alt="صفحة Firmware upload في Dreambox وفيها اختيار الملف وخيارات Backup وRestore"><figcaption>صفحة Firmware upload: اختار الملف، وشيل علامتي Backup وRestore قبل ما تضغط Go!</figcaption></figure>
+
+<h3>ثانيًا: Vu+ — التفليش من فلاشة USB</h3>
+<p>دي الطريقة الأساسية لأجهزة Vu+، وبتشتغل حتى لو الصورة الحالية مش بتقوم أصلًا.</p>
+<ol>
+<li>هيّئ فلاشة USB بصيغة <strong>FAT32</strong>، ويفضّل فلاشة صغيرة الحجم (لحد 32 جيجا) لأن بعض الأجهزة مش بتتعرف على الفلاشات الكبيرة وقت الإقلاع.</li>
+<li>نزّل صورة موديلك بالظبط بصيغة ZIP المخصصة للتفليش من USB، وفك ضغطها.</li>
+<li>انسخ مجلد <code>vuplus</code> زي ما هو في <strong>جذر الفلاشة مباشرة</strong> (مش جوه مجلد تاني)، بحيث يبقى المسار <code>vuplus/اسم-الموديل</code> — زي <code>vuplus/uno4kse</code> أو <code>vuplus/duo4kse</code>. لو المسار غلط الجهاز هيتجاهل الفلاشة ويقوم عادي.</li>
+<li>افصل أي فلاشات أو هاردات USB تانية من الجهاز، وسيب فلاشة التفليش بس.</li>
+<li>اقفل الجهاز تمامًا من الزرار الخلفي (مش Standby)، وركّب الفلاشة — ويفضّل في منفذ USB الأمامي لو موجود.</li>
+<li>شغّل الجهاز من الزرار الخلفي وخليك جاهز: في موديلات كتير هيظهر على الشاشة الأمامية <strong>Update! Press Power</strong> لثواني قليلة، ولازم تدوس زرار الباور اللي على الجهاز نفسه فورًا عشان يبدأ التفليش. في موديلات تانية من غير شاشة، اللمبة الأمامية بتنبض ببطء أثناء التفليش.</li>
+<li>استنى من دقيقتين لأربع دقايق لحد ما تظهر <strong>Update completed</strong> على الشاشة، أو اللمبة تبدأ تومض بسرعة في الموديلات اللي من غير شاشة. متفصلش الكهرباء في المرحلة دي نهائيًا.</li>
+<li>اقفل الجهاز من الزرار الخلفي، شيل الفلاشة، وبعدين شغّله تاني. هيقوم بالصورة الجديدة على معالج الإعداد.</li>
+</ol>
+<p><strong>لو الجهاز قام عادي ومتفلّشش:</strong> راجع إن الفلاشة FAT32، وإن مجلد <code>vuplus</code> في الجذر مش متداخل، وإن الصورة لموديلك بالظبط، وجرّب فلاشة تانية أصغر حجمًا — دي أكتر أسباب فشل التفليش شيوعًا.</p>
+
+<h3>ثالثًا: Flash Online من داخل OpenATV (من غير فلاشة)</h3>
+<p>لو الصورة الحالية OpenATV وشغالة والجهاز واصل بالإنترنت، تقدر تنزّل صورة جديدة وتثبّتها من القائمة على طول. الطريقة دي مش بديل لفلاشة USB لو الجهاز مش بيقوم.</p>
+<ol>
+<li>اعمل باك أب للإعدادات الأول زي ما شرحنا في الخطوة صفر.</li>
+<li>افتح <strong>Menu ← Setup ← Software Management ← Flash Online</strong>.</li>
+<li>هتظهر قائمة الصور المتاحة لموديل جهازك؛ افتح مجموعة الإصدار اللي عايزه بـ <strong>OK</strong> واختار الصورة المناسبة. خليك في إصدارات Release المستقرة، ومتختارش Alpha أو Beta إلا لو عارف إنت بتعمل إيه.</li>
+<li>اضغط <strong>OK</strong> أو الزرار الأخضر على الصورة لبدء التثبيت. لو جهازك فيه Multiboot وبيسألك عن مكان التثبيت (Slot)، اختار مكان فاضي أو مكان مش شغال عليه حاليًا لو عايز تحتفظ بصورتك الحالية، وراجع الاختيار كويس قبل التأكيد.</li>
+<li>هيتسأل عن استرجاع الإعدادات: اختار البدء النضيف (Clean) لو عايز إعداد من الصفر، أو الاسترجاع لو عايز إعداداتك وقنواتك ترجع زي ما كانت.</li>
+<li>راجع اسم الصورة ومكان التثبيت وخيار الاسترجاع قبل التأكيد النهائي، وبعدين سيب الجهاز ينزّل ويفلّش ويعيد التشغيل لوحده من غير ما تلمس الكهرباء.</li>
+</ol>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/04.jpg" alt="شاشة Flash Manager في OpenATV وفيها قائمة الصور المتاحة للتثبيت"><figcaption>شاشة Flash Online (Flash Manager): اختار إصدار الصورة الخاصة بموديلك. (اسم الموديل في الصورة مثال لجهاز التجربة.)</figcaption></figure>
+
+<h3>بعد التفليش: أول إقلاع ومعالج الإعداد</h3>
+<ol>
+<li>أول ما الصورة الجديدة تقوم هيظهر معالج الإعداد (Start Wizard) — وده طبيعي ودليل إن التفليش نجح. لو كنت اخترت استرجاع الإعدادات ممكن المعالج ميظهرش وتلاقي إعداداتك راجعة على طول.</li>
+<li>اختار اللغة بالأسهم واضغط <strong>OK</strong>.</li>
+<li>اختار مخرج الصورة ودقة الشاشة المناسبة لتلفزيونك (غالبًا HDMI و1080p)، ومتأكدش أي اختيار إلا وانت شايف الصورة واضحة.</li>
+<li>اختار <strong>Use the wizard to set up basic features</strong> وكمل: الشبكة (DHCP هو الأسهل)، المنطقة الزمنية، وإعداد التيونر حسب توصيلتك (قمر واحد، دايزك، أو موتور).</li>
+<li>ابحث عن القنوات أو استرجع قائمتك من الباك أب، وبعدين اتأكد إن التيونر والشبكة والهارد شغالين قبل ما تنزّل أي إضافات.</li>
+</ol>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/05.jpg" alt="شاشة اختيار اللغة في معالج إعداد OpenATV لأول مرة"><figcaption>أول شاشة في معالج الإعداد: اختيار اللغة.</figcaption></figure>
+<figure style="margin:16px 0;text-align:center"><img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/flash-image/06.jpg" alt="شاشة Start Wizard الترحيبية في OpenATV"><figcaption>شاشة Start Wizard: اختار Use the wizard to set up basic features وكمل الإعداد خطوة بخطوة.</figcaption></figure>
+
+<h3>ملخص سريع</h3>
+<ul>
+<li><strong>Dreambox ONE/TWO:</strong> Recovery من المتصفح ← Firmware upload ← شيل علامتي Backup/Restore ← Go!</li>
+<li><strong>Vu+:</strong> فلاشة FAT32 عليها مجلد <code>vuplus/الموديل</code> في الجذر ← تشغيل ودوس زرار الباور على الجهاز عند الطلب ← استنى Update completed.</li>
+<li><strong>OpenATV شغالة:</strong> Flash Online من Software Management، بعد باك أب للإعدادات.</li>
+<li>في كل الطرق: صورة الموديل بالظبط، باك أب قبلها، وكهرباء متتفصلش أثناء التفليش.</li>
+</ul>
+
+</div>
+<section class="tutorial-related"><h2>شروحات تانية هتفيدك</h2><ul class="tutorial-related-list"><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🛠️</span><div><h3><a href="raw-image-setup.html">إعدادات الصورة الخام من الصفر لحد الاحترافي</a></h3><p>من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🧬</span><div><h3><a href="multiboot.html">إزاي تركّب مالتي بوت Multiboot</a></h3><p>تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🔑</span><div><h3><a href="servers-audio.html">إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</a></h3><p>إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">⌨️</span><div><h3><a href="telnet-guide.html">إزاي تتعامل مع تلنت Telnet</a></h3><p>الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.</p></div></li></ul></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>

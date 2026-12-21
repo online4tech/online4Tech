@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>إعدادات الصورة الخام من الصفر لحد الاحترافي | Online4Tech</title>
+<meta name="description" content="من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="إعدادات الصورة الخام من الصفر لحد الاحترافي | Online4Tech"><meta property="og:description" content="من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/raw-image-setup/01.jpg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إعدادات الصورة الخام من الصفر لحد الاحترافي","description":"من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"إعدادات الرسيفر"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">إعدادات الصورة الخام من الصفر لحد الاحترافي</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">🛠️</span>
+<span class="tutorial-article-kicker">إعدادات الرسيفر</span>
+<h1>إعدادات الصورة الخام من الصفر لحد الاحترافي</h1><p>من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/raw-image-setup/01.jpg" alt="إعدادات الصورة الخام من الصفر لحد الاحترافي" style="width:100%;height:auto;border-radius:16px"></div>
+</header>
+<div class="tutorial-article-content">
+<article dir="rtl" lang="ar-EG">
+  <p>الصورة الخام (Raw Image) هي أنضف بداية لأي جهاز Enigma2، سواء Vu+ أو Dreambox، لكنها في المقابل بتسلّمك الجهاز من غير أي إعدادات جاهزة: لا لغة، لا شبكة، لا موالف (Tuner)، لا ملف قنوات، ولا بلجنات. الشرح ده بيمشي معاك بالترتيب الصح من أول إقلاع لحد ما الجهاز يبقى جاهز للاستخدام اليومي بشكل احترافي، وبعدين نختم بالباك أب عشان تعبك ما يضيعش.</p>
+  <p>الترتيب هنا مقصود: ما تركّبش بلجنات ولا سكين قبل ما الشبكة والموالف والقنوات يشتغلوا، وما تعملش باك أب غير في الآخر بعد ما كل حاجة تستقر. لو حصلت مشكلة في النص، هتعرف هي جت من أنهي خطوة بالظبط.</p>
+
+  <h2>قبل ما تبدأ</h2>
+  <ul>
+    <li>وصّل كابل الشبكة (LAN) لو متاح، حتى لو هتشتغل واي فاي بعد كده؛ الإعداد الأول أسهل وأثبت بالكابل.</li>
+    <li>اتأكد إن كابل الطبق واصل في مدخل الموالف الصح، واعرف ترتيب الدايسك عندك على الطبيعة: أنهي قمر على Port A وأنهي على B وهكذا. صوّر التوصيلة بالموبايل قبل ما تبدأ.</li>
+    <li>جهّز فلاشة أو هارد خارجي للباك أب والبيكونات، واعرف باسورد الواي فاي لو هتحتاجه.</li>
+    <li>لو الجهاز عليه إعدادات قديمة تهمك، اعمل باك أب الأول قبل أي تغيير؛ الشرح ده بيبدأ من الصفر.</li>
+  </ul>
+
+  <h3>الفرق السريع: OpenATV ولا DreamOS/GP4؟</h3>
+  <table>
+    <thead>
+      <tr><th>النقطة</th><th>OpenATV (Vu+ غالبًا)</th><th>DreamOS + GP4 (Dreambox)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>معالج الإعداد الأول</td><td>Start Wizard: لغة، فيديو، شبكة، وقت، موالف، بحث قنوات</td><td>معالج DreamOS الأساسي، وبعده تركيب GP4 من Manage Extensions</td></tr>
+      <tr><td>تركيب البلجنات</td><td>Plugin Browser ← Install Plugins (الفيد)</td><td>Blue Panel ← Addon-Manager</td></tr>
+      <tr><td>صيغة الحزم</td><td>.ipk بأداة opkg</td><td>.deb بأداة apt/dpkg</td></tr>
+      <tr><td>تعدد البوكيهات</td><td>Setup ← Usage &amp; GUI ← Channel Selection Settings</td><td>Setup ← System ← Customize ← Enable multiple bouquets</td></tr>
+      <tr><td>الباك أب</td><td>Software Management: باك أب إعدادات أو باك أب صورة كاملة</td><td>أدوات DreamOS/GP4 أو Recovery حسب الموديل</td></tr>
+    </tbody>
+  </table>
+  <p>أسماء القوائم ممكن تختلف حاجة بسيطة حسب الإصدار واللغة والسكين، لكن الفكرة واحدة. الصور اللي جاية أغلبها من OpenATV لأن معالجها أوضح في الشرح، وهننبّه في كل خطوة لو مكانها مختلف على DreamOS/GP4.</p>
+
+  <h2>١- اللغة والفيديو: أول شاشتين</h2>
+  <p>أول ما الصورة الخام تقلع هيظهر اختيار اللغة. اختار العربية لو متاحة ومرتاح لها، أو الإنجليزية لو بتفضّل أسماء القوائم زي ما هتلاقيها في أغلب الشروحات؛ تقدر تغيّرها بعدين من إعدادات اللغة. خد بالك إن لغة القوائم حاجة، ولغة الصوت والترجمة حاجة تانية خالص هنظبطها لوحدها قدام.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/01.jpg" alt="شاشة اختيار اللغة في معالج الإعداد الأول على Enigma2" loading="lazy">
+    <figcaption>اختيار اللغة في أول إقلاع. اتحرك بالأسهم فوق وتحت وأكّد بـ OK أو الأخضر.</figcaption>
+  </figure>
+  <p>بعدها بييجي معالج الفيديو: اختار مخرج HDMI اللي واصل فعليًا بالتلفزيون، وسيب الكشف التلقائي (EDID) شغال عشان الجهاز يقرأ إمكانيات الشاشة. في الدقة: لو شاشتك 4K والجهاز يدعمها اختار 2160p، ولو Full HD اختار 1080p زي الصورة. معدل التحديث خليه 50Hz أو Multi؛ البث عندنا وفي أوروبا أغلبه 50، واختيار 60 مش معناه جودة أعلى.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/02.jpg" alt="معالج الفيديو واختيار دقة 1080p في إعداد Enigma2 الأول" loading="lazy">
+    <figcaption>اختيار دقة الخرج. أكّد بس لما الصورة تبقى واضحة قدامك، لأن الشاشة دي ممكن تعدّي لوحدها بعد ثواني.</figcaption>
+  </figure>
+  <ul>
+    <li>لو الصورة مقصوصة من الأطراف، ظبط وضع الصورة في التلفزيون نفسه على Just Scan أو Screen Fit أو ما يعادلها قبل ما تلعب في إعدادات الجهاز.</li>
+    <li>دقة خرج HDMI حاجة، ودقة السكين (HD/FHD) حاجة تانية؛ هنرجع لها في خطوة السكين.</li>
+    <li>خاصية HDMI-CEC (تشغيل التلفزيون مع الجهاز) سيبها لآخر الإعداد؛ لو فعّلتها بدري ممكن تلخبطك وانت لسه بتظبط.</li>
+  </ul>
+
+  <h2>٢- الشبكة وIP ثابت والباسورد</h2>
+  <p>في خطوة الشبكة اختار كارت الشبكة السلكي (eth0) لو موصّل كابل، وخلّي الإعدادات في الأول على DHCP: الجهاز ياخد IP تلقائيًا من الراوتر، وDNS تلقائي، وسرعة الرابط Auto. ده أسرع طريق تتأكد بيه إن كل حاجة شغالة، وبعدين نثبّت العنوان.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/03.jpg" alt="إعدادات كارت الشبكة eth0 مع تفعيل DHCP في معالج Enigma2" loading="lazy">
+    <figcaption>إعدادات الشبكة في المعالج: الكارت مفعّل وDHCP شغال. احفظ بالأخضر.</figcaption>
+  </figure>
+  <p>لما تظهر رسالة نجاح الاتصال وعنوان IP، صوّر العنوان أو اكتبه؛ هتحتاجه في الدخول على الجهاز من الكمبيوتر (OpenWebif أو FTP). وجود IP معناه إن الجهاز واصل بالشبكة المحلية، ولسه هنتأكد من الإنترنت لما نفتح الفيد قدام.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/04.jpg" alt="رسالة نجاح اتصال الشبكة وظهور عنوان IP في معالج الإعداد" loading="lazy">
+    <figcaption>الاتصال نجح والجهاز خد عنوان IP (مطموس في الصورة). اكتب العنوان اللي يظهر عندك.</figcaption>
+  </figure>
+
+  <h3>تثبيت الـ IP: الطريقة الصح</h3>
+  <p>الجهاز اللي عنوانه بيتغير كل شوية هيتعبك مع OpenWebif وتطبيقات الموبايل ونقل الملفات. الحل الأفضل احترافيًا هو حجز العنوان من الراوتر نفسه (DHCP Reservation / Static Lease): الراوتر يدي الجهاز نفس الـ IP كل مرة، وانت سايب الجهاز على DHCP. كده ما فيش تعارض عناوين ولا لخبطة لو غيّرت الراوتر.</p>
+  <p>لو الراوتر ما بيدعمش الحجز، ثبّت العنوان يدويًا من إعدادات الشبكة: اقفل DHCP واكتب IP فاضي من نفس شبكتك، وقناع الشبكة (Subnet Mask)، والبوابة (Gateway) وهي عنوان الراوتر، وDNS. أهم حاجة: ما تختارش عنوان ممكن الراوتر يوزعه على جهاز تاني، عشان ما يحصلش تعارض يقطّع الشبكة عن الجهازين.</p>
+
+  <h3>باسورد الجهاز: خطوة ما تتأجلش</h3>
+  <p>الصورة الخام غالبًا من غير باسورد أو بباسورد معروف، وخدمات زي FTP وTelnet وSSH ممكن ما تشتغلش أصلًا غير لما تعيّن باسورد بنفسك. من قائمة الشبكة ادخل Password Settings وحط باسورد قوي خاص بيك واحفظه في مكان آمن؛ ده باسورد حساب root، وهو غير الرقم السري للرقابة الأبوية وغير باسورد الواي فاي.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/05.jpg" alt="قائمة الشبكة في OpenATV مع تحديد إعدادات الباسورد Password Settings" loading="lazy">
+    <figcaption>من قائمة الشبكة: Password Settings لتعيين باسورد الجهاز، وجنبها Network Services وOpenWebif.</figcaption>
+  </figure>
+  <ul>
+    <li>فعّل كمان حماية OpenWebif بكلمة مرور من إعداداته، خصوصًا لو هتفتحه من الموبايل.</li>
+    <li>ما تفتحش بورتات من الراوتر للجهاز على الإنترنت (Port Forwarding)؛ الدخول من بره البيت يكون بـ VPN لو احتجته.</li>
+    <li>على DreamOS نفس الفكرة: عيّن باسورد root من إعدادات الشبكة/النظام قبل ما تعتمد على FTP أو Telnet.</li>
+  </ul>
+
+  <h2>٣- التوقيت والمنطقة الزمنية</h2>
+  <p>اختار المنطقة الزمنية Africa/Cairo وسيب الجهاز يظبط التوقيت الصيفي والشتوي حسب قواعده، وما تظبطش الساعة يدويًا. مصدر المزامنة: لو الإنترنت واصل، NTP أدق وأثبت؛ وقت الترانسبوندر ممكن يلخبط لو القناة اللي واقف عليها بتبث وقت غلط، وده بيأثر على دليل البرامج (EPG) والتسجيلات المؤقتة (Timers).</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/06.jpg" alt="إعدادات المنطقة الزمنية ومصدر مزامنة الوقت في معالج الإعداد الأول" loading="lazy">
+    <figcaption>شاشة الوقت في المعالج. عندك اختار Africa/Cairo ومزامنة NTP لو الشبكة جاهزة.</figcaption>
+  </figure>
+
+  <h2>٤- الموالف والدايسك: أهم خطوة في الشرح كله</h2>
+  <p>إعداد الموالف (Tuner Configuration) هو ترجمة التوصيلة الحقيقية اللي على السطح لإعدادات جوه الجهاز. لو الترجمة دي غلط، ملف القنوات مهما كان مظبوط مش هيفتح، وهتفضل تدوّر على عطل مش موجود. القاعدة: ظبط الموالف زي التوصيلة بالظبط، مش زي ما تتمنى.</p>
+  <p>لو عندك طبق ثابت على قمر واحد من غير دايسك، الاختيار بسيط: Configuration mode على Simple، وMode على Single، واختار القمر اللي الطبق موجّه له، وSend DiSEqC على No. الصورة اللي جاية مثال على قمر واحد؛ عندك هتختار قمرك انت، زي نايل سات لو ده طبقك.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/07.jpg" alt="إعداد موالف واحد على قمر واحد بوضع Simple وSingle في معالج الإعداد" loading="lazy">
+    <figcaption>موالف على قمر واحد من غير دايسك: Simple ثم Single ثم اختيار القمر.</figcaption>
+  </figure>
+  <p>لو عندك دايسك، اختار Mode حسب عدد المداخل: DiSEqC A/B لمدخلين، وDiSEqC A/B/C/D لحد أربع مداخل، ووزّع الأقمار على البورتات زي ما الأسلاك راكبة فعليًا في الدايسك، والبورت الفاضي سيبه Nothing connected. سيب خيار الجهد و22kHz مفعّل مع العدسات العادية (Universal LNB) لأنه بيختار الاستقطاب والنطاق.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/08.jpg" alt="إعداد موالف بدايسك أربع مداخل DiSEqC A/B/C/D وتوزيع الأقمار على البورتات" loading="lazy">
+    <figcaption>دايسك أربع مداخل: كل بورت عليه القمر اللي واصل عليه فعليًا، والفاضي Nothing connected.</figcaption>
+  </figure>
+  <ul>
+    <li><strong>موالف مش واصل له كابل؟</strong> سيبه Not configured. نسخ إعدادات الموالف الشغال على موالف فاضي بيسبب مشاكل ومحاولات بحث فاشلة.</li>
+    <li><strong>أجهزة FBC (زي Vu+ Duo4K SE وDreambox 920):</strong> الموالفات الافتراضية الزيادة بتشتغل داخليًا، وسيبها على وضعها التلقائي ما لم تكن موصّل Unicable؛ في Unicable كل موالف له تردد SCR خاص ما يتكررش مع أي جهاز تاني على نفس الخط.</li>
+    <li><strong>طبق متحرك (موتور):</strong> اختار Positioner وفعّل USALS واكتب خط العرض والطول لمكانك بدقة، وبعدين جرّب قمر معروف قبل ما تبحث الكل.</li>
+    <li><strong>قمر واحد شغال والتاني لا؟</strong> راجع توزيع البورتات والأسلاك الأول، وجرّب تردد معروف على القمر اللي مش شغال، قبل ما تغيّر أي إعدادات متقدمة.</li>
+  </ul>
+
+  <h2>٥- القنوات: ملف جاهز ولا بحث؟</h2>
+  <p>بعد الموالف، المعالج هيعرض عليك تركيب ملف قنوات جاهز (Channel List) أو تعمل بحث بنفسك. الملف الجاهز أسرع وبييجي مترتب في بوكيهات، بس لازم يكون معمول لنفس الأقمار اللي عندك؛ وجود قمر في الملف مش معناه إنك تقدر تستقبله. البحث بنفسك أبطأ لكنه بيجيب اللي إشارتك واصلاله فعليًا، وهو الاختيار الأسلم لو تركيبتك خاصة.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/09.jpg" alt="عرض تركيب ملف قنوات جاهز في معالج الإعداد الأول" loading="lazy">
+    <figcaption>المعالج بيعرض ملف قنوات جاهز. اختار None لو هتعمل بحث بنفسك أو هتركّب ملفك الخاص بعدين.</figcaption>
+  </figure>
+  <p>لو اخترت البحث التلقائي (Automatic Scan)، راجع الخيارات قبل ما تبدأ: Clear before scan على Yes بيمسح بيانات القنوات القديمة قبل البحث، وده مناسب في الإعداد من الصفر لكنه خطر لو عندك ترتيب خاص. وNetwork scan معناها إن الجهاز ياخد معلومات ترانسبوندرات إضافية من شبكة البث نفسها، مش من الإنترنت.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/10.jpg" alt="خيارات البحث التلقائي عن القنوات قبل بدء البحث في معالج الإعداد" loading="lazy">
+    <figcaption>خيارات البحث التلقائي: راجع Clear before scan كويس قبل ما تدوس OK.</figcaption>
+  </figure>
+  <ul>
+    <li>بعد البحث أو تركيب الملف، جرّب كذا قناة مفتوحة من كل قمر عندك واتأكد من قوة الإشارة وجودتها قبل ما تكمل.</li>
+    <li>ملف القنوات ممكن يتركّب بعدين من الفيد (Setting Packages) أو يتنقل من الكمبيوتر بأدوات تحرير القنوات، بس اعمل باك أب قبل ما تستبدل أي ملف شغال.</li>
+    <li>بحث يدوي (Manual Scan) على ترانسبوندر واحد مفيد لاختبار قمر أو إضافة قناة جديدة، بشرط التردد والاستقطاب ومعدل الترميز يكونوا صح.</li>
+  </ul>
+
+  <h2>٦- تفعيل تعدد البوكيهات</h2>
+  <p>البوكيهات (Bouquets) هي قوائم المفضلة المترتبة: أخبار، رياضة، أفلام، أطفال... في صور كتير، خصوصًا DreamOS الخام، خاصية تعدد البوكيهات بتكون مقفولة، فتلاقي ملف القنوات اتركّب لكن القوائم مش ظاهرة وتفتكر إن الملف بايظ. الحل تفعيل Enable multiple bouquets على Yes والحفظ.</p>
+  <p>المكان: على OpenATV من Setup ← Usage &amp; GUI ← Channel Selection Settings، وعلى DreamOS من Setup ← System ← Customize. الصورة اللي جاية من صورة تانية وبلغة مختلفة، لكن السطر المحدد فيها هو نفسه خيار تعدد البوكيهات وهو لسه على No؛ عندك هتقلبه Yes وتحفظ بالأخضر.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/11.jpg" alt="سطر تفعيل تعدد البوكيهات Enable multiple bouquets محدد في إعدادات التخصيص" loading="lazy">
+    <figcaption>سطر تعدد البوكيهات محدد وقيمته لسه No. فعّله Yes واحفظ، وبعدها البوكيهات هتظهر في قائمة القنوات.</figcaption>
+  </figure>
+  <ul>
+    <li>فعّل Always show bouquets لو عايز قائمة البوكيهات تفتح الأول كل مرة تدخل قائمة القنوات.</li>
+    <li>راجع ترقيم القنوات (Numbering mode) لو أرقام القنوات عندك مش ماشية زي ما انت متعود.</li>
+    <li>من قائمة القنوات نفسها، زرار MENU بيفتح خيارات إنشاء بوكيه وإضافة قناة ونقل الترتيب؛ جرّبها على بوكيه تجريبي الأول.</li>
+  </ul>
+
+  <h2>٧- الصوت والترجمة</h2>
+  <p>من Setup ← Audio ← Auto Language Settings ظبط أولويات اللغة: الصوت عربي أولًا ثم إنجليزي، والترجمة عربي أولًا ثم إنجليزي، وسيب الخانات الزيادة على None. كده الجهاز هيختار المسار الصح لوحده كل ما تقلب على قناة فيها أكتر من لغة، بدل ما تختار يدويًا كل مرة.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/12.jpg" alt="إعدادات اللغة التلقائية مع تحديد لغة الصوت الأولى" loading="lazy">
+    <figcaption>أولويات لغة الصوت. حط العربية أول اختيار والإنجليزية تاني اختيار.</figcaption>
+  </figure>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/13.jpg" alt="إعدادات اللغة التلقائية مع تحديد لغة الترجمة الأولى" loading="lazy">
+    <figcaption>نفس الشاشة من تحت: أولويات لغة الترجمة، ودي مستقلة تمامًا عن لغة الصوت.</figcaption>
+  </figure>
+  <ul>
+    <li><strong>Prefer AC3:</strong> فعّلها لو عندك ساوند بار أو ريسيفر صوت بيستقبل Dolby Digital. لو الصوت طالع من التلفزيون على طول، خلّي Downmix شغال عشان ما تلاقيش قنوات صامتة.</li>
+    <li><strong>الترجمة:</strong> زرار SUBTITLE بيختار مسار الترجمة الموجود أصلًا في القناة؛ هو ما بيترجمش من عنده. فضّل ترجمة DVB الرسومية لو متاحة، واقفل ترجمة ضعاف السمع لو مش محتاج وصف الأصوات.</li>
+    <li><strong>Prefer track stored by service:</strong> لو اخترت مسار يدويًا على قناة والجهاز فضل فاكره ومش بيطبق أولوياتك، الخيار ده هو السبب غالبًا.</li>
+    <li>على DreamOS/GP4 نفس الفكرة من إعدادات الصوت واللغة في النظام، ولو مركّب بلجن ترجمة خارجي فإعداداته منفصلة عن إعدادات النظام.</li>
+  </ul>
+
+  <h2>٨- البيكونات (شعارات القنوات)</h2>
+  <p>البيكونات (Picons) هي شعارات القنوات الصغيرة اللي بتظهر في شريط المعلومات وقائمة القنوات. ركّب حزمة بيكونات مناسبة لأقمارك من الفيد (Picon Packages) أو انسخ ملفات PNG لمجلد مخصص، وبعدين من Setup ← Usage &amp; GUI ← Picon Settings حدد مكانها. الأفضل تحطها على فلاشة أو هارد ثابت موصّل دايمًا، عشان ما تاكلش من فلاش الجهاز الداخلي.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/14.jpg" alt="إعدادات البيكونات وتحديد مسار مجلد الشعارات على الهارد" loading="lazy">
+    <figcaption>إعدادات البيكونات: المسار هنا على الهارد. فعّل ظهور الشعارات في شريط المعلومات وقائمة القنوات بعد الحفظ.</figcaption>
+  </figure>
+  <ul>
+    <li>تفعيل عرض البيكون في السكين حاجة، ووجود ملفات البيكون نفسها حاجة تانية؛ لو الشعار مش ظاهر راجع الاتنين.</li>
+    <li>البيكونات بتتربط بالقناة عن طريق مرجع الخدمة (Service Reference) أو الاسم؛ ملف قنوات جديد ممكن يغيّر المراجع فتختفي شعارات كانت شغالة.</li>
+    <li>على GP4 فيه إعدادات بيكونات خاصة بالبلو بانل لتحديد أماكن العرض؛ ظبطها من هناك لو مركّبه.</li>
+  </ul>
+
+  <h2>٩- الفيد والبلجنات الأساسية</h2>
+  <p>دلوقتي بس نبدأ نركّب بلجنات، وبعد ما الشبكة والقنوات اشتغلوا. على OpenATV: من Plugin Browser دوس الأخضر Install Plugins، هتفتح فئات الفيد: Extension Packages للبلجنات، وSetting Packages لملفات القنوات، وPicon Packages للبيكونات، وSkin Packages للسكينات. ادخل الفئة، اختار الحزمة، أكّد التركيب، واستنى لحد ما يخلص، واعمل إعادة تشغيل للواجهة (GUI Restart) لو اتطلبت.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/15.jpg" alt="فئات فيد البلجنات في OpenATV عند تركيب بلجن جديد" loading="lazy">
+    <figcaption>فئات الفيد في OpenATV. راقب المساحة الفاضية في الفلاش قبل أي تركيب.</figcaption>
+  </figure>
+  <p>على Dreambox مع GP4 الطريق مختلف: Blue Panel ← Addon-Manager، ومنه تختار الحزم من فئاتها وتعلّم عليها بـ OK، وبعدين تبدأ التركيب من قائمة المهام. ولو لسه ما ركّبتش GP4 أصلًا على صورة DreamOS خام، بيتركّب الأول من Manage Extensions وبعد إعادة التشغيل بيظهر البلو بانل.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/16.jpg" alt="مدير الإضافات Addon-Manager في GP4 على Dreambox" loading="lazy">
+    <figcaption>Addon-Manager في GP4: فئات الحزم والبحث والتحديث من شاشة واحدة.</figcaption>
+  </figure>
+  <ul>
+    <li><strong>ركّب بالتدريج:</strong> بلجن أو اتنين، جرّب، وبعدين كمّل. تركيب عشرة مرة واحدة بيصعّب معرفة مين اللي عمل مشكلة لو حصلت.</li>
+    <li><strong>الأساسيات الأول:</strong> أداة باك أب/ملفات، ومصدر EPG لقنواتك، ومشغّل وسائط لو بتتفرج على ملفات، وبعدين الكماليات.</li>
+    <li><strong>توافق الحزم:</strong> حزم OpenATV بصيغة .ipk وحزم DreamOS بصيغة .deb، وما تركّبش حزمة معمولة لصورة تانية أو معمارية مختلفة.</li>
+    <li><strong>المساحة:</strong> راقب فلاش الجهاز الداخلي؛ امتلاؤه سبب كلاسيكي لبطء الجهاز ومشاكل الإقلاع.</li>
+  </ul>
+
+  <h2>١٠- السكين: الشكل في الآخر</h2>
+  <p>السكين بيغيّر شكل الواجهة بس، مش بيضيف إمكانيات استقبال. ركّب سكين متوافق مع صورتك وإصدارها من الفيد، وبعدين فعّله من Setup ← Usage &amp; GUI ← Skin Settings باختيار GUI Skin والحفظ بالأخضر، واعمل إعادة تشغيل للواجهة لو اتطلبت. خلي السكين الافتراضي موجود ما تمسحوش؛ هو طوق النجاة لو السكين الجديد عمل مشكلة.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/17.jpg" alt="إعدادات السكين Skin Settings واختيار سكين الواجهة" loading="lazy">
+    <figcaption>شاشة Skin Settings: اختيار سكين الواجهة من هنا، والحفظ بالأخضر.</figcaption>
+  </figure>
+  <ul>
+    <li>سكين FHD على جهاز أو شاشة HD ممكن يخلي الخطوط صغيرة أو القوائم مقصوصة؛ اختار دقة سكين مناسبة لشاشتك.</li>
+    <li>بعض السكينات لها بلجن إعدادات خاص بها للألوان والتخطيط؛ ظبط منه بعد التفعيل، وغيّر مجموعة واحدة في المرة.</li>
+    <li>لو الواجهة ما قامتش بعد تغيير سكين، الرجوع للسكين الافتراضي من الإعدادات أو من نسخة الباك أب هو الحل، وده سبب تاني إن الباك أب خطوة أساسية.</li>
+  </ul>
+
+  <h2>١١- الباك أب: آخر خطوة وأهم تأمين</h2>
+  <p>بعد ما كل حاجة اشتغلت واستقرت، اعمل باك أب قبل ما تعتبر الشغل خلص. على OpenATV من Setup ← Software Management هتلاقي اختيارين مختلفين: Backup System Settings بيحفظ الإعدادات وملف القنوات وقائمة البلجنات عشان ترجع تظبط صورة جديدة بسرعة، وImage Backup بياخد نسخة من الصورة كلها بحالتها الحالية عشان ترجع لنفس النقطة بالظبط.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/raw-image-setup/18.jpg" alt="قائمة إدارة البرمجيات Software Management وفيها باك أب الإعدادات وباك أب الصورة" loading="lazy">
+    <figcaption>قائمة Software Management: باك أب الإعدادات وباك أب الصورة اختيارين منفصلين، واعمل الاتنين لو المساحة تسمح.</figcaption>
+  </figure>
+  <ul>
+    <li>احفظ الباك أب على فلاشة أو هارد، وانسخ نسخة تانية على الكمبيوتر؛ نسخة واحدة على نفس الجهاز مش تأمين.</li>
+    <li>الباك أب ممكن يحتوي على باسورد الجهاز وبيانات الشبكة، فعامله كملف خاص وما تشاركهوش.</li>
+    <li>على Dreambox اعمل باك أب بأدوات DreamOS/GP4 أو من وضع Recovery حسب الموديل، واحتفظ بنسخة بره الجهاز برضه.</li>
+    <li>جرّب تتأكد إن ملف الباك أب موجود وحجمه معقول بعد ما يخلص، وجدّده بعد أي تغيير كبير في الإعدادات أو البلجنات.</li>
+  </ul>
+
+  <h2>قائمة المراجعة الاحترافية</h2>
+  <ol>
+    <li>اللغة مفهومة، ودقة HDMI مناسبة للشاشة، والصورة مش مقصوصة.</li>
+    <li>الشبكة شغالة، والـ IP ثابت بالحجز من الراوتر أو يدويًا من غير تعارض.</li>
+    <li>باسورد root متعيّن، وOpenWebif محمي، وما فيش بورتات مفتوحة على الإنترنت.</li>
+    <li>المنطقة الزمنية Africa/Cairo والمزامنة شغالة.</li>
+    <li>الموالف مطابق للتوصيلة الحقيقية، وكل قمر اتجرّب بقناة مفتوحة.</li>
+    <li>ملف القنوات أو البحث جاهز، وتعدد البوكيهات مفعّل والقوائم ظاهرة.</li>
+    <li>أولويات الصوت والترجمة عربي ثم إنجليزي، والصوت مش صامت على أي قناة.</li>
+    <li>البيكونات ظاهرة في شريط المعلومات وقائمة القنوات.</li>
+    <li>البلجنات الأساسية بس، والفلاش الداخلي فيه مساحة فاضية محترمة.</li>
+    <li>السكين مستقر، والافتراضي لسه موجود للرجوع له.</li>
+    <li>باك أب إعدادات وباك أب صورة محفوظين، ونسخة منهم بره الجهاز.</li>
+  </ol>
+
+  <h2>أخطاء شائعة بتضيّع وقت</h2>
+  <table>
+    <thead>
+      <tr><th>المشكلة</th><th>السبب الغالب</th><th>الحل</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ملف القنوات اتركّب والبوكيهات مش ظاهرة</td><td>تعدد البوكيهات مقفول</td><td>فعّل Enable multiple bouquets واحفظ</td></tr>
+      <tr><td>قمر شغال وقمر لا</td><td>توزيع بورتات الدايسك مش مطابق للأسلاك</td><td>راجع التوصيلة ووزّع البورتات زي الطبيعة</td></tr>
+      <tr><td>FTP مش بيتصل</td><td>ما فيش باسورد معيّن للجهاز</td><td>عيّن باسورد root من إعدادات الشبكة</td></tr>
+      <tr><td>الـ IP بيتغير كل شوية</td><td>DHCP من غير حجز</td><td>احجز العنوان من الراوتر</td></tr>
+      <tr><td>قنوات صامتة</td><td>مسار AC3 من غير فك تشفير صوتي مناسب</td><td>فعّل Downmix أو راجع إعدادات الصوت</td></tr>
+      <tr><td>الجهاز بقى بطيء بعد تركيبات كتير</td><td>الفلاش الداخلي قرب يمتلئ</td><td>امسح اللي مش محتاجه وانقل البيكونات لوسيط خارجي</td></tr>
+    </tbody>
+  </table>
+
+  <p>كده الصورة الخام بقت جهاز متظبط على مزاجك من الصفر: شبكة ثابتة، موالف صح، قنوات مترتبة، صوت وترجمة تلقائيين، وشكل يعجبك، وفوق كل ده باك أب يرجّعك لنفس النقطة في دقايق لو أي حاجة باظت بعدين.</p>
+
+  <p><small>مصادر الصور والخطوات: <a href="https://openatv.github.io/enigma2-doku/en/erste-schritte/startassistent/">OpenATV Handbook – Start wizard</a>، <a href="https://openatv.github.io/enigma2-doku/en/tuner/diseqc/">DiSEqC</a>، <a href="https://openatv.github.io/enigma2-doku/en/settings/senderlisten/">Channel lists and bouquets</a>، <a href="https://openatv.github.io/enigma2-doku/en/wiedergabe/untertitel/">Subtitles</a>، <a href="https://openatv.github.io/enigma2-doku/en/bedienung/picons/">Picons</a>، <a href="https://openatv.github.io/enigma2-doku/en/skins/installieren/">Install skins from the feed</a>، <a href="https://openatv.github.io/enigma2-doku/en/netzwerk/fernzugriff/">Root password</a>، <a href="https://openatv.github.io/enigma2-doku/en/wartung/backup-restore/">Backup and restore</a>، <a href="https://wiki.blue-panel.com/index.php/Addon-Manager_GP4_(en)">Gemini-Wiki – Addon-Manager GP4</a>، <a href="https://stb.hdsatelit.com/en/ajutor/09-setarile-pe-rand/setari-generale/">HD Satelit help – OSD Preferences</a>. الصور سكرين شوتس حقيقية من أجهزة Enigma2، وتم طمس أي بيانات خاصة أو شعارات قنوات ظهرت فيها.</small></p>
+</article>
+
+</div>
+<section class="tutorial-related"><h2>شروحات تانية هتفيدك</h2><ul class="tutorial-related-list"><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">💿</span><div><h3><a href="flash-image.html">إزاي تنزّل صورة على Vu+ وDreambox</a></h3><p>تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🧬</span><div><h3><a href="multiboot.html">إزاي تركّب مالتي بوت Multiboot</a></h3><p>تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🔑</span><div><h3><a href="servers-audio.html">إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</a></h3><p>إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">⌨️</span><div><h3><a href="telnet-guide.html">إزاي تتعامل مع تلنت Telnet</a></h3><p>الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.</p></div></li></ul></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>

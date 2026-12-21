@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>إزاي تتعامل مع تلنت Telnet | Online4Tech</title>
+<meta name="description" content="الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="إزاي تتعامل مع تلنت Telnet | Online4Tech"><meta property="og:description" content="الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/telnet-guide/01.jpg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إزاي تتعامل مع تلنت Telnet","description":"الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"الشبكات والتحكم"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">إزاي تتعامل مع تلنت Telnet</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">⌨️</span>
+<span class="tutorial-article-kicker">الشبكات والتحكم</span>
+<h1>إزاي تتعامل مع تلنت Telnet</h1><p>الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/telnet-guide/01.jpg" alt="إزاي تتعامل مع تلنت Telnet" style="width:100%;height:auto;border-radius:16px"></div>
+</header>
+<div class="tutorial-article-content">
+<!-- شرح: إزاي تتعامل مع تلنت Telnet على أجهزة Enigma2 — Online4Tech -->
+<section dir="rtl" lang="ar">
+  <h2>يعني إيه تلنت Telnet؟</h2>
+  <p>التلنت هو طريقة تدخل بيها على الرسيفر من الكمبيوتر أو الموبايل عن طريق الشبكة المحلية، وتكتب أوامر نصية يتنفذ على الجهاز مباشرة، بدل ما تتنقل بالريموت في القوائم. أجهزة Enigma2 شغالة بنظام لينكس، فالتلنت بيفتح لك «سطر أوامر» (Terminal) تقدر منه تثبّت بلجن، تعرف المساحة الفاضية، تعيد تشغيل الواجهة، أو تشخّص مشكلة.</p>
+  <p>الاتصال بيتم على <strong>بورت 23</strong>، واسم المستخدم على الرسيفر دايمًا <strong><code>root</code></strong>، وهو حساب المدير الكامل: أي أمر تكتبه بيتنفذ فورًا من غير ما يسألك «متأكد؟». عشان كده التلنت أداة قوية ومفيدة، بس لازم تتعامل معاه بحرص.</p>
+  <p><strong>ملحوظة أمان من الأول:</strong> التلنت بيبعت كل حاجة، بما فيها الباسورد، من غير تشفير. استخدمه جوه شبكة البيت بس، ولو صورتك بتدعم <strong>SSH</strong> (بورت 22) فهو الاختيار الأأمن لنفس الشغل. الشرح ده بيغطي التلنت لأن أغلب أوامر التثبيت المنتشرة مكتوبة على أساسه، ونفس الخطوات والأوامر تقريبًا بتشتغل في SSH.</p>
+
+  <h2>قبل ما تبدأ: هتحتاج حاجتين</h2>
+  <ol>
+    <li><strong>عنوان IP الرسيفر</strong> على شبكة البيت.</li>
+    <li><strong>باسورد حساب root</strong> لو الصورة طالبة باسورد.</li>
+  </ol>
+  <p>ولازم الكمبيوتر أو الموبايل يكون على <strong>نفس الشبكة</strong> اللي الرسيفر عليها (نفس الراوتر)، سواء بكابل أو واي فاي.</p>
+
+  <h3>أولًا: تعرف IP الرسيفر منين؟</h3>
+  <p>من الريموت ادخل على <strong>Menu ← Setup ← Network ← Network Overview</strong> (في صور تانية المسار بيكون <strong>Menu ← Information ← Network</strong>). هتلاقي حالة الاتصال وعنوان الـ IP اللي الراوتر اداه للجهاز، وشكله بيكون زي <code>192.168.1.50</code>. اكتبه عندك زي ما هو بالظبط.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/01.jpg" alt="قائمة الشبكة في OpenATV واختيار Network Overview" loading="lazy">
+    <figcaption>قائمة Network في صورة OpenATV: من Network Overview بتشوف حالة الاتصال وعنوان IP الجهاز، ومن نفس القائمة بتوصل لإعدادات الباسورد وخدمات الشبكة.</figcaption>
+  </figure>
+  <p>لو فتحت إعدادات كارت الشبكة (Adapter Settings) هتشوف خانة <strong>IP address</strong> نفسها. خلي بالك: العنوان اللي في الصورة الجاية مجرد مثال، والعنوان الحقيقي عندك هو اللي ظاهر على شاشة جهازك انت.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/02.jpg" alt="إعدادات كارت الشبكة وخانة IP address في OpenATV" loading="lazy">
+    <figcaption>خانة IP address في إعدادات كارت الشبكة (العنوان الظاهر مثال توضيحي). لو DHCP مفعّل، الراوتر هو اللي بيوزّع العنوان تلقائيًا.</figcaption>
+  </figure>
+  <p><strong>نصيحة عملية:</strong> عنوان الـ IP ممكن يتغير بعد إعادة تشغيل الراوتر أو الجهاز لو DHCP هو اللي بيوزّعه. لو لقيت الاتصال بيضيع كل شوية، ادخل على إعدادات الراوتر واعمل حجز ثابت (DHCP Reservation) لعنوان الرسيفر، أو ثبّت العنوان يدويًا من إعدادات كارت الشبكة بعنوان فاضي جوه نطاق شبكتك. كده هتستخدم نفس العنوان كل مرة.</p>
+
+  <h3>ثانيًا: الباسورد — الفرق بين الصور المفتوحة وDreamOS</h3>
+  <ul>
+    <li><strong>الصور المفتوحة (OpenATV وأخواتها من صور OE-Alliance):</strong> لازم تعمل باسورد لحساب root قبل ما تقدر تدخل بالتلنت أو FTP أو SSH؛ من غير باسورد الدخول بيترفض حتى لو كتبت <code>root</code> صح. اعملها من الريموت: <strong>Menu ← Setup ← Network ← Password Settings</strong>، واكتب باسورد من اختيارك واحفظها، واكتبها عندك في مكان آمن لأنك هتحتاجها كل مرة. لو الاختيار مش ظاهر، فعّل وضع الخبير (Expert) من إعدادات الواجهة.</li>
+    <li><strong>DreamOS (أجهزة Dreambox بالصورة الأصلية):</strong> اسم المستخدم برضه <code>root</code>، والباسورد هي اللي اتعملت على الجهاز إن وُجدت؛ لو الجهاز لسه جديد ومحدش عمل باسورد، جرّب تدخل من غير باسورد (اضغط Enter على طول)، وبعد أول دخول اعمل باسورد بأمر <code>passwd</code> زي ما هنشوف تحت.</li>
+  </ul>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/03.jpg" alt="اختيار Password Settings في قائمة الشبكة في OpenATV" loading="lazy">
+    <figcaption>اختيار Password Settings في قائمة الشبكة: من هنا بتعمل باسورد root في OpenATV قبل أول اتصال بالتلنت.</figcaption>
+  </figure>
+  <p>باسورد root دي غير الرقم السري بتاع الرقابة الأبوية (Parental PIN)، وغير باسورد الواي فاي. ولو رجّعت نسخة احتياطية من الإعدادات (Restore)، ممكن الباسورد القديمة اللي كانت في النسخة ترجع تشتغل تاني.</p>
+
+  <h2>الاتصال من الكمبيوتر ببرنامج PuTTY</h2>
+  <p>برنامج <strong>PuTTY</strong> هو الأشهر على ويندوز، ومجاني وخفيف. نزّله من موقعه الرسمي <code>putty.org</code> بس، ومتاخدوش من مواقع تحميل وسيطة.</p>
+  <ol>
+    <li>افتح PuTTY، هتظهر نافذة <strong>PuTTY Configuration</strong>.</li>
+    <li>في خانة <strong>Host Name (or IP address)</strong> اكتب عنوان IP الرسيفر اللي جبته من القوائم.</li>
+    <li>في <strong>Connection type</strong> اختار <strong>Telnet</strong>، وتأكد إن خانة <strong>Port</strong> بقت <strong>23</strong>.</li>
+    <li>لو عاوز تحفظ الإعدادات لمرات جاية، اكتب اسم في خانة <strong>Saved Sessions</strong> (زي اسم جهازك) واضغط <strong>Save</strong>، وبعد كده هتفتحها بدبل كليك على الاسم.</li>
+    <li>اضغط <strong>Open</strong>، هتفتح نافذة سودا هي جلسة التلنت.</li>
+    <li>عند سطر <code>login as:</code> أو <code>login:</code> اكتب <code>root</code> واضغط Enter.</li>
+    <li>عند سطر <code>Password:</code> اكتب الباسورد واضغط Enter. <strong>متتخضش:</strong> وانت بتكتب الباسورد مش هيظهر أي حروف ولا نجوم على الشاشة، ده الطبيعي في التلنت. اكتبها وانت مركز واضغط Enter.</li>
+  </ol>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/04.jpg" alt="نافذة إعدادات PuTTY واختيار Telnet وبورت 23" loading="lazy">
+    <figcaption>نافذة إعدادات PuTTY: اكتب IP الرسيفر مكان العنوان الظاهر في المثال، واختار Telnet وتأكد إن البورت 23، وبعدين اضغط Open.</figcaption>
+  </figure>
+  <p>لو الدخول نجح، هيظهر سطر الأوامر (Prompt) شكله قريب من <code>root@receiver:~#</code> — اسم الجهاز بيختلف حسب الموديل والصورة، لكن وجود <code>root@</code> وعلامة <code>#</code> معناه إنك دخلت وبقيت جاهز تكتب أوامر.</p>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/05.jpg" alt="جلسة تلنت مفتوحة في PuTTY بعد تسجيل الدخول" loading="lazy">
+    <figcaption>شكل جلسة التلنت بعد تسجيل الدخول بنجاح (مثال توضيحي من جهاز شبكة): على الرسيفر هيظهر سطر الأوامر بصيغة root@اسم-الجهاز بدل اسم المستخدم الظاهر هنا.</figcaption>
+  </figure>
+  <p>للخروج من الجلسة اكتب <code>exit</code> واضغط Enter، أو اقفل النافذة. الخروج من التلنت مش بيطفي الرسيفر ولا بيوقف أي حاجة شغالة عليه.</p>
+
+  <h2>الاتصال من الموبايل</h2>
+  <p>لو الكمبيوتر مش جنبك، تقدر تدخل من الموبايل بتطبيق ترمينال بيدعم التلنت، زي <strong>Termius</strong> أو <strong>Mobile Telnet</strong> على أندرويد، وتطبيقات مشابهة على آيفون. الفكرة واحدة في كل التطبيقات:</p>
+  <ol>
+    <li>وصّل الموبايل على نفس شبكة الواي فاي بتاعة الرسيفر (مش بيانات الموبايل).</li>
+    <li>اعمل اتصال جديد (New Host / New Connection) واختار النوع <strong>Telnet</strong>.</li>
+    <li>اكتب <strong>IP الرسيفر</strong> في خانة العنوان (Host/Address)، والبورت <strong>23</strong>.</li>
+    <li>اتصل، واكتب <code>root</code> عند طلب اسم المستخدم، وبعدين الباسورد.</li>
+    <li>لما يظهر سطر <code>root@...#</code> يبقى انت جوه، واكتب أوامرك من كيبورد الموبايل.</li>
+  </ol>
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/telnet-guide/06.jpg" alt="تطبيق تلنت على الموبايل متصل على بورت 23 وينفذ أوامر" loading="lazy">
+    <figcaption>تطبيق تلنت على الموبايل أثناء جلسة حقيقية على بورت 23 وتنفيذ أوامر لينكس (مثال توضيحي، وبيانات المستخدم مطموسة): على الرسيفر هتسجل دخول بـ root وهتلاقي نفس شكل سطر الأوامر.</figcaption>
+  </figure>
+  <p>الموبايل مناسب للأوامر السريعة وإعادة التشغيل، لكن الأوامر الطويلة اللي هتلزقها من شرح أو رسالة أسهل وأأمن من الكمبيوتر، لأن شاشة الموبايل صغيرة وغلطة لزق واحدة ممكن تنفذ أمر ناقص.</p>
+
+  <h2>أوامر أساسية آمنة تبدأ بيها</h2>
+  <p>الأوامر دي للاطّلاع والتشخيص وإعادة التشغيل، ومش بتمسح ولا بتغيّر إعدادات. اكتب الأمر واضغط Enter، واستنى النتيجة تخلص ويرجع سطر الأوامر قبل ما تكتب اللي بعده.</p>
+  <table>
+    <thead>
+      <tr><th>الأمر</th><th>بيعمل إيه</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>pwd</code></td><td>بيقولك انت واقف في أنهي مجلد دلوقتي (غالبًا <code>/home/root</code>).</td></tr>
+      <tr><td><code>ls</code></td><td>بيعرض الملفات والمجلدات اللي في مكانك الحالي. جرّب <code>ls /tmp</code> عشان تشوف الملفات المؤقتة.</td></tr>
+      <tr><td><code>df -h</code></td><td>بيعرض المساحة المستخدمة والفاضية في الفلاش والهاردات الموصولة، بأرقام مقروءة (ميجا/جيجا). أول أمر تبص عليه لو التثبيت بيشتكي من المساحة.</td></tr>
+      <tr><td><code>free</code></td><td>بيعرض حالة الرام (الذاكرة): الإجمالي والمستخدم والفاضي.</td></tr>
+      <tr><td><code>passwd</code></td><td>بيغيّر باسورد root: هيطلب الباسورد الجديدة مرتين، ومش هتظهر وانت بتكتبها.</td></tr>
+      <tr><td><code>reboot</code></td><td>بيععيد تشغيل الرسيفر بالكامل. الجلسة هتتفصل، واستنى الجهاز يقوم وبعدين اتصل من جديد لو محتاج.</td></tr>
+      <tr><td><code>exit</code></td><td>بيقفل جلسة التلنت بس، من غير ما يأثر على الرسيفر.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>إعادة تشغيل واجهة Enigma2 بس (من غير ريستارت كامل)</h3>
+  <p>بعد تثبيت بلجن أو تعديل إعدادات، غالبًا المطلوب إعادة تشغيل الواجهة (GUI) بس. الطريقة بتختلف حسب نوع الصورة، ودي نقطة ناس كتير بتغلط فيها:</p>
+  <ul>
+    <li><strong>الصور المفتوحة (OpenATV وأخواتها):</strong> اكتب <code>init 4</code> لإيقاف الواجهة، واستنى ثواني لحد ما الشاشة تقف أو ترجع لشعار الإقلاع، وبعدين اكتب <code>init 3</code> لتشغيلها من جديد. متكتبش الأمرين ورا بعض على طول من غير ما تستنى الواجهة تقف فعلًا.</li>
+    <li><strong>DreamOS:</strong> مفيش <code>init 4/3</code> بنفس المعنى؛ إعادة تشغيل الواجهة بتكون بأمر <code>systemctl restart enigma2</code>، ولو عاوز توقفها مؤقتًا للتعديل اكتب <code>systemctl stop enigma2</code> وبعدين <code>systemctl start enigma2</code>.</li>
+  </ul>
+  <p>إيقاف الواجهة بيوقف المشاهدة والتسجيلات والتايم شيفت اللي شغالة، فمتعملوش وانت بتسجل حاجة مهمة، ومتفصلش الكهربا عن الجهاز والواجهة واقفة في نص تعديل.</p>
+
+  <h2>نسخ ولصق أمر تثبيت بلجن وقراءة النتيجة</h2>
+  <p>أغلب شروحات البلجنات بتديك أمر جاهز تلزقه في التلنت، وغالبًا شكله بيكون سطر بيبدأ بـ <code>wget</code> لتحميل ملف التثبيت وبعده أمر تثبيت، أو أمر <code>opkg install</code> على الصور المفتوحة. التعامل الصح معاه:</p>
+  <ol>
+    <li><strong>انسخ الأمر كامل</strong> من مصدره زي ما هو، من أول حرف لآخر حرف، من غير ما تزود أو تنقص مسافات أو علامات تنصيص.</li>
+    <li><strong>الزقه في نافذة PuTTY بالضغط على الزر اليمين</strong> للماوس جوه النافذة السودا (اللصق في PuTTY مش بـ Ctrl+V). في تطبيقات الموبايل اللصق بيكون بالضغط المطوّل واختيار Paste.</li>
+    <li><strong>قبل ما تضغط Enter، بص على الأمر الملزوق</strong> وقارنه بالأصل: لو ناقص آخره أو اتلزق مرتين أو دخل فيه كلام من الرسالة اللي حواليه، امسحه بـ Ctrl+C وابدأ من جديد.</li>
+    <li>اضغط Enter وسيب الأمر يخلص. التحميل والتثبيت ممكن ياخدوا من ثواني لدقايق حسب حجم البلجن وسرعة النت، فمتقفلش النافذة ومتفصلش الجهاز في النص.</li>
+    <li><strong>اقرأ النتيجة</strong> لما يرجع سطر الأوامر: التثبيت الناجح على الصور المفتوحة بيظهر فيه سطور زي <code>Installing ...</code> وبعدين <code>Configuring ...</code> من غير كلمة <code>error</code>. لو ظهرت رسالة خطأ، اقرأ آخر سطور كويس لأنها بتقول السبب (مساحة، رابط مش شغال، نسخة مش متوافقة...).</li>
+    <li>بعد التثبيت اعمل إعادة تشغيل للواجهة (<code>init 4</code> ثم <code>init 3</code> في الصور المفتوحة، أو <code>systemctl restart enigma2</code> في DreamOS) عشان البلجن يظهر في القوائم.</li>
+  </ol>
+  <p>ولو معاك ملف بلجن <code>.ipk</code> على الكمبيوتر، ارفعه الأول على مجلد <code>/tmp</code> في الرسيفر ببرنامج FTP، وبعدين ثبّته من التلنت بأمر <code>opkg install /tmp/اسم-الملف.ipk</code> على الصور المفتوحة. خلي بالك إن مجلد <code>/tmp</code> مؤقت وبيتفضى مع إعادة التشغيل.</p>
+
+  <h2>أخطاء شائعة وحلولها</h2>
+  <table>
+    <thead>
+      <tr><th>اللي بيحصل</th><th>السبب الغالب والحل</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>النافذة بتفضل فاضية وبعدين <code>Connection timed out</code></td><td>العنوان غلط أو الجهاز مش على نفس الشبكة أو مطفي/في وضع الاستعداد العميق. اتأكد من الـ IP من قوائم الرسيفر، وإن الكمبيوتر/الموبايل على نفس الراوتر، وإن الرسيفر شغال فعلًا.</td></tr>
+      <tr><td><code>Connection refused</code></td><td>وصلت للجهاز بس خدمة التلنت مش شغالة أو البورت غلط. اتأكد إنك مختار Telnet وبورت 23، وراجع حالة الخدمات من <strong>Menu ← Setup ← Network ← Network Services</strong> وفعّل خدمة التلنت لو مقفولة.</td></tr>
+      <tr><td><code>Login incorrect</code> أو الدخول بيترفض</td><td>اسم المستخدم أو الباسورد غلط. اسم المستخدم <code>root</code> بحروف صغيرة، وفي OpenATV لازم تكون عملت باسورد أصلًا من Password Settings. اتأكد كمان من لغة الكيبورد وزر Caps Lock، وفاكر إن الباسورد مش بتظهر وانت بتكتبها.</td></tr>
+      <tr><td>كنت بتدخل قبل كده ودلوقتي لأ</td><td>غالبًا الـ IP اتغير بعد ريستارت الراوتر، أو رجّعت نسخة إعدادات رجّعت باسورد قديمة. هات الـ IP الحالي من القوائم، وجرّب الباسورد اللي كانت وقت عمل النسخة.</td></tr>
+      <tr><td>حروف غريبة أو رموز مش مفهومة في النافذة</td><td>غالبًا اتصلت ببورت غلط (زي بورت SSH وانت مختار Telnet أو العكس). اقفل واتأكد: Telnet على 23، وSSH على 22.</td></tr>
+      <tr><td><code>command not found</code> بعد ما كتبت أمر</td><td>الأمر مكتوب غلط أو مش موجود في صورتك. راجع الإملاء والمسافات، وخلي بالك إن أوامر DreamOS ممكن تختلف عن الصور المفتوحة (زي <code>systemctl</code> مقابل <code>init</code>).</td></tr>
+      <tr><td>التثبيت وقف عند خطأ مساحة</td><td>الفلاش مليان. شغّل <code>df -h</code> وشوف المساحة الفاضية، وامسح بلجنات أو ملفات مش محتاجها قبل ما تعيد المحاولة.</td></tr>
+      <tr><td>الأمر شغال ومش بيخلص ومفيش سطر أوامر</td><td>ممكن يكون بيحمّل أو مستني رد منك (سؤال yes/no). اقرأ آخر سطر، ولو العملية علّقت فعلًا اضغط <code>Ctrl+C</code> لإيقافها ورجع لسطر الأوامر.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>قواعد أمان متتنازلش عنها</h2>
+  <ul>
+    <li><strong>متفتحش بورت التلنت (23) على الإنترنت أبدًا:</strong> متعملش Port Forwarding في الراوتر لبورت 23 ولا 22 ولا 80 عشان تدخل على الرسيفر من بره البيت. التلنت من غير تشفير، وفتحه على الإنترنت معناه أي حد يقدر يحاول يدخل على جهازك بصلاحيات root. لو محتاج دخول من بره، الحل الصح VPN على شبكة البيت، مش فتح بورتات.</li>
+    <li><strong>متشغّلش أمر مش فاهمه:</strong> لو حد بعتلك أمر جاهز، اقرأه الأول واسأل نفسك: بيحمّل إيه؟ منين؟ وبيثبّت أو بيمسح إيه؟ الأوامر اللي فيها حذف واسع زي <code>rm -rf</code> على مجلدات النظام ممكن تبوّظ الصورة في ثانية، ومفيش سلة مهملات ترجع منها.</li>
+    <li><strong>خد الأوامر من مصدر موثوق بس</strong>، ومتزودش عليها من عندك، ومتخلطش أوامر صورة بصورة تانية.</li>
+    <li><strong>اعمل باسورد قوية لـ root</strong> ومتشاركهاش مع حد، ومتكتبهاش في صور الشاشة اللي بتنشرها أو تبعتها لحد بيطلب مساعدة؛ ابعت نص الخطأ بس.</li>
+    <li><strong>أمر واحد في المرة</strong>، واستنى نتيجته، ولو ظهر خطأ متكررش نفس الأمر على طول قبل ما تفهم سببه.</li>
+    <li>قبل أي تعديل كبير أو تثبيتات متتالية، <strong>اعمل نسخة احتياطية من إعداداتك</strong> من قوائم الصورة، عشان لو حاجة باظت ترجع في دقايق بدل ما تبدأ من الصفر.</li>
+    <li>لو صورتك بتدعم <strong>SSH</strong>، فضّله على التلنت في الاستخدام اليومي لأنه مشفّر، وخلي التلنت للحالات اللي الشرح طالبها صراحة أو جوه شبكة البيت بس.</li>
+  </ul>
+  <p>بكده بقى معاك الأساس كامل: تجيب الـ IP، تجهّز الباسورد، تتصل من الكمبيوتر أو الموبايل، تنفذ أوامر آمنة، وتلزق أوامر التثبيت وانت فاهم نتيجتها. ابدأ بالأوامر البسيطة زي <code>df -h</code> و<code>free</code> لحد ما تتعود على شكل الجلسة، وبعدها أي شرح بلجن هيبقى تنفيذه سهل وواضح.</p>
+</section>
+
+</div>
+<section class="tutorial-related"><h2>شروحات تانية هتفيدك</h2><ul class="tutorial-related-list"><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">💿</span><div><h3><a href="flash-image.html">إزاي تنزّل صورة على Vu+ وDreambox</a></h3><p>تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🛠️</span><div><h3><a href="raw-image-setup.html">إعدادات الصورة الخام من الصفر لحد الاحترافي</a></h3><p>من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🧬</span><div><h3><a href="multiboot.html">إزاي تركّب مالتي بوت Multiboot</a></h3><p>تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🔑</span><div><h3><a href="servers-audio.html">إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</a></h3><p>إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.</p></div></li></ul></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>

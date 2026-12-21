@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>إزاي تركّب مالتي بوت Multiboot | Online4Tech</title>
+<meta name="description" content="تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/multiboot.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="إزاي تركّب مالتي بوت Multiboot | Online4Tech"><meta property="og:description" content="تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/multiboot.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/multiboot/01.jpg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إزاي تركّب مالتي بوت Multiboot","description":"تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/multiboot.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"الصور والتفليش"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">إزاي تركّب مالتي بوت Multiboot</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">🧬</span>
+<span class="tutorial-article-kicker">الصور والتفليش</span>
+<h1>إزاي تركّب مالتي بوت Multiboot</h1><p>تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/multiboot/01.jpg" alt="إزاي تركّب مالتي بوت Multiboot" style="width:100%;height:auto;border-radius:16px"></div>
+</header>
+<div class="tutorial-article-content">
+<!-- شرح: إزاي تركّب مالتي بوت Multiboot على Enigma2 — Online4Tech -->
+<section dir="rtl" lang="ar">
+  <h2>يعني إيه مالتي بوت Multiboot؟</h2>
+  <p>المالتي بوت معناه إنك تركّب أكتر من صورة (Image) على نفس الجهاز في نفس الوقت، وتختار عند كل تشغيل الصورة اللي عاوز تقلع بيها. كل صورة ليها مكان تركيب مستقل اسمه <strong>Slot</strong>، وليها إعداداتها وبلجناتها لوحدها، والصورة اللي شغالة دلوقتي بتكون متعلّم عليها بكلمة <strong>Active</strong>.</p>
+  <p>فايدته العملية كبيرة:</p>
+  <ul>
+    <li>تجرّب صورة جديدة أو إصدار تجريبي (Beta) من غير ما تمسح صورتك الأساسية المستقرة.</li>
+    <li>لو تحديث بوّظ صورة، ترجع لصورتك السليمة بإعادة تشغيل واحدة بدل إعادة تركيب من الصفر.</li>
+    <li>تفصل الاستخدامات: صورة أساسية للمشاهدة اليومية، وصورة تانية للتجربة والبلجنات.</li>
+    <li>تقارن بين صور الفرق المختلفة على نفس الجهاز ونفس القنوات تقريبًا.</li>
+  </ul>
+  <p><strong>ملحوظة مهمة قبل ما تبدأ:</strong> طريقة المالتي بوت بتختلف حسب الجهاز. فيه أجهزة فيها مالتي بوت مدمج في نظام الإقلاع نفسه (زي طريقة Kexec في أجهزة Vu+ 4K كتير)، وفيه طريقة <strong>chkroot</strong> المدمجة في OpenATV لأجهزة eMMC، وفيه بلجنات خارجية زي NeoBoot وBarry Allen. متخلطش طريقتين على نفس الجهاز، وامشِ على طريقة جهازك بالظبط.</p>
+
+  <h2>المالتي بوت المدمج في OpenATV بطريقة chkroot</h2>
+  <p>طريقة chkroot معمولة أساسًا للأجهزة اللي ذاكرتها الداخلية eMMC ومفيهاش مالتي بوت أصلي. المالتي بوت بيكون <strong>مقفول افتراضيًا</strong>، ولو جهازك مدعوم هتلاقي اختيار تفعيله ظاهر في القوائم. أغلب أجهزة eMMC ذاكرتها 4 جيجا، فبيكون عندك <strong>4 Slots</strong> بتشارك نفس مساحة الفلاش، يعني المساحة بتتقسم بين الصور مش كل Slot له مساحة محجوزة لوحده. تقدر تتابع المساحة المستخدمة والفاضية من قائمة المعلومات (Information).</p>
+
+  <h3>أولًا: تفعيل المالتي بوت</h3>
+  <ol>
+    <li>اتأكد إن الصورة اللي على الجهاز OpenATV حديثة نسبيًا، وإن موديل جهازك من الموديلات المدعومة في chkroot.</li>
+    <li>لو اختيار التفعيل مش ظاهر، فعّل وضع الخبير الأول: <strong>Menu ← Setup ← Usage &amp; GUI ← Customize System Settings ← Settings mode ← Expert</strong>.</li>
+    <li>ادخل على <strong>Menu ← Standby / Restart</strong> واختار <strong>Enable Chkroot MultiBoot</strong>.</li>
+    <li>الجهاز هيعيد التشغيل لوحده، وأول إقلاع بعد التفعيل بياخد وقت أطول شوية عشان Slot 1 بيتهيأ. متطفيش الجهاز ومتفصلش الكهربا في المرحلة دي.</li>
+    <li>بعد ما يفتح، هتلاقي <strong>MultiBoot Manager</strong> ظهرت في القوائم، وهي دي اللي هتدير منها الـSlots بعد كده. إعداد التفعيل بيتحفظ حتى بعد إعادة التشغيل، وبيضيع بس لو ركّبت الصورة من جديد على الفلاش.</li>
+  </ol>
+  <p>في بعض الأجهزة والنسخ، التفعيل بيفتح <strong>Slot Manager</strong> ويطلب اختيار وحدة تخزين USB وعدد Slots. خد بالك: إنشاء الـSlots على وحدة USB <strong>بيفرمتها ويمسح كل اللي عليها</strong>، فاستخدم فلاشة مخصصة للمالتي بوت بس، مش الهارد اللي عليه تسجيلاتك أو الباك أب الوحيد بتاعك، وسيبها موصلة في الجهاز على طول طول ما الصور شغالة منها.</p>
+
+  <h3>قائمة اختيار الصورة عند الإقلاع</h3>
+  <p>بعض أنظمة chkroot بتعرض شاشة رمادية سريعة قبل ما Enigma2 يفتح، مكتوب عليها <strong>Press MENU for Multiboot</strong>. لو دوست <strong>MENU</strong> وهي ظاهرة، هتفتح قائمة اختيار الصورة بدري قبل الإقلاع. ولو مدوستش حاجة، الجهاز هيكمل إقلاع بالصورة المضبوطة عادي. الشاشة دي شكلها ومدتها بيختلفوا حسب الجهاز، ولو فاتتك تقدر تبدّل من MultiBoot Manager بعد ما الصورة تفتح.</p>
+
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/multiboot/01.jpg" alt="قائمة MultiBoot Manager في OpenATV وفيها الـSlots على ذاكرة eMMC والصورة الشغالة متعلم عليها Active وSlot فاضي" loading="lazy">
+    <figcaption>MultiBoot Manager: الـSlots على eMMC، والصورة الشغالة متعلّم عليها Active، وSlot 4 فاضي وجاهز لتركيب صورة جديدة. تكرار نفس الـSlots تحت Mode 1 وMode 12 دول أوضاع تشغيل لنفس الصور، مش صور إضافية.</figcaption>
+  </figure>
+
+  <h3>ثانيًا: تركيب صورة تانية من Flash Online</h3>
+  <ol>
+    <li>افتح MultiBoot Manager الأول واعرف رقم الـSlot الشغال (Active)، عشان متكتبش فوقه بالغلط.</li>
+    <li>ادخل على <strong>Menu ← Setup ← Software Management ← Flash Online</strong> (مكانها ممكن يختلف بسيط حسب نسخة الصورة).</li>
+    <li>اختار الصورة المناسبة لموديل جهازك بالظبط. في أجهزة المالتي بوت هتلاقي ملفات الصور باسم بينتهي بـ <code>_multi.zip</code>، وهي دي النسخة المخصصة للتركيب في Slot.</li>
+    <li>عند اختيار مكان التركيب، اختار <strong>Slot فاضي (Empty)</strong> أو Slot قديم مش محتاجه — وممنوع تمامًا تختار الـSlot الشغال Active. راجع الاختيار المقترح بنفسك ومتوافقش عليه وخلاص.</li>
+    <li>في أول تجربة اختار التركيب النضيف <strong>Clean</strong> من غير استرجاع إعدادات، عشان تتأكد إن الصورة الجديدة سليمة لوحدها قبل ما تنقلها إعدادات صورة تانية.</li>
+    <li>استنى التركيب يخلص للآخر، وبعد إعادة التشغيل ظبط التيونر والشبكة وقائمة القنوات في الصورة الجديدة. كل Slot بيبدأ بإعداداته الخاصة.</li>
+  </ol>
+
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/multiboot/02.jpg" alt="شاشة Flash Manager في OpenATV لاختيار ملف صورة _multi.zip للتركيب في Slot" loading="lazy">
+    <figcaption>Flash Online: اختيار ملف الصورة المناسب لموديل الجهاز، وبعدها اختيار Slot فاضي للتركيب — مش الـSlot الشغال.</figcaption>
+  </figure>
+
+  <h3>ثالثًا: التبديل بين الصور وحذف Slot</h3>
+  <ul>
+    <li><strong>التبديل:</strong> من <strong>MultiBoot Manager</strong> (هتلاقيها في Software Management أو في Standby / Restart حسب النسخة)، وقّف على Slot فيه صورة مركبة ودوس <strong>OK</strong> أو الزر <strong>الأخضر Reboot</strong>، والجهاز هيعيد التشغيل على الصورة دي. الـSlot الفاضي مبيقلعش، لازم تركّب فيه صورة الأول.</li>
+    <li><strong>إظهار الـSlots الفاضية:</strong> لو الـSlots الفاضية مش ظاهرة في القائمة، جرّب زر <strong>INFO</strong>، هو اللي بيظهرها ويخفيها في نسخ كتير.</li>
+    <li><strong>الحذف:</strong> الزر <strong>الأصفر</strong> بيحذف محتوى الـSlot المحدد أو يعطّله حسب دعم الجهاز، والزر <strong>الأزرق</strong> يقدر يرجّع Slot اتعلّم للحذف. أما <strong>Wipe</strong> فهو مسح نهائي مبيترجعش بالزر الأزرق. احذف الـSlots القديمة لو المساحة ضاقت، ومتحذفش أبدًا الـSlot الشغال ولا صورتك الأساسية اللي بترجعلها.</li>
+    <li><strong>التحديث:</strong> تحديث صورة من جوه بيحدّث الـSlot ده بس، وباقي الصور بتفضل زي ما هي.</li>
+  </ul>
+  <p>تنبيه: الصور القديمة أو صور فرق تانية ممكن ميكونش فيها قائمة مالتي بوت أصلًا، فممكن متعرفش تبدّل منها وترجع. عشان كده خليك دايمًا عارف طريق الرجوع قبل ما تقلع بصورة تجريبية، ومتعتمدش على صورة مجهولة كصورة أساسية.</p>
+
+  <h2>تحذير خاص: Dreambox ONE وTWO</h2>
+  <p><strong>Dreambox ONE وDreambox TWO مش مدعومين في طريقة chkroot</strong>، فمتحاولش تفعّلها عليهم ولا تركّب صور بطريقتها. قائمة chkroot من أجهزة دريم بوكس فيها موديلات أقدم زي DM820 وDM7080 وDM900 وDM920، وبشرط إن OpenATV تكون الصورة الأولى، وصور DreamOS نفسها مش مدعومة جوه chkroot.</p>
+  <p>الـONE والـTWO ليهم طريقتهم الخاصة في عالم DreamOS، ومنها المالتي بوت الأصلي بنظام GPT في الأجهزة دي، وبلجن Barry Allen بنسخه الحديثة المخصصة لـDreamOS. لو جهازك ONE أو TWO امشِ على شرح DreamOS/GPT الخاص بموديلك، ومتطبقش خطوات chkroot اللي فوق دي عليه.</p>
+
+  <h2>البدائل باختصار: NeoBoot وBarry Allen</h2>
+  <h3>NeoBoot</h3>
+  <p>NeoBoot بلجن مالتي بوت مشهور لأجهزة Enigma2 كتير، خصوصًا أجهزة Vu+ وغيرها من أجهزة OE-Alliance. فكرته إن الصورة الأساسية بتفضل على الفلاش، والصور الإضافية بتتركب على هارد أو فلاشة USB خارجية، وعدد الصور بيبقى حسب مساحة وحدة التخزين. دعمه بيختلف حسب الموديل والصورة الأساسية، وفيه نسخ وخصائص VIP، فركّبه بس لو جهازك مدعوم رسميًا، ومتجمعش بينه وبين مالتي بوت مدمج شغال على نفس الجهاز.</p>
+
+  <figure style="margin:16px 0;text-align:center">
+    <img loading="lazy" style="max-width:100%;height:auto;border-radius:14px" src="../assets/tutorials/multiboot/03.jpg" alt="واجهة بلجن NeoBoot وفيها قائمة الصور المركبة على الهارد واختيار الصورة اللي هتشتغل" loading="lazy">
+    <figcaption>NeoBoot: الصور الإضافية مركبة على وحدة تخزين خارجية، ومن القائمة بتختار الصورة اللي هتقلع بيها.</figcaption>
+  </figure>
+
+  <h3>Barry Allen</h3>
+  <p>Barry Allen هو الحل التاريخي المشهور في عالم Dreambox، ونسخه الحديثة موجهة لأجهزة DreamOS زي ONE وTWO وDM900 وDM920، وبيشتغل على كارت SD أو فلاشة USB: بيفك الصور ويقلع بيها ويعمل منها باك أب. كل جيل أجهزة له نسخته وطريقة تركيبه، فمتستخدمش نسخة قديمة على جهاز حديث ولا العكس، وامشِ على تعليمات النسخة المخصصة لموديلك بالظبط.</p>
+
+  <h2>قواعد الأمان قبل أي خطوة</h2>
+  <ul>
+    <li><strong>باك أب الأول:</strong> اعمل باك أب كامل لصورتك الشغالة وباك أب للإعدادات، وحطهم على وحدة تخزين تانية غير اللي هتشتغل عليها.</li>
+    <li><strong>متلمسش الـSlot الأساسي:</strong> صورتك المستقرة اللي بترجعلها متتركبش فوقها ومتتحذفش. كل التجارب على Slot فاضي أو Slot قديم مستغني عنه.</li>
+    <li><strong>صورة الموديل الصح:</strong> ركّب بس صورة مكتوب عليها موديل جهازك بالحرف. صورة موديل تاني ممكن متقلعش أو تعمل مشاكل في التيونر والتعريفات.</li>
+    <li><strong>كهربا ثابتة:</strong> متطفيش الجهاز ومتفصلش الفلاشة أثناء التفعيل أو التركيب أو الحذف، واختار وقت مفيهوش تسجيلات مجدولة قريبة.</li>
+    <li><strong>المساحة مشتركة:</strong> الـSlots بتشارك نفس الفلاش، فسيب مساحة فاضية دايمًا للصور والتحديثات والبلجنات، واحذف الـSlots اللي مبقتش محتاجها.</li>
+    <li><strong>متفرمتش بإيدك:</strong> متحاولش تفرمت بارتيشن نظام عشان تفضي Slot. الحذف بيتم من MultiBoot Manager بس.</li>
+    <li><strong>اعرف طريق الرجوع:</strong> قبل ما تقلع بصورة جديدة، اتأكد إنك عارف هترجع إزاي لصورتك الأساسية، سواء من MultiBoot Manager أو من قائمة الإقلاع المبكرة لو جهازك بيدعمها.</li>
+  </ul>
+
+  <h2>أسئلة سريعة</h2>
+  <h3>مش لاقي MultiBoot Manager، يبقى جهازي مش مدعوم؟</h3>
+  <p>مش بالضرورة. ممكن المالتي بوت لسه متفعلش، أو وضع الإعدادات مش Expert، أو الموديل فعلًا مش مدعوم. فعّل وضع الخبير ودور على Enable Chkroot MultiBoot في Standby / Restart، ولو الاختيار مش موجود أصلًا يبقى متفرضش بلجن مالتي بوت من بره على الجهاز.</p>
+  <h3>اخترت Slot فاضي والجهاز مقلعش، ليه؟</h3>
+  <p>لأن الـSlot الفاضي مفيهوش صورة أصلًا. ركّب صورة فيه الأول من Flash Online، وبعدين اختاره للإقلاع.</p>
+  <h3>الإعدادات والقنوات هتتنقل لوحدها للصورة الجديدة؟</h3>
+  <p>لأ، كل Slot مستقل بإعداداته. هتظبط التيونر والشبكة والقنوات في كل صورة، أو تسترجع باك أب إعدادات متوافق بعد ما تتأكد إن الصورة الجديدة شغالة نضيف.</p>
+</section>
+
+</div>
+<section class="tutorial-related"><h2>شروحات تانية هتفيدك</h2><ul class="tutorial-related-list"><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">💿</span><div><h3><a href="flash-image.html">إزاي تنزّل صورة على Vu+ وDreambox</a></h3><p>تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🛠️</span><div><h3><a href="raw-image-setup.html">إعدادات الصورة الخام من الصفر لحد الاحترافي</a></h3><p>من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">🔑</span><div><h3><a href="servers-audio.html">إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك</a></h3><p>إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.</p></div></li><li class="tutorial-related-card"><span class="tutorial-related-icon" aria-hidden="true">⌨️</span><div><h3><a href="telnet-guide.html">إزاي تتعامل مع تلنت Telnet</a></h3><p>الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.</p></div></li></ul></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>
