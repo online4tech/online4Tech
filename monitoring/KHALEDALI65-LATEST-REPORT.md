@@ -1,6 +1,6 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-21T08:54:28.247618+00:00
+- آخر فحص: 2026-12-21T13:17:01.652001+00:00
 - المستودعات العامة المفحوصة: 11
 - الملفات المطابقة في الإصدارات: 827
 - أخطاء الفحص: 0
@@ -450,7 +450,7 @@
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [enigma2-plugin-softcams-ultracam-oscam_11991-emu-r802_all.ipk](https://github.com/KhaledAli65/emu/releases/download/Emu/enigma2-plugin-softcams-ultracam-oscam_11991-emu-r802_all.ipk) | 985,442 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [enigma2-softcams-cccam.ipk](https://github.com/KhaledAli65/emu/releases/download/Emu/enigma2-softcams-cccam.ipk) | 1,412,832 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [IPtoSAT.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/IPtoSAT.tar.gz) | 12,662 bytes |
-| [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | 1,131,838 bytes |
+| [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | 1,131,668 bytes |
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [picon.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/picon.tar.gz) | 24,873,795 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [channels.zip](https://raw.githubusercontent.com/KhaledAli65/novaler/main/channels.zip) | 379,047 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [Cloud_More_Panel.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Cloud_More_Panel.tar.gz) | 13,022 bytes |
@@ -462,7 +462,7 @@
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [install.sh](https://raw.githubusercontent.com/KhaledAli65/novaler/main/install.sh) | 2,113 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [ipaudiopro.ipk](https://raw.githubusercontent.com/KhaledAli65/novaler/main/ipaudiopro.ipk) | 723,452 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [iptosat.json](https://raw.githubusercontent.com/KhaledAli65/novaler/main/iptosat.json) | 5,974 bytes |
-| [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [khaled_fullsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/khaled_fullsat.tar.gz) | 1,131,838 bytes |
+| [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [khaled_fullsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/khaled_fullsat.tar.gz) | 1,131,668 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [Khaled_inline_Backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Khaled_inline_Backup.tar.gz) | 11,810 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [KhaledUninstaller.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/KhaledUninstaller.tar.gz) | 11,702 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [metrix_poster.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/metrix_poster.tar.gz) | 394,837 bytes |
