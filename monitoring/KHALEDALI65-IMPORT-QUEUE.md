@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-20T08:11:40.768821+00:00
-- الملفات الجديدة بعد منع التكرار: 557
+- وقت الإنشاء: 2026-12-21T08:54:58.776981+00:00
+- الملفات الجديدة بعد منع التكرار: 560
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -13,14 +13,14 @@
 | manual_model_review | 199 |
 | manual_security_review_never_execute | 329 |
 | metadata_and_architecture_review_required | 3 |
-| model_matched_needs_archive_validation | 7 |
+| model_matched_needs_archive_validation | 10 |
 
 ## العناصر المرشحة
 
 | النوع | الحالة | الملف | الموديل | الحجم | المصدر |
 |---|---|---|---|---:|---|
 | backup | manual_model_review | [ajpanel_backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/ajpanel_backup.tar.gz) | غير محدد | 30,648 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 1,373 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 6,868 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | غير محدد | 2,097 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | غير محدد | 1,291 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | غير محدد | 1,718 bytes | KhaledAli65/Backup |
@@ -29,28 +29,31 @@
 | backup | manual_model_review | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | غير محدد | 1,430 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_vix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_vix.tar.gz) | غير محدد | 2,470 bytes | KhaledAli65/Backup |
 | backup | model_matched_needs_archive_validation | [01_hdsatelit-0.8.0-vuuno4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_hdsatelit-0.8.0-vuuno4kse-17122026.zip) | Vu+ Uno 4K SE | 336,387,598 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [01_openatv-8.0.1-vuduo4kse-20122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/01_openatv-8.0.1-vuduo4kse-20122026.zip) | Vu+ Duo 4K SE | 282,123,637 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [02_hdsatelit-0.8.0-vuduo4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/02_hdsatelit-0.8.0-vuduo4kse-17122026.zip) | Vu+ Duo 4K SE | 355,253,380 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_openvix-6.9.008-vuuno4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_openvix-6.9.008-vuuno4kse_14122026.zip) | Vu+ Uno 4K SE | 254,549,076 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_egami-11.0-r23-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_egami-11.0-r23-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 285,765,393 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [03_openvix-6.9.008-vuduo4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/03_openvix-6.9.008-vuduo4kse_14122026.zip) | Vu+ Duo 4K SE | 258,658,994 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [04_openbh-6.0.005-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_openbh-6.0.005-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 235,396,611 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [05_PurE2-7.6-vuuno4kse_03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE | 306,250,553 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [06_openatv-8.0.1-vuuno4kse-27112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_openatv-8.0.1-vuuno4kse-27112026.zip) | Vu+ Uno 4K SE | 316,083,865 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli_20122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip) | غير محدد | 406,599,265 bytes | KhaledAli65/books |
+| backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-21122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-21122026.zip) | Novaler 4K | 271,299,580 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
 | backup | manual_model_review | [00_openATV-8.0.1-dm520-internal.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/00_openATV-8.0.1-dm520-internal.zip) | غير محدد | 132,659,549 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [01_OpenPLI-GCC-16.2-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/01_OpenPLI-GCC-16.2-dm520-11122026.zip) | غير محدد | 262,140,113 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [02_TSimage-13.0-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/02_TSimage-13.0-dm520-11122026.zip) | غير محدد | 295,199,809 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [03_openATV-8.1-beta-dm520-10122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/03_openATV-8.1-beta-dm520-10122026.zip) | غير محدد | 237,341,791 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [IPtoSAT.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/IPtoSAT.tar.gz) | غير محدد | 12,662 bytes | KhaledAli65/emu |
-| backup | manual_model_review | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | غير محدد | 1,122,786 bytes | KhaledAli65/emu |
+| backup | manual_model_review | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | غير محدد | 1,131,838 bytes | KhaledAli65/emu |
 | backup | manual_model_review | [channels.zip](https://raw.githubusercontent.com/KhaledAli65/novaler/main/channels.zip) | غير محدد | 379,047 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [Cloud_More_Panel.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Cloud_More_Panel.tar.gz) | غير محدد | 13,022 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [epg.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/epg.tar.gz) | غير محدد | 69,522 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [EPGGrabber.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/EPGGrabber.tar.gz) | غير محدد | 167,795 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [fonts_metrix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/fonts_metrix.tar.gz) | غير محدد | 709,914 bytes | KhaledAli65/novaler |
-| backup | model_matched_needs_archive_validation | [hdsatelit-0.8.0-vuzero4k-17122026.zip](https://github.com/KhaledAli65/novaler/releases/download/Zero4k/hdsatelit-0.8.0-vuzero4k-17122026.zip) | Vu+ Zero 4K | 325,890,463 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [hosts.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/hosts.tar.gz) | غير محدد | 596,880 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [hotkey_backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/hotkey_backup.tar.gz) | غير محدد | 269 bytes | KhaledAli65/novaler |
-| backup | manual_model_review | [khaled_fullsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/khaled_fullsat.tar.gz) | غير محدد | 1,122,786 bytes | KhaledAli65/novaler |
+| backup | manual_model_review | [khaled_fullsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/khaled_fullsat.tar.gz) | غير محدد | 1,131,838 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [Khaled_inline_Backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Khaled_inline_Backup.tar.gz) | غير محدد | 11,810 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [KhaledUninstaller.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/KhaledUninstaller.tar.gz) | غير محدد | 11,702 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [metrix_poster.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/metrix_poster.tar.gz) | غير محدد | 394,837 bytes | KhaledAli65/novaler |
