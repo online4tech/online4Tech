@@ -5,7 +5,17 @@
 1005 3975 H 7499 = 29 FC 28 4D 68 35 DB 78 = Teams: New York Jets vs Arizona Cardinals (@ State Farm Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 (Provider ID: SES USA) = New York Jets × Arizona Cardinals = كرة قدم أمريكية NFL = 2026-12-21 00:59 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 59 42 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = الدوري الهولندي = 2026-12-21 00:56 = 
 130 11109 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) = 4:2:0 = Service_MENA_10 (Globecast) = Athinon × AEK Athens = غير مصنف = 2026-12-20 21:51 = 
+1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:48 = 
+130 12525 H 7200 = 20 12 AA DC BB 20 26 01 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = 🌟 إستريلا آمادورا × ماريتيمو = كرة قدم برتغالية = 2026-12-20 20:13 = 
+160 12655 H 9875 = 20 12 CC FE DB 14 93 82 = FFBL = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Bundesliga Women: RB Leipzig W × Hoffenheim W = الدوري الألماني = 2026-12-20 20:12 = 
+216 11594 H 5000 = FE ED 20 0B 12 20 26 58 = MCR 005 MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MCR 005 MAIN = Botola Pro: Renaissance Zemamra × Kawkab Marrakech = الدوري المغربي = 2026-12-20 20:10 = 
+216 11580 H 5000 = FE ED 20 0B 12 20 26 58 = MRC-002-MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MRC-002-MAIN = Botola Pro: Hassania Agadir × COD Meknes = الدوري المغربي = 2026-12-20 20:09 = 
+130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = USM Alger × CS Sfaxien = CAF African Confederation Cup = 2026-12-20 20:02 = 
+30 10978 H 7500 = DE F3 25 F6 AD 67 BC D0 = F511/CDF BRESSUIRE = Eutelsat 3B ( 3E ) = 4:2:0 = F511/CDF BRESSUIRE = Coupe de France: Bressuire × Genets = كرة قدم فرنسية = 2026-12-20 19:53 = 
+30 10988 H 7500 = DE F3 25 F6 AD 67 BC D0 = F-509/CDF ST-OMER BEIN = Eutelsat 3B ( 3E ) = 4:2:0 = F-509/CDF ST-OMER BEIN = Coupe de France: Saint-Omer × Besancon = كرة قدم فرنسية = 2026-12-20 19:51 = 
+130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Norway × Hungary = بطولة أوروبا لكرة اليد = 2026-12-20 19:48 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Aris × AEK Athens = الدوري اليوناني = 2026-12-20 19:09 = 
+1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-20 18:42 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
@@ -13,30 +23,20 @@
 260 12632 V 4201 = DE DF AF 6C C0 FE 03 C1 = Egypt Premier League - Round 11 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = إنبي × El Gaish = الدوري المصري الممتاز = 2026-12-16 19:39 = 
 130 11060 V 7199 = 48 58 C7 67 4B 27 65 D7 = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = RC Lens × US Reipertswiller = كرة قدم فرنسية = 2026-12-20 21:08 = 
 130 12611 V 7199 = AB BA 20 85 12 20 26 58 = Liga Una Seguros = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Sporting de Espinho × Sporting CP = Liga Una Seguros = 2026-12-20 20:28 = 
-1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:16 = 
 305 11601 H 3500 = D2 26 DF D7 BC CD FA 83 = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB =  = كرة قدم الشرق الأوسط = 2026-12-20 20:14 = 
 70 10965 H 7200 = F4 86 47 C1 65 23 F1 79 = SOS HD C+ TOP14 BORDEAUX = Eutelsat 7C ( 7E ) = 4:2:0 = SOS HD C+ TOP14 BORDEAUX = Top 14: Bordeaux Begles × Section Paloise = رجبي = 2026-12-20 20:11 = 
 282 12642 H 7200 = 19 12 FA 25 BE 11 05 D4 = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = D-436 Hoffenheim | rt1.tv = Scottish SWPL 1 - Week 14 = الدوري الألماني = 2026-12-20 19:47 = 
-216 11580 H 5000 = FE ED 20 0B 12 20 26 58 = MRC-002-MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MRC-002-MAIN = Botola Pro: Hassania Agadir × COD Meknes = الدوري المغربي = 2026-12-20 19:43 = 
-216 11594 H 5000 = FE ED 20 0B 12 20 26 58 = MCR 005 MAIN = Eutelsat 21B @ 21.6°East = 4:2:0 = MCR 005 MAIN = Botola Pro: Renaissance Zemamra × Kawkab Marrakech = الدوري المغربي = 2026-12-20 19:43 = 
 130 11185 V 7200 = A8 99 AB EC EE D4 DA 9C = Fi01_ACB = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB = ACB: Basket Zaragoza × ريال مدريد = كرة سلة = 2026-12-20 19:31 = 
 1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = USA NFL, Week 15, RedZone INSTANT HIGHLIGHTS = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-20 19:20 = 
 1005 3974 V 7500 = 27 4B 2D 9F 59 57 8F 3F = USA NFL, Week 15, Houston Texans vs Jacksonville Jaguars = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 = Houston Texans × Jacksonville Jaguars = كرة قدم أمريكية NFL = 2026-12-20 19:19 = 
 1005 3984 V 7500 = F7 C9 85 45 3B B4 29 18 = USA NFL, Week 15, Carolina Panthers vs Cincinnati Bengals = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 = Carolina Panthers × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-20 19:18 = 
 1005 3993 V 7500 = A7 D6 8A 07 BA BC 25 9B = USA NFL, Week 15, New York Giants vs Cleveland Browns = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 = New York Giants × Cleveland Browns = كرة قدم أمريكية NFL = 2026-12-20 19:17 = 
-130 12525 H 7200 = 20 12 AA DC BB 20 26 01 = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  = كرة قدم برتغالية = 2026-12-20 19:09 = 
 160 12537 H 7200 = B2 60 7E 90 F3 33 A8 CE = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 452 MAIN F1E9 =  = كرة طائرة = 2026-12-20 19:07 = 
-160 12655 H 9875 = 20 12 CC FE DB 14 93 82 = FFBL = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Bundesliga Women: RB Leipzig W × Hoffenheim W = الدوري الألماني = 2026-12-20 19:03 = 
-130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = CAF African Confederation Cup - Matchday 3 = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = USM Alger × CS Sfaxien = CAF African Confederation Cup = 2026-12-20 18:58 = 
 420 11659 V 7500 = 39 64 17 B4 55 4E 29 CC = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR1156 Main = Esenler Erokspor × Beşiktaş J.K. = كرة سلة = 2026-12-20 18:51 = 
-30 10988 H 7500 = DE F3 25 F6 AD 67 BC D0 = F-509/CDF ST-OMER BEIN = Eutelsat 3B ( 3E ) = 4:2:0 = F-509/CDF ST-OMER BEIN = Coupe de France: Saint-Omer × Besancon = كرة قدم فرنسية = 2026-12-20 18:49 = 
-30 10978 H 7500 = DE F3 25 F6 AD 67 BC D0 = F511/CDF BRESSUIRE = Eutelsat 3B ( 3E ) = 4:2:0 = F511/CDF BRESSUIRE = Coupe de France: Bressuire × Genets = كرة قدم فرنسية = 2026-12-20 18:48 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-20 18:44 = 
 3592 10982 V 7500 = 15 D3 12 FA 20 CC 41 2D = DAZN MULTI = Intelsat 10-02 / Thor 5/6/7 @ 0.8°West = 4:2:2 = DAZN MULTI = Union St.-Gilloise × Club Brugge = الدوري البلجيكي = 2026-12-20 18:40 = 
-130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Women's EHF EURO 2026 = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Norway × Hungary = بطولة أوروبا لكرة اليد = 2026-12-20 18:32 = 
 216 11651 H 6666 = CC DE 23 CD 18 99 EF A0 = 21.6E = ( 21.6E ) = 4:2:0 = F634/LENS/DIRTY MAIN =  = كرة قدم فرنسية = 2026-12-20 18:30 = 
 130 12544 H 7199 = 20 26 AB F1 CD 20 27 14 = AdmiralBet ABA League = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = KK Zadar × U-Banca Transilvania Cluj-Napoca = AdmiralBet ABA League = 2026-12-20 18:27 = 
-1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-20 18:17 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-20 17:53 = 
 130 11195 V 7500 = DE F3 25 F6 AD 67 BC D0 = French Cup (Coupe de France) - 9th Round (Round of 64) = HotBird 13F/13G ( 13E ) = 4:2:0 = F512 FLEURY main = Fleury 91 × Concarneau = French Cup (Coupe de France) = 2026-12-20 17:35 = 
 130 11087 V 7199 = DC 2C E9 F1 24 EE 29 3B = France - Coupe de France = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi15_GNVE = Riviera × موناكو = كرة قدم فرنسية = 2026-12-20 17:33 = 
@@ -85,6 +85,9 @@
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = UCI Cyclo-cross World Cup Koksijde = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  = كأس العالم = 2026-12-20 11:58 = 
 305 10969 H 7500 = 91 E8 62 DB 1F 72 4C DD = TUR-119 Main = Arabsat ( 30.5E ) = 4:2:2 = TUR-119 Main = Super Lig: Tofas × Cayirova = الدوري التركي = 2026-12-20 11:55 = 
 70 11120 V 5000 = 0C 43 25 74 07 CC 91 64 = 7E = Eutelsat 7C ( 7E ) = HD = RAI ITA 887 A | RAI Radio Televisione Italiana =  = مناسبات دينية = 2026-12-20 11:44 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 11:20 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 11:20 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 11:20 = 
+30 10970 H 7500 = 51 3B 68 F4 8C 30 5E 1A = جام کنفدراسیون آفریقا = Eutelsat 3B ( 3E ) =  = Service-1 = 🌟الاهلی مصر × راجا کازابلانکا مغرب = جام کنفدراسیون آفریقا = 2026-12-20 20:04 = 
+260 11130 V 8800 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
+260 11139 V 4400 = 33 93 72 38 24 73 69 00 = سوپر کاپ قطر/امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = 🌟الجزیره امارات × الغرافه قطر = غير مصنف = 2026-12-20 18:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-21 11:25 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-21 11:25 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-21 11:25 = 
