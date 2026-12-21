@@ -3212,6 +3212,14 @@
     "type": "Plugin"
   },
   {
+    "title": "ثالثًا: إضافة اشتراك IPTV / Xtream في بلجن",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "سكريبتات وأدوات Enigma2",
     "description": "دليل سكريبتات وأدوات Enigma2 على Online4Tech مع البحث والتصنيف وروابط المصدر.",
     "url": "https://online4tech.github.io/online4Tech/plugins/scripts-tools.html",
@@ -3362,6 +3370,22 @@
     "category": "إضافات",
     "brand": "Online4Tech",
     "type": "Plugin"
+  },
+  {
+    "title": "نسخ ولصق أمر تثبيت بلجن وقراءة النتيجة",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٩- الفيد والبلجنات الأساسية",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
   },
   {
     "title": "← الرجوع لمركز البلجنز",
@@ -4180,6 +4204,14 @@
     "type": "Tutorial"
   },
   {
+    "title": "1) مكان ملفات الإعدادات",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "1. قبل نقل أو تثبيت ملف القنوات",
     "description": "إرشادات عامة لملفات القنوات والباك أب وإعدادات أجهزة Enigma2 وVu+.",
     "url": "https://online4tech.github.io/online4Tech/guides/index.html#channels",
@@ -4193,6 +4225,14 @@
     "url": "https://online4tech.github.io/online4Tech/tutorials/channel-list.html",
     "category": "شروحات",
     "brand": "Enigma2",
+    "type": "Tutorial"
+  },
+  {
+    "title": "2) تفعيل الكامد — GP4 مقابل OpenATV",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
     "type": "Tutorial"
   },
   {
@@ -4217,6 +4257,14 @@
     "url": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
     "category": "شروحات",
     "brand": "Enigma2",
+    "type": "Tutorial"
+  },
+  {
+    "title": "3) التأكد من واجهة الويب (Web Interface)",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
     "type": "Tutorial"
   },
   {
@@ -4260,6 +4308,22 @@
     "type": "Tutorial"
   },
   {
+    "title": "Anis FM",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "Barry Allen",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "EPG Pro v3.0.0 — دليل برامج ذكي",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
@@ -4276,9 +4340,49 @@
     "type": "Tutorial"
   },
   {
+    "title": "NeoBoot",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "TiviEPG v1.0.6 — ربط دليل البرامج بضغطة واحدة",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "UltraAudio",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أخطاء شائعة بتضيّع وقت",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أخطاء شائعة وحلولها",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أسئلة سريعة",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4292,9 +4396,321 @@
     "type": "Tutorial"
   },
   {
+    "title": "أوامر أساسية آمنة تبدأ بيها",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أولًا: Dreambox ONE / TWO — التفليش من المتصفح (Recovery)",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أولًا: إيه الفرق بين السيرفر والاشتراك والصوتيات؟",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أولًا: تعرف IP الرسيفر منين؟",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "أولًا: تفعيل المالتي بوت",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تتعامل مع تلنت Telnet | Online4Tech",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تركّب مالتي بوت Multiboot | Online4Tech",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك | Online4Tech",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تضيف سيرفراتك وصوتياتك واشتراكاتك على Enigma2؟",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Enigma2",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة (تفليش صورة Enigma2) على Vu+ وDreambox",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إزاي تنزّل صورة على Vu+ وDreambox | Online4Tech",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
     "title": "إزاي تنفّذ أمر تثبيت أو صيانة؟",
     "description": "الاتصال بالرسيفر من الموبايل باستخدام SSH أو Telnet بأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-mobile.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعادة تشغيل واجهة Enigma2 بس (من غير ريستارت كامل)",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Enigma2",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "إعدادات الصورة الخام من الصفر لحد الاحترافي | Online4Tech",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "اخترت Slot فاضي والجهاز مقلعش، ليه؟",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4316,9 +4732,41 @@
     "type": "Tutorial"
   },
   {
+    "title": "الإعدادات والقنوات هتتنقل لوحدها للصورة الجديدة؟",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الاتصال من الكمبيوتر ببرنامج PuTTY",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الاتصال من الموبايل",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "الاسكين",
     "description": "فهرس شروحات Online4Tech لأجهزة Enigma2: ملفات القنوات، تركيب الباك أب، إعدادات الدايسك، AJPanel والتحكم من الموبايل.",
     "url": "https://online4tech.github.io/online4Tech/tutorials.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "البدائل باختصار: NeoBoot وBarry Allen",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4391,6 +4839,14 @@
     "title": "الخطوة 4: نفّذ أمر بسيط وآمن للتأكد من الاتصال",
     "description": "الاتصال بالرسيفر من الموبايل باستخدام SSH أو Telnet بأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-mobile.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الخطوة صفر: باك أب للإعدادات (للصور المفتوحة زي OpenATV)",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4484,6 +4940,46 @@
     "type": "Tutorial"
   },
   {
+    "title": "الفرق السريع: OpenATV ولا DreamOS/GP4؟",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "المالتي بوت المدمج في OpenATV بطريقة chkroot",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "باسورد الجهاز: خطوة ما تتأجلش",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "بعد التفليش: أول إقلاع ومعالج الإعداد",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "تثبيت الـ IP: الطريقة الصح",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "تثبيت قائمة القنوات تلقائياً",
     "description": "تنزيل ملف القنوات واستعادته على أجهزة Enigma2 مع إرشادات الأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/channel-list.html",
@@ -4492,9 +4988,81 @@
     "type": "Tutorial"
   },
   {
+    "title": "تحذير خاص: Dreambox ONE وTWO",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Dreambox",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثالثًا: Flash Online من داخل OpenATV (من غير فلاشة)",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثالثًا: التبديل بين الصور وحذف Slot",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثانيًا: Vu+ — التفليش من فلاشة USB",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Vu+",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثانيًا: إضافة بياناتك الخاصة للكامد (NCam / OSCam / CCcam)",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثانيًا: الباسورد — الفرق بين الصور المفتوحة وDreamOS",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ثانيًا: تركيب صورة تانية من Flash Online",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "حل أشهر مشاكل الاتصال",
     "description": "الاتصال بالرسيفر من الموبايل باستخدام SSH أو Telnet بأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-mobile.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "خامسًا: تحذيرات خصوصية — اقراها قبل ما تبعت أي سكرين شوت",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "رابعًا: الصوتيات — UltraAudio وAnis FM بتوكنك الشخصي",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4636,9 +5204,113 @@
     "type": "Tutorial"
   },
   {
+    "title": "شروحات تانية هتفيدك",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "شروحات تانية هتفيدك",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "شروحات تانية هتفيدك",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "شروحات تانية هتفيدك",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "شروحات تانية هتفيدك",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ضبط مزامنة الصوت (Audio Delay)",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قائمة اختيار الصورة عند الإقلاع",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قائمة المراجعة الاحترافية",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قبل ما تبدأ",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "قبل ما تبدأ — قائمة مراجعة سريعة",
     "description": "خطوات تركيب الباك أب الصحيح والفرق بين صورة النظام ونسخة الإعدادات.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/backup-install.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قبل ما تبدأ: 3 تحذيرات مهمة",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قبل ما تبدأ: هتحتاج حاجتين",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قواعد أمان متتنازلش عنها",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "قواعد الأمان قبل أي خطوة",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
@@ -4676,11 +5348,35 @@
     "type": "Tutorial"
   },
   {
+    "title": "مش لاقي MultiBoot Manager، يبقى جهازي مش مدعوم؟",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "مشاكل شائعة وحلها بسرعة",
+    "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "مكتبة الشروحات",
     "description": "مركز إضافات Enigma2 من Online4Tech. ابحث وصفّي وقارن الإضافات واعرف التوافق والتنزيلات من مكان واحد.",
     "url": "https://online4tech.github.io/online4Tech/tutorials.html",
     "category": "شروحات",
     "brand": "Enigma2",
+    "type": "Tutorial"
+  },
+  {
+    "title": "ملخص سريع",
+    "description": "تفليش صورة Enigma2 خطوة بخطوة: Dreambox من Recovery، وVu+ من USB، وFlash Online من داخل OpenATV.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/flash-image.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
     "type": "Tutorial"
   },
   {
@@ -4727,6 +5423,102 @@
     "title": "ملف القنوات | Online4Tech",
     "description": "تنزيل ملف القنوات واستعادته على أجهزة Enigma2 مع إرشادات الأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/channel-list.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "يعني إيه تلنت Telnet؟",
+    "description": "الاتصال بالرسيفر من الكمبيوتر والموبايل، أوامر آمنة، تثبيت بلجن، وحل الأخطاء الشائعة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/telnet-guide.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "يعني إيه مالتي بوت Multiboot؟",
+    "description": "تشغيل أكتر من صورة على نفس الجهاز والتبديل بينهم بأمان، OpenATV المدمج وبدائله.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "١- اللغة والفيديو: أول شاشتين",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "١٠- السكين: الشكل في الآخر",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "١١- الباك أب: آخر خطوة وأهم تأمين",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٢- الشبكة وIP ثابت والباسورد",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٣- التوقيت والمنطقة الزمنية",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٤- الموالف والدايسك: أهم خطوة في الشرح كله",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٥- القنوات: ملف جاهز ولا بحث؟",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٦- تفعيل تعدد البوكيهات",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٧- الصوت والترجمة",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "٨- البيكونات (شعارات القنوات)",
+    "description": "من أول إقلاع لحد جهاز متظبط: شبكة وموالف وقنوات وبيكونات وبلجنات وباك أب.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/raw-image-setup.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
