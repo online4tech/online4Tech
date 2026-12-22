@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:17:38Z",
+  "generatedAt": "2026-12-22T08:56:07Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3480,6 +3480,16 @@
       "digest": "sha256:04e8f85e84d5572876cbd5a79c91a13daf7a3b1b11d4d2bd36c5d59630a6045c",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/04e8f85e84d5-Channels-PLUGIN-AudioPulse.sh",
       "mirroredAt": "2026-12-15T21:42:14Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TiviEpg.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PLUGIN-TiviEpg.sh",
+      "size": 105,
+      "digest": "sha256:7be426dc1219578c4684fab7ebd74d566ad93cac2f394c92c09cc79c4681473a",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/7be426dc1219-Channels-PLUGIN-TiviEpg.sh",
+      "mirroredAt": "2026-12-22T08:56:06Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
