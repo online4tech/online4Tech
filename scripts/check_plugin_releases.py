@@ -37,6 +37,13 @@ def api(path):
     except HTTPError as exc:
         if exc.code == 404:
             return None
+        if exc.code == 403:
+            try:
+                body = exc.read().decode("utf-8", "ignore")
+            except Exception:
+                body = ""
+            if "Repository access blocked" in body:
+                return {"_repositoryAccessBlocked": True}
         raise ReleaseCheckError(f"GitHub API returned HTTP {exc.code} for {path}") from exc
     except (URLError, TimeoutError, json.JSONDecodeError) as exc:
         raise ReleaseCheckError(f"GitHub API request failed for {path}: {exc}") from exc
@@ -118,6 +125,9 @@ def main():
                 continue
         release = seen_repositories[slug]
         checked += 1
+        if isinstance(release, dict) and release.get("_repositoryAccessBlocked"):
+            skipped.append({"id": plugin.get("id", ""), "name": plugin.get("name", ""), "repository": slug, "reason": "Repository access blocked by GitHub (HTTP 403); existing catalog entry preserved"})
+            continue
         if not release:
             skipped.append({"id": plugin.get("id", ""), "name": plugin.get("name", ""), "repository": slug, "reason": "No published stable GitHub Release"})
             continue
