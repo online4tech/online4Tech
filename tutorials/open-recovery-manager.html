@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<link rel="icon" type="image/svg+xml" href="/online4Tech/assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/online4Tech/assets/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/online4Tech/assets/icons/apple-touch-icon.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1728"><meta name="robots" content="index,follow">
+<title>Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش | Online4Tech</title>
+<meta name="description" content="ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.">
+<link rel="canonical" href="https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ar_EG"><meta property="og:site_name" content="Online4Tech">
+<meta property="og:title" content="Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش | Online4Tech"><meta property="og:description" content="ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.">
+<meta property="og:url" content="https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html">
+<meta property="og:image" content="https://online4tech.github.io/online4Tech/assets/tutorials/open-recovery-manager/01.svg">
+<link rel="stylesheet" href="../assets/site-header.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/tutorials.css?v=5">
+<script defer src="../assets/site-header.js?v=6"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش","description":"ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.","inLanguage":"ar","url":"https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html","author":{"@type":"Organization","name":"Online4Tech"},"publisher":{"@type":"Organization","name":"Online4Tech"},"articleSection":"الصور والتفليش"}</script>
+</head>
+<body>
+<header></header>
+<main class="tutorial-article-wrap" id="main-content">
+<nav class="tutorial-breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span class="crumb-separator" aria-hidden="true">/</span><a href="../tutorials.html">مركز الشروحات</a><span class="crumb-separator" aria-hidden="true">/</span><span aria-current="page">Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش</span></nav>
+<article>
+<header class="tutorial-article-hero">
+<span class="tutorial-article-icon" aria-hidden="true">🛟</span>
+<span class="tutorial-article-kicker">الصور والتفليش</span>
+<h1>Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش</h1><p>ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.</p>
+<div class="tutorial-cover"><img src="../assets/tutorials/open-recovery-manager/01.svg" alt="Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش"></div>
+<section dir="rtl" lang="ar"><h2>Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش</h2><p>ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.</p><div class="tutorial-cover"><img src="../assets/tutorials/open-recovery-manager/01.svg" alt="Open Recovery Manager في OpenATV" loading="lazy"></div><p><span class="tutorial-card-category">Online4Tech · الشروحات</span></p><h2>الخطوات</h2><ol><li>لو الجهاز وقف بعد تحديث/سكين/بلجن، ORM بيظهر لوحده عند فشل الإقلاع — أو افتحه من قائمة Support/Extensions في الصور الداعمة</li><li>جرّب Restart Enigma2 الأول لو المشكلة عابرة (بيعيد لوحده بعد 15 ثانية)</li><li>لو بلجن متعلّم عليه كمسبب، عطّله مؤقتًا من Disable plugins وجرّب الإقلاع</li><li>اقرا Crash Log من ORM أو ابعت Crash Report</li><li>حدّث السوفت وير من ORM لو فيه إصلاح متاح</li><li>اعمل باك اب للصورة على USB/هارد قبل أي خطوة كبيرة</li><li>آخر حل: فلّش صورة أونلاين/محلي أو بدّل Multiboot Slot لصورة شغالة</li><li>لو البوتلودر أو الكرنل تالف، ORM مش هيظهر — هتحتاج Recovery من USB</li></ol><p>الشرح الأصلي على قناة تيليجرام: <a href="https://t.me/Online4tech/407" target="_blank" rel="noopener noreferrer">Online4Tech على تيليجرام</a></p></section>
+<div class="tutorial-share" aria-label="مشاركة الشرح"><button type="button" id="share-tutorial">مشاركة الشرح</button><button type="button" id="copy-tutorial-link">نسخ رابط الشرح</button><a href="../tutorials.html">العودة لفهرس الشروحات</a></div>
+</article>
+</main>
+<footer><div class="wrap foot-inner"><span>© Online4Tech — التقنية أسهل</span><span>دليل الشروحات لأجهزة Enigma2</span></div></footer>
+<script>(function(){var b=document.getElementById("share-tutorial"),c=document.getElementById("copy-tutorial-link");function cp(x){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){x.textContent="تم نسخ الرابط ✓"});else window.prompt("انسخ رابط الشرح:",location.href)}b.addEventListener("click",function(){if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(function(){});else cp(b)});c.addEventListener("click",function(){cp(c)})})();</script>
+</body>
+</html>

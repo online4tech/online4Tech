@@ -3,6 +3,14 @@
  "updatedAt": "2026-12-21",
  "tutorials": [
   {
+   "slug": "open-recovery-manager",
+   "category": "الصور والتفليش",
+   "icon": "🛟",
+   "description": "ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.",
+   "title": "Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش",
+   "contentHtml": "<section dir=\"rtl\" lang=\"ar\"><h2>Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش</h2><p>ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.</p><div class=\"tutorial-cover\"><img src=\"../assets/tutorials/open-recovery-manager/01.svg\" alt=\"Open Recovery Manager في OpenATV\" loading=\"lazy\"></div><p><span class=\"tutorial-card-category\">Online4Tech · الشروحات</span></p><h2>الخطوات</h2><ol><li>لو الجهاز وقف بعد تحديث/سكين/بلجن، ORM بيظهر لوحده عند فشل الإقلاع — أو افتحه من قائمة Support/Extensions في الصور الداعمة</li><li>جرّب Restart Enigma2 الأول لو المشكلة عابرة (بيعيد لوحده بعد 15 ثانية)</li><li>لو بلجن متعلّم عليه كمسبب، عطّله مؤقتًا من Disable plugins وجرّب الإقلاع</li><li>اقرا Crash Log من ORM أو ابعت Crash Report</li><li>حدّث السوفت وير من ORM لو فيه إصلاح متاح</li><li>اعمل باك اب للصورة على USB/هارد قبل أي خطوة كبيرة</li><li>آخر حل: فلّش صورة أونلاين/محلي أو بدّل Multiboot Slot لصورة شغالة</li><li>لو البوتلودر أو الكرنل تالف، ORM مش هيظهر — هتحتاج Recovery من USB</li></ol><p>الشرح الأصلي على قناة تيليجرام: <a href=\"https://t.me/Online4tech/407\" target=\"_blank\" rel=\"noopener noreferrer\">Online4Tech على تيليجرام</a></p></section>"
+  },
+  {
    "slug": "ultraaudio-add-audios",
    "category": "السيرفرات والصوتيات",
    "icon": "🎧",
