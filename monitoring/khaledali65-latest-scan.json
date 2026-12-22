@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T13:17:01.652001+00:00",
+  "generated_at": "2026-12-22T08:55:04.507988+00:00",
   "owner": "KhaledAli65",
   "repositories_scanned": 11,
-  "matching_release_assets": 827,
+  "matching_release_assets": 828,
   "assets": [
     {
       "repository": "KhaledAli65/Backup",
@@ -1856,9 +1856,21 @@
       "release": "Vuuno4kse",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
       "published_at": "2026-03-26T11:11:35Z",
-      "asset": "01_hdsatelit-0.8.0-vuuno4kse-17122026.zip",
+      "asset": "01_openatv-8.0.1-vuuno4kse-21122026.zip",
+      "size": 285689767,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_openatv-8.0.1-vuuno4kse-21122026.zip",
+      "content_type": "application/octet-stream",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "repository_url": "https://github.com/KhaledAli65/books",
+      "release": "Vuuno4kse",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
+      "published_at": "2026-03-26T11:11:35Z",
+      "asset": "02_hdsatelit-0.8.0-vuuno4kse-17122026.zip",
       "size": 336387598,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_hdsatelit-0.8.0-vuuno4kse-17122026.zip",
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_hdsatelit-0.8.0-vuuno4kse-17122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1868,9 +1880,9 @@
       "release": "Vuuno4kse",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
       "published_at": "2026-03-26T11:11:35Z",
-      "asset": "02_openvix-6.9.008-vuuno4kse_14122026.zip",
+      "asset": "03_openvix-6.9.008-vuuno4kse_14122026.zip",
       "size": 254549076,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_openvix-6.9.008-vuuno4kse_14122026.zip",
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_openvix-6.9.008-vuuno4kse_14122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1880,9 +1892,9 @@
       "release": "Vuuno4kse",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
       "published_at": "2026-03-26T11:11:35Z",
-      "asset": "03_egami-11.0-r23-vuuno4kse-03122026.zip",
+      "asset": "04_egami-11.0-r23-vuuno4kse-03122026.zip",
       "size": 285765393,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_egami-11.0-r23-vuuno4kse-03122026.zip",
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_egami-11.0-r23-vuuno4kse-03122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1892,9 +1904,9 @@
       "release": "Vuuno4kse",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
       "published_at": "2026-03-26T11:11:35Z",
-      "asset": "04_openbh-6.0.005-vuuno4kse-03122026.zip",
+      "asset": "05_openbh-6.0.005-vuuno4kse-03122026.zip",
       "size": 235396611,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_openbh-6.0.005-vuuno4kse-03122026.zip",
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_openbh-6.0.005-vuuno4kse-03122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -1904,21 +1916,9 @@
       "release": "Vuuno4kse",
       "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
       "published_at": "2026-03-26T11:11:35Z",
-      "asset": "05_PurE2-7.6-vuuno4kse_03122026.zip",
+      "asset": "06_PurE2-7.6-vuuno4kse_03122026.zip",
       "size": 306250553,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_PurE2-7.6-vuuno4kse_03122026.zip",
-      "content_type": "application/octet-stream",
-      "source_type": "release_asset"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "repository_url": "https://github.com/KhaledAli65/books",
-      "release": "Vuuno4kse",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Vuuno4kse",
-      "published_at": "2026-03-26T11:11:35Z",
-      "asset": "06_openatv-8.0.1-vuuno4kse-27112026.zip",
-      "size": 316083865,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_openatv-8.0.1-vuuno4kse-27112026.zip",
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_PurE2-7.6-vuuno4kse_03122026.zip",
       "content_type": "application/octet-stream",
       "source_type": "release_asset"
     },
@@ -3684,6 +3684,18 @@
       "asset": "PLUGIN-TimeShiftDelay.sh",
       "size": 73,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TimeShiftDelay.sh",
+      "content_type": "text/x-sh",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "repository_url": "https://github.com/KhaledAli65/Channels",
+      "release": "Pluginscript",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
+      "published_at": "2026-09-18T03:17:50Z",
+      "asset": "PLUGIN-TiviEpg.sh",
+      "size": 105,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-TiviEpg.sh",
       "content_type": "text/x-sh",
       "source_type": "release_asset"
     },
