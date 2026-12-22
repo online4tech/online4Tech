@@ -640,6 +640,15 @@
     "type": "Plugin"
   },
   {
+    "title": "3rdparty-plugins-python3",
+    "description": "a collection of closed sourced e2 plugins",
+    "url": "https://online4tech.github.io/online4Tech/plugins/3rdparty-plugins-python3.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin",
+    "status": "Source"
+  },
+  {
     "title": "3️⃣ جرّب أمر بسيط للتأكد من الاتصال",
     "description": "شرح استخدام تطبيق Mobile Telnet للاتصال بأجهزة Enigma2 من الموبايل وتنفيذ أوامر الصيانة الأساسية بأمان.",
     "url": "https://online4tech.github.io/online4Tech/plugins/mobile-telnet.html",
