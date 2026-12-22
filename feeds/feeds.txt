@@ -1,7 +1,7 @@
 130 11067 H 7200 = CE F5 FA BD F2 99 4B D6 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-22 12:03 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-22 12:01 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-22 17:59 = 
-260 11485 V 5000 = 22 2A AC F8 D4 42 22 38 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Badr 4/5/6/7 ( 26E ) =  = SNG2 =  = غير مصنف = 2026-12-22 17:59 = 
+260 11485 V 5000 = 22 2A AC F8 D4 42 22 38 = 26.0E = Badr 4/5/6/7 ( 26E ) =  = SNG2 =  = أخبار/يوروفيجن = 2026-12-22 17:59 = 
 260 12628 V 3600 = FE ED AD 98 DC 0A 01 E7 = Fréq: 12628 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  = الدوري الإنجليزي الممتاز = 2026-12-22 17:17 = 
 215 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4.2.0 = SAU045A =  = دوري روشن السعودي = 2026-12-22 15:10 = 
 420 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E 363 M = 🌟قونیه اسپور × عمرانیه اسپور = غير مصنف = 2026-12-22 14:39 = 
@@ -29,6 +29,6 @@
 160 11176 H 9874 = 55 6C 51 12 2D 13 94 D4 = Audi FIS Ski World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 B5K12 DIRTY MAIN =  = كأس العالم = 2026-12-21 19:16 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-21 19:04 = 
 130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax [ 15:45pm UK Time kick-off ] = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = GO Ahead Eagles × Ajax [ 15:45pm UK Time kick-off ] = الدوري الهولندي = 2026-12-21 17:37 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 17:15 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 17:15 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 17:15 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 17:20 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 17:20 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 17:20 = 
