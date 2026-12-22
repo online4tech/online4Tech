@@ -8420,12 +8420,12 @@
     "type": "Tools"
   },
   {
-    "title": "Lumen Skin v1.1 — سكين داكن أنيق",
+    "title": "Lumen v1.3 — OpenATV 8.1",
     "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
-    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
+    "url": "https://online4tech.github.io/online4Tech/skins.html",
     "category": "ملفات",
     "brand": "Online4Tech",
-    "type": "Tools"
+    "type": "Page"
   },
   {
     "title": "Maxy-FHD — OpenATV",
@@ -8471,14 +8471,6 @@
     "title": "MohammedSkin FHD v2.1.145 — سكين سينمائي",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
-    "category": "ملفات",
-    "brand": "Online4Tech",
-    "type": "Tools"
-  },
-  {
-    "title": "MohammedSkin FHD v2.1.145 — سكين سينمائي",
-    "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
-    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
     "category": "ملفات",
     "brand": "Online4Tech",
     "type": "Tools"
@@ -9018,14 +9010,6 @@
     "category": "ملفات",
     "brand": "Vu+",
     "type": "Backups"
-  },
-  {
-    "title": "🆕 أحدث السكينات",
-    "description": "مكتبة سكينات Enigma2 من Online4Tech — روابط السكينات ومصادرها الأصلية.",
-    "url": "https://online4tech.github.io/online4Tech/skins.html#latest-skins",
-    "category": "ملفات",
-    "brand": "Online4Tech",
-    "type": "Tools"
   },
   {
     "title": "🎨 مكتبة سكينات Enigma2",
