@@ -12,7 +12,6 @@
 160 12655 H 9875 = 21 12 AB DE FE 07 12 17 = FFBL Wolfsburg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Wolfsburg = Bundesliga Women: Wolfsburg W × Union Berlin W = الدوري الألماني = 2026-12-21 18:51 = 
 1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Deportivo Alavés × إلتشي = كرة قدم إسبانية = 2026-12-21 17:00 = 
 420 10977 V 7500 = 94 56 DA C4 9B 82 6D 8A = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Pendikspor = كرة قدم تركية = 2026-12-21 16:49 = 
-420 10958 V 7500 = 50 16 3E A4 C2 22 C2 A6 = TUR-143B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-143B = 1. Lig: Manisa FK × Sariyer = كرة قدم تركية = 2026-12-21 16:46 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
@@ -29,6 +28,6 @@
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-21 19:04 = 
 130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax [ 15:45pm UK Time kick-off ] = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = GO Ahead Eagles × Ajax [ 15:45pm UK Time kick-off ] = الدوري الهولندي = 2026-12-21 17:37 = 
 130 11189 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = SAU-032 MAIN (Alamiya) =  = غير مصنف = 2026-12-21 17:02 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 16:50 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 16:50 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 16:50 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 16:55 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 16:55 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 16:55 = 
