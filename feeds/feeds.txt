@@ -1,10 +1,9 @@
 130 11109 H 7200 = 22 22 F4 38 F5 20 26 3B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = BCL NANTERRE = Nanterre × Trabzonspor = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 19:02 = 
-130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-22 12:01 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-22 22:32 = 
 216 11651 H 6666 = BD AF 69 D5 69 CE FA 31 = 21.6E = ( 21.6E ) = 4:2:0 = F-509/LNH NANTES =  = كرة يد = 2026-12-22 21:56 = 
 160 12627 V 7200 = 13 57 AB 15 CD 24 68 59 = 16E = Eutelsat 16D ( 16E ) =  = Live Broadcasting Line 1 =  = Tipsport League = 2026-12-22 21:44 = 
 160 12629 H 7200 = 22 12 20 54 26 BA FA DA = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA633_A =  = كرة سلة = 2026-12-22 21:33 = 
 160 12511 V 7200 = 22 12 20 54 26 BA FA DA = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = EUROBASKET TR - C =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 21:14 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-22 21:02 = 
 160 12594 H 7200 = D4 D5 F1 9A F2 A5 A7 3E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = YLE = Vilpas × Falco KC = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 20:37 = 
 160 12647 H 7200 = 22 15 FC 33 EA 20 26 30 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA671 A =  = كرة سلة = 2026-12-22 20:34 = 
 70 11093 V 7200 = 60 24 33 B7 28 62 38 C2 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Slask Wroclaw × NINERS Chemnitz = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 20:25 = 
@@ -23,6 +22,7 @@
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = USA NFL, Week 15, Kansas City Chiefs vs New England Patriots = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Kansas City Chiefs × New England Patriots = كرة قدم أمريكية NFL = 2026-12-22 00:57 = 
 160 11188 H 9874 = 4C 7A B3 79 01 45 3C 82 = Audi FIS Ski World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 B5M12 CLEAN =  = كأس العالم = 2026-12-21 19:57 = 
 160 12655 H 9875 = 21 12 AB DE FE 07 12 17 = FFBL Wolfsburg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Wolfsburg = Bundesliga Women: Wolfsburg W × Union Berlin W = الدوري الألماني = 2026-12-21 18:51 = 
+130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-21 18:14 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
@@ -40,14 +40,15 @@
 420 11654 V 7500 = 13 45 95 ED 22 AC EE BC = Super Saiyan said: = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Qualification: Basaksehir × Bursaspor = كرة قدم تركية = 2026-12-22 19:07 = 
 305 11578 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = Arabsat ( 30.5E ) = 4:2:0 = SAU-012A = Al-Zulfi FC × Al-Okhdood FC = دوري الدرجة الأولى السعودي = 2026-12-22 18:55 = 
 130 11088 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC2 (RTBF) =  = غير مصنف = 2026-12-22 18:50 = 
-130 12706 H 7198 = 4E 5B 29 D2 6D D1 9A D8 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  = EuroCup Basketball = 2026-12-22 18:26 = 
+130 12687 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 18:32 = 
 130 11061 V 9875 = 74 89 FB F8 41 E1 5B 7D = ITA 560 COURCHEVEL DIRTY FE = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 COURCHEVEL DIRTY FE = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-22 18:14 = 
 216 11689 H 7200 = NO KEY = Tunisian Ligue Professionnelle 1 = ( 21.6E ) = 4:2:0 = TUN 009 MAIN = Espérance Sportive de Tunis × ES Zarzis = غير مصنف = 2026-12-22 16:30 = 
 19 11578 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = BulgariaSat 1 ( 1.9E ) = hd | 4.2.0 = SAU-012A =  = دوري روشن السعودي = 2026-12-22 15:10 = 
 20 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = 42e = ( 2E ) = 4:2:2 = E 363 M =  = كرة قدم تركية = 2026-12-22 13:09 = 
-130 11067 H 7200 = CE F5 FA BD F2 99 4B D6 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-22 12:03 = 
+130 11067 H 7200 = CE F5 FA BD F2 99 4B D6 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita315 = Virtus Bologna × ريال مدريد = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 12:03 = 
 60 11595 H 5000 = FE ED 21 0C 12 20 26 58 = Championnat de basket-ball Morocco = ( 6E ) =  =  =  = Division excellence = 2026-12-21 21:51 = 
+100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 21:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 21:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 21:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 21:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 21:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 21:36 = 
