@@ -5,7 +5,6 @@
 1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Deportivo Alavés × إلتشي = كرة قدم إسبانية = 2026-12-21 17:00 = 
 420 10977 V 7500 = 94 56 DA C4 9B 82 6D 8A = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Pendikspor = كرة قدم تركية = 2026-12-21 16:49 = 
 420 10958 V 7500 = 50 16 3E A4 C2 22 C2 A6 = TUR-143B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-143B = 1. Lig: Manisa FK × Sariyer = كرة قدم تركية = 2026-12-21 16:46 = 
-1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Real Club Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:48 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
@@ -24,6 +23,6 @@
 216 10998 H 7200 = DD 34 7D 8E 20 FD C2 DF = 21.6E = ( 21.6E ) =  =  =  = دوري الدرجة الأولى السعودي = 2026-12-21 13:49 = 
 216 10989 H 7200 = DD 34 7D 8E 20 11 11 42 = 21.6E = ( 21.6E ) =  =  =  = دوري الدرجة الأولى السعودي = 2026-12-21 13:45 = 
 130 11068 H 7200 = 72 4C 9D 5B B4 35 60 49 = فید.تست📊 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-21 17:46 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 07:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 07:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 07:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 07:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 07:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 07:05 = 
