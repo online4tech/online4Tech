@@ -1,10 +1,10 @@
 160 11188 H 9874 = 4C 7A B3 79 01 45 3C 82 = Audi FIS Ski World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 B5M12 CLEAN =  = كأس العالم = 2026-12-21 20:47 = 
-1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = ديبورتيفو ألافيس × إلتشي = الدوري الإسباني = 2026-12-21 17:01 = 
+1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Deportivo Alavés × إلتشي = كرة قدم إسبانية = 2026-12-21 17:01 = 
 60 11595 H 5000 = FE ED 21 0C 12 20 26 58 = Championnat de basket-ball Morocco = ( 6E ) =  =  =  = Division excellence = 2026-12-21 23:21 = 
 130 10801 H 7199 = 20 26 D3 19 4A 12 37 93 = Liga Portugal Betclic = HotBird 13F/13G ( 13E ) = 4:2:0 = E-95 Main = Famalicão × FC Porto = الدوري البرتغالي = 2026-12-21 22:47 = 
 160 11176 H 9874 = 55 6C 51 12 2D 13 94 D4 = Audi FIS Ski World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 B5K12 DIRTY MAIN =  = كأس العالم = 2026-12-21 20:46 = 
 130 11058 H 7199 = 72 4C 9D 5B B4 35 59 42 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = الدوري الهولندي = 2026-12-21 19:08 = 
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax [ 15:45pm UK Time kick-off ] = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = Go Ahead Eagles × Ajax Amsterdam = الدوري الهولندي = 2026-12-21 19:07 = 
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Dutch Eredivisie - GO Ahead Eagles vs Ajax [ 15:45pm UK Time kick-off ] = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU (Eurovision Services) = GO Ahead Eagles × Ajax [ 15:45pm UK Time kick-off ] = الدوري الهولندي = 2026-12-21 19:07 = 
 160 12655 H 9875 = 21 12 AB DE FE 07 12 17 = FFBL Wolfsburg = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Wolfsburg = Bundesliga Women: Wolfsburg W × Union Berlin W = الدوري الألماني = 2026-12-21 18:51 = 
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-21 18:14 = 
 420 10977 V 7500 = 94 56 DA C4 9B 82 6D 8A = TKS.TRT.M14 A = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = 1. Lig: Mardin 1969 × Pendikspor = كرة قدم تركية = 2026-12-21 16:49 = 
@@ -16,9 +16,9 @@
 1005 3963 H 7500 = 36 6F FD D2 7E 95 D1 E4 = USA NFL, Week 15, = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  = كرة قدم أمريكية NFL = 2026-12-21 01:02 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-21 01:01 = 
 1005 3975 H 7499 = 29 FC 28 4D 68 35 DB 78 = Teams: New York Jets vs Arizona Cardinals (@ State Farm Stadium) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 (Provider ID: SES USA) = New York Jets × Arizona Cardinals = كرة قدم أمريكية NFL = 2026-12-21 00:59 = 
-1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:48 = 
-130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Aris × AEK Athens = الدوري اليوناني = 2026-12-20 19:09 = 
-130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = الدوري اليوناني = 2026-12-20 16:28 = 
+1005 3840 H 30001 = D7 D7 E1 8F C2 D2 71 05 = Teams: Real Club Deportivo vs Real Madrid = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 (Provider ID: Servicios Audiovisuales Ove = Real Club Deportivo × ريال مدريد = الدوري الإسباني = 2026-12-20 20:48 = 
+130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
+130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
@@ -31,6 +31,6 @@
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 (Associated Press) =  = About SuperCup from Kuwait (feed for Al Ekhbariya TV) = 2026-12-21 14:19 = 
 130 10818 H 7120 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = Adhoc Enc 2.1 (Globecast) =  = غير مصنف = 2026-12-21 14:14 = 
 130 11068 H 7200 = 72 4C 9D 5B B4 35 60 49 = فید.تست📊 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  = غير مصنف = 2026-12-21 17:46 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 02:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 02:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 02:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 02:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 02:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 02:05 = 
