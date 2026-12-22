@@ -4381,6 +4381,22 @@
     "type": "Tutorial"
   },
   {
+    "title": "Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش",
+    "description": "ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "Open Recovery Manager (ORM) — إنقاذ جهاز OpenATV لما مايفتحش | Online4Tech",
+    "description": "ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "TiviEPG v1.0.17 — ربط دليل البرامج بضغطة واحدة",
     "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
     "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
@@ -4824,6 +4840,14 @@
     "title": "الخطوات",
     "description": "ملتي بوت chkroot المدمج في OpenATV: تقسيم فلاش أجهزة eMMC لسلوتات وتشغيل أكتر من صورة بأمان.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/chkroot-multiboot.html",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
+    "title": "الخطوات",
+    "description": "ميزة مدمجة في صور OpenATV الحديثة بتظهر تلقائيًا لما Enigma2 يفشل في الإقلاع: إعادة تشغيل، قراءة Crash Log، تعطيل البلجن المشكلة، تحديث سوفت وير، باك اب، تفليش صورة، وتبديل Multiboot Slot — كل ده من الريموت من غير ما الواجهة تكون شغالة.",
+    "url": "https://online4tech.github.io/online4Tech/tutorials/open-recovery-manager.html",
     "category": "شروحات",
     "brand": "Online4Tech",
     "type": "Tutorial"
