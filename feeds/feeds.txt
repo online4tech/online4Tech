@@ -20,6 +20,7 @@
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 130 12687 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-22 18:32 = 
+130 12679 H 7200 = BA 23 DE BB 81 CD 72 C0 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m =  = BKT Eurocup = 2026-12-22 18:29 = 
 420 11654 V 7500 = 13 45 95 ED 22 AC EE BC = TUR-119 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Qualification: Basaksehir × Bursaspor = كرة قدم تركية = 2026-12-22 18:22 = 
 130 11073 V 9875 = 74 CA 52 90 1C A7 92 55 = ITA 560 CLEAN FEED COURCHEV = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 CLEAN FEED COURCHEV = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-22 18:16 = 
 130 11061 V 9875 = 74 89 FB F8 41 E1 5B 7D = ITA 560 COURCHEVEL DIRTY FE = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 COURCHEVEL DIRTY FE = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-22 18:14 = 
@@ -35,6 +36,6 @@
 160 11176 H 9874 = 55 6C 51 12 2D 13 94 D4 = Audi FIS Ski World Cup = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 B5K12 DIRTY MAIN =  = كأس العالم = 2026-12-21 19:16 = 
 130 11608 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC1 (RTBF) =  = غير مصنف = 2026-12-21 19:04 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 18:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 18:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 18:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-22 18:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-22 18:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-22 18:30 = 
