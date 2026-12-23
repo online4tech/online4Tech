@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -10,9 +10,9 @@
   ],
   "plugins_found": 131,
   "valid_repositories": 17,
-  "plugins_added": 1,
-  "plugins_updated": 16,
-  "duplicates_skipped": 5,
+  "plugins_added": 0,
+  "plugins_updated": 17,
+  "duplicates_skipped": 6,
   "failed_sources": [
     {
       "source": "ahmadarjan1/enigmaplay-repo",
@@ -75,9 +75,7 @@
       "error": "GitHub API HTTP 404: /repos/emilnabil/download-plugins/tree/main/skins-for-dreambox"
     }
   ],
-  "added": [
-    "3rdparty-plugins-python3"
-  ],
+  "added": [],
   "updated": [
     "ajpanel",
     "arabicsavior",
@@ -94,7 +92,8 @@
     "ipaudio",
     "extra-plugins-python3",
     "enigma2-plugin-blurayplayer",
-    "enigma2-m3u-server"
+    "enigma2-m3u-server",
+    "3rdparty-plugins-python3"
   ],
   "catalog_total": 87,
   "limits": {
