@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-22T08:55:04.507988+00:00
+- آخر فحص: 2026-12-23T08:47:52.017108+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 828
+- الملفات المطابقة في الإصدارات: 829
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -455,6 +455,7 @@
 | [KhaledAli65/emu](https://github.com/KhaledAli65/emu) | [Emu](https://github.com/KhaledAli65/emu/releases/tag/Emu) | [picon.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/picon.tar.gz) | 24,873,795 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [channels.zip](https://raw.githubusercontent.com/KhaledAli65/novaler/main/channels.zip) | 379,047 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [Cloud_More_Panel.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Cloud_More_Panel.tar.gz) | 13,022 bytes |
+| [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [dtb.img](https://raw.githubusercontent.com/KhaledAli65/novaler/main/dtb.img) | 79,443 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [epg.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/epg.tar.gz) | 69,522 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [EPGGrabber.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/EPGGrabber.tar.gz) | 167,795 bytes |
 | [KhaledAli65/novaler](https://github.com/KhaledAli65/novaler) | []() | [fonts_metrix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/fonts_metrix.tar.gz) | 709,914 bytes |
