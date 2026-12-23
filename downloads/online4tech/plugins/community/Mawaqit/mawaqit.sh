@@ -1,5 +1,5 @@
 #!/bin/bash
-## command=wget https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/Mawaqit/Mawaqit.sh -O - | /bin/sh
+## command=wget https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/Mawaqit/mawaqit.sh -O - | /bin/sh
 #####################################
 
 echo "Removing previous version of emu-installer..."

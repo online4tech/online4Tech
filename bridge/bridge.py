@@ -426,12 +426,14 @@ def parse_command(cmd):
     if len(tokens) < 4 or tokens[0] != "wget" or tokens[-2] != "|" or tokens[-1] not in _SHELLS:
         raise ValueError("الأمر ده مش على شكل «wget ... | sh» فمش مدعوم في الجسر.")
     middle = tokens[1:-2]
-    urls = [t for t in middle if re.match(r"^https?://", t)]
+    urls = [t for t in middle if re.match(r"^https://", t)]
     if len(urls) != 1:
         raise ValueError("الأمر ده مش مدعوم في الجسر.")
     if any(t not in _WGET_FLAGS and t != urls[0] for t in middle):
         raise ValueError("الأمر ده فيه خيارات مش مدعومة في الجسر.")
-    if not ("-qO-" in middle or "-O-" in middle or ("-O" in middle and "-" in middle)):
+    has_stdout_flag = ("-qO-" in middle or "-O-" in middle or
+                       any(middle[i] == "-O" and middle[i + 1] == "-" for i in range(len(middle) - 1)))
+    if not has_stdout_flag:
         raise ValueError("الأمر ده مش مدعوم في الجسر.")
     return urls[0]
 
@@ -467,7 +469,10 @@ def download(url, limit, on_progress=None, trusted=False):
     req = urllib.request.Request(url, headers={"User-Agent": "Online4TechBridge/" + VERSION})
     buf = bytearray()
     with opener.open(req, timeout=30) as resp:
-        total = int(resp.headers.get("Content-Length") or 0)
+        try:
+            total = int(resp.headers.get("Content-Length") or 0)
+        except (TypeError, ValueError):
+            total = 0
         if total > limit:
             raise ValueError("الملف أكبر من الحد المسموح.")
         while True:
@@ -599,17 +604,20 @@ def ssh_stream(client, cmd, stream, timeout, on_line=None):
         chan.close()
 
 
-def upload_bytes(client, remote, data):
+def upload_bytes(client, remote, data, timeout=120):
     chan = client.get_transport().open_session()
-    chan.exec_command("cat > '%s'" % remote)
-    view = memoryview(data)
-    for i in range(0, len(view), 32 * 1024):
-        chan.sendall(view[i:i + 32 * 1024])
-    chan.shutdown_write()
-    code = chan.recv_exit_status()
-    chan.close()
-    if code != 0:
-        raise RuntimeError("فشل رفع الملف للرسيفر.")
+    chan.settimeout(timeout)
+    try:
+        chan.exec_command("cat > %s" % shlex.quote(remote))
+        view = memoryview(data)
+        for i in range(0, len(view), 32 * 1024):
+            chan.sendall(view[i:i + 32 * 1024])
+        chan.shutdown_write()
+        code = chan.recv_exit_status()
+        if code != 0:
+            raise RuntimeError("فشل رفع الملف للرسيفر.")
+    finally:
+        chan.close()
 
 
 def detect_receiver(client):
@@ -841,7 +849,7 @@ class Handler(BaseHTTPRequestHandler):
         return json.loads(self.rfile.read(length).decode("utf-8"))
 
     def do_GET(self):
-        if self.path != "/health":
+        if urlparse(self.path).path != "/health":
             self.send_json(404, {"ok": False, "error": "المسار غير موجود."})
             return
         self.send_json(200, {"ok": True, "service": "Online4Tech Bridge", "version": VERSION,
@@ -891,23 +899,24 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         try:
-            if self.path == "/install":
+            req_path = urlparse(self.path).path
+            if req_path == "/install":
                 self.handle_install()
                 return
-            if self.path not in ("/run", "/download-backup", "/upload-iptv"):
+            if req_path not in ("/run", "/download-backup", "/upload-iptv"):
                 self.send_json(404, {"ok": False, "error": "المسار غير موجود."})
                 return
             payload = self.read_payload()
             client, key = get_client(payload)
             with _sessions_lock:
                 _sessions[key]["last_used"] = time.time()
-            if self.path == "/run":
+            if req_path == "/run":
                 output, error, code = run_operation(client, str(payload.get("operation") or ""), str(payload.get("command_text") or ""))
                 self.send_json(200, {"ok": code == 0, "output": output, "error": error, "exit_code": code})
-            elif self.path == "/upload-iptv":
+            elif req_path == "/upload-iptv":
                 result = upload_iptv_file(client, payload)
                 self.send_json(200, {"ok": True, **result})
-            elif self.path == "/download-backup":
+            elif req_path == "/download-backup":
                 archive = create_backup(client)
                 self.send_response(200)
                 self.headers_common()

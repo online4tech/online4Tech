@@ -106,8 +106,8 @@ const FALLBACK =
 function priceFor(text) {
   const has = (...ws) => ws.some((w) => text.includes(w));
   if (has("zero", "زيرو")) return "📡 Vu+ Zero 4K:\n• جديد: 14,999 جنيه\n• مستعمل + PVR KIT جديد: 13,850 جنيه\n\nللطلب واتساب: " + WA;
-  if (has("uno", "اونو", "uno")) return "📡 Vu+ UNO 4K SE: 28,999 جنيه\n\nللطلب واتساب: " + WA;
-  if (has("one", " ون")) return "📡 Dreambox ONE UHD: 23,000 جنيه\n\nللطلب واتساب: " + WA;
+  if (has("uno", "اونو")) return "📡 Vu+ UNO 4K SE: 28,999 جنيه\n\nللطلب واتساب: " + WA;
+  if (/(?:^|\s)(?:one|ون)(?:\s|$)/.test(text)) return "📡 Dreambox ONE UHD: 23,000 جنيه\n\nللطلب واتساب: " + WA;
   if (has("525")) return "📡 Dreambox 525 FHD: 8,999 جنيه\n\nللطلب واتساب: " + WA;
   if (has("mini", "ميني")) return "📡 dreamtv-mini-uhd: 8,999 جنيه\n\nللطلب واتساب: " + WA;
   if (has("ريموت", "remote")) return "🎮 الريموتات:\n• VU+ Modern: 4,099\n• VU+ Universal: 3,099\n• Dreambox RC10: 3,099\n• Dreambox RC20: 4,099\n\nللطلب واتساب: " + WA;
@@ -154,7 +154,7 @@ async function handleUpdate(update, env) {
     const cq = update.callback_query;
     const map = { prices: PRICES, plugins: PLUGINS_TXT, panel: PANEL_TXT, football: FOOTBALL_TXT };
     const text = map[cq.data];
-    if (text) {
+    if (text && cq.message && cq.message.chat) {
       await tg(env, "sendMessage", { chat_id: cq.message.chat.id, text, reply_markup: MENU });
     }
     await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
@@ -168,13 +168,14 @@ async function handleUpdate(update, env) {
 
 export default {
   async fetch(request, env, ctx) {
-    const url = new URL(request.url);
     if (request.method === "GET") {
       return new Response("Online4Tech Telegram bot is running.", { status: 200 });
     }
     if (request.method !== "POST") return new Response("Method not allowed", { status: 405 });
-    // Optional shared-secret check (set at webhook time via secret_token).
-    if (env.WEBHOOK_SECRET) {
+    // Enforce shared-secret check when configured (set at webhook time via secret_token).
+    if (!env.WEBHOOK_SECRET) {
+      console.warn("WEBHOOK_SECRET is not set; consider configuring it via setWebhook secret_token.");
+    } else {
       const got = request.headers.get("X-Telegram-Bot-Api-Secret-Token");
       if (got !== env.WEBHOOK_SECRET) return new Response("Forbidden", { status: 403 });
     }

@@ -9,7 +9,7 @@
   let items=[];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const sizeText=x=>x.size>0?((x.size/1048576).toFixed(1))+' MB':'الحجم غير متوفر';
-  const defaultLogo='/online4Tech/images/plugins/default/icon.webp';
+  const defaultLogo=new URL('../images/plugins/default/icon.webp',(document.currentScript&&document.currentScript.src)||location.href).pathname;
   function slugFromLogo(path){
     return String(path||'').replace(/^\/+/, '').replace(/^online4Tech\//,'').replace(/\/logo\.png$/i,'');
   }
@@ -33,7 +33,8 @@
   }
   const dataUrl=new URL('../data/enigma2-plugins-store.json',(document.currentScript&&document.currentScript.src)||location.href).href;
   fetch(dataUrl,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{items=d.items||[];render();}).catch(e=>{count.textContent='تعذر تحميل فهرس البلجنات. حدّث الصفحة بعد اكتمال نشر الموقع.';grid.innerHTML='<p class="note">'+esc(e.message)+'</p>';});
-  search.addEventListener('input',render);filter.addEventListener('change',render);
+  let searchTimer=null;
+  search.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,150);});filter.addEventListener('change',render);
   root.addEventListener('click',function(e){
     const b=e.target.closest('[data-plugin-copy]');
     if(!b)return;

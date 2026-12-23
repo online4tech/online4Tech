@@ -1,5 +1,6 @@
 /* Online4Tech PWA Service Worker — Network-First for HTML/JSON, Stale-While-Revalidate for static assets */
-const CACHE_NAME = 'o4t-pwa-v1';
+const CACHE_NAME = 'o4t-pwa-v2';
+const MAX_STATIC_ENTRIES = 120;
 const SCOPE_PATH = self.location.pathname.replace(/sw\.js$/i, '');
 
 const CORE_ASSETS = [
@@ -14,6 +15,14 @@ const CORE_ASSETS = [
   SCOPE_PATH + 'css/search.css?v=2',
   SCOPE_PATH + 'js/search.js?v=4'
 ];
+
+async function trimCache(cacheName, maxEntries) {
+  const cache = await caches.open(cacheName);
+  const keys = await cache.keys();
+  if (keys.length <= maxEntries) return;
+  const excess = keys.length - maxEntries;
+  await Promise.all(keys.slice(0, excess).map((req) => cache.delete(req)));
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -37,10 +46,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  const isJson = /\.json$/i.test(url.pathname);
   const isDocOrData =
     req.mode === 'navigate' ||
     /\.html?$/i.test(url.pathname) ||
-    /\.json$/i.test(url.pathname) ||
+    isJson ||
     url.pathname.endsWith('/');
 
   if (isDocOrData) {
@@ -54,7 +64,18 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match(SCOPE_PATH + 'index.html')))
+        .catch(() =>
+          caches.match(req).then((cached) => {
+            if (cached) return cached;
+            if (isJson) {
+              return new Response(JSON.stringify({ error: 'offline' }), {
+                status: 503,
+                headers: { 'Content-Type': 'application/json; charset=utf-8' }
+              });
+            }
+            return caches.match(SCOPE_PATH + 'index.html');
+          })
+        )
     );
     return;
   }
@@ -67,7 +88,10 @@ self.addEventListener('fetch', (event) => {
           .then((res) => {
             if (res && res.ok) {
               const copy = res.clone();
-              caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
+              caches.open(CACHE_NAME)
+                .then((cache) => cache.put(req, copy))
+                .then(() => trimCache(CACHE_NAME, MAX_STATIC_ENTRIES))
+                .catch(() => {});
             }
             return res;
           })

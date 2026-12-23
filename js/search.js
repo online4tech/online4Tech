@@ -35,27 +35,32 @@
     .trim();
   const esc = value => String(value || '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[ch]));
   const absolute = url => /^https?:\/\//i.test(url) ? url : BASE + String(url || '').replace(/^\/+/, '');
-  let indexPromise;
+  let indexPromise = null;
   function getIndex() {
-    if (!indexPromise) indexPromise = fetch(INDEX_URL, {cache:'no-cache'})
-      .then(r => { if (!r.ok) throw new Error('search index unavailable'); return r.json(); })
-      .then(data => Array.isArray(data) ? data : []);
+    if (!indexPromise) {
+      indexPromise = fetch(INDEX_URL, {cache:'no-cache'})
+        .then(r => { if (!r.ok) throw new Error('search index unavailable'); return r.json(); })
+        .then(data => (Array.isArray(data) ? data : []).map(item => ({
+          item,
+          titleNorm: normalize(item.title),
+          searchText: normalize([item.title,item.description,item.category,item.brand,item.type,item.status].filter(Boolean).join(' '))
+        })))
+        .catch(err => {
+          indexPromise = null;
+          throw err;
+        });
+    }
     return indexPromise;
   }
-  function searchable(item) {
-    return normalize([item.title,item.description,item.category,item.brand,item.type,item.status].filter(Boolean).join(' '));
-  }
-  function findMatches(items, query, limit) {
+  function findMatches(rows, query, limit) {
     const q = normalize(query);
     if (!q) return [];
     const words = q.split(' ').filter(Boolean);
-    return items.map(item => ({item, text:searchable(item)}))
-      .filter(row => words.every(word => row.text.includes(word)))
-      .sort((a,b) => {
-        const aTitle = normalize(a.item.title).startsWith(q) ? 0 : 1;
-        const bTitle = normalize(b.item.title).startsWith(q) ? 0 : 1;
-        return aTitle - bTitle;
-      }).slice(0, limit || 8).map(row => row.item);
+    return rows
+      .filter(row => words.every(word => row.searchText.includes(word)))
+      .sort((a,b) => (a.titleNorm.startsWith(q) ? 0 : 1) - (b.titleNorm.startsWith(q) ? 0 : 1))
+      .slice(0, limit || 8)
+      .map(row => row.item);
   }
   function buildSearchUI() {
     if (document.getElementById('o4t-global-search')) return;
@@ -79,6 +84,7 @@
     if (launcher && homeMode) launcher.addEventListener('click', () => { shell.classList.add('is-open'); input.focus(); });
     if (closeButton) closeButton.addEventListener('click', closeHomeSearch);
     document.addEventListener('keydown', event => { if (event.key === 'Escape' && shell.classList.contains('is-open')) closeHomeSearch(); });
+    let searchTimer = null;
     const run = async () => {
       const q = input.value;
       if (!normalize(q)) { results.classList.remove('is-open'); results.innerHTML=''; return; }
@@ -91,7 +97,10 @@
         results.classList.add('is-open');
       }
     };
-    input.addEventListener('input', run);
+    input.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(run, 160);
+    });
     form.addEventListener('submit', event => {
       event.preventDefault();
       const q = input.value.trim();
@@ -123,7 +132,7 @@
   function tagCards() {
     const path = location.pathname.toLowerCase();
     document.querySelectorAll('article, [class*="card"], .product, .item').forEach(card => {
-      const text = card.innerText || card.textContent || '';
+      const text = card.textContent || '';
       const brand = inferBrand(text, path);
       const type = inferType(text, path);
       if (!card.hasAttribute('data-brand')) card.dataset.brand = brand;
@@ -161,7 +170,7 @@
       const query = normalize(q.value);
       let count = 0;
       cards.forEach(card => {
-        const text = normalize(card.innerText || card.textContent);
+        const text = normalize(card.textContent);
         const matchesQuery = !query || query.split(' ').every(word => text.includes(word));
         const matchesBrand = brand.value === 'all' || (card.dataset.brand || '').split(' ').includes(brand.value);
         let cardType = card.dataset.type || 'Device';
@@ -184,7 +193,14 @@
       });
       panel.querySelector('#o4t-filter-count').textContent = isStore ? 'تم العثور على '+count+' منتج' : 'عدد النتائج: '+count;
     };
-    [q,brand,type,status].filter(Boolean).forEach(el => el.addEventListener(el === q ? 'input' : 'change', apply));
+    let filterTimer = null;
+    [q,brand,type,status].filter(Boolean).forEach(el => {
+      if (el === q) {
+        el.addEventListener('input', () => { clearTimeout(filterTimer); filterTimer = setTimeout(apply, 150); });
+      } else {
+        el.addEventListener('change', apply);
+      }
+    });
     apply();
   }
   async function renderResults() {
@@ -222,44 +238,6 @@
       list.innerHTML = '<p class="o4t-search-empty">تعذر تحميل البحث الآن. حدّث الصفحة بعد قليل.</p>';
     }
   }
-  function init() { buildSearchUI(); tagCards(); addFilters(); renderResults(); }
+  function init() { buildSearchUI(); addFilters(); renderResults(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once:true}); else init();
 })();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-																																																																																																																																																																																																
