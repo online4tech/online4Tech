@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1428"/>
+      <stop offset="1" stop-color="#12264a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#ff7a00" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff7a00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M440 300 A230 230 0 0 1 840 300" stroke="#ff8c00" stroke-width="14" opacity="0.95"/>
+    <path d="M500 300 A170 170 0 0 1 780 300" stroke="#ff8c00" stroke-width="14" opacity="0.7"/>
+    <path d="M560 300 A110 110 0 0 1 720 300" stroke="#00c8ff" stroke-width="14" opacity="0.8"/>
+    <path d="M440 340 A230 230 0 0 0 840 340" stroke="#00c8ff" stroke-width="14" opacity="0.45"/>
+    <path d="M560 340 A110 110 0 0 0 720 340" stroke="#ff8c00" stroke-width="14" opacity="0.55"/>
+  </g>
+  <circle cx="640" cy="320" r="30" fill="#ff8c00"/>
+  <circle cx="640" cy="320" r="14" fill="#ffffff"/>
+  <text x="640" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#00d2ff">Online4Tech</text>
+  <rect x="550" y="112" width="180" height="8" rx="4" fill="#ff8c00"/>
+  <text x="640" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="104" font-weight="bold" fill="#ffffff">HDF-RADIO</text>
+  <rect x="470" y="552" width="340" height="64" rx="32" fill="#ff7a00"/>
+  <text x="640" y="597" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffffff">v2.28.2</text>
+  <text x="640" y="680" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#bedcf5">Internet Radio for Enigma2</text>
+</svg>
