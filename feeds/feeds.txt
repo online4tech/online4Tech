@@ -15,6 +15,7 @@
 160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = Miltary events Parade Games Veterans Day.... (BISS ENC.) = Eutelsat 16D ( 16E ) = 4:2:2 | HD =  =  = غير مصنف = 2026-12-23 14:41 = 
 160 10971 V 4799 = AB BA 26 8B DC AE 12 9C = POL-111 (TVP) = Eutelsat 16D ( 16E ) = 4:2:0 = POL-111 (TVP) =  = أخبار = 2026-12-23 11:14 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+160 12547 H 7200 = AB 11 DC 98 57 EF 19 5F = Eurocup, Group B, Round 11 = Eutelsat 16D ( 16E ) = 4:2:0 = E-229 Main =  = Eurocup, Group B, Round 11 = 2026-12-23 20:13 = 
 130 10819 V 7200 = 51 DA 20 4B 26 13 12 4B = CZE-012-BCL_Pardubice-Reggi = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Reggi = Champions League: Pardubice × Reggiana = دوري أبطال أوروبا = 2026-12-23 20:03 = 
 130 11100 H 7199 = 23 15 E7 1F C3 20 26 09 = Basketball Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 = Unicaja × Utenos Juventus = دوري أبطال أوروبا = 2026-12-23 19:59 = 
 130 10838 H 7199 = 12 23 20 55 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × PAOK BC = BKT EuroCup = 2026-12-23 19:48 = 
@@ -41,7 +42,6 @@
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = BHR-015 Backup =  = تنس = 2026-12-23 12:08 = 
 130 11084 H 9800 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_01 =  = غير مصنف = 2026-12-22 21:44 = 
 216 11651 H 6666 = BD AF 69 D5 69 CE FA 31 = 21.6E = ( 21.6E ) = 4:2:0 = F-509/LNH NANTES =  = كرة يد = 2026-12-22 20:26 = 
-160 12627 V 7200 = 13 57 AB 15 CD 24 68 59 = 16E = Eutelsat 16D ( 16E ) =  = Live Broadcasting Line 1 =  = Tipsport League = 2026-12-22 20:14 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
 260 11133 V 4400 = 83 69 28 14 75 21 22 B8 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M = 🌟عجمان × الوصل = لیگ امارات = 2026-12-23 18:11 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = بسکتبال لیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = بسکتبال لیگ قهرمانان اروپا = 2026-12-23 18:06 = 
@@ -49,6 +49,6 @@
 305 11462 H 10000 = 20 88 20 CB 88 20 88 30 = 🔥فینال = Arabsat ( 30.5E ) = 4:2:0 = KUW-001 B = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 100 12603 H 5000 = 20 07 20 47 07 20 07 2E = 🔥فینال = Eutelsat 10B ( 10E ) = 4:2:0 = KUW-007 Backup = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 0 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 🔥فینال =  = 4:2:0 = SIGNAL 5 = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 20:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 20:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 20:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 20:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 20:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 20:15 = 
