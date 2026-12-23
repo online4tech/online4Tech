@@ -1,6 +1,6 @@
 130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-23 19:01 = 
-130 11109 H 7200 = 22 22 F4 38 F5 20 26 3B = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = BCL NANTERRE = Nanterre × Trabzonspor = دوري أبطال أوروبا = 2026-12-22 17:49 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = Basketball Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = دوري أبطال أوروبا = 2026-12-23 18:47 = 
+130 11109 H 7200 = 22 22 F4 38 F5 20 26 3B = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = BCL NANTERRE = Nanterre × Trabzonspor = دوري أبطال أوروبا = 2026-12-22 17:49 = 
 130 12689 H 7199 = NO KEY = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-001 M = Rīgas Zeļļi × Hapoel Jerusalem BC = BKT EuroCup = 2026-12-23 18:45 = 
 390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Super Cup - Final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-001 B = النصر السعودي × Al Ahli SC = Saudi Super Cup = 2026-12-23 18:32 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-23 18:28 = 
@@ -50,6 +50,6 @@
 100 12603 H 5000 = 20 07 20 47 07 20 07 2E = 🔥فینال = Eutelsat 10B ( 10E ) = 4:2:0 = KUW-007 Backup = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 0 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 🔥فینال =  = 4:2:0 = SIGNAL 5 = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 18:00 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 18:00 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 18:00 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 18:05 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 18:05 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 18:05 = 
