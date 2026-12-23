@@ -2020,6 +2020,14 @@
     "type": "Plugin"
   },
   {
+    "title": "WireGuard VPN v16.3 — بلجن VPN للإنيجما2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin"
+  },
+  {
     "title": "Xstreamity",
     "description": "إضافة IPTV لقوائم Xtream Codes؛ تحقق من توافق الصورة قبل التثبيت.",
     "url": "https://online4tech.github.io/online4Tech/plugins/xstreamity.html",
