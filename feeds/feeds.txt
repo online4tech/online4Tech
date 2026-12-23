@@ -12,9 +12,10 @@
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+130 12689 H 7199 = NO KEY = CW: BA 23 DE BB 81 CD 72 CO = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-001 M =  = كرة سلة = 2026-12-23 17:15 = 
 400 11133 V 4400 = 83 69 28 14 75 21 22 B8 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = UAE-072-M =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-23 17:07 = 
 390 12633 V 7200 = 12 23 AD E2 CE 20 26 14 = 39E = Hellas Sat 4 ( 39E ) =  = TANDBERG =  = كرة طائرة = 2026-12-23 16:46 = 
-130 12680 H 7199 = NO KEY = CW: BA 23 DE BB 81 CD 72 CO = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m =  = كرة سلة = 2026-12-23 16:34 = 
+130 12680 H 7199 = NO KEY = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m = BC Šiauliai × Türk Telekom = BKT EuroCup = 2026-12-23 16:34 = 
 255 11133 V 4400 = 83 69 28 14 75 21 22 B8 = UAE Pro League = ( 25.5E ) = 4:2:0 = UAE-072-M = Ajman × الوصل = Arabian Gulf League = 2026-12-23 15:37 = 
 400 11144 V 4400 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-23 14:54 = 
 255 11137 V 4400 = 94 17 33 DE 48 55 79 16 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = B U = حتا × United = UAE Pro League = 2026-12-23 13:39 = 
@@ -44,9 +45,10 @@
 260 11155 V 4400 = 95 67 1A 16 49 87 79 49 = 26.0E = Badr 4/5/6/7 ( 26E ) =  = sng 06 A =  = أخبار/يوروفيجن = 2026-12-22 17:51 = 
 260 11144 V 4400 = 94 17 33 DE 48 55 79 16 = 26.0E = Badr 4/5/6/7 ( 26E ) =  = JMP-BACK UP =  = World Endurance Equestrian Championship (Interviews) = 2026-12-22 17:45 = 
 390 12631 H 9875 = 82 64 81 67 76 91 64 6B = 🔥فینال = Hellas Sat 4 ( 39E ) = 4:2:2 = KUW-001 B = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
-0 11462 H 10000 = 20 88 20 CB 88 20 88 30 = 🔥فینال =  = 4:2:0 = KUW-001 B = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
+305 11462 H 10000 = 20 88 20 CB 88 20 88 30 = 🔥فینال = Arabsat ( 30.5E ) = 4:2:0 = KUW-001 B = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
+20 12603 H 5000 = 20 07 20 47 07 20 07 2E = 🔥فینال = ( 2E ) = 4:2:0 = KUW-007 Backup = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 17:10 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 17:10 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 17:10 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 17:15 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 17:15 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 17:15 = 
