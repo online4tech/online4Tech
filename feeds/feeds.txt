@@ -11,6 +11,7 @@
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 420 10969 V 7500 = B3 AF 1C 7E 13 3E AE FF = TUR 144 B = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = 1. Lig: Istanbulspor AS × Sivasspor = كرة قدم تركية = 2026-12-20 10:03 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = POL-033 out1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-033 out1 =  = مناسبات دينية = 2026-12-23 09:44 = 
 130 11084 H 9800 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_01 =  = غير مصنف = 2026-12-22 21:44 = 
 216 11651 H 6666 = BD AF 69 D5 69 CE FA 31 = 21.6E = ( 21.6E ) = 4:2:0 = F-509/LNH NANTES =  = كرة يد = 2026-12-22 20:26 = 
 160 12627 V 7200 = 13 57 AB 15 CD 24 68 59 = 16E = Eutelsat 16D ( 16E ) =  = Live Broadcasting Line 1 =  = Tipsport League = 2026-12-22 20:14 = 
@@ -45,6 +46,6 @@
 100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
 420 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = ترکیه کاپ = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E 363 M = 🌟قونیه اسپور × عمرانیه اسپور = غير مصنف = 2026-12-22 14:05 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 09:40 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 09:40 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 09:40 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 09:45 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 09:45 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 09:45 = 
