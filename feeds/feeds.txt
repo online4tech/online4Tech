@@ -8,15 +8,12 @@
 390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Arabia - Super Cup = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-001 B = النصر السعودي × Al Kholood = Saudi Arabia - Super Cup = 2026-12-23 08:25 = 
 130 10828 V 7200 = 11 BB 55 21 FF 66 DD 42 = BEL-095 BCL STBY_A = HotBird 13F/13G ( 13E ) = 4:2:0 = BEL-095 BCL STBY_A = Champions League: Antwerp Giants × AEK Athens = دوري أبطال أوروبا = 2026-12-22 19:03 = 
 130 11073 V 9875 = 74 CA 52 90 1C A7 92 55 = ITA 560 CLEAN FEED COURCHEV = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 CLEAN FEED COURCHEV = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-22 19:01 = 
-420 11642 V 7500 = 67 15 AC 28 E9 37 96 B6 = ATV SNG 1 MAIN = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN = Qualification: Kasimpasa × Malatya = كرة قدم تركية = 2026-12-22 14:07 = 
 130 10810 H 7200 = AD 90 CA 07 8A 5F EA D3 = ARIS VS AEK = HotBird 13F/13G ( 13E ) = 4:2:0 = ARIS VS AEK = Super League: Aris × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-20 19:09 = 
 130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = Greek Super League 1 - Matchday 15 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS PANETOLIKOS = Olympiacos × Panetolikos = Greek Super League 1 = 2026-12-20 16:28 = 
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
-420 11665 V 7500 = 40 27 0E 75 06 DC B1 93 = TUR156 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Qualification: Istanbul Basaksehir × Bursaspor = كرة قدم تركية = 2026-12-23 14:55 = 
 400 11144 V 4400 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-23 14:54 = 
 216 11007 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = JOR 007 =  = Saudi Arabia Division 1 = 2026-12-23 14:35 = 
-420 11654 V 7500 = 13 45 95 ED 22 AC EE BC = Super Saiyan said: = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Qualification: Basaksehir × Bursaspor = كرة قدم تركية = 2026-12-23 14:34 = 
 255 11137 V 4400 = 94 17 33 DE 48 55 79 16 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = B U = حتا × United = UAE Pro League = 2026-12-23 13:39 = 
 30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = BHR-015 Backup =  = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian US Open......) @ 3°E7°E10°E100.5°E = 2026-12-23 13:38 = 
 1005 4124 H 7119 = NO KEY = East Asia Super League, Hong Kong Eastern Long Lions vs Ryukyu Golden Kings = AsiaSat 5 ( 100.5E ) = 4:2:0 = EASL HK 2026 A = Hong Kong Eastern Long Lions × Ryukyu Golden Kings = East Asia Super League = 2026-12-23 13:35 = 
@@ -25,7 +22,6 @@
 255 11144 V 4400 = 87 46 33 00 55 87 79 55 = UAE Pro League = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Kalba FC × FC Baniyas = UAE Pro League = 2026-12-23 13:24 = 
 1005 4105 H 7119 = NO KEY = East Asia Super League, Nagasaki Velca vs Fubon Braves = AsiaSat 5 ( 100.5E ) = 4:2:0 = EDM HD ENC-1 = Nagasaki Velca × Fubon Braves = East Asia Super League = 2026-12-23 12:49 = 
 1005 4115 H 7119 = NO KEY = East Asia Super League, Khasin Khuleguud vs Alvark Tokyo = AsiaSat 5 ( 100.5E ) = 4:2:0 = C-5328-YHE-MAIN = Khasin Khuleguud × Alvark Tokyo = East Asia Super League = 2026-12-23 12:48 = 
-420 11645 V 7500 = 49 26 AA 19 EC 54 65 A5 = ATV SNG 1 MAIN = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN = Qualification: Bandirmaspor × Genclerbirligi = كرة قدم تركية = 2026-12-23 12:24 = 
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = BHR-015 Backup =  = تنس = 2026-12-23 12:08 = 
 130 11084 H 9800 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_01 =  = غير مصنف = 2026-12-22 21:44 = 
 216 11651 H 6666 = BD AF 69 D5 69 CE FA 31 = 21.6E = ( 21.6E ) = 4:2:0 = F-509/LNH NANTES =  = كرة يد = 2026-12-22 20:26 = 
@@ -38,7 +34,6 @@
 130 10819 V 7200 = 66 12 DD 55 CC 20 26 12 = Unname = HotBird 13F/13G ( 13E ) = 4:2:0 = Unname = Champions League: Bilbao × Igokea = دوري أبطال أوروبا = 2026-12-22 19:33 = 
 130 11589 H 7200 = 13 11 AA CE CC 20 23 0F = E115 G65 Via 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 =  = كرة سلة = 2026-12-22 19:25 = 
 420 11099 H 7200 = 20 26 12 58 22 FF EE 0F = WPA D-331 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 = WPA D-331 Main = Champions League: Bamberg × Peristeri = دوري أبطال أوروبا = 2026-12-22 19:13 = 
-420 11673 V 7500 = 62 03 A4 09 56 C7 22 3F = ATV SNG 4 MAIN = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 MAIN = Qualification: Fenerbahçe × 24 Erzincanspor = كرة قدم تركية = 2026-12-22 19:10 = 
 160 12594 H 7200 = D4 D5 F1 9A F2 A5 A7 3E = YLE = Eutelsat 16D ( 16E ) = 4:2:0 = YLE = Vilpas × Falco KC = دوري أبطال أوروبا = 2026-12-22 19:07 = 
 160 12647 H 7200 = 22 15 FC 33 EA 20 26 30 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA671 A =  = كرة سلة = 2026-12-22 19:04 = 
 70 11093 V 7200 = 60 24 33 B7 28 62 38 C2 = Polsat Sport = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Slask Wroclaw × NINERS Chemnitz = BKT EuroCup = 2026-12-22 18:55 = 
@@ -54,6 +49,6 @@
 130 11067 H 7200 = CE F5 FA BD F2 99 4B D6 = بسکتبال یورو لیگ = HotBird 13F/13G ( 13E ) = 4:2:0 = ita315 = 🌟بولونیا × ريال مدريد = بسکتبال یورو لیگ = 2026-12-22 21:59 = 
 100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 14:55 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 14:55 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 14:55 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 15:00 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 15:00 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 15:00 = 
