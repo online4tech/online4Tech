@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T08:55:41.221566+00:00",
-  "source_scan_at": "2026-12-22T08:55:04.507988+00:00",
-  "total_new_candidates": 561,
+  "generated_at": "2026-12-23T08:48:33.176772+00:00",
+  "source_scan_at": "2026-12-23T08:47:52.017108+00:00",
+  "total_new_candidates": 562,
   "summary": {
-    "manual_model_review": 199,
+    "manual_model_review": 200,
     "model_matched_needs_archive_validation": 10,
     "metadata_and_architecture_review_required": 3,
     "manual_security_review_never_execute": 330,
@@ -361,6 +361,17 @@
       "asset": "Cloud_More_Panel.tar.gz",
       "size": 13022,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/novaler/main/Cloud_More_Panel.tar.gz",
+      "release_url": "",
+      "published_at": "",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/novaler",
+      "release": "",
+      "asset": "dtb.img",
+      "size": 79443,
+      "download_url": "https://raw.githubusercontent.com/KhaledAli65/novaler/main/dtb.img",
       "release_url": "",
       "published_at": "",
       "type": "backup",

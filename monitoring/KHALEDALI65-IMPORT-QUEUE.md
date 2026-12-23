@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-22T08:55:41.221566+00:00
-- الملفات الجديدة بعد منع التكرار: 561
+- وقت الإنشاء: 2026-12-23T08:48:33.176772+00:00
+- الملفات الجديدة بعد منع التكرار: 562
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,7 +10,7 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 199 |
+| manual_model_review | 200 |
 | manual_security_review_never_execute | 330 |
 | metadata_and_architecture_review_required | 3 |
 | model_matched_needs_archive_validation | 10 |
@@ -48,6 +48,7 @@
 | backup | manual_model_review | [khaled_fullsat.tar.gz](https://github.com/KhaledAli65/emu/releases/download/Emu/khaled_fullsat.tar.gz) | غير محدد | 1,131,668 bytes | KhaledAli65/emu |
 | backup | manual_model_review | [channels.zip](https://raw.githubusercontent.com/KhaledAli65/novaler/main/channels.zip) | غير محدد | 379,047 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [Cloud_More_Panel.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/Cloud_More_Panel.tar.gz) | غير محدد | 13,022 bytes | KhaledAli65/novaler |
+| backup | manual_model_review | [dtb.img](https://raw.githubusercontent.com/KhaledAli65/novaler/main/dtb.img) | غير محدد | 79,443 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [epg.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/epg.tar.gz) | غير محدد | 69,522 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [EPGGrabber.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/EPGGrabber.tar.gz) | غير محدد | 167,795 bytes | KhaledAli65/novaler |
 | backup | manual_model_review | [fonts_metrix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/novaler/main/fonts_metrix.tar.gz) | غير محدد | 709,914 bytes | KhaledAli65/novaler |
