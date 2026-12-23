@@ -12,6 +12,8 @@
 830 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = ( 83E ) = 4:2:0 = ILT20 M LEAGE​CW: 9A 5D BB B2 7F 5C CA A5​ = Abu Dhabi Knight Riders × Gulf Giants = كريكيت = 2026-12-20 15:23 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = BHR-015 Backup =  = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian US Open......) @ 3°E7°E10°E100.5°E = 2026-12-23 13:38 = 
+216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAU-045A =  = Saudi Arabia Division 1 = 2026-12-23 13:30 = 
+215 11006 H 7200 = DD 34 7D 8E 20 FD C2 DF = Division 1, = Eutelsat 21B ( 21.5E ) = 4:2:0 = JOR007A =  = Division 1, = 2026-12-23 13:30 = 
 255 11144 V 4400 = 87 46 33 00 55 87 79 55 = UAE Pro League = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Kalba FC × FC Baniyas = UAE Pro League = 2026-12-23 13:24 = 
 160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = : POL-058_ch1 (POLSAT) = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-23 13:11 = 
 160 12549 V 4799 = 15 58 35 A2 71 42 63 16 = : POL-081 c1 = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = غير مصنف = 2026-12-23 12:55 = 
@@ -36,7 +38,7 @@
 420 11654 V 7500 = 13 45 95 ED 22 AC EE BC = Super Saiyan said: = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Qualification: Basaksehir × Bursaspor = كرة قدم تركية = 2026-12-22 19:07 = 
 160 12647 H 7200 = 22 15 FC 33 EA 20 26 30 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = ITA671 A =  = كرة سلة = 2026-12-22 19:04 = 
 70 11093 V 7200 = 60 24 33 B7 28 62 38 C2 = Polsat Sport = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Slask Wroclaw × NINERS Chemnitz = BKT EuroCup = 2026-12-22 18:55 = 
-305 11578 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi First Division League = Arabsat ( 30.5E ) = 4:2:0 = SAU-012A = Al-Zulfi FC × Al-Okhdood FC = دوري الدرجة الأولى السعودي = 2026-12-22 18:55 = 
+305 11577 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 - Round 16 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 (Service Provider) = Jeddah × Al Anwar = Saudi Arabia Division 1 = 2026-12-22 18:55 = 
 130 11088 V 4937 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = BEL-115 ENC2 (RTBF) =  = غير مصنف = 2026-12-22 18:50 = 
 130 12679 H 7200 = BA 23 DE BB 81 CD 72 C0 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m = Neptunas Klaipeda × Buducnost VOLI = BKT EuroCup = 2026-12-22 18:29 = 
 130 11061 V 9875 = 74 89 FB F8 41 E1 5B 7D = ITA 560 COURCHEVEL DIRTY FE = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 COURCHEVEL DIRTY FE = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-22 18:14 = 
@@ -51,6 +53,6 @@
 100 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 📡⚽️فید جام Supercoppa ایتالیا🇮🇹 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = لاتزیو × اینترمیلان = جام Supercoppa ایتالیا🇮🇹 = 2026-12-22 19:49 = 
 40 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = 📡🏀فید لیگ قهرمانان بسکتبال اروپا🇪🇺 = ( 4E ) = 4:2:0 = TUR122A = نانتر🇫🇷 × 🇹🇷ترابزون = لیگ قهرمانان بسکتبال اروپا🇪🇺 = 2026-12-22 17:49 = 
 420 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = ترکیه کاپ = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E 363 M = 🌟قونیه اسپور × عمرانیه اسپور = غير مصنف = 2026-12-22 14:05 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 13:25 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 13:25 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 13:25 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-23 13:30 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-23 13:30 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-23 13:30 = 
