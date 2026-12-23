@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22 09:54 UTC",
+ "generated": "2026-12-23 09:39 UTC",
  "packs": {
   "nilesat-ar": {
    "channels": 1833,
-   "with_epg": 329,
+   "with_epg": 335,
    "groups": {
     "MBC": [
      47,
      61
     ],
     "beIN": [
-     60,
+     72,
      117
     ],
     "OSN": [
@@ -25,14 +25,14 @@
   },
   "allsats": {
    "channels": 1845,
-   "with_epg": 321,
+   "with_epg": 323,
    "groups": {
     "MBC": [
      51,
      67
     ],
     "beIN": [
-     54,
+     65,
      116
     ],
     "OSN": [
@@ -47,14 +47,14 @@
   },
   "nilesat-en": {
    "channels": 321,
-   "with_epg": 117,
+   "with_epg": 114,
    "groups": {
     "MBC": [
      20,
      25
     ],
     "beIN": [
-     8,
+     10,
      18
     ],
     "OSN": [
@@ -71,39 +71,39 @@
  "guides": {
   "bein.com": {
    "channels": 91,
-   "programmes": 8472,
-   "from": "20261220",
-   "to": "20261223"
+   "programmes": 8411,
+   "from": "20261221",
+   "to": "20261224"
   },
   "beinsports.com": {
-   "channels": 0,
-   "programmes": 0,
-   "from": "",
-   "to": ""
+   "channels": 54,
+   "programmes": 4873,
+   "from": "20261223",
+   "to": "20261225"
   },
   "elcinema.com": {
-   "channels": 142,
-   "programmes": 3505,
-   "from": "20261222",
-   "to": "20261223"
+   "channels": 118,
+   "programmes": 3089,
+   "from": "20261223",
+   "to": "20261224"
   },
   "osn.com": {
    "channels": 137,
-   "programmes": 17503,
-   "from": "20261221",
-   "to": "20261223"
+   "programmes": 21626,
+   "from": "20261222",
+   "to": "20261224"
   },
   "rotana.net": {
    "channels": 27,
-   "programmes": 1040,
-   "from": "20261221",
-   "to": "20261223"
+   "programmes": 1025,
+   "from": "20261222",
+   "to": "20261224"
   },
   "shahid.mbc.net": {
    "channels": 98,
-   "programmes": 6151,
-   "from": "20261221",
-   "to": "20261224"
+   "programmes": 6279,
+   "from": "20261222",
+   "to": "20261225"
   }
  }
 }
