@@ -32,11 +32,9 @@
 215 11006 H 7200 = NO KEY = Division 1, Round 16Al-Najma SC vs Al-Saqe = Eutelsat 21B ( 21.5E ) = 4:2:0 = JOR007A = Round 16Al-Najma SC × Al-Saqe = Division 1 = 2026-12-23 13:32 = 
 255 11144 V 4400 = 87 46 33 00 55 87 79 55 = UAE Pro League = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Kalba FC × FC Baniyas = UAE Pro League = 2026-12-23 13:24 = 
 160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = : POL-058_ch1 (POLSAT) = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-23 13:11 = 
-1005 4105 H 7119 = NO KEY = East Asia Super League, Nagasaki Velca vs Fubon Braves = AsiaSat 5 ( 100.5E ) = 4:2:0 = EDM HD ENC-1 = Nagasaki Velca × Fubon Braves = East Asia Super League = 2026-12-23 12:49 = 
-1005 4115 H 7119 = NO KEY = East Asia Super League, Khasin Khuleguud vs Alvark Tokyo = AsiaSat 5 ( 100.5E ) = 4:2:0 = C-5328-YHE-MAIN = Khasin Khuleguud × Alvark Tokyo = East Asia Super League = 2026-12-23 12:48 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
 260 11133 V 4400 = 83 69 28 14 75 21 22 B8 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M = 🌟عجمان × الوصل = لیگ امارات = 2026-12-23 18:11 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = بسکتبال لیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = بسکتبال لیگ قهرمانان اروپا = 2026-12-23 18:06 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 12:46 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 12:46 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 12:46 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 12:51 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 12:51 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 12:51 = 
