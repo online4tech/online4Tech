@@ -1,3 +1,4 @@
+216 11588 H 5000 = FE ED 24 FC 12 20 26 58 = Botola Pro Inwi J-11 = ( 21.6E ) =  =  = RAJA CA × الوداد الرياضي = الدوري المغربي = 2026-12-24 18:13 = 
 260 12630 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = OB-HD3 = الاتحاد × زد = الدوري المصري الممتاز = 2026-12-24 16:42 = 
 260 11131 V 8800 = 95 67 1A 16 49 87 79 49 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-24 13:31 = 
 260 12630 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 = بيراميدز × سموحة = الدوري المصري الممتاز = 2026-12-23 21:14 = 
@@ -7,9 +8,11 @@
 130 10830 V 7200 = B6 7C 31 63 9C FE A8 42 = TP: 10830 V 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS AEK M = Olympiakos Piraeus × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-23 21:07 = 
 130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A = Tofaş Bursa × Napoli Basketball = BKT EuroCup = 2026-12-23 19:23 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+160 11601 H 3500 = A2 18 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = sng-1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 18:52 = 
+30 11595 H 3500 = A1 18 DF 98 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 18:03 = 
 0 11139 V 4399 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) =  = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 17:59 = 
+390 11467 H 5000 = 10 00 10 20 00 10 00 10 = Emir Cup Semi-final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Khaitan SC × Al-Tadamon SC = Emir Cup Semi-final = 2026-12-24 17:35 = 
 305 11601 H 3500 = A2 18 DF 99 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = sng-1 = Al-Talaba SC × Erbil SC = Iraq Stars League = 2026-12-24 17:22 = 
-216 11588 H 5000 = FE ED 24 FC 12 20 26 58 = Botola Pro Inwi J-11 = ( 21.6E ) =  =  = RAJA CA × الوداد الرياضي = الدوري المغربي = 2026-12-24 16:43 = 
 420 11665 V 7500 = AE C5 AE 21 B2 DD 56 E5 = ATV SNG 1 MAIN (ATV) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN (ATV) = Qualification: Göztepe × Corum FK = كرة قدم تركية = 2026-12-24 16:41 = 
 305 11595 H 3500 = A1 18 DF 98 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = Al-Kahrabaa SC × Al-Mosul SC = Iraq Stars League = 2026-12-24 16:33 = 
 255 11139 V 4399 = 87 46 33 00 55 87 79 55 = 25.5E = ( 25.5E ) = 4:2:0 = JMP-BACK UP =  = كرة قدم الشرق الأوسط = 2026-12-24 16:29 = 
@@ -31,10 +34,9 @@
 420 11542 V 7500 = 60 32 EB 7D AE 41 68 57 = Turkish Cup = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 B/U = Galatasaray S.K. × Muş Spor Kulübü = Turkish Cup = 2026-12-23 18:30 = 
 160 11190 H 7199 = 0B 64 EE 5D 54 D7 C1 EC = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:0 = Cubic073-A = DUBAI BASKETBALL × PANATHINAIKOS = EuroLeague = 2026-12-23 18:24 = 
 305 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Arabsat ( 30.5E ) =  = EGY023_MAIN = الزمالك × El-Gaish = الدوري المصري الممتاز = 2026-12-23 18:15 = 
-130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-23 17:31 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
 260 11133 V 4400 = 83 69 28 14 75 21 22 B8 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M = 🌟عجمان × الوصل = لیگ امارات = 2026-12-23 18:11 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = بسکتبال لیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = بسکتبال لیگ قهرمانان اروپا = 2026-12-23 18:06 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 17:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 17:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 17:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 17:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 17:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 17:36 = 
