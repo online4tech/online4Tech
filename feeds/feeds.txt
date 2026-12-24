@@ -7,6 +7,8 @@
 130 10830 V 7200 = B6 7C 31 63 9C FE A8 42 = TP: 10830 V 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS AEK M = Olympiakos Piraeus × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-23 21:07 = 
 130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A = Tofaş Bursa × Napoli Basketball = BKT EuroCup = 2026-12-23 19:23 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+0 11139 V 4399 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) =  = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 17:59 = 
+305 11595 H 3500 = A1 18 DF 98 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = Al-Kahrabaa SC × Al-Mosul SC = Iraq Stars League = 2026-12-24 16:33 = 
 255 11139 V 4399 = 87 46 33 00 55 87 79 55 = 25.5E = ( 25.5E ) = 4:2:0 = JMP-BACK UP =  = كرة قدم الشرق الأوسط = 2026-12-24 16:29 = 
 420 11654 V 7500 = 61 23 78 FC 95 AC EE 2F = TUR156 Main = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Qualification: Gaziantep × Balikesirspor = كرة قدم تركية = 2026-12-24 15:47 = 
 400 11144 V 4400 = 94 17 33 DE 48 55 79 16 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = Main =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 14:57 = 
@@ -35,6 +37,6 @@
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
 260 11133 V 4400 = 83 69 28 14 75 21 22 B8 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M = 🌟عجمان × الوصل = لیگ امارات = 2026-12-23 18:11 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = بسکتبال لیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = بسکتبال لیگ قهرمانان اروپا = 2026-12-23 18:06 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 16:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 16:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 16:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 16:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 16:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 16:36 = 
