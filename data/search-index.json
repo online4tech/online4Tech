@@ -6341,6 +6341,14 @@
     "type": "Page"
   },
   {
+    "title": "OpenVpnManager v1.1 — إدارة OpenVPN على Enigma2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Enigma2",
+    "type": "Page"
+  },
+  {
     "title": "OpenWebif",
     "description": "Online4Tech Enigma2 Manager — لوحة مساعدة لإدارة أجهزة Enigma2، وتجهيز أوامر SSH وTelnet وفحص التوافق.",
     "url": "https://online4tech.github.io/online4Tech/enigma2-manager.html#catalogSection",
