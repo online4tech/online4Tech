@@ -29,7 +29,6 @@
 130 10819 V 7200 = 51 DA 20 4B 26 13 12 4B = CZE-012-BCL_Pardubice-Reggi = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Reggi = Champions League: Pardubice × Reggiana = دوري أبطال أوروبا = 2026-12-23 20:03 = 
 130 10838 H 7199 = 12 23 20 55 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × PAOK BC = BKT EuroCup = 2026-12-23 19:48 = 
 130 11090 H 7200 = 20 26 23 69 12 23 AC E1 = D366_RTL_DIGI_Path2 = HotBird 13F/13G ( 13E ) = 4:2:0 = D366_RTL_DIGI_Path2 = Champions League: Vechta × Spartak Subotica = دوري أبطال أوروبا = 2026-12-23 19:35 = 
-130 11081 H 7200 = A7 B7 C3 21 D4 20 26 1A = F-509/BCL CHOLET = HotBird 13F/13G ( 13E ) = 4:2:0 = F-509/BCL CHOLET = Champions League: Cholet × Hapoel Holon = دوري أبطال أوروبا = 2026-12-23 19:23 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 19:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 19:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 19:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 19:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 19:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 19:26 = 
