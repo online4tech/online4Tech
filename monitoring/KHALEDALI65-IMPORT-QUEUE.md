@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-23T08:48:33.176772+00:00
-- الملفات الجديدة بعد منع التكرار: 562
+- وقت الإنشاء: 2026-12-24T08:52:50.919788+00:00
+- الملفات الجديدة بعد منع التكرار: 565
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -10,7 +10,7 @@
 | الحالة | العدد |
 |---|---:|
 | manual_content_review_never_execute | 19 |
-| manual_model_review | 200 |
+| manual_model_review | 203 |
 | manual_security_review_never_execute | 330 |
 | metadata_and_architecture_review_required | 3 |
 | model_matched_needs_archive_validation | 10 |
@@ -39,7 +39,10 @@
 | backup | model_matched_needs_archive_validation | [06_PurE2-7.6-vuuno4kse_03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE | 306,250,553 bytes | KhaledAli65/books |
 | backup | manual_model_review | [OpenATV-8.0.1-KhaledAli_20122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip) | غير محدد | 406,599,265 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-21122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-21122026.zip) | Novaler 4K | 271,299,580 bytes | KhaledAli65/books |
+| backup | manual_model_review | [OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip) | غير محدد | 348,915,753 bytes | KhaledAli65/books |
+| backup | manual_model_review | [openbh-6.0.006-novaler4kpro_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openbh-6.0.006-novaler4kpro_24122026.zip) | غير محدد | 326,860,807 bytes | KhaledAli65/books |
 | backup | manual_model_review | [RestoreBackup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz) | غير محدد | 10,867 bytes | KhaledAli65/books |
+| backup | manual_model_review | [SkyBlue_OS-1.0-novaler4kpro_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/SkyBlue_OS-1.0-novaler4kpro_24122026.zip) | غير محدد | 247,381,785 bytes | KhaledAli65/books |
 | backup | manual_model_review | [00_openATV-8.0.1-dm520-internal.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/00_openATV-8.0.1-dm520-internal.zip) | غير محدد | 132,659,549 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [01_OpenPLI-GCC-16.2-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/01_OpenPLI-GCC-16.2-dm520-11122026.zip) | غير محدد | 262,140,113 bytes | KhaledAli65/Dreambox |
 | backup | manual_model_review | [02_TSimage-13.0-dm520-11122026.zip](https://github.com/KhaledAli65/Dreambox/releases/download/Dm525/02_TSimage-13.0-dm520-11122026.zip) | غير محدد | 295,199,809 bytes | KhaledAli65/Dreambox |
@@ -579,5 +582,5 @@
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/plugins/main/README.md) | غير محدد | 9 bytes | KhaledAli65/plugins |
 | text_or_command | manual_content_review_never_execute | [tar_list.txt](https://raw.githubusercontent.com/KhaledAli65/plugins/main/tar_list.txt) | غير محدد | 758 bytes | KhaledAli65/plugins |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/skins/main/README.md) | غير محدد | 8 bytes | KhaledAli65/skins |
-| text_or_command | manual_content_review_never_execute | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | غير محدد | 3,306 bytes | KhaledAli65/Slot |
+| text_or_command | manual_content_review_never_execute | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | غير محدد | 3,465 bytes | KhaledAli65/Slot |
 | text_or_command | manual_content_review_never_execute | [README.md](https://raw.githubusercontent.com/KhaledAli65/Slot/main/README.md) | غير محدد | 14 bytes | KhaledAli65/Slot |

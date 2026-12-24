@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:48:33.176772+00:00",
-  "source_scan_at": "2026-12-23T08:47:52.017108+00:00",
-  "total_new_candidates": 562,
+  "generated_at": "2026-12-24T08:52:50.919788+00:00",
+  "source_scan_at": "2026-12-24T08:52:11.999021+00:00",
+  "total_new_candidates": 565,
   "summary": {
-    "manual_model_review": 200,
+    "manual_model_review": 203,
     "model_matched_needs_archive_validation": 10,
     "metadata_and_architecture_review_required": 3,
     "manual_security_review_never_execute": 330,
@@ -269,12 +269,45 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
+      "size": 348915753,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Novalerpro",
+      "asset": "openbh-6.0.006-novaler4kpro_24122026.zip",
+      "size": 326860807,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Novalerpro/openbh-6.0.006-novaler4kpro_24122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Novalerpro",
+      "published_at": "2026-03-24T06:28:37Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "",
       "asset": "RestoreBackup.tar.gz",
       "size": 10867,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/books/main/RestoreBackup.tar.gz",
       "release_url": "",
       "published_at": "",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Novalerpro",
+      "asset": "SkyBlue_OS-1.0-novaler4kpro_24122026.zip",
+      "size": 247381785,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Novalerpro/SkyBlue_OS-1.0-novaler4kpro_24122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Novalerpro",
+      "published_at": "2026-03-24T06:28:37Z",
       "type": "backup",
       "status": "manual_model_review"
     },
@@ -6211,7 +6244,7 @@
       "repository": "KhaledAli65/Slot",
       "release": "",
       "asset": "backup-pro.txt",
-      "size": 3306,
+      "size": 3465,
       "download_url": "https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt",
       "release_url": "",
       "published_at": "",
