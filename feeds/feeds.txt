@@ -10,6 +10,7 @@
 130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A = Tofaş Bursa × Napoli Basketball = BKT EuroCup = 2026-12-23 19:23 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
 160 11601 H 3500 = A2 18 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = sng-1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 18:52 = 
+260 12632 V 4200 = FE ED AD 98 DC 0A 03 E9 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) =  = EGY023_Main = سيراميكا كليوباترا × الأهلي = الدوري المصري الممتاز = 2026-12-24 18:29 = 
 30 11595 H 3500 = A1 18 DF 98 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 18:03 = 
 0 11139 V 4399 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) =  = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-24 17:59 = 
 390 11467 H 5000 = 10 00 10 20 00 10 00 10 = Emir Cup Semi-final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Khaitan SC × Al-Tadamon SC = Emir Cup Semi-final = 2026-12-24 17:35 = 
@@ -32,8 +33,7 @@
 130 10800 H 7200 = 12 00 00 12 12 20 26 58 = TUR-125-A = HotBird 13F/13G ( 13E ) = 4:2:2 = TUR-125-A = Champions League: Galatasaray × Cibona = دوري أبطال أوروبا = 2026-12-23 18:55 = 
 130 11199 V 9874 = BD DA C0 57 A4 3B 59 38 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134c12 CLEAN =  = كأس العالم = 2026-12-23 18:38 = 
 130 11187 V 9874 = 81 13 86 1A 12 04 7D 93 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134a12 DIRTY MAIN =  = كأس العالم = 2026-12-23 18:36 = 
-420 11542 V 7500 = 60 32 EB 7D AE 41 68 57 = Turkish Cup = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 B/U = Galatasaray S.K. × Muş Spor Kulübü = Turkish Cup = 2026-12-23 18:30 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 18:26 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 18:26 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 18:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 18:31 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 18:31 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 18:31 = 
