@@ -1,45 +1,40 @@
-160 12547 H 7200 = AB 11 DC 98 57 EF 19 5F = Eurocup, Group B, Round 11 = Eutelsat 16D ( 16E ) = 4:2:0 = E-229 Main = La Laguna × Tenerife = Eurocup, Group B, Round 11 = 2026-12-23 21:43 = 
-130 11100 H 7199 = 23 15 E7 1F C3 20 26 09 = Basketball Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 = Unicaja × Utenos Juventus = دوري أبطال أوروبا = 2026-12-23 21:29 = 
 260 12630 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-13 = بيراميدز × سموحة = الدوري المصري الممتاز = 2026-12-23 21:14 = 
-130 10830 V 7200 = B6 7C 31 63 9C FE A8 42 = TP: 10830 V 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS AEK M = Olympiakos Piraeus × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-23 21:09 = 
-130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A = Tofaş Bursa × Napoli Basketball = BKT EuroCup = 2026-12-23 19:58 = 
-130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-23 19:01 = 
-160 12554 H 7199 = BC 20 26 02 12 23 CB 00 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = Tondela × SL Benfica B = الدوري البرتغالي الدرجة الثانية = 2026-12-23 23:16 = 
-216 11582 H 5000 = FE ED 23 0E 12 20 26 58 = Ozan said: = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-23 22:52 = 
-130 10838 H 7199 = 12 23 20 55 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × PAOK BC = BKT EuroCup = 2026-12-23 21:18 = 
 130 10818 H 7200 = 56 12 EE 56 AA 20 26 F0 = E-225 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = E-225 Main = Champions League: FC Porto × Bonn = دوري أبطال أوروبا = 2026-12-23 21:13 = 
-216 11595 H 5000 = FE ED 23 0E 12 20 26 58 = MAS = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-23 20:48 = 
-130 10866 H 7199 = 23 12 AD E2 AB 20 26 F1 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN = Le Mans Sarthe Basket × KK Cedevita Olimpija = BKT EuroCup = 2026-12-23 20:28 = 
-130 11199 V 9874 = BD DA C0 57 A4 3B 59 38 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134c12 CLEAN =  = كأس العالم = 2026-12-23 20:08 = 
-130 11187 V 9874 = 81 13 86 1A 12 04 7D 93 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134a12 DIRTY MAIN =  = كأس العالم = 2026-12-23 20:06 = 
-420 11542 V 7500 = 60 32 EB 7D AE 41 68 57 = Turkish Cup = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 B/U = Galatasaray S.K. × Muş Spor Kulübü = Turkish Cup = 2026-12-23 20:00 = 
-160 11190 H 7199 = 0B 64 EE 5D 54 D7 C1 EC = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:0 = Cubic073-A = DUBAI BASKETBALL × PANATHINAIKOS = EuroLeague = 2026-12-23 19:54 = 
-390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Super Cup - Final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-001 B = النصر السعودي × Al Ahli SC = Saudi Super Cup = 2026-12-23 18:32 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-23 18:28 = 
-260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 =  = الدوري الإنجليزي الممتاز = 2026-12-23 17:58 = 
-260 11139 V 4400 = 61 11 88 FA 79 82 29 24 = sahafe said: = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 02 - Chain A =  = رياضة محركات = 2026-12-23 15:09 = 
-160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = Miltary events Parade Games Veterans Day.... (BISS ENC.) = Eutelsat 16D ( 16E ) = 4:2:2 | HD =  =  = غير مصنف = 2026-12-23 14:41 = 
-160 10971 V 4799 = AB BA 26 8B DC AE 12 9C = POL-111 (TVP) = Eutelsat 16D ( 16E ) = 4:2:0 = POL-111 (TVP) =  = أخبار = 2026-12-23 11:14 = 
+130 11100 H 7199 = 23 15 E7 1F C3 20 26 09 = Basketball Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 = Unicaja × Utenos Juventus = دوري أبطال أوروبا = 2026-12-23 21:11 = 
+160 12547 H 7200 = AB 11 DC 98 57 EF 19 5F = Eurocup, Group B, Round 11 = Eutelsat 16D ( 16E ) = 4:2:0 = E-229 Main = La Laguna × Tenerife = Eurocup, Group B, Round 11 = 2026-12-23 21:09 = 
+130 10830 V 7200 = B6 7C 31 63 9C FE A8 42 = TP: 10830 V 7200 = HotBird 13F/13G ( 13E ) = 4:2:0 = OLYMPIAKOS VS AEK M = Olympiakos Piraeus × AEK Athens = كرة قدم يونانية/قبرصية = 2026-12-23 21:07 = 
+130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A = Tofaş Bursa × Napoli Basketball = BKT EuroCup = 2026-12-23 19:23 = 
+130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = Dutch Eredivisie - Matchday 17 = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = PSV Eindhoven × PEC Zwolle = الدوري الهولندي = 2026-12-23 18:02 = 
 130 11634 V 9875 = 19 59 3F B1 99 F4 2A B7 = Muenchen - Bremen BU = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Bundesliga: Bayern Munich × فيردر بريمن = الدوري الألماني = 2026-12-18 20:26 = 
+160 12554 H 7199 = BC 20 26 02 12 23 CB 00 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = Tondela × SL Benfica B = الدوري البرتغالي الدرجة الثانية = 2026-12-23 21:46 = 
+216 11582 H 5000 = FE ED 23 0E 12 20 26 58 = Ozan said: = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-23 21:22 = 
 130 10819 V 7200 = 51 DA 20 4B 26 13 12 4B = CZE-012-BCL_Pardubice-Reggi = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Reggi = Champions League: Pardubice × Reggiana = دوري أبطال أوروبا = 2026-12-23 20:03 = 
-260 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) =  = EGY023_MAIN =  = غير مصنف = 2026-12-23 19:45 = 
+130 10838 H 7199 = 12 23 20 55 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × PAOK BC = BKT EuroCup = 2026-12-23 19:48 = 
 130 11090 H 7200 = 20 26 23 69 12 23 AC E1 = D366_RTL_DIGI_Path2 = HotBird 13F/13G ( 13E ) = 4:2:0 = D366_RTL_DIGI_Path2 = Champions League: Vechta × Spartak Subotica = دوري أبطال أوروبا = 2026-12-23 19:35 = 
 130 11081 H 7200 = A7 B7 C3 21 D4 20 26 1A = F-509/BCL CHOLET = HotBird 13F/13G ( 13E ) = 4:2:0 = F-509/BCL CHOLET = Champions League: Cholet × Hapoel Holon = دوري أبطال أوروبا = 2026-12-23 19:23 = 
+216 11595 H 5000 = FE ED 23 0E 12 20 26 58 = MAS = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-23 19:18 = 
 130 12582 V 7200 = AB 23 12 E0 20 26 BA 00 = E-95 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = E-95 Main = Liga Portugal 2: Portimonense × Lusitania FC = الدوري البرتغالي الدرجة الثانية = 2026-12-23 19:08 = 
+130 10866 H 7199 = 23 12 AD E2 AB 20 26 F1 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN = Le Mans Sarthe Basket × KK Cedevita Olimpija = BKT EuroCup = 2026-12-23 18:58 = 
 130 10800 H 7200 = 12 00 00 12 12 20 26 58 = TUR-125-A = HotBird 13F/13G ( 13E ) = 4:2:2 = TUR-125-A = Champions League: Galatasaray × Cibona = دوري أبطال أوروبا = 2026-12-23 18:55 = 
+130 11199 V 9874 = BD DA C0 57 A4 3B 59 38 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134c12 CLEAN =  = كأس العالم = 2026-12-23 18:38 = 
+130 11187 V 9874 = 81 13 86 1A 12 04 7D 93 = Audi FIS Ski World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134a12 DIRTY MAIN =  = كأس العالم = 2026-12-23 18:36 = 
+420 11542 V 7500 = 60 32 EB 7D AE 41 68 57 = Turkish Cup = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 4 B/U = Galatasaray S.K. × Muş Spor Kulübü = Turkish Cup = 2026-12-23 18:30 = 
+160 11190 H 7199 = 0B 64 EE 5D 54 D7 C1 EC = EuroLeague = Eutelsat 16D ( 16E ) = 4:2:0 = Cubic073-A = DUBAI BASKETBALL × PANATHINAIKOS = EuroLeague = 2026-12-23 18:24 = 
 305 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Arabsat ( 30.5E ) =  = EGY023_MAIN = الزمالك × El-Gaish = الدوري المصري الممتاز = 2026-12-23 18:15 = 
-400 11133 V 4400 = 83 69 28 14 75 21 22 B8 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = UAE-072-M =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-23 17:07 = 
+390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Super Cup - Final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-001 B = النصر السعودي × Al Ahli SC = Saudi Super Cup = 2026-12-23 17:02 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-23 16:58 = 
 390 12633 V 7200 = 12 23 AD E2 CE 20 26 14 = 39E = Hellas Sat 4 ( 39E ) =  = TANDBERG =  = كرة طائرة = 2026-12-23 16:46 = 
+260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 =  = الدوري الإنجليزي الممتاز = 2026-12-23 16:28 = 
 255 11133 V 4400 = 83 69 28 14 75 21 22 B8 = UAE Pro League = ( 25.5E ) = 4:2:0 = UAE-072-M = Ajman Club × Al Wasl F.C. = UAE Pro League = 2026-12-23 15:37 = 
-400 11144 V 4400 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-23 14:54 = 
 255 11137 V 4400 = 94 17 33 DE 48 55 79 16 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = B U = حتا × United = UAE Pro League = 2026-12-23 13:39 = 
-30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = BHR-015 Backup =  = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian US Open......) @ 3°E7°E10°E100.5°E = 2026-12-23 13:38 = 
 1005 4124 H 7119 = NO KEY = East Asia Super League, Hong Kong Eastern Long Lions vs Ryukyu Golden Kings = AsiaSat 5 ( 100.5E ) = 4:2:0 = EASL HK 2026 A = Hong Kong Eastern Long Lions × Ryukyu Golden Kings = East Asia Super League = 2026-12-23 13:35 = 
 215 11006 H 7200 = NO KEY = Division 1, Round 16Al-Najma SC vs Al-Saqe = Eutelsat 21B ( 21.5E ) = 4:2:0 = JOR007A = Round 16Al-Najma SC × Al-Saqe = Division 1 = 2026-12-23 13:32 = 
 255 11144 V 4400 = 87 46 33 00 55 87 79 55 = UAE Pro League = ( 25.5E ) = 4:2:0 = JMP-BACK UP = Kalba FC × FC Baniyas = UAE Pro League = 2026-12-23 13:24 = 
+160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = : POL-058_ch1 (POLSAT) = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-23 13:11 = 
 1005 4105 H 7119 = NO KEY = East Asia Super League, Nagasaki Velca vs Fubon Braves = AsiaSat 5 ( 100.5E ) = 4:2:0 = EDM HD ENC-1 = Nagasaki Velca × Fubon Braves = East Asia Super League = 2026-12-23 12:49 = 
 1005 4115 H 7119 = NO KEY = East Asia Super League, Khasin Khuleguud vs Alvark Tokyo = AsiaSat 5 ( 100.5E ) = 4:2:0 = C-5328-YHE-MAIN = Khasin Khuleguud × Alvark Tokyo = East Asia Super League = 2026-12-23 12:48 = 
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = 30.5E = Arabsat ( 30.5E ) = 4:2:0 = BHR-015 Backup =  = تنس = 2026-12-23 12:08 = 
+160 10971 V 4799 = AB BA 26 8B DC AE 12 9C = POL-111 (TVP) = Eutelsat 16D ( 16E ) = 4:2:0 = POL-111 (TVP) =  = أخبار = 2026-12-23 09:44 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
 260 11133 V 4400 = 83 69 28 14 75 21 22 B8 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M = 🌟عجمان × الوصل = لیگ امارات = 2026-12-23 18:11 = 
 130 11109 H 7199 = EA CB EA 9F CB EA CB 80 = بسکتبال لیگ قهرمانان اروپا = HotBird 13F/13G ( 13E ) = 4:2:0 = BUL007 Bnei vs Asisa Back = Bnei Penlink Herzliya × Joventut Badalona = بسکتبال لیگ قهرمانان اروپا = 2026-12-23 18:06 = 
@@ -47,6 +42,6 @@
 305 11462 H 10000 = 20 88 20 CB 88 20 88 30 = 🔥فینال = Arabsat ( 30.5E ) = 4:2:0 = KUW-001 B = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 100 12603 H 5000 = 20 07 20 47 07 20 07 2E = 🔥فینال = Eutelsat 10B ( 10E ) = 4:2:0 = KUW-007 Backup = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
 0 3905 H 3750 = C1 18 36 0F BC 98 C7 1B = 🔥فینال =  = 4:2:0 = SIGNAL 5 = النصر × الاهلی = 🔥فینال = 2026-12-23 15:40 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 02:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 02:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 02:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 02:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 02:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 02:36 = 
