@@ -26,6 +26,6 @@
 216 11528 H 4583 = NO KEY = Tunisia, Ligue Professionnelle 1 - Round 11 = Eutelsat 21.6°E = 4:2:0 = Service 01 = Tunisia, Ligue Professionnelle 1 - Round 11 = غير مصنف = 2026-12-24 14:55 = 
 50 11525 V 7200 = NO KEY = 21,5°E = ( 5E ) = 4:2:0 = First Service =  = غير مصنف = 2026-12-24 14:04 = 
 255 11144 V 4400 = 94 17 33 DE 48 55 79 16 = UAE Pro League = ( 25.5E ) = 4:2:0 = Main = Al-Nasr SC × Khorfakkan FC = UAE Pro League = 2026-12-24 13:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 23:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 23:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 23:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 23:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 23:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 23:56 = 
