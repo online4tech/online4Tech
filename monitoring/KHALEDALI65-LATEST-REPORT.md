@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-23T08:47:52.017108+00:00
+- آخر فحص: 2026-12-24T08:52:11.999021+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 829
+- الملفات المطابقة في الإصدارات: 830
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -114,6 +114,8 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [novaler4kpro-3.53_recovery.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/novaler4kpro-3.53_recovery.zip) | 17,632,678 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [novalerpro_corvoboys_slot5.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/novalerpro_corvoboys_slot5.zip) | 125,702,672 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [openatv-8.0.1-novaler4kpro_recovery_emmc.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openatv-8.0.1-novaler4kpro_recovery_emmc.zip) | 17,152,323 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [openbh-6.0.006-novaler4kpro_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openbh-6.0.006-novaler4kpro_24122026.zip) | 326,860,807 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerpro](https://github.com/KhaledAli65/books/releases/tag/Novalerpro) | [SkyBlue_OS-1.0-novaler4kpro_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/SkyBlue_OS-1.0-novaler4kpro_24122026.zip) | 247,381,785 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerse](https://github.com/KhaledAli65/books/releases/tag/Novalerse) | [01_openbh-6.0.005-novaler4kse_15122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/01_openbh-6.0.005-novaler4kse_15122026.zip) | 273,074,891 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerse](https://github.com/KhaledAli65/books/releases/tag/Novalerse) | [02_openvix-6.9.009-novaler4kse_15122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/02_openvix-6.9.009-novaler4kse_15122026.zip) | 224,986,196 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Novalerse](https://github.com/KhaledAli65/books/releases/tag/Novalerse) | [03_HDSatelite-0.8.0-novalerse_05122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerse/03_HDSatelite-0.8.0-novalerse_05122026.zip) | 348,819,121 bytes |
@@ -126,9 +128,8 @@
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.tar.gz](https://github.com/KhaledAli65/books/releases/download/Picon/picon.tar.gz) | 63,499,920 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Picon](https://github.com/KhaledAli65/books/releases/tag/Picon) | [picon.zip](https://github.com/KhaledAli65/books/releases/download/Picon/picon.zip) | 64,957,597 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [HD_Satelit-0.8.0-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/HD_Satelit-0.8.0-KhaledAli_19122026.zip) | 402,449,442 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli-17122026.zip) | 398,316,371 bytes |
-| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_19122026.zip) | 383,341,611 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.0.1-KhaledAli_20122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip) | 406,599,265 bytes |
+| [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip) | 348,915,753 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenBh-6.0-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenBh-6.0-KhaledAli_19122026.zip) | 349,818,308 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Twin](https://github.com/KhaledAli65/books/releases/tag/Twin) | [OpenViX-6.9-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/OpenViX-6.9-KhaledAli_19122026.zip) | 318,485,429 bytes |
 | [KhaledAli65/books](https://github.com/KhaledAli65/books) | [Vuduo4k](https://github.com/KhaledAli65/books/releases/tag/Vuduo4k) | [egami-11.0-r23-vuduo4k-19112026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4k/egami-11.0-r23-vuduo4k-19112026.zip) | 328,750,389 bytes |
@@ -720,7 +721,7 @@
 | [KhaledAli65/skins](https://github.com/KhaledAli65/skins) | [Enigma2](https://github.com/KhaledAli65/skins/releases/tag/Enigma2) | [WAR.tar.gz](https://github.com/KhaledAli65/skins/releases/download/Enigma2/WAR.tar.gz) | 12,108,202 bytes |
 | [KhaledAli65/skins](https://github.com/KhaledAli65/skins) | [Enigma2](https://github.com/KhaledAli65/skins/releases/tag/Enigma2) | [xDreamy.ipk](https://github.com/KhaledAli65/skins/releases/download/Enigma2/xDreamy.ipk) | 21,364,720 bytes |
 | [KhaledAli65/skins](https://github.com/KhaledAli65/skins) | [Enigma2](https://github.com/KhaledAli65/skins/releases/tag/Enigma2) | [Youchie.ipk](https://github.com/KhaledAli65/skins/releases/download/Enigma2/Youchie.ipk) | 25,458,420 bytes |
-| [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | 3,306 bytes |
+| [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [backup-pro.txt](https://raw.githubusercontent.com/KhaledAli65/Slot/main/backup-pro.txt) | 3,465 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [e2multiboot_engine.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/e2multiboot_engine.sh) | 2,540 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [install-feed.sh](https://raw.githubusercontent.com/KhaledAli65/Slot/main/install-feed.sh) | 1,537 bytes |
 | [KhaledAli65/Slot](https://github.com/KhaledAli65/Slot) | []() | [README.md](https://raw.githubusercontent.com/KhaledAli65/Slot/main/README.md) | 14 bytes |
