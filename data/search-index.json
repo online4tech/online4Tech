@@ -6069,6 +6069,14 @@
     "type": "Page"
   },
   {
+    "title": "HeadE2 v0.1.4 — واجهة Smart TV لجهاز Enigma2",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Enigma2",
+    "type": "Page"
+  },
+  {
     "title": "Installer Center | Online4Tech",
     "description": "ثبت جميع إضافات Enigma2 من خلال Online4Tech Installer بأمر واحد فقط.",
     "url": "https://online4tech.github.io/online4Tech/downloads/installer-center/index.html",
