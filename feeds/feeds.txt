@@ -30,8 +30,7 @@
 130 11081 H 7200 = A7 B7 C3 21 D4 20 26 1A = F-509/BCL CHOLET = HotBird 13F/13G ( 13E ) = 4:2:0 = F-509/BCL CHOLET = Champions League: Cholet × Hapoel Holon = دوري أبطال أوروبا = 2026-12-23 19:23 = 
 130 12582 V 7200 = AB 23 12 E0 20 26 BA 00 = E-95 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = E-95 Main = Liga Portugal 2: Portimonense × Lusitania FC = الدوري البرتغالي الدرجة الثانية = 2026-12-23 19:08 = 
 130 10866 H 7199 = 23 12 AD E2 AB 20 26 F1 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN = Le Mans Sarthe Basket × KK Cedevita Olimpija = BKT EuroCup = 2026-12-23 18:58 = 
-130 10800 H 7200 = 12 00 00 12 12 20 26 58 = TUR-125-A = HotBird 13F/13G ( 13E ) = 4:2:2 = TUR-125-A = Champions League: Galatasaray × Cibona = دوري أبطال أوروبا = 2026-12-23 18:55 = 
 300 11092 V 7500 = FE ED AD 98 DC 0A 02 E8 = لیگ برتر مصر = Arabsat 30.E =  = EGY023_MAIN = 🌟الزمالک × طلائع الجیش = الدوري الإيراني الممتاز = 2026-12-23 19:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 18:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 18:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 18:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-24 18:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-24 18:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-24 18:56 = 
