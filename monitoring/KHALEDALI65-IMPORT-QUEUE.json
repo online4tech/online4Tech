@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T08:52:50.919788+00:00",
-  "source_scan_at": "2026-12-24T08:52:11.999021+00:00",
-  "total_new_candidates": 565,
+  "generated_at": "2026-12-25T09:01:29.042971+00:00",
+  "source_scan_at": "2026-12-25T09:00:48.876773+00:00",
+  "total_new_candidates": 569,
   "summary": {
-    "manual_model_review": 203,
+    "manual_model_review": 207,
     "model_matched_needs_archive_validation": 10,
     "metadata_and_architecture_review_required": 3,
     "manual_security_review_never_execute": 330,
@@ -118,6 +118,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "01_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip",
+      "size": 389324480,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/01_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Vuduo4kse",
       "asset": "01_openatv-8.0.1-vuduo4kse-20122026.zip",
       "size": 282123637,
@@ -174,6 +185,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "02_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
+      "size": 348915753,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/02_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Vuduo4kse",
       "asset": "03_openvix-6.9.008-vuduo4kse_14122026.zip",
       "size": 258658994,
@@ -202,6 +224,17 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "03_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip",
+      "size": 241792666,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/03_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Vuuno4kse",
       "asset": "04_egami-11.0-r23-vuuno4kse-03122026.zip",
       "size": 285765393,
@@ -213,6 +246,17 @@
       "subcategory": "vu-uno4kse",
       "model": "Vu+ Uno 4K SE",
       "group": "Vu+"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "04_OpenBh-6.0-KhaledAli_19122026.zip",
+      "size": 349818308,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/04_OpenBh-6.0-KhaledAli_19122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
     },
     {
       "repository": "KhaledAli65/books",
@@ -230,6 +274,28 @@
     },
     {
       "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "05_OpenViX-6.9-KhaledAli_19122026.zip",
+      "size": 318485429,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/05_OpenViX-6.9-KhaledAli_19122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
+      "release": "Twin",
+      "asset": "06_HD_Satelit-0.8.0-KhaledAli_19122026.zip",
+      "size": 402449442,
+      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/06_HD_Satelit-0.8.0-KhaledAli_19122026.zip",
+      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
+      "published_at": "2026-10-24T11:07:59Z",
+      "type": "backup",
+      "status": "manual_model_review"
+    },
+    {
+      "repository": "KhaledAli65/books",
       "release": "Vuuno4kse",
       "asset": "06_PurE2-7.6-vuuno4kse_03122026.zip",
       "size": 306250553,
@@ -244,17 +310,6 @@
     },
     {
       "repository": "KhaledAli65/books",
-      "release": "Twin",
-      "asset": "OpenATV-8.0.1-KhaledAli_20122026.zip",
-      "size": 406599265,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.0.1-KhaledAli_20122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
-      "type": "backup",
-      "status": "manual_model_review"
-    },
-    {
-      "repository": "KhaledAli65/books",
       "release": "Novaler4k",
       "asset": "openatv-8.0.1-novaler4k-21122026.zip",
       "size": 271299580,
@@ -266,17 +321,6 @@
       "subcategory": "novaler-4k",
       "model": "Novaler 4K",
       "group": "Novaler"
-    },
-    {
-      "repository": "KhaledAli65/books",
-      "release": "Twin",
-      "asset": "OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
-      "size": 348915753,
-      "download_url": "https://github.com/KhaledAli65/books/releases/download/Twin/OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip",
-      "release_url": "https://github.com/KhaledAli65/books/releases/tag/Twin",
-      "published_at": "2026-10-24T11:07:59Z",
-      "type": "backup",
-      "status": "manual_model_review"
     },
     {
       "repository": "KhaledAli65/books",
