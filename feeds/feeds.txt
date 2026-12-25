@@ -1,5 +1,6 @@
 160 11180 H 7498 = AB BA 20 85 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 | HD = Main =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-25 19:22 = 
 420 11687 V 7500 = 8E 57 97 7C CF B8 6C F3 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bahçeşehir Koleji S.K. × Trabzonspor BK = كرة سلة = 2026-12-25 16:02 = 
+390 12633 V 7198 = 12 34 AB F1 CD 56 78 9B = YSM 019 02 = Hellas Sat 4 ( 39E ) = 4:2:0 =  = Crvena zvezda × Vojvodina = كرة طائرة = 2026-12-25 20:25 = 
 420 12577 H 2500 = 00 53 55 A8 61 61 61 23 = 42E = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 = TUR154A =  = كرة سلة = 2026-12-25 19:13 = 
 216 11581 H 5000 = FE ED 25 FD 12 20 26 58 = Botola Pro Inwi J-12 = ( 21.6E ) =  = MRC004-Main = KACM Marrakech × FUS Rabat = الدوري المغربي = 2026-12-25 18:41 = 
 100 3888 V 5000 = EB 54 4F 8E D0 B1 DA 5B = Tanzania, Ligi Kuu Bara - Round 9 = Eutelsat 10B ( 10E ) = 4:2:0 = TAN 005 BACKUP = Tanzania, Ligi Kuu Bara - Round 9 = كرة قدم أفريقية = 2026-12-25 17:32 = 
@@ -15,7 +16,6 @@
 390 11467 H 5000 = 10 00 10 20 00 10 00 10 = Emir Cup Semi-final = Hellas Sat 4 ( 39E ) = 4:2:0 = KUW-004m = Khaitan SC × Al-Tadamon SC = Emir Cup Semi-final = 2026-12-24 19:11 = 
 420 11673 V 7500 = 46 28 A1 0F 45 41 26 AC = TUR-139 Main (HDPROTEK) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-139 Main (HDPROTEK) = Qualification: Trabzonspor × Sebatspor = كرة قدم تركية = 2026-12-24 17:50 = 
 260 12630 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 = بيراميدز × سموحة = الدوري المصري الممتاز = 2026-12-23 21:14 = 
-390 12633 V 7198 = 12 34 AB F1 CD 56 78 9B = YSM 019 02 = Hellas Sat 4 ( 39E ) = 4:2:0 =  = Crvena zvezda × Vojvodina = كرة طائرة = 2026-12-25 18:55 = 
 400 11128 V 4400 = 94 17 33 DE 48 55 79 16 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 | hd = Cubic073-B =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-25 17:22 = 
 260 11594 H 3500 = B1 18 DF A8 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4.2.0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-25 17:17 = 
 70 11694 V 3333 = NO KEY = ZFS 01 – Zagros Fighter Series (MMA). = Eutelsat 7C ( 7E ) = 4:2:0 = Unname = Alireza × Zaman = فنون قتالية MMA = 2026-12-25 15:57 = 
@@ -29,6 +29,6 @@
 360 11667 V 14400 = AA 11 1A D5 1A 1A 1A 4E = Most Valuable Promotions (MVP) Boxing Event = Eutelsat 36D & Express AMU1 ( 36.0E ) = 4:2:0 = F1 BETTING FEED PRI = Jake Paul × Cédric Doumbé = ملاكمة = 2026-12-24 19:05 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید.یو. اف.سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-25 14:26 = 
 260 11149 V 4400 = 95 67 1A 16 49 87 79 49 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = Al Jazira × Al Dhafra = Arabian Gulf League = 2026-12-25 14:21 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-25 18:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-25 18:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-25 18:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-25 19:01 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-25 19:01 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-25 19:01 = 
