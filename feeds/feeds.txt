@@ -13,6 +13,7 @@
 260 12630 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Premier League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 = بيراميدز × سموحة = الدوري المصري الممتاز = 2026-12-23 21:14 = 
 130 10818 H 7200 = 56 12 EE 56 AA 20 26 F0 = E-225 Main = HotBird 13F/13G ( 13E ) = 4:2:0 = E-225 Main = Champions League: FC Porto × Bonn = دوري أبطال أوروبا = 2026-12-23 21:13 = 
 130 11100 H 7199 = 23 15 E7 1F C3 20 26 09 = Basketball Champions League = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 = Unicaja × Utenos Juventus = دوري أبطال أوروبا = 2026-12-23 21:11 = 
+70 11694 V 3333 = NO KEY = ZFS 01 – Zagros Fighter Series (MMA). = Eutelsat 7C ( 7E ) = 4:2:0 = Unname = Alireza × Zaman = فنون قتالية MMA = 2026-12-25 15:57 = 
 255 11128 V 4400 = 94 17 33 DE 48 55 79 16 = 25.5E = ( 25.5E ) = 4:2:0 = Cubic073-B =  = كرة قدم الشرق الأوسط = 2026-12-25 15:52 = 
 216 11530 H 4582 = NO KEY = 21.6°E = ( 21.6E ) =  = unname =  = غير مصنف = 2026-12-25 15:05 = 
 260 11601 H 3500 = B2 18 DF A9 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-25 14:59 = 
@@ -26,6 +27,6 @@
 420 11665 V 7500 = AE C5 AE 21 B2 DD 56 E5 = ATV SNG 1 MAIN (ATV) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN (ATV) = Qualification: Göztepe × Corum FK = كرة قدم تركية = 2026-12-24 16:41 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید.یو. اف.سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-25 14:26 = 
 260 11149 V 4400 = 95 67 1A 16 49 87 79 49 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = Al Jazira × Al Dhafra = Arabian Gulf League = 2026-12-25 14:21 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-25 15:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-25 15:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-25 15:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-25 16:01 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-25 16:01 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-25 16:01 = 
