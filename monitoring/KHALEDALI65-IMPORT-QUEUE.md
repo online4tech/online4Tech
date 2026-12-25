@@ -1,6 +1,6 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-25T09:01:29.042971+00:00
+- وقت الإنشاء: 2026-12-25T17:32:09.555854+00:00
 - الملفات الجديدة بعد منع التكرار: 569
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
@@ -23,25 +23,25 @@
 | backup | manual_model_review | [Backup_image/backup.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup.tar.gz) | غير محدد | 6,868 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_bh.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_bh.tar.gz) | غير محدد | 2,097 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_egami.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_egami.tar.gz) | غير محدد | 1,291 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | غير محدد | 1,718 bytes | KhaledAli65/Backup |
+| backup | manual_model_review | [Backup_image/backup_hdsat.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_hdsat.tar.gz) | غير محدد | 1,903 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenPLI.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenPLI.tar.gz) | غير محدد | 1,805 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_OpenSPA.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_OpenSPA.tar.gz) | غير محدد | 4,472 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_pur.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_pur.tar.gz) | غير محدد | 1,430 bytes | KhaledAli65/Backup |
 | backup | manual_model_review | [Backup_image/backup_vix.tar.gz](https://raw.githubusercontent.com/KhaledAli65/Backup/main/Backup_image/backup_vix.tar.gz) | غير محدد | 2,470 bytes | KhaledAli65/Backup |
-| backup | manual_model_review | [01_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/01_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip) | غير محدد | 389,324,480 bytes | KhaledAli65/books |
+| backup | manual_model_review | [01_HD_Satelit-0.8.2-amlx3sd-KhaledAli_25122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/01_HD_Satelit-0.8.2-amlx3sd-KhaledAli_25122026.zip) | غير محدد | 412,333,810 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [01_openatv-8.0.1-vuduo4kse-20122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/01_openatv-8.0.1-vuduo4kse-20122026.zip) | Vu+ Duo 4K SE | 282,123,637 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [01_openatv-8.0.1-vuuno4kse-21122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/01_openatv-8.0.1-vuuno4kse-21122026.zip) | Vu+ Uno 4K SE | 285,689,767 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_hdsatelit-0.8.0-vuduo4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/02_hdsatelit-0.8.0-vuduo4kse-17122026.zip) | Vu+ Duo 4K SE | 355,253,380 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [02_hdsatelit-0.8.0-vuuno4kse-17122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/02_hdsatelit-0.8.0-vuuno4kse-17122026.zip) | Vu+ Uno 4K SE | 336,387,598 bytes | KhaledAli65/books |
-| backup | manual_model_review | [02_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/02_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip) | غير محدد | 348,915,753 bytes | KhaledAli65/books |
+| backup | manual_model_review | [02_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/02_OpenATV-8.0.1-amlx3sd-KhaledAli_24122026.zip) | غير محدد | 389,324,480 bytes | KhaledAli65/books |
+| backup | manual_model_review | [03_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/03_OpenATV-8.1.0_beta-amlx3sd-KhaledAli_23122026.zip) | غير محدد | 348,915,753 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_openvix-6.9.008-vuduo4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuduo4kse/03_openvix-6.9.008-vuduo4kse_14122026.zip) | Vu+ Duo 4K SE | 258,658,994 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [03_openvix-6.9.008-vuuno4kse_14122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/03_openvix-6.9.008-vuuno4kse_14122026.zip) | Vu+ Uno 4K SE | 254,549,076 bytes | KhaledAli65/books |
-| backup | manual_model_review | [03_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/03_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip) | غير محدد | 241,792,666 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [04_egami-11.0-r23-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/04_egami-11.0-r23-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 285,765,393 bytes | KhaledAli65/books |
-| backup | manual_model_review | [04_OpenBh-6.0-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/04_OpenBh-6.0-KhaledAli_19122026.zip) | غير محدد | 349,818,308 bytes | KhaledAli65/books |
+| backup | manual_model_review | [04_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/04_SkyBlue_OS-1.0-amlx3sd-KhaledAli_24122026.zip) | غير محدد | 241,792,666 bytes | KhaledAli65/books |
+| backup | manual_model_review | [05_OpenBh-6.0-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/05_OpenBh-6.0-KhaledAli_19122026.zip) | غير محدد | 349,818,308 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [05_openbh-6.0.005-vuuno4kse-03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/05_openbh-6.0.005-vuuno4kse-03122026.zip) | Vu+ Uno 4K SE | 235,396,611 bytes | KhaledAli65/books |
-| backup | manual_model_review | [05_OpenViX-6.9-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/05_OpenViX-6.9-KhaledAli_19122026.zip) | غير محدد | 318,485,429 bytes | KhaledAli65/books |
-| backup | manual_model_review | [06_HD_Satelit-0.8.0-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/06_HD_Satelit-0.8.0-KhaledAli_19122026.zip) | غير محدد | 402,449,442 bytes | KhaledAli65/books |
+| backup | manual_model_review | [06_OpenViX-6.9-KhaledAli_19122026.zip](https://github.com/KhaledAli65/books/releases/download/Twin/06_OpenViX-6.9-KhaledAli_19122026.zip) | غير محدد | 318,485,429 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [06_PurE2-7.6-vuuno4kse_03122026.zip](https://github.com/KhaledAli65/books/releases/download/Vuuno4kse/06_PurE2-7.6-vuuno4kse_03122026.zip) | Vu+ Uno 4K SE | 306,250,553 bytes | KhaledAli65/books |
 | backup | model_matched_needs_archive_validation | [openatv-8.0.1-novaler4k-21122026.zip](https://github.com/KhaledAli65/books/releases/download/Novaler4k/openatv-8.0.1-novaler4k-21122026.zip) | Novaler 4K | 271,299,580 bytes | KhaledAli65/books |
 | backup | manual_model_review | [openbh-6.0.006-novaler4kpro_24122026.zip](https://github.com/KhaledAli65/books/releases/download/Novalerpro/openbh-6.0.006-novaler4kpro_24122026.zip) | غير محدد | 326,860,807 bytes | KhaledAli65/books |
