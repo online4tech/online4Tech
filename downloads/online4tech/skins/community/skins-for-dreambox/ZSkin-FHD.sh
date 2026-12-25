@@ -4,7 +4,7 @@
 ######################
 
 TMPFILE="/tmp/ZSkin-FHD.tar.gz"
-URL="https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/skins/community/skins-for-dreambox/ZSkin-FHD.tar.gz"
+URL="https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/ZSkin-FHD.tar.gz"
 
 cd /tmp || {
     echo "Failed to change directory to /tmp"

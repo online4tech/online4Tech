@@ -1278,16 +1278,8 @@
       "bytes": 3546902
     },
     {
-      "file": "downloads/online4tech/plugins/community/hardwareinfo_5.2_all.ipk",
-      "bytes": 14589736
-    },
-    {
       "file": "downloads/online4tech/plugins/community/hisnmuslim/hisnmuslim.tar.gz",
       "bytes": 438621
-    },
-    {
-      "file": "downloads/online4tech/plugins/community/HolidayCountdown/HolidayCountdown.tar.gz",
-      "bytes": 22753525
     },
     {
       "file": "downloads/online4tech/plugins/community/ImagesDownloader/ImagesDownloader.tar.gz",
@@ -1364,10 +1356,6 @@
     {
       "file": "downloads/online4tech/plugins/community/netusagepro/netusagepro.tar.gz",
       "bytes": 125103
-    },
-    {
-      "file": "downloads/online4tech/plugins/community/nitroadvanced.tar.gz",
-      "bytes": 16687036
     },
     {
       "file": "downloads/online4tech/plugins/community/NumberZapExt/NumberZapExt.tar.gz",
@@ -1862,18 +1850,6 @@
       "bytes": 622166
     },
     {
-      "file": "downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openatv_all.ipk",
-      "bytes": 25748106
-    },
-    {
-      "file": "downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openbhvix_all.ipk",
-      "bytes": 25854204
-    },
-    {
-      "file": "downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openpli_all.ipk",
-      "bytes": 25929696
-    },
-    {
       "file": "downloads/online4tech/skins/community/Skin-MX_Maestra_Black_weather/Skin-MX_Maestra_Black-weather_py3.12.tar.gz",
       "bytes": 5574072
     },
@@ -1974,20 +1950,12 @@
       "bytes": 3010429
     },
     {
-      "file": "downloads/online4tech/skins/community/skins-for-dreambox/ZSkin-FHD.tar.gz",
-      "bytes": 15691679
-    },
-    {
       "file": "downloads/online4tech/skins/community/skins-gradient-fhd.tar.gz",
       "bytes": 3978881
     },
     {
       "file": "downloads/online4tech/skins/ipk/skins-litehd_1.6_all.ipk",
       "bytes": 65358
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-obh/skin-Youchie-OBH-FHD.tar.gz",
-      "bytes": 25208009
     },
     {
       "file": "downloads/online4tech/skins/skins-openatv/enigma2-plugin-skins-novaler-s-x-fhd-blue_emil-nabil.tar.gz",
@@ -2000,10 +1968,6 @@
     {
       "file": "downloads/online4tech/skins/skins-openatv/skin-batman-fhd_v1.0_all.ipk",
       "bytes": 6417750
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-openatv/SKIN-BATMAN-V-FHD-By-Muaath.ipk",
-      "bytes": 14907198
     },
     {
       "file": "downloads/online4tech/skins/skins-openatv/skin-bein-black-fhd-by-muaath.tar.gz",
@@ -2030,16 +1994,8 @@
       "bytes": 3381112
     },
     {
-      "file": "downloads/online4tech/skins/skins-openatv/skin-metrix.tar.gz",
-      "bytes": 17317466
-    },
-    {
       "file": "downloads/online4tech/skins/skins-openatv/skin-MX_Graphite_FHD-OpenATV.ipk",
       "bytes": 3822078
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-openatv/skin-nacht-atv.tar.gz",
-      "bytes": 18542708
     },
     {
       "file": "downloads/online4tech/skins/skins-openatv/skin-Novaler-S-X-FHD.tar.gz",
@@ -2102,10 +2058,6 @@
       "bytes": 9261720
     },
     {
-      "file": "downloads/online4tech/skins/skins-openatv/skins-beta-dragon-full-1.2.tar.gz",
-      "bytes": 17220057
-    },
-    {
       "file": "downloads/online4tech/skins/skins-openatv/skins-blueaccents-hd_0.1_all.ipk",
       "bytes": 3039570
     },
@@ -2136,10 +2088,6 @@
     {
       "file": "downloads/online4tech/skins/skins-openatv/skins-froid_all.ipk",
       "bytes": 2682686
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-openatv/skins-glamouraurafhd-atv_all.ipk",
-      "bytes": 18827864
     },
     {
       "file": "downloads/online4tech/skins/skins-openatv/skins-karonte-fhd-all_1.0_all.ipk",
@@ -2174,10 +2122,6 @@
       "bytes": 14487738
     },
     {
-      "file": "downloads/online4tech/skins/skins-openatv/skins-nacht_1.7.3_DunkelHD_all.ipk",
-      "bytes": 18543496
-    },
-    {
       "file": "downloads/online4tech/skins/skins-openatv/skins-newyear_all.ipk",
       "bytes": 1612362
     },
@@ -2200,14 +2144,6 @@
     {
       "file": "downloads/online4tech/skins/skins-openatv/skins-sevenhd_all.ipk",
       "bytes": 9802064
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-openatv/skins-steampunk_1.3.tar.gz",
-      "bytes": 16391463
-    },
-    {
-      "file": "downloads/online4tech/skins/skins-openatv/skins-steampunk_all.ipk",
-      "bytes": 16365266
     },
     {
       "file": "downloads/online4tech/skins/skins-openatv/skins-survolt-yellow-mod_all.ipk",
@@ -2244,6 +2180,6 @@
   ],
   "summary": {
     "pluginPages": 85,
-    "packages": 338
+    "packages": 322
   }
 }

@@ -1387,7 +1387,7 @@
         "downloads/online4tech/plugins/community/xtraevent-6.890.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/hardwareinfo_5.2_all.ipk",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/hardwareinfo_5.2_all.ipk",
       "sourceInstallCommands": [
         "opkg install enigma2-oe-alliance-plugins kernel-module-bsd-comp kernel-module-cdc-acm kernel-module-option kernel-module-ppp-async kernel-module-ppp-deflate kernel-module-ppp-generic kernel-module-ppp-mppe kernel-module-ppp-synctty kernel-module-pppoe kernel-module-pppox kernel-module-slhc kernel-module-usbserial libuniconf4.6 libwvstreams-extras libwvutils4.6 usb-modeswitch usb-modeswitch-data usbutils wvdial wvstreams enigma2-plugin-systemplugins-3gmodemmanager",
         "opkg install \"$PLUGIN_FILE\"",
@@ -1434,7 +1434,7 @@
         "downloads/online4tech/plugins/community/HolidayCountdown/installer.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/HolidayCountdown/HolidayCountdown.tar.gz",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/HolidayCountdown.tar.gz",
       "sourceInstallCommands": []
     },
     {
@@ -1833,7 +1833,7 @@
         "downloads/online4tech/plugins/community/xtraevent-6.890.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/nitroadvanced.tar.gz",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/nitroadvanced.tar.gz",
       "sourceInstallCommands": [
         "opkg install enigma2-oe-alliance-plugins kernel-module-bsd-comp kernel-module-cdc-acm kernel-module-option kernel-module-ppp-async kernel-module-ppp-deflate kernel-module-ppp-generic kernel-module-ppp-mppe kernel-module-ppp-synctty kernel-module-pppoe kernel-module-pppox kernel-module-slhc kernel-module-usbserial libuniconf4.6 libwvstreams-extras libwvutils4.6 usb-modeswitch usb-modeswitch-data usbutils wvdial wvstreams enigma2-plugin-systemplugins-3gmodemmanager",
         "opkg install \"$PLUGIN_FILE\"",
@@ -6269,7 +6269,7 @@
         "downloads/online4tech/skins/community/skin-cineview/CineView.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openatv_all.ipk",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/enigma2-plugin-skins-cineview-fhd-mla_1.1.3%2Bopenatv_all.ipk",
       "sourceInstallCommands": []
     },
     {
@@ -6283,7 +6283,7 @@
         "downloads/online4tech/skins/community/skin-cineview/CineView.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openbhvix_all.ipk",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/enigma2-plugin-skins-cineview-fhd-mla_1.1.3%2Bopenbhvix_all.ipk",
       "sourceInstallCommands": []
     },
     {
@@ -6297,7 +6297,7 @@
         "downloads/online4tech/skins/community/skin-cineview/CineView.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/skins/community/skin-cineview/enigma2-plugin-skins-cineview-fhd-mla_1.1.3+openpli_all.ipk",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/enigma2-plugin-skins-cineview-fhd-mla_1.1.3%2Bopenpli_all.ipk",
       "sourceInstallCommands": []
     },
     {
@@ -7430,7 +7430,7 @@
         "downloads/online4tech/skins/community/skins-for-dreambox/ZSkin-FHD.sh"
       ],
       "installCommand": "Review the included installer script before running it on the receiver.",
-      "sourceUrl": "https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/skins/community/skins-for-dreambox/ZSkin-FHD.tar.gz",
+      "sourceUrl": "https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225/ZSkin-FHD.tar.gz",
       "sourceInstallCommands": [
         "apt-get install -y \"$pkg\" || echo \"[WARN] Could not install $pkg\"",
         "dpkg -i /tmp/skin-metrixstylehd_13.1-r2_all.deb",

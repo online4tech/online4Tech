@@ -7,7 +7,7 @@
 
 # My config script #
 PLUGIN_TAR="HolidayCountdown.tar.gz"
-MY_URL="https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/online4tech/plugins/community/HolidayCountdown"
+MY_URL="https://github.com/online4tech/online4Tech/releases/download/downloads-archive-20261225"
 
 ######################################################################################
 MY_EM='============================================================================================================'
