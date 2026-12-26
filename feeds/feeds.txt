@@ -4,6 +4,7 @@
 420 11687 V 7500 = 8E 57 97 7C CF B8 6C F3 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bahçeşehir Koleji S.K. × Trabzonspor BK = كرة سلة = 2026-12-25 16:02 = 
 305 11596 H 3500 = B1 18 DF A8 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = sng_1 = Al-Shorta SC × Al-Quwa Al-Jawiya = Iraq Stars League = 2026-12-25 15:47 = 
 305 11601 H 3500 = B2 18 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC3 = Ghaz Al Shamal SC × Al Naft SC = Iraq Stars League = 2026-12-25 14:20 = 
+260 11156 V 4400 = 87 46 33 00 55 87 79 55 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = فروسية = 2026-12-26 12:03 = 
 50 11463 V 7200 = B8 00 45 FD 5E 1B D1 4A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = 5E = 4:2:0 = unnamed =  = غير مصنف = 2026-12-26 11:15 = 
 3590 11472 V 7200 = NO KEY = 1W = ( 1W ) = HD = SDI I/P 1 Slot 3 Input 1A =  = PREMIERSHIP = 2026-12-26 09:58 = 
 130 11058 H 7200 = F4 4F 8D D0 DF BB 9A 34 = IMG 1 EU = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = تنس = 2026-12-26 09:57 = 
@@ -24,6 +25,6 @@
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید.یو. اف.سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-25 14:26 = 
 260 11138 V 4400 = 87 46 33 00 55 87 79 55 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP = Al-Jazira × Al-Dhafra = لیگ امارات = 2026-12-25 14:21 = 
 260 11149 V 4400 = 95 67 1A 16 49 87 79 49 = لیگ امارات = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE074 - 1 = Al-Jazira × Al-Dhafra = لیگ امارات = 2026-12-25 14:21 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 12:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 12:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 12:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 12:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 12:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 12:06 = 
