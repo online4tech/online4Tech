@@ -1,11 +1,11 @@
+1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 18:14 = 
+130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:53 = 
 420 11669 V 7500 = 2B 77 51 F3 5E AE ED F9 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = 🌟گالاتاسرای × ترک تلکام = كرة سلة = 2026-12-26 14:24 = 
 420 11687 V 7500 = 41 31 A6 18 97 EE 65 EA = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E333 M = Denizli Basket × Fenerbahçe = كرة سلة = 2026-12-26 14:21 = 
 160 11140 H 29998 = 99 18 6B 1C AB 75 F8 18 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 | HD = SAU-032 MAIN (Alamiya) = Six Kings Slam × Riyadh Season The Venue, Riyadh, Saudi Arabia = غير مصنف = 2026-12-26 18:35 = 
 130 11642 H 29996 = E6 4F 01 36 A3 6B 83 91 = Six Kings Slam – Riyadh Season = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIM = Six Kings Slam × Riyadh Season = تنس = 2026-12-26 18:31 = 
-1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 18:14 = 
 130 11617 H 7119 = DE 22 12 12 34 DE 22 34 = Hot Bird 13B/13C/13E @ ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch rugby bristol v newca =  = رجبي = 2026-12-26 18:01 = 
 130 11599 H 7120 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:57 = 
-130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:53 = 
 130 11061 V 9875 = 74 89 FB F8 41 E1 5B 7D = ITA 560 COURCHEVEL DIRTY FE = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 COURCHEVEL DIRTY FE = Alpine Skiing: COURCHEVEL: Slalom × Women (France) = رياضات شتوية = 2026-12-26 17:30 = 
 130 11590 H 7119 = A3 99 00 3C DE 21 A2 A1 = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Sheff v Middles = Sheffield United × Middlesbrough = تشامبيونشيب إنجلترا = 2026-12-26 15:32 = 
 1005 3966 V 7119 = A3 99 00 3C DE 21 A2 A1 = Sheffield United v Middlesbrough = AsiaSat 5 ( 100.5E ) = 4:2:0 = 1001, SID: 1 @ BT_SES_14_SDI (SES) = Sheffield United × Middlesbrough = تشامبيونشيب إنجلترا = 2026-12-26 15:31 = 
@@ -32,6 +32,6 @@
 420 12577 H 2500 = 00 53 55 A8 61 61 61 23 = 42E = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 = TUR154A =  = كرة سلة = 2026-12-25 17:43 = 
 130 11599 H 7200 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) =  = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:35 = 
 130 11642 H 30000 = 99 18 6B 1C AB 75 F8 18 = فید مسابقات جهانی تنیس Six Kings Slam 🎾 = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam 🎾 = 2026-12-26 17:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 17:36 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 17:36 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 17:36 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 17:41 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 17:41 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 17:41 = 
