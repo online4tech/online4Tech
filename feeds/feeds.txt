@@ -7,8 +7,8 @@
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 =  = Érsekújvár × Nagytapolcsány = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-26 20:52 = 
 130 11590 H 7119 = 31 A9 55 2F 5C B1 0E 1B = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch prem Rugby Sale v glo = Sale Sharks × Gloucester Rugby = رجبي = 2026-12-26 20:30 = 
 130 11609 V 7199 = 8D 50 1C F9 57 24 0B 86 = ITA633_MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA633_MAIN =  = كرة طائرة = 2026-12-26 20:18 = 
+1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Indianapolis Colts × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-26 20:13 = 
 420 11660 V 7500 = A1 D8 7A F3 9C 86 9E C0 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Çayırova Belediyespor × Anadolu Efes S.K. = كرة سلة = 2026-12-26 20:12 = 
-1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = USA NFL = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  = كرة قدم أمريكية NFL = 2026-12-26 19:44 = 
 160 11140 H 29998 = 99 18 6B 1C AB 75 F8 18 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4:2:2 | HD =  = Six Kings Slam × Riyadh Season The Venue, Riyadh, Saudi Arabia = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian US Open......) @ 3°E7°E10°E100.5°E = 2026-12-26 18:35 = 
 130 11617 H 7119 = DE 22 12 12 34 DE 22 34 = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch rugby bristol v newca = Bristol Bears × Newcastle Red Bulls = رجبي = 2026-12-26 18:01 = 
 1005 3966 V 7119 = A3 99 00 3C DE 21 A2 A1 = Sheffield United v Middlesbrough = AsiaSat 5 ( 100.5E ) = 4:2:0 = 1001, SID: 1 @ BT_SES_14_SDI (SES) = Sheffield United × Middlesbrough = تشامبيونشيب إنجلترا = 2026-12-26 15:31 = 
@@ -18,9 +18,8 @@
 130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-26 13:39 = 
 260 11156 V 4400 = 87 46 33 00 55 87 79 55 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = فروسية = 2026-12-26 13:33 = 
 1005 4146 H 7200 = 20 26 12 58 AB 27 CD 9F = SnookerBilliard LIVE Feed@ 7east 100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = WTCS-B =  = غير مصنف = 2026-12-26 10:49 = 
-1005 3975 V 7499 = 52 14 AA 10 CE 32 DD DD = Teams: Los Angeles Rams vs Seattle Seahawks (@ Lumen Field) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Los Angeles Rams × Seattle Seahawks = كرة قدم أمريكية NFL = 2026-12-26 04:37 = 
+3592 11499 V 7500 = 16 D1 12 F9 26 CC 19 0B = RAAL La Louviere vs Beveren = ( 0.8W ) =  =  = RAAL La Louviere × Beveren = Jupiler Pro League = 2026-12-26 20:13 = 
 420 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC BACKUP =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-26 20:13 = 
-3592 11491 V 8020 = 16 D1 12 F9 26 CC 19 0B = St. Liege x Royale Union SG = ( 0.8W ) = 4:2:2 =  = St. Liege × Royale Union SG = Jupiler Pro League = 2026-12-26 19:51 = 
 70 12708 H 4166 = AD 20 26 F3 BC 26 12 F4 = Football Algeria  Ligue1  Ligue2 Mobilis  @Alcomsat 24.8W ( No Chat Only Key) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = غير مصنف = 2026-12-26 19:43 = 
 3520 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = 8W = ( 8W ) = HD = STAR AC BACKUP =  = أخبار/يوروفيجن = 2026-12-26 18:43 = 
 260 11601 H 3500 = C2 18 DF B9 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-26 18:36 = 
@@ -33,9 +32,10 @@
 3590 11463 V 7200 = B8 00 45 FD 5E 1B D1 4A = 1.0°W = ( 1W ) = 4:2:0 = unnamed =  = فروسية = 2026-12-26 09:45 = 
 1005 4106 H 7119 = NO KEY = East Asia Super League, Hong Kong Eastern Long Lions vs Taoyuan Pilots = AsiaSat 5 ( 100.5E ) = 4:2:0 = EASL HK 2026 A = Hong Kong Eastern Long Lions × Taoyuan Pilots = East Asia Super League = 2026-12-26 09:25 = 
 460 3943 V 7200 = NO KEY = 46E = AzerSpace 1 ( 46E ) = 4:2:0 =  =  = كريكيت = 2026-12-26 08:51 = 
+1005 3975 V 7499 = 52 14 AA 10 CE 32 DD DD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 =  = غير مصنف = 2026-12-26 04:37 = 
 130 11599 H 7200 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) =  = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:35 = 
 130 11063 V 9875 = 4E 6B 12 CB 78 22 2D C7 = فید مسابقات دوچرخه سواری تور اروپا = HotBird 13F/13G ( 13E ) =  = BEL095 UCI Cycling MAIN =  = مسابقات دوچرخه سواری تور اروپا = 2026-12-26 17:30 = 
 130 11642 H 30000 = 99 18 6B 1C AB 75 F8 18 = فید مسابقات جهانی تنیس Six Kings Slam 🎾 = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam 🎾 = 2026-12-26 17:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 20:11 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 20:11 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 20:11 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 20:16 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 20:16 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 20:16 = 
