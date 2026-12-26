@@ -5,6 +5,7 @@
 420 11669 V 7500 = 2B 77 51 F3 5E AE ED F9 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = 🌟گالاتاسرای × ترک تلکام = كرة سلة = 2026-12-26 14:24 = 
 420 11687 V 7500 = 41 31 A6 18 97 EE 65 EA = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E333 M = Denizli Basket × Fenerbahçe = كرة سلة = 2026-12-26 14:21 = 
 1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Indianapolis Colts × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-26 21:43 = 
+130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow =  = Spengler Cup Davos = 2026-12-26 20:54 = 
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 =  = Érsekújvár × Nagytapolcsány = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-26 20:52 = 
 130 11590 H 7119 = 31 A9 55 2F 5C B1 0E 1B = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch prem Rugby Sale v glo = Sale Sharks × Gloucester Rugby = رجبي = 2026-12-26 20:30 = 
 130 11609 V 7199 = 8D 50 1C F9 57 24 0B 86 = ITA633_MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA633_MAIN =  = كرة طائرة = 2026-12-26 20:18 = 
@@ -15,7 +16,6 @@
 420 11678 V 7500 = 26 CD D5 C8 B4 46 C4 BE = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Galatasaray S.K. × Türk Telekom B.K = كرة سلة = 2026-12-26 15:12 = 
 260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-26 15:09 = 
 130 11062 H 9875 = 4E 6B 12 CB 78 22 2D C7 = BEL095 UCI Cycling MAIN (EMG BE) = HotBird 13F/13G ( 13E ) = 4:2:0 = BEL095 UCI Cycling MAIN (EMG BE) =  = دراجات = 2026-12-26 14:23 = 
-130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-26 13:39 = 
 260 11156 V 4400 = 87 46 33 00 55 87 79 55 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = فروسية = 2026-12-26 13:33 = 
 1005 4146 H 7200 = 20 26 12 58 AB 27 CD 9F = SnookerBilliard LIVE Feed@ 7east 100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = WTCS-B =  = غير مصنف = 2026-12-26 10:49 = 
 750 11499 V 7500 = 16 D1 12 F9 26 CC 19 0B = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) =  = HOL322 TX1 =  = غير مصنف = 2026-12-26 21:43 = 
@@ -36,6 +36,6 @@
 130 11599 H 7200 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) =  = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:35 = 
 130 11063 V 9875 = 4E 6B 12 CB 78 22 2D C7 = فید مسابقات دوچرخه سواری تور اروپا = HotBird 13F/13G ( 13E ) =  = BEL095 UCI Cycling MAIN =  = مسابقات دوچرخه سواری تور اروپا = 2026-12-26 17:30 = 
 130 11642 H 30000 = 99 18 6B 1C AB 75 F8 18 = فید مسابقات جهانی تنیس Six Kings Slam 🎾 = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam 🎾 = 2026-12-26 17:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 20:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 20:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 20:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 20:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 20:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 20:56 = 
