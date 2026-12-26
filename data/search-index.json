@@ -6437,6 +6437,14 @@
     "type": "Page"
   },
   {
+    "title": "Screen Recording v1.0 — سجّل شاشة جهازك فيديو",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "Server EagleSat",
     "description": "تحميل وتثبيت Server EagleSat لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/server-eaglesat/index.html",
