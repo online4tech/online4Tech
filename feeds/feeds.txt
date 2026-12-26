@@ -10,6 +10,7 @@
 1005 4146 H 7200 = 20 26 12 58 AB 27 CD 9F = SnookerBilliard LIVE Feed@ 7east 100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = WTCS-B =  = غير مصنف = 2026-12-26 10:49 = 
 1005 3975 V 7499 = 52 14 AA 10 CE 32 DD DD = Teams: Los Angeles Rams vs Seattle Seahawks (@ Lumen Field) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 (Provider ID: SES USA) = Los Angeles Rams × Seattle Seahawks = كرة قدم أمريكية NFL = 2026-12-26 04:37 = 
 160 11180 H 7498 = AB BA 20 85 25 20 26 6B = Teams : Dubai KK Bosna = Eutelsat 16D ( 16E ) = 4:2:0 = Main =  = Europe AdmiralBet ABA League = 2026-12-25 18:07 = 
+130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 16:23 = 
 255 11138 V 4400 = 87 46 33 00 55 87 79 55 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Al-Jazira × Al-Dhafra = UAE Pro League = 2026-12-26 16:11 = 
 305 11595 H 3500 = C1 18 DF B8 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB = Naft Maysan SC × Al-Gharraf SC = Iraq Stars League = 2026-12-26 16:09 = 
 50 11463 V 7200 = B8 00 45 FD 5E 1B D1 4A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = 5E = 4:2:0 = unnamed =  = غير مصنف = 2026-12-26 11:15 = 
@@ -22,6 +23,6 @@
 390 12633 V 7198 = 12 34 AB F1 CD 56 78 9B = YSM 019 02 = Hellas Sat 4 ( 39E ) = 4:2:0 =  = Crvena zvezda × Vojvodina = كرة طائرة = 2026-12-25 18:55 = 
 420 12577 H 2500 = 00 53 55 A8 61 61 61 23 = 42E = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 = TUR154A =  = كرة سلة = 2026-12-25 17:43 = 
 216 11581 H 5000 = FE ED 25 FD 12 20 26 58 = Botola Pro Inwi J-12 = ( 21.6E ) =  = MRC004-Main = KACM Marrakech × FUS Rabat = الدوري المغربي = 2026-12-25 17:11 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 16:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 16:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 16:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-26 16:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-26 16:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-26 16:26 = 
