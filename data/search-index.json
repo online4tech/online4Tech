@@ -5141,6 +5141,14 @@
     "type": "Tutorial"
   },
   {
+    "title": "دليل طارق العشري — EPG Tarek Alashry v1.0.4",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "شروحات",
+    "brand": "Online4Tech",
+    "type": "Tutorial"
+  },
+  {
     "title": "رابعًا: الصوتيات — UltraAudio وAnis FM بتوكنك الشخصي",
     "description": "إضافة بياناتك واشتراكاتك الخاصة وصوتيات UltraAudio وAnis FM بتوكنك الشخصي.",
     "url": "https://online4tech.github.io/online4Tech/tutorials/servers-audio.html",
@@ -7757,6 +7765,14 @@
     "type": "Page"
   },
   {
+    "title": "ترجم لي — Smart Translator v2.3",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "تعذّر التثبيت",
     "description": "مركز ONLINE4TECH للبلجنات والأدوات الخاصة بأجهزة Enigma2: استكشف الإضافات والتصنيفات وأوامر النظام والشبكة والنسخ الاحتياطية بسهولة.",
     "url": "https://online4tech.github.io/online4Tech/AllBlugin.html",
@@ -8093,6 +8109,14 @@
     "type": "Page"
   },
   {
+    "title": "لوحة ثامر — Thamer Panel v2.0.4",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "ما البيانات التي نجمعها؟",
     "description": "سياسة الخصوصية — Online4Tech — محتوى تقني من Online4Tech.",
     "url": "https://online4tech.github.io/online4Tech/privacy.html",
@@ -8376,6 +8400,14 @@
     "title": "نبذة عن الإضافة",
     "description": "تحميل وتثبيت XtreamNew لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/xtreamnew/index.html",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
+    "title": "نبض الصوت — AudioPulse v1.0.66",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
     "category": "معلومات",
     "brand": "Online4Tech",
     "type": "Page"
@@ -9059,6 +9091,14 @@
     "category": "ملفات",
     "brand": "Vu+",
     "type": "Page"
+  },
+  {
+    "title": "قنواتي حسب مزاجي — Thamer MyChannels v1.18.7",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "ملفات",
+    "brand": "Online4Tech",
+    "type": "Channels"
   },
   {
     "title": "كل الإضافات",
