@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T20:19:15.195754+00:00",
+  "generated_at": "2026-12-27T08:50:26.744163+00:00",
   "owner": "KhaledAli65",
   "repositories_scanned": 11,
-  "matching_release_assets": 831,
+  "matching_release_assets": 833,
   "assets": [
     {
       "repository": "KhaledAli65/Backup",
@@ -2757,6 +2757,18 @@
       "release": "Pluginscript",
       "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
       "published_at": "2026-09-18T03:17:50Z",
+      "asset": "PLUGIN-AI_Translator.sh",
+      "size": 119,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AI_Translator.sh",
+      "content_type": "text/x-sh",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "repository_url": "https://github.com/KhaledAli65/Channels",
+      "release": "Pluginscript",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
+      "published_at": "2026-09-18T03:17:50Z",
       "asset": "PLUGIN-AIsubtitle.sh",
       "size": 4456,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AIsubtitle.sh",
@@ -4476,6 +4488,18 @@
       "asset": "SKIN-nacht.sh",
       "size": 2596,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nacht.sh",
+      "content_type": "text/x-sh",
+      "source_type": "release_asset"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "repository_url": "https://github.com/KhaledAli65/Channels",
+      "release": "Skinscript",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Skinscript",
+      "published_at": "2026-09-18T03:19:50Z",
+      "asset": "SKIN-NewSatGlass.sh",
+      "size": 42,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-NewSatGlass.sh",
       "content_type": "text/x-sh",
       "source_type": "release_asset"
     },

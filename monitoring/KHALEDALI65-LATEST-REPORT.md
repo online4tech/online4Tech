@@ -1,8 +1,8 @@
 # تقرير مراقبة مستودعات KhaledAli65
 
-- آخر فحص: 2026-12-26T20:19:15.195754+00:00
+- آخر فحص: 2026-12-27T08:50:26.744163+00:00
 - المستودعات العامة المفحوصة: 11
-- الملفات المطابقة في الإصدارات: 831
+- الملفات المطابقة في الإصدارات: 833
 - أخطاء الفحص: 0
 
 > هذا الفحص يرصد الملفات فقط. لا يتم تنفيذ ملفات SH أو أوامر Telnet، ولا تُنشر ملفات IPK أو الصور أو النسخ الاحتياطية تلقائيًا قبل فحص التوافق والتصنيف.
@@ -233,6 +233,7 @@
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Panelscript](https://github.com/KhaledAli65/Channels/releases/tag/Panelscript) | [PANEL-Team_nitro.sh](https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-Team_nitro.sh) | 104 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Panelscript](https://github.com/KhaledAli65/Channels/releases/tag/Panelscript) | [PANEL-ZoomPanel.sh](https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-ZoomPanel.sh) | 91 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Pluginscript](https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript) | [PLUGIN-AdvancedBootlogo_swap.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AdvancedBootlogo_swap.sh) | 114 bytes |
+| [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Pluginscript](https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript) | [PLUGIN-AI_Translator.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AI_Translator.sh) | 119 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Pluginscript](https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript) | [PLUGIN-AIsubtitle.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AIsubtitle.sh) | 4,456 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Pluginscript](https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript) | [PLUGIN-Ansite_quran.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Ansite_quran.sh) | 2,593 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Pluginscript](https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript) | [PLUGIN-Arabicsavior.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Arabicsavior.sh) | 123 bytes |
@@ -377,6 +378,7 @@
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-mx_graphite.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-mx_graphite.sh) | 2,599 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-mx_maestra_gray.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-mx_maestra_gray.sh) | 2,604 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-nacht.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nacht.sh) | 2,596 bytes |
+| [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-NewSatGlass.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-NewSatGlass.sh) | 42 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-nitro.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nitro.sh) | 2,594 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-nitro_adv.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nitro_adv.sh) | 152 bytes |
 | [KhaledAli65/Channels](https://github.com/KhaledAli65/Channels) | [Skinscript](https://github.com/KhaledAli65/Channels/releases/tag/Skinscript) | [SKIN-novaler.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-novaler.sh) | 2,599 bytes |
