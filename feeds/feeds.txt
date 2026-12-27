@@ -1,11 +1,15 @@
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 15:43 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-27 17:42 = 
+420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bandırma B.İ.K. × Esenler Erokspor = كرة سلة = 2026-12-27 18:30 = 
+160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 2 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:26 = 
+160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 1 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:24 = 
+130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Spengler Cup (Davos) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] = Ilves × Adler Mannheim = Spengler Cup (Davos) = 2026-12-27 18:18 = 
+130 11590 H 7119 = 11 33 CC 10 22 00 11 33 = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Exeter v Saracens = Exeter Chiefs × Saracens = رجبي = 2026-12-27 18:11 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-27 18:10 = 
+130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = Sui-067 Oberstdorf Bkp =  = Ski Jumping: Four Hills Tournament in Oberstdorf = 2026-12-27 18:09 = 
 130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = A ×  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 17:38 = 
-130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Spengler Cup (Davos) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] = Ilves × Adler Mannheim = Spengler Cup (Davos) = 2026-12-27 17:12 = 
 100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = United Rugby Championship = Eutelsat 10B ( 10E ) = 4:2:0 = URC = Benetton Treviso × Zebre Rugby = United Rugby Championship = 2026-12-27 16:37 = 
 160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Teams : Section Paloise Clermont = Eutelsat 16D ( 16E ) = 4:2:0 =  = France Top 14 - Round 13 Rugby Union = رجبي = 2026-12-27 15:38 = 
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-27 15:02 = 
-130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD = Fi01_ACB = Spain ACB - Round 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-27 14:19 = 
 160 12555 H 7199 = AA BB 20 85 26 12 27 5F = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 14:18 = 
 160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = LIGA FUTURES MAIN =  = كرة قدم إسبانية = 2026-12-27 14:00 = 
 130 11063 V 9874 = AA F5 8D 2C 28 A9 36 07 = UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL89 Bu =  = كأس العالم = 2026-12-27 13:53 = 
@@ -13,14 +17,10 @@
 130 11599 H 7120 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:41 = 
 130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:40 = 
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:38 = 
+30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = Main =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-27 18:36 = 
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Bahraini Premier League = Arabsat ( 30.5E ) = 4:2:0 = Main = Al-Khaldiya SC × Sitra Club = دوري ممتاز = 2026-12-27 17:06 = 
 3570 12684 V 20000 = NO KEY = British Open Snooker Championship = ( 3W ) = 4:2:2 = CS. BRIT. OPEN =  = British Open Snooker Championship = 2026-12-27 17:02 = 
-420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bandırma B.İ.K. × Esenler Erokspor = كرة سلة = 2026-12-27 17:00 = 
-160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-78 ENC 2 =  = أخبار/يوروفيجن = 2026-12-27 16:56 = 
-160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-78 ENC 1 =  = أخبار/يوروفيجن = 2026-12-27 16:54 = 
-130 11590 H 7119 = 11 33 CC 10 22 00 11 33 = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Exeter v Saracens = Exeter Chiefs × Saracens = رجبي = 2026-12-27 16:41 = 
 0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  = غير مصنف = 2026-12-27 16:40 = 
-130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Sui-067 Oberstdorf Bkp = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Bkp =  = Ski Jumping: Four Hills Tournament in Oberstdorf = 2026-12-27 16:39 = 
 100 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  = غير مصنف = 2026-12-27 16:31 = 
 215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  = الدوري المغربي = 2026-12-27 16:13 = 
 0 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = AREZZO_VICENZA_CAM1 =  = غير مصنف = 2026-12-27 15:51 = 
@@ -51,7 +51,7 @@
 1005 11190 H 7200 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
-130 11599 H 7200 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) =  = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:35 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 17:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 17:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 17:31 = 
+130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = بسکتبال اسپانیا = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2026-12-27 14:19 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 17:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 17:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 17:36 = 
