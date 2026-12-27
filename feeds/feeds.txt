@@ -1,4 +1,4 @@
-160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 15:43 = 
+160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
 420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bandırma B.İ.K. × Esenler Erokspor = كرة سلة = 2026-12-27 18:30 = 
 160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 2 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:26 = 
 160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 1 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:24 = 
@@ -56,6 +56,6 @@
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
 130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = بسکتبال اسپانیا = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2026-12-27 14:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 18:06 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 18:06 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 18:06 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 18:11 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 18:11 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 18:11 = 
