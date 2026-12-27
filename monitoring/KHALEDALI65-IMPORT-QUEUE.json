@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T20:19:57.966272+00:00",
-  "source_scan_at": "2026-12-26T20:19:15.195754+00:00",
-  "total_new_candidates": 572,
+  "generated_at": "2026-12-27T08:50:55.121935+00:00",
+  "source_scan_at": "2026-12-27T08:50:26.744163+00:00",
+  "total_new_candidates": 574,
   "summary": {
     "manual_model_review": 208,
     "model_matched_needs_archive_validation": 12,
     "metadata_and_architecture_review_required": 3,
-    "manual_security_review_never_execute": 330,
+    "manual_security_review_never_execute": 332,
     "manual_content_review_never_execute": 19
   },
   "policy": {
@@ -3862,6 +3862,17 @@
     {
       "repository": "KhaledAli65/Channels",
       "release": "Pluginscript",
+      "asset": "PLUGIN-AI_Translator.sh",
+      "size": 119,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AI_Translator.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Pluginscript",
+      "published_at": "2026-09-18T03:17:50Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Pluginscript",
       "asset": "PLUGIN-AIsubtitle.sh",
       "size": 4456,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AIsubtitle.sh",
@@ -5471,6 +5482,17 @@
       "asset": "SKIN-nacht.sh",
       "size": 2596,
       "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nacht.sh",
+      "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Skinscript",
+      "published_at": "2026-09-18T03:19:50Z",
+      "type": "script",
+      "status": "manual_security_review_never_execute"
+    },
+    {
+      "repository": "KhaledAli65/Channels",
+      "release": "Skinscript",
+      "asset": "SKIN-NewSatGlass.sh",
+      "size": 42,
+      "download_url": "https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-NewSatGlass.sh",
       "release_url": "https://github.com/KhaledAli65/Channels/releases/tag/Skinscript",
       "published_at": "2026-09-18T03:19:50Z",
       "type": "script",

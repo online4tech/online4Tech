@@ -1,7 +1,7 @@
 # قائمة تجهيز الاستيراد — KhaledAli65
 
-- وقت الإنشاء: 2026-12-26T20:19:57.966272+00:00
-- الملفات الجديدة بعد منع التكرار: 572
+- وقت الإنشاء: 2026-12-27T08:50:55.121935+00:00
+- الملفات الجديدة بعد منع التكرار: 574
 
 > القائمة لا تنشر أي ملف للموقع. ملفات النسخ الاحتياطية تحتاج فحص محتوى الأرشيف والتوافق، وملفات IPK تحتاج قراءة بيانات الحزمة والمعمارية. لا يتم تشغيل أي سكريبت أو أمر Telnet.
 
@@ -11,7 +11,7 @@
 |---|---:|
 | manual_content_review_never_execute | 19 |
 | manual_model_review | 208 |
-| manual_security_review_never_execute | 330 |
+| manual_security_review_never_execute | 332 |
 | metadata_and_architecture_review_required | 3 |
 | model_matched_needs_archive_validation | 12 |
 
@@ -365,6 +365,7 @@
 | script | manual_security_review_never_execute | [picon_SNP_lite.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/picon_SNP_lite.sh) | غير محدد | 2,720 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [picon_sync_fast.sh](https://github.com/KhaledAli65/Channels/releases/download/Aiscript/picon_sync_fast.sh) | غير محدد | 2,724 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-AdvancedBootlogo_swap.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AdvancedBootlogo_swap.sh) | غير محدد | 114 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [PLUGIN-AI_Translator.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AI_Translator.sh) | غير محدد | 119 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-AIsubtitle.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-AIsubtitle.sh) | غير محدد | 4,456 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Ansite_quran.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Ansite_quran.sh) | غير محدد | 2,593 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [PLUGIN-Arabicsavior.sh](https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Arabicsavior.sh) | غير محدد | 123 bytes | KhaledAli65/Channels |
@@ -512,6 +513,7 @@
 | script | manual_security_review_never_execute | [SKIN-mx_graphite.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-mx_graphite.sh) | غير محدد | 2,599 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-mx_maestra_gray.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-mx_maestra_gray.sh) | غير محدد | 2,604 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-nacht.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nacht.sh) | غير محدد | 2,596 bytes | KhaledAli65/Channels |
+| script | manual_security_review_never_execute | [SKIN-NewSatGlass.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-NewSatGlass.sh) | غير محدد | 42 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-nitro.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nitro.sh) | غير محدد | 2,594 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-nitro_adv.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-nitro_adv.sh) | غير محدد | 152 bytes | KhaledAli65/Channels |
 | script | manual_security_review_never_execute | [SKIN-novaler.sh](https://github.com/KhaledAli65/Channels/releases/download/Skinscript/SKIN-novaler.sh) | غير محدد | 2,599 bytes | KhaledAli65/Channels |
