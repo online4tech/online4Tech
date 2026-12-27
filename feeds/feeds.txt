@@ -18,6 +18,8 @@
 130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:40 = 
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:38 = 
 30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = Main =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-27 18:36 = 
+255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-27 17:50 = 
+305 11091 V 7501 = FE ED AD 98 DC 0A 01 E7 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main =  = الدوري الإنجليزي الممتاز = 2026-12-27 17:48 = 
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Bahraini Premier League = Arabsat ( 30.5E ) = 4:2:0 = Main = Al-Khaldiya SC × Sitra Club = دوري ممتاز = 2026-12-27 17:06 = 
 3570 12684 V 20000 = NO KEY = British Open Snooker Championship = ( 3W ) = 4:2:2 = CS. BRIT. OPEN =  = British Open Snooker Championship = 2026-12-27 17:02 = 
 0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  = غير مصنف = 2026-12-27 16:40 = 
@@ -52,6 +54,6 @@
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
 130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = بسکتبال اسپانیا = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2026-12-27 14:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 17:46 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 17:46 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 17:46 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 17:51 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 17:51 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 17:51 = 
