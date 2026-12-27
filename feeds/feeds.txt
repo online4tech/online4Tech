@@ -16,7 +16,7 @@
 0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  = غير مصنف = 2026-12-27 16:40 = 
 100 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  = غير مصنف = 2026-12-27 16:31 = 
 215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  = الدوري المغربي = 2026-12-27 16:13 = 
-130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = A ×  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 15:59 = 
+130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = A ×  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 16:08 = 
 0 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = AREZZO_VICENZA_CAM1 =  = غير مصنف = 2026-12-27 15:51 = 
 130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow =  = Spengler Cup Davos = 2026-12-27 15:42 = 
 3520 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = 8.0°W = ( 8W ) = 4:2:0 = ITA 560 Arezzo bkp =  = كرة قدم إيطالية = 2026-12-27 15:10 = 
@@ -46,11 +46,10 @@
 305 11601 H 3500 = C2 18 DF B9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Norouz FC × Al-Karkh SC = Iraq Stars League = 2026-12-26 17:06 = 
 160 11140 H 29998 = 99 18 6B 1C AB 75 F8 18 = : SAU-032 MAIN (Alamiya) = Eutelsat 16D ( 16E ) = 4:2:2 =  = Six Kings Slam × Riyadh Season The Venue, Riyadh, Saudi Arabia = تنس = 2026-12-26 17:05 = 
 130 11617 H 7119 = DE 22 12 12 34 DE 22 34 = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch rugby bristol v newca = Bristol Bears × Newcastle Red Bulls = رجبي = 2026-12-26 16:31 = 
-305 11595 H 3500 = C1 18 DF B8 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = SNG1_IQB = Naft Maysan SC × Al-Gharraf SC = Iraq Stars League = 2026-12-26 16:09 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
 130 11599 H 7200 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) =  = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:35 = 
 130 11063 V 9875 = 4E 6B 12 CB 78 22 2D C7 = فید مسابقات دوچرخه سواری تور اروپا = HotBird 13F/13G ( 13E ) =  = BEL095 UCI Cycling MAIN =  = مسابقات دوچرخه سواری تور اروپا = 2026-12-26 17:30 = 
 130 11642 H 30000 = 99 18 6B 1C AB 75 F8 18 = فید مسابقات جهانی تنیس Six Kings Slam 🎾 = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam 🎾 = 2026-12-26 17:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 16:06 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 16:06 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 16:06 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 16:11 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 16:11 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 16:11 = 
