@@ -1,8 +1,8 @@
 # تقرير نقل سكريبتات وأوامر Telnet إلى Online4Tech
 
-- الملفات الجديدة المنقولة في هذه الجولة: 0
+- الملفات الجديدة المنقولة في هذه الجولة: 2
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 349
+- إجمالي الملفات في الفهرس: 351
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -145,6 +145,7 @@
 | KhaledAli65/Channels | picon_SNP_lite.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c2a33a847628-Channels-picon_SNP_lite.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | picon_sync_fast.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/efc35ad4427c-Channels-picon_sync_fast.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-AdvancedBootlogo_swap.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/e2610735866b-Channels-PLUGIN-AdvancedBootlogo_swap.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PLUGIN-AI_Translator.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/7f7a334fd60c-Channels-PLUGIN-AI_Translator.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-AIsubtitle.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/d50efe4e0dbd-Channels-PLUGIN-AIsubtitle.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Ansite_quran.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/0dd697dd75d8-Channels-PLUGIN-Ansite_quran.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Arabicsavior.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a37a085c8c40-Channels-PLUGIN-Arabicsavior.sh) | مراجعة يدوية مطلوبة |
@@ -292,6 +293,7 @@
 | KhaledAli65/Channels | SKIN-mx_graphite.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/ee255113a411-Channels-SKIN-mx_graphite.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-mx_maestra_gray.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/720cf7511291-Channels-SKIN-mx_maestra_gray.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-nacht.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/aa5b4607b929-Channels-SKIN-nacht.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | SKIN-NewSatGlass.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/9adda2ed17cb-Channels-SKIN-NewSatGlass.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-nitro.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/bfaea1d91568-Channels-SKIN-nitro.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-nitro_adv.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/be3e5df0431d-Channels-SKIN-nitro_adv.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | SKIN-novaler.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/5e061cbc438a-Channels-SKIN-novaler.sh) | مراجعة يدوية مطلوبة |
