@@ -1,5 +1,6 @@
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
 130 11607 H 7119 = 4D E3 90 C0 FF 7A 7A F3 = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Bath v Leicester = Bath Rugby × Leicester Tigers = رجبي = 2026-12-27 20:55 = 
+160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = LIGA FUTURES MAIN = لاس پالماس زیر ۱۲ سال × رئال بتیس زیر ۱۲ سال = كرة قدم إسبانية = 2026-12-27 19:40 = 
 1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Indianapolis Colts × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-27 20:59 = 
 1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = USA NFL, Week 16 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  = كرة قدم أمريكية NFL = 2026-12-27 20:56 = 
 1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = USA NFL, Week 16 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  = كرة قدم أمريكية NFL = 2026-12-27 20:55 = 
@@ -20,7 +21,6 @@
 100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = United Rugby Championship = Eutelsat 10B ( 10E ) = 4:2:0 = URC = Benetton Treviso × Zebre Rugby = United Rugby Championship = 2026-12-27 16:37 = 
 160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Teams : Section Paloise Clermont = Eutelsat 16D ( 16E ) = 4:2:0 =  = France Top 14 - Round 13 Rugby Union = رجبي = 2026-12-27 15:38 = 
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-27 15:02 = 
-160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = LIGA FUTURES MAIN =  = كرة قدم إسبانية = 2026-12-27 14:00 = 
 130 11063 V 9874 = AA F5 8D 2C 28 A9 36 07 = UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL89 Bu =  = كأس العالم = 2026-12-27 13:53 = 
 130 11642 H 29996 = E6 4F 01 36 A3 6B 83 91 = Six Kings Slam – Riyadh Season = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIM = Six Kings Slam × Riyadh Season = تنس = 2026-12-26 17:43 = 
 130 11599 H 7120 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = تشامبيونشيب إنجلترا = 2026-12-26 17:41 = 
@@ -61,6 +61,6 @@
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
 130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = بسکتبال اسپانیا = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2026-12-27 14:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 19:36 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 19:36 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 19:36 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-27 19:41 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-27 19:41 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-27 19:41 = 
