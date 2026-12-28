@@ -587,9 +587,9 @@
       ],
       "githubStars": 308,
       "directDownloadUrl": "https://drive.google.com/uc?export=download&id=1Cmfa7r5P01db2YP3qvD3V8LVjv9j16Hi",
-      "latestVersion": "2026-12-20--02-53-46",
-      "latestReleaseUrl": "https://github.com/picons/picons/releases/tag/2026-12-20--02-53-46",
-      "latestReleaseDate": "2026-12-20T03:15:19Z"
+      "latestVersion": "2026-12-26--21-47-22",
+      "latestReleaseUrl": "https://github.com/picons/picons/releases/tag/2026-12-26--21-47-22",
+      "latestReleaseDate": "2026-12-26T21:49:24Z"
     },
     {
       "id": "ipaudio-pro",
@@ -1922,7 +1922,11 @@
           "label": "التثبيت من مستودع صورة النظام",
           "command": "opkg update && opkg install enigma2-plugin-extensions-xstreamity"
         }
-      ]
+      ],
+      "latestVersion": "5.76-20261208",
+      "latestReleaseUrl": "https://github.com/kiddac/XStreamity/releases/tag/5.76-20261208",
+      "latestReleaseDate": "2026-12-08T21:07:06Z",
+      "updateAvailable": false
     },
     {
       "id": "epg-import",
@@ -8892,7 +8896,11 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-06-21T22:34:18Z",
-      "popularityScore": 1.3
+      "popularityScore": 1.3,
+      "latestVersion": "v1.8.0",
+      "latestReleaseUrl": "https://github.com/flamingspaz/enigma2-m3u-server/releases/tag/v1.8.0",
+      "latestReleaseDate": "2026-06-21T22:34:18Z",
+      "updateAvailable": false
     },
     {
       "id": "3rdparty-plugins-python3",
