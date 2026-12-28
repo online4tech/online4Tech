@@ -37,12 +37,11 @@
 130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Spengler Cup (Davos) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] = Ilves × Adler Mannheim = Spengler Cup (Davos) = 2026-12-27 16:48 = 
 130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Sui-067 Oberstdorf Bkp = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Bkp =  = Ski Jumping: Four Hills Tournament in Oberstdorf (Tomorrow) = 2026-12-27 16:39 = 
 3520 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = 8.0°W = ( 8W ) = 4:2:0 = ITA 560 Arezzo bkp =  = كرة قدم إيطالية = 2026-12-27 15:10 = 
-70 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  = كرة قدم إيطالية = 2026-12-27 15:01 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 12:41 = 
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
 1005 11190 H 7200 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 15:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 15:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 15:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 15:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 15:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 15:06 = 
