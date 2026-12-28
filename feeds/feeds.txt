@@ -1,59 +1,47 @@
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
-130 11608 V 7200 = C5 95 7E D8 62 67 E6 AF = 13E = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01ACB =  = كرة سلة = 2026-12-27 23:49 = 
-70 11168 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = YSM-021 = Zlatibor Mozzart × Vojvodina MtS = كرة سلة = 2026-12-27 21:49 = 
+70 10762 H 30000 = 77 32 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 02:12 = 
+1005 3946 H 7500 = 7B AB 9D C3 3F 9E 28 05 = USA NFL, Week 16, Las Vegas Raiders vs Tennessee Titans = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 = Las Vegas Raiders × Tennessee Titans = كرة قدم أمريكية NFL = 2026-12-28 00:15 = 
+1005 3964 H 7500 = 27 37 B5 13 FA 78 29 9B = USA NFL, Week 16, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 =  = كرة قدم أمريكية NFL = 2026-12-28 00:14 = 
+130 11608 V 7200 = C5 95 7E D8 62 67 E6 AF = 13E = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01ACB =  = كرة سلة = 2026-12-27 22:19 = 
+70 11168 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = YSM-021 = Zlatibor Mozzart × Vojvodina MtS = كرة سلة = 2026-12-27 20:36 = 
 160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = LIGA FUTURES MAIN = لاس پالماس زیر ۱۲ سال × رئال بتیس زیر ۱۲ سال = كرة قدم إسبانية = 2026-12-27 19:40 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-27 23:57 = 
-130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = A ×  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 23:30 = 
-160 12647 V 7200 = F4 94 48 D0 46 93 F1 CA = I = Eutelsat 16D ( 16E ) =  =  =  = رجبي = 2026-12-27 22:52 = 
-192 11817 V 31428 = 7B AB 9D C3 3F 9E 28 05 = 19.2E = Astra 1N/1P ( 19.2E ) =  = Astra 1 Service 3 =  = كرة قدم أمريكية NFL = 2026-12-27 22:08 = 
-216 11588 H 5000 = FE ED 27 12 12 20 26 58 = Botola Pro D1 = ( 21.6E ) = 4:2:0 = MRC0003 Bu = الوداد الرياضي × HUSA Agadir = الدوري المغربي = 2026-12-27 21:09 = 
-1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Indianapolis Colts × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-27 20:59 = 
-1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = USA NFL, Week 16 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  = كرة قدم أمريكية NFL = 2026-12-27 20:56 = 
-1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = USA NFL, Week 16, Baltimore Ravens vs Cleveland Browns = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 = Baltimore Ravens × Cleveland Browns = كرة قدم أمريكية NFL = 2026-12-27 20:55 = 
-1005 3993 V 7500 = 3D 9F 27 03 F5 0B 4C 4C = USA NFL, Week 16, New York Jets vs New England Patriots = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 = New York Jets × New England Patriots = كرة قدم أمريكية NFL = 2026-12-27 20:54 = 
-160 12557 H 7199 = AA AA 27 7B 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = Felgueiras × Académica Coimbra = الدوري البرتغالي الدرجة الثانية = 2026-12-27 20:50 = 
-282 12520 H 9599 = A9 3C AC 91 9A AA BB FF = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = G19 / E-349 Via 1 Main | TSA =  = LIGA ENDESA = 2026-12-27 19:53 = 
-255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-27 19:20 = 
 305 11091 V 7501 = FE ED AD 98 DC 0A 01 E7 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = 🌟الزمالک × پیرامیدز = دوري ممتاز = 2026-12-27 19:13 = 
-420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bandırma B.İ.K. × Esenler Erokspor = كرة سلة = 2026-12-27 18:30 = 
-160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 2 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:26 = 
-160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 1 =  = Eurovision NOS Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = 2026-12-27 18:24 = 
-130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Spengler Cup (Davos) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] = Ilves × Adler Mannheim = Spengler Cup (Davos) = 2026-12-27 18:18 = 
-130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = Sui-067 Oberstdorf Bkp =  = Ski Jumping: Four Hills Tournament in Oberstdorf = 2026-12-27 18:09 = 
-160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-27 15:02 = 
-130 11063 V 9874 = AA F5 8D 2C 28 A9 36 07 = UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL89 Bu =  = كأس العالم = 2026-12-27 13:53 = 
 130 11642 H 29996 = E6 4F 01 36 A3 6B 83 91 = Six Kings Slam – Riyadh Season = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIM = Six Kings Slam × Riyadh Season = تنس = 2026-12-26 17:43 = 
 130 11599 H 7120 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = English Championship = 2026-12-26 17:41 = 
 130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:40 = 
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = England - EFL Championship Matchday 23 = 2026-12-26 17:38 = 
-70 10762 H 30000 = 77 32 25 CF 23 CA C2 AF = 7E = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 00:42 = 
-1005 3946 H 7500 = 7B AB 9D C3 3F 9E 28 05 = USA NFL, Week 16, Las Vegas Raiders vs Tennessee Titans = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 = Las Vegas Raiders × Tennessee Titans = كرة قدم أمريكية NFL = 2026-12-27 22:45 = 
-1005 3964 H 7500 = 27 37 B5 13 FA 78 29 9B = USA NFL, Week 16, = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 =  = كرة قدم أمريكية NFL = 2026-12-27 22:44 = 
-750 11574 V 7500 = CE BD 4F DA 23 A8 36 01 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = ABS 2/2A ( 75E ) = 4:2:0 =  =  = غير مصنف = 2026-12-27 21:48 = 
-19 11496 V 6000 = 34 43 00 77 00 34 43 77 = Concert feed = BulgariaSat 1 ( 1.9E ) = 4:2:0 = TR34-197 =  = غير مصنف = 2026-12-27 20:33 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-27 22:27 = 
+130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = Liga Portugal 2 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 = A ×  = الدوري البرتغالي الدرجة الثانية = 2026-12-27 22:00 = 
+160 12647 V 7200 = F4 94 48 D0 46 93 F1 CA = I = Eutelsat 16D ( 16E ) =  =  =  = رجبي = 2026-12-27 21:22 = 
+192 11817 V 31428 = 7B AB 9D C3 3F 9E 28 05 = 19.2E = Astra 1N/1P ( 19.2E ) =  = Astra 1 Service 3 =  = كرة قدم أمريكية NFL = 2026-12-27 20:38 = 
 192 11574 V 7500 = CE BD 4F DA 23 A8 36 01 = 19.2°E = Astra 1N/1P ( 19.2E ) = 4:2:0 = NFL SAT COSMOTE Week 16 - LA Chargers v Miami Dolp =  = كرة قدم أمريكية NFL = 2026-12-27 20:18 = 
+216 11588 H 5000 = FE ED 27 12 12 20 26 58 = Botola Pro D1 = ( 21.6E ) = 4:2:0 = MRC0003 Bu = الوداد الرياضي × HUSA Agadir = الدوري المغربي = 2026-12-27 19:39 = 
+1005 3966 V 7500 = D2 8D E8 47 2B D3 02 00 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 = Indianapolis Colts × Cincinnati Bengals = كرة قدم أمريكية NFL = 2026-12-27 19:29 = 
+1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = USA NFL, Week 16 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  = كرة قدم أمريكية NFL = 2026-12-27 19:26 = 
+1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = USA NFL, Week 16, Baltimore Ravens vs Cleveland Browns = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 = Baltimore Ravens × Cleveland Browns = كرة قدم أمريكية NFL = 2026-12-27 19:25 = 
+1005 3993 V 7500 = 3D 9F 27 03 F5 0B 4C 4C = USA NFL, Week 16, New York Jets vs New England Patriots = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 = New York Jets × New England Patriots = كرة قدم أمريكية NFL = 2026-12-27 19:24 = 
 3570 12684 V 20000 = NO KEY = CH5 UK HD - British Seniors Open Snooker Championship = ( 3W ) = 4:2:2 = CS. BRIT. OPEN =  = CH5 UK HD - British Seniors Open Snooker Championship = 2026-12-27 19:22 = 
-260 11091 V 7501 = FE ED AD 98 DC 0A 01 E7 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  = غير مصنف = 2026-12-27 19:18 = 
+160 12557 H 7199 = AA AA 27 7B 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = Felgueiras × Académica Coimbra = الدوري البرتغالي الدرجة الثانية = 2026-12-27 19:20 = 
 420 11496 V 6000 = 34 43 00 77 00 34 43 77 = 42.0°E = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 = TR34-197 =  = حفلات = 2026-12-27 19:03 = 
-30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = Main =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-27 18:36 = 
+282 12520 H 9599 = A9 3C AC 91 9A AA BB FF = 28.2E = Astra 2E/2F/2G ( 28.2E ) = HD = G19 / E-349 Via 1 Main | TSA =  = LIGA ENDESA = 2026-12-27 18:23 = 
 360 12516 V 7200 = NO KEY = 36E = ( 36E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-27 18:06 = 
 70 11163 V 7500 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = Swansea v Aberavon | UKI-1867 =  = رجبي = 2026-12-27 18:01 = 
+255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-27 17:50 = 
 305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Bahraini Premier League = Arabsat ( 30.5E ) = 4:2:0 = Main = Al-Khaldiya SC × Sitra Club = دوري ممتاز = 2026-12-27 17:06 = 
-0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  = غير مصنف = 2026-12-27 16:40 = 
-100 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  = غير مصنف = 2026-12-27 16:31 = 
-215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  = الدوري المغربي = 2026-12-27 16:13 = 
-0 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = AREZZO_VICENZA_CAM1 =  = غير مصنف = 2026-12-27 15:51 = 
+420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketbol Süper Ligi = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Bandırma B.İ.K. × Esenler Erokspor = كرة سلة = 2026-12-27 17:00 = 
+160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-78 ENC 2 =  = أخبار/يوروفيجن = 2026-12-27 16:56 = 
+160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = POL-78 ENC 1 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-78 ENC 1 =  = أخبار/يوروفيجن = 2026-12-27 16:54 = 
+130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Spengler Cup (Davos) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] = Ilves × Adler Mannheim = Spengler Cup (Davos) = 2026-12-27 16:48 = 
+130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Sui-067 Oberstdorf Bkp = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Bkp =  = Ski Jumping: Four Hills Tournament in Oberstdorf = 2026-12-27 16:39 = 
 3520 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = 8.0°W = ( 8W ) = 4:2:0 = ITA 560 Arezzo bkp =  = كرة قدم إيطالية = 2026-12-27 15:10 = 
 70 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  = كرة قدم إيطالية = 2026-12-27 15:01 = 
 260 11494 V 5832 = NO KEY = Tunisia, Ligue Professionnelle 1 - Round 12 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Service 01 = Tunisia, Ligue Professionnelle 1 - Round 12 = غير مصنف = 2026-12-27 14:46 = 
 216 11580 H 5000 = FE ED 27 12 12 20 26 58 = Morocco, Botola Pro - Round 12 = Eutelsat 21.6°E = 4:2:0 = MRC-002-BU = Morocco, Botola Pro - Round 12 = الدوري المغربي = 2026-12-27 14:43 = 
-282 12510 H 4285 = 65 63 BF 87 25 7C 89 2A = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:0 =  =  = غير مصنف = 2026-12-27 14:36 = 
 70 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:2 = AREZZO_VICENZA_CAM1 =  = كرة قدم إيطالية = 2026-12-27 14:21 = 
-750 11498 V 7500 = 16 D2 12 FA 27 CC 21 14 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = HD =  =  = غير مصنف = 2026-12-27 14:17 = 
+160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-27 13:32 = 
 20 12510 H 4285 = 65 63 BF 87 25 7C 89 2A = HD (1920*1080) 4:2:0 HEVC = Astra 2 (28,2°E) = 4:2:0 = BEL095 WB Namen - PGM FR Main (B) =  = كأس العالم = 2026-12-27 13:06 = 
 3590 11498 V 7500 = 16 D2 12 FA 27 CC 21 14 = 1W = ( 1W ) = HD = BEL68 - Enc.1 RSCA-STVV | www.bel68.be =  = JUPILER PRO LEAGUE = 2026-12-27 12:47 = 
-19 11209 H 9876 = 26 BA 27 07 12 DE 20 10 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = BulgariaSat 1 ( 1.9E ) = 4:2:0 = D415 =  = غير مصنف = 2026-12-27 11:50 = 
-420 11120 V 5001 = 89 2B 89 3D 07 CD 51 25 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = غير مصنف = 2026-12-27 11:46 = 
+130 11063 V 9874 = AA F5 8D 2C 28 A9 36 07 = UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL89 Bu =  = كأس العالم = 2026-12-27 12:23 = 
 3590 12510 V 2599 = NO KEY = 1W = ( 1W ) = HD = Palermo Ku 1 W | EPQ =  = غير مصنف = 2026-12-27 11:15 = 
 48 12670 H 5000 = NO KEY = 4.8E = Astra 4A ( 4.8E ) = HD = CRO013 =  = مناسبات دينية = 2026-12-27 10:58 = 
 192 11209 H 9876 = 26 BA 27 07 12 DE 20 10 = 19.2°E = Astra 1N/1P ( 19.2E ) = 4:2:0 = D415 =  = مناسبات دينية = 2026-12-27 10:20 = 
@@ -64,6 +52,6 @@
 1005 11190 H 7200 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 0 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = 📡⚽️فید لیگ نخبگان آسیا🏆🌏 =  = 4:2:0 = TUR-041 MAIN = النصر🇸🇦 × 🇦🇪الوصل = لیگ نخبگان آسیا🏆🌏 = 2026-12-27 17:06 = 
 1005 3860 V 30000 = 6B 74 D2 B1 F5 10 6A 6F = فید ...لیگ نخبگان آسیا 🔥 = AsiaSat 5 ( 100.5E ) = 4:2:0 = TUR-041 MAIN = 🌟النصر × الوصل = ...لیگ نخبگان آسیا 🔥 = 2026-12-27 14:52 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 02:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 02:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 02:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 02:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 02:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 02:36 = 
