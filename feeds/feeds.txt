@@ -36,10 +36,9 @@
 360 12516 V 7200 = NO KEY = 36E = ( 36E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-27 18:06 = 
 70 11163 V 7500 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = Swansea v Aberavon | UKI-1867 =  = رجبي = 2026-12-27 18:01 = 
 255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-27 17:50 = 
-305 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Bahraini Premier League = Arabsat ( 30.5E ) = 4:2:0 = Main = Al-Khaldiya SC × Sitra Club = دوري ممتاز = 2026-12-27 17:06 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 12:41 = 
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 17:06 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 17:06 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 17:06 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 17:11 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 17:11 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 17:11 = 
