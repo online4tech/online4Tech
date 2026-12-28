@@ -2,7 +2,7 @@
 
 - الملفات الجديدة المنقولة في هذه الجولة: 2
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 351
+- إجمالي الملفات في الفهرس: 353
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -111,6 +111,7 @@
 | KhaledAli65/Channels | full_image_HDSat.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/5c4b58f5466d-Channels-full_image_HDSat.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | full_image_PLI.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a09bc50c166f-Channels-full_image_PLI.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | full_image_PUR.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/3a6b5bcfaad6-Channels-full_image_PUR.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | full_image_SkyBlue.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/50d953b81f3f-Channels-full_image_SkyBlue.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | full_image_SPA.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/61bd5876dab5-Channels-full_image_SPA.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | full_image_VIX.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/64f54f751b78-Channels-full_image_VIX.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | Global_Channel_Restore.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/1ea8575a8111-Channels-Global_Channel_Restore.sh) | مراجعة يدوية مطلوبة |
@@ -180,6 +181,7 @@
 | KhaledAli65/Channels | PLUGIN-E2iplayer_org.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/7fb356369ccb-Channels-PLUGIN-E2iplayer_org.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-E2iplayer_Patch.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/ed25d422e3ac-Channels-PLUGIN-E2iplayer_Patch.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-E2m3u.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/33420fc8578f-Channels-PLUGIN-E2m3u.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PLUGIN-Epg_Mizouh.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/cd461cb7bfe9-Channels-PLUGIN-Epg_Mizouh.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Epggrabber.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/2689def13e71-Channels-PLUGIN-Epggrabber.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Epgimport.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/28c848c31646-Channels-PLUGIN-Epgimport.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PLUGIN-Estalker.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/513ce11d7e63-Channels-PLUGIN-Estalker.sh) | مراجعة يدوية مطلوبة |

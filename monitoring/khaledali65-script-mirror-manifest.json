@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:51:03Z",
+  "generatedAt": "2026-12-28T09:50:59Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3510,6 +3510,26 @@
       "digest": "sha256:9adda2ed17cb87308f2006a3dee1e4dc3be9eb6b26596d82c985f442fbf34067",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/9adda2ed17cb-Channels-SKIN-NewSatGlass.sh",
       "mirroredAt": "2026-12-27T08:51:03Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Fullimagescript/full_image_SkyBlue.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "full_image_SkyBlue.sh",
+      "size": 12294,
+      "digest": "sha256:50d953b81f3f4672183b81f8ec01851d43ef116b0cf8279e2a1b791f97f58a23",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/50d953b81f3f-Channels-full_image_SkyBlue.sh",
+      "mirroredAt": "2026-12-28T09:50:56Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Pluginscript/PLUGIN-Epg_Mizouh.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PLUGIN-Epg_Mizouh.sh",
+      "size": 2270,
+      "digest": "sha256:cd461cb7bfe973e895f2ef673a87687f476009d154518898e8cc343599d3a416",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/cd461cb7bfe9-Channels-PLUGIN-Epg_Mizouh.sh",
+      "mirroredAt": "2026-12-28T09:50:59Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
