@@ -1,4 +1,4 @@
-260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = unnamed = المقاولون العرب × Abu Qair = دوري ممتاز = 2026-12-28 17:43 = 
+260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = unnamed = 💫المقاولون العرب × ابوقیر = دوري ممتاز = 2026-12-28 17:43 = 
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-28 17:03 = 
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
@@ -37,8 +37,6 @@
 70 11163 V 7500 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = Swansea v Aberavon | UKI-1867 =  = رجبي = 2026-12-27 18:01 = 
 255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = sahafe said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-27 17:50 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 12:41 = 
-160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
-0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-27 17:19 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 17:16 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 17:16 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 17:16 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-28 17:21 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-28 17:21 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-28 17:21 = 
