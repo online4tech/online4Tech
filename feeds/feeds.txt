@@ -24,8 +24,8 @@
 260 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Badr 4/5/6/7 ( 26E ) = hd | 4:2:0 = JEDDAH ENCODER 1 =  = دوري روشن السعودي = 2026-12-29 18:38 = 
 48 11115 H 4399 = 88 67 22 11 39 11 99 E3 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Astra 4A ( 4.8E ) = 4.2.0 | 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-29 18:37 = 
 260 11089 V 3598 = FE ED AD 98 DC 0A 03 E9 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Unname =  = غير مصنف = 2026-12-29 18:26 = 
+130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup = 2026-12-29 18:01 = 
 260 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 17:50 = 
-255 11115 H 4399 = 88 67 22 11 39 11 99 E3 = omid1348 said: = ( 25.5E ) = 4:2:0 = SNG 01 - Chain B =  = رياضة محركات = 2026-12-29 17:07 = 
 305 11089 V 3598 = FE ED AD 98 DC 0A 03 E9 = Egypt Premier League - Round 13 = Arabsat ( 30.5E ) = 4:2:0 = Unname = طلائع الجيش × سيراميكا كليوباترا = الدوري المصري الممتاز = 2026-12-29 16:56 = 
 305 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Talaba = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-29 16:20 = 
 260 12626 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 =  = غير مصنف = 2026-12-29 16:13 = 
@@ -48,6 +48,6 @@
 160 12595 H 9599 = NO KEY = 16E = Eutelsat 16D ( 16E ) = HD = ITA451 =  = غير مصنف = 2026-12-28 18:40 = 
 130 11591 H 7119 = A0 A0 4E 8E E4 DD CC 8D = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - PREM RUGBY - Harlequins v Northampton = Harlequin FC × Northampton Saints = رجبي = 2026-12-28 18:28 = 
 305 11091 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 11091 - V - 3600 = Arabsat ( 30.5E ) = 4:2:0 = Unnamed =  = الدوري الإنجليزي الممتاز = 2026-12-28 18:08 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:06 = 
