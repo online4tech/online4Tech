@@ -1,5 +1,7 @@
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 17:22 = 
 260 12630 V 3600 = FE ED AD 98 DC 0A 02 E8 = Fréq: 12630 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = unnamed = 💫الجونه × غزل المحله = دوري ممتاز = 2026-12-28 17:21 = 
+160 12545 H 7199 = 20 26 FC 42 30 12 29 6B = LALIGA EA SPORTS FC FUTURES – Semi-Finals = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 59 = Juventus FC × Real Madrid CF = الدوري الإسباني = 2026-12-29 14:01 = 
+130 11062 V 9874 = B6 81 CC 03 13 F6 58 61 = 2026–2027 UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN =  = كأس العالم = 2026-12-29 13:48 = 
 260 12629 V 7500 = FE ED AD 98 DC 0A 02 E8 = Premier League - Round 13 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU (Nefertari - 2) =  = الدوري الإنجليزي الممتاز = 2026-12-29 13:28 = 
 130 11086 V 9874 = 4C DF 9F CA 51 99 56 40 = Audi FIS Alpine Ski World Cup 2026/27 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128E12 CLEAN =  = كأس العالم = 2026-12-29 13:20 = 
 260 11131 V 8800 = 95 67 1A 16 49 87 79 49 = AbuHaya said: = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-29 13:20 = 
@@ -11,7 +13,6 @@
 130 11599 H 7120 = 73 6C 32 11 14 23 57 8E = English Championship - Matchday 23 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch EFL Blackburn v Birm = Blackburn Rovers × Birmingham City = English Championship = 2026-12-26 17:41 = 
 130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:40 = 
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = England - EFL Championship Matchday 23 = 2026-12-26 17:38 = 
-130 11062 V 9874 = B6 81 CC 03 13 F6 58 61 = 2026–2027 UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN =  = كأس العالم = 2026-12-29 12:18 = 
 130 10822 H 14240 = NO KEY = 13E = HotBird 13F/13G ( 13E ) = HD = Adhoc Enc 2.2 | Globecast =  = غير مصنف = 2026-12-29 08:29 = 
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  = غير مصنف = 2026-12-29 01:54 = 
 130 10801 H 7199 = A7 FF CC 72 AA 20 26 F0 = Liga Portugal Betclic = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = FC Porto × C.D. Nacional = الدوري البرتغالي = 2026-12-28 22:20 = 
@@ -37,6 +38,6 @@
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
 70 10762 H 30000 = 77 33 25 CF 23 CA C2 AF = فید..یو اف سی = Eutelsat 7C ( 7E ) = 4:2:0 = UFC Clean =  = فنون قتالية MMA = 2026-12-28 12:41 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 12:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 12:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 12:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 12:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 12:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 12:36 = 
