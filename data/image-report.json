@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T12:47:18.997Z",
-  "pluginsScanned": 87,
-  "imagesDownloaded": 90,
+  "generatedAt": "2026-12-29T11:59:31.161Z",
+  "pluginsScanned": 88,
+  "imagesDownloaded": 91,
   "imagesUpdated": 0,
   "placeholdersGenerated": 0,
-  "totalStoredImages": 127,
-  "repositoryImagesStored": 127,
+  "totalStoredImages": 129,
+  "repositoryImagesStored": 129,
   "placeholderAssetsStored": 0,
   "missingImages": [
     {
@@ -384,6 +384,11 @@
       "plugin": "3rdparty-plugins-python3",
       "repository": "oe-alliance/3rdparty-plugins-python3",
       "reason": "No approved logo/icon file found"
+    },
+    {
+      "plugin": "fbc-channelspeedchange",
+      "repository": "empyfi/FBC-ChannelSpeedChange",
+      "reason": "No approved logo/icon file found"
     }
   ],
   "failedRepositories": [
@@ -398,6 +403,6 @@
       "error": "GitHub API 404 https://api.github.com/repos/digiteng/xtra"
     }
   ],
-  "cachedRepositories": 6,
+  "cachedRepositories": 7,
   "catalogChanged": true
 }
