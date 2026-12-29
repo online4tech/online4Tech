@@ -1181,6 +1181,15 @@
     "type": "Plugin"
   },
   {
+    "title": "FBC-ChannelSpeedChange",
+    "description": "FBC-accelerated channel zapping plugin for OpenATV (GigaBlue UHD Quad 4K Pro and other FBC-equipped receivers)",
+    "url": "https://online4tech.github.io/online4Tech/plugins/fbc-channelspeedchange.html",
+    "category": "إضافات",
+    "brand": "Online4Tech",
+    "type": "Plugin",
+    "status": "v0.6.7"
+  },
+  {
     "title": "FileCommander",
     "description": "مدير ملفات لأجهزة Enigma2 لتصفح الملفات وتنفيذ عمليات الإدارة المتاحة.",
     "url": "https://online4tech.github.io/online4Tech/plugins/filecommander.html",
