@@ -20,6 +20,8 @@
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = England - EFL Championship Matchday 23 = 2026-12-26 17:38 = 
 260 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 16:47 = 
 260 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SAU-0165 =  = دوري روشن السعودي = 2026-12-29 16:29 = 
+305 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Talaba = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-29 16:20 = 
+130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 16:17 = 
 260 12626 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 =  = غير مصنف = 2026-12-29 16:13 = 
 160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = : E397 EUT BKP (Service Provider) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = غير مصنف = 2026-12-29 15:59 = 
 130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 15:48 = 
@@ -50,6 +52,6 @@
 80 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = SAUDI First Division = ( 8E ) =  = SAU-45A = Al Anwar × Al Raed = دوري الدرجة الأولى السعودي = 2026-12-28 16:47 = 
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 16:16 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 16:16 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 16:16 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 16:21 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 16:21 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 16:21 = 
