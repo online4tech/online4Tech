@@ -2,6 +2,8 @@
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup = 2026-12-29 20:07 = 
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup = 2026-12-29 19:41 = 
 130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 17:18 = 
+1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = Championship, Round 24, Southampton vs West Ham United = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_14_SDI (SES) = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 21:38 = 
+160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = OKTAGON 100 = Eutelsat 16D ( 16E ) = 4:2:0 = D366_RTL_DIGI_Path1 = Jotko × Muradov = فنون قتالية MMA = 2026-12-29 21:28 = 
 100 11306 V 7199 = BC 20 26 02 12 29 CB 06 = Liga Portugal 2 = Eutelsat 10B ( 10E ) = 4:2:0 = E 095 MAIN = Penafiel × Amarante FC = الدوري البرتغالي الدرجة الثانية = 2026-12-29 20:59 = 
 130 11590 H 7120 = 88 22 CE 78 33 42 19 8E = English Championship - Matchday 24 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Wrexham v Blackburn = Wrexham × Blackburn Rovers = تشامبيونشيب إنجلترا = 2026-12-29 20:55 = 
 160 12508 H 4936 = 6D 60 0B D8 40 02 78 BA = BKT EuroCup = Eutelsat 16D ( 16E ) = 4:2:0 = MNE-001 main = KK Budućnost VOLI × Dolomiti Energia Trento = BKT EuroCup = 2026-12-29 20:53 = 
@@ -11,38 +13,39 @@
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-29 20:04 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-29 19:56 = 
 160 12597 V 5000 = 13 57 AB 15 CD 24 68 59 = VII. Lázár Bence Memorial Gala 2026, Kecskemét = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = SZEGED × DVTK = غير مصنف = 2026-12-29 19:01 = 
+305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
 130 11083 H 9700 = FF 46 D1 16 22 8E 05 B5 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = SCL Tigers × Ilves Tampere = Spengler Cup Davos = 2026-12-29 18:19 = 
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 17:47 = 
 160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 | 4:2:0 | HD =  =  = غير مصنف = 2026-12-29 17:29 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 17:09 = 
 260 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 = العین × عجمان = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 16:47 = 
+255 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 = Al-Ain × عجمان = UAE Pro League = 2026-12-29 15:39 = 
 260 11156 V 4400 = 51 27 88 00 97 34 76 41 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) =  = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 15:03 = 
 260 11129 V 8800 = 95 41 C1 97 56 55 76 21 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:2 = UAE074-M =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 14:49 = 
+255 11156 V 4400 = 51 27 88 00 97 34 76 41 = UAE Pro League = Badr 5/7/8 ( 25.5E ) =  = JMP-BACK UP =  = UAE Pro League = 2026-12-29 14:46 = 
 260 12629 V 7500 = F3 DB AD 86 CB AD FB 73 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-29 14:45 = 
+216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
 130 11062 V 9874 = B6 81 CC 03 13 F6 58 61 = 2026–2027 UCI Cyclo-cross World Cup = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN =  = كأس العالم = 2026-12-29 13:48 = 
 130 11086 V 9874 = 4C DF 9F CA 51 99 56 40 = Audi FIS Alpine Ski World Cup 2026/27 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128E12 CLEAN =  = كأس العالم = 2026-12-29 13:20 = 
 130 11074 V 9874 = E3 FB 9A 78 2D 5F D7 63 = Audi FIS Alpine Ski World Cup 2026/27 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 DIRTY BACK UP 128C1 =  = كأس العالم = 2026-12-29 13:17 = 
 130 11187 V 9875 = D0 41 2D 3E B8 CB CD 50 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main =  = كأس العالم = 2026-12-28 20:30 = 
+70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
+160 12656 V 7200 = E1 2A BB C6 64 78 C1 9D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) =  =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-29 21:38 = 
+130 10839 H 7199 = 12 29 20 5B 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Rostock-Tortona =  = BKT EuroCup = 2026-12-29 20:25 = 
 0 12656 V 7200 = E1 2A BB C6 64 78 C1 9D = EuroCup - Round 12 =  =  = PAOK VS BAHCESEHIR GREEK = PAOK × Bahcesehir College Istanbul = EuroCup = 2026-12-29 20:08 = 
-1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = Championship, Round 24, Southampton vs West Ham United = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_14_SDI (SES) = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 20:08 = 
-160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = OKTAGON 100 = Eutelsat 16D ( 16E ) = 4:2:0 = D366_RTL_DIGI_Path1 = Jotko × Muradov = فنون قتالية MMA = 2026-12-29 19:58 = 
 160 12604 H 4800 = NO KEY = Super Cup women's basketball = Eutelsat 16D ( 16E ) = 4:2:0 = LBF_ITALIAN_SUPER_CUP =  = Super Cup women's basketball = 2026-12-29 19:04 = 
 160 10973 V 9601 = NO KEY = krzyś1 said: = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Krynica = Semifinal Match: GKS Tychy × ECB Zagłębie Sosnowiec = Ice Hockey: Polish Cup = 2026-12-29 18:50 = 
 260 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Badr 4/5/6/7 ( 26E ) = hd | 4:2:0 = JEDDAH ENCODER 1 =  = دوري روشن السعودي = 2026-12-29 18:38 = 
 260 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 17:50 = 
-305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 17:08 = 
 305 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Talaba = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-29 16:20 = 
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = hd | 4:2:0 = SAY-045B =  = دوري روشن السعودي = 2026-12-29 15:23 = 
-255 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 = Al-Ain × عجمان = UAE Pro League = 2026-12-29 15:17 = 
 70 11577 H 4798 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = WAAR EN01 | WAAR TV =  = الدوري الإنجليزي الممتاز = 2026-12-29 15:05 = 
-216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 13:53 = 
-255 11156 V 4400 = 51 27 88 00 97 34 76 41 = UAE Pro League = Badr 5/7/8 ( 25.5E ) =  = JMP-BACK UP =  = UAE Pro League = 2026-12-29 13:33 = 
 255 11129 V 8800 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:2 = UAE074-M = United × Khor Fakkan = UAE Pro League = 2026-12-29 13:19 = 
 160 12545 H 7199 = 20 26 FC 42 30 12 29 6B = LALIGA EA SPORTS FC FUTURES – Semi-Finals = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 59 = Juventus FC × Real Madrid CF = الدوري الإسباني = 2026-12-29 12:31 = 
 130 10822 H 14240 = NO KEY = 13E = HotBird 13F/13G ( 13E ) = HD = Adhoc Enc 2.2 | Globecast =  = غير مصنف = 2026-12-29 08:29 = 
 130 10801 H 7199 = A7 FF CC 72 AA 20 26 F0 = Liga Portugal Betclic = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = FC Porto × C.D. Nacional = الدوري البرتغالي = 2026-12-28 22:20 = 
 3570 12684 V 20000 = NO KEY = CH5 UK HD - British Seniors Open Snooker Championship = ( 3W ) = 4:2:2 = CS. BRIT. OPEN =  = CH5 UK HD - British Seniors Open Snooker Championship = 2026-12-28 22:14 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 20:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 20:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 20:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 20:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 20:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 20:26 = 
