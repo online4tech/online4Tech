@@ -17,6 +17,7 @@
 130 11608 H 7119 = EF EF 43 21 27 24 31 7C = English League One = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Efi Petrbrgh v wycomb = Peterborough United × Wycombe Wanderers = English League One = 2026-12-26 17:40 = 
 1005 3975 V 7119 = 73 6C 32 11 14 23 57 8E = Teams: Blackburn Rovers vs Birmingham City = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (Provider ID: SES) = Blackburn Rovers × Birmingham City = England - EFL Championship Matchday 23 = 2026-12-26 17:38 = 
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = hd | 4:2:0 = SAY-045B =  = دوري روشن السعودي = 2026-12-29 15:23 = 
+305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = SAU-0165 = Al Bukiryah × Al-Najma SC = Saudi Arabia Division 1 = 2026-12-29 14:59 = 
 255 12626 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egyptian Premier League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = egy-013 = مودرن سبورت × المصري = الدوري المصري الممتاز = 2026-12-29 14:43 = 
 255 11129 V 8800 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:2 = UAE074-M =  = UAE Pro League = 2026-12-29 13:19 = 
 160 12545 H 7199 = 20 26 FC 42 30 12 29 6B = LALIGA EA SPORTS FC FUTURES – Semi-Finals = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 59 = Juventus FC × Real Madrid CF = الدوري الإسباني = 2026-12-29 12:31 = 
@@ -42,6 +43,6 @@
 3590 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = vakula said: = ( 1W ) = HD = Unnamed =  = فروسية = 2026-12-28 15:21 = 
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 14:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 14:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 14:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 15:01 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 15:01 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 15:01 = 
