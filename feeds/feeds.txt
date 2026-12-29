@@ -19,7 +19,6 @@
 130 11187 V 9875 = D0 41 2D 3E B8 CB CD 50 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main =  = كأس العالم = 2026-12-28 20:30 = 
 160 12546 H 7200 = 20 26 FC 42 30 12 28 6A = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 60 = پورتو🇵🇹 × 🇫🇷پاری‌سن ژرمن = كرة قدم إسبانية = 2026-12-28 13:32 = 
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
-130 11642 H 29996 = E6 4F 01 36 A3 6B 83 91 = Six Kings Slam – Riyadh Season = HotBird 13F/13G ( 13E ) = 4:2:2 = SAU-033 MAIM = Six Kings Slam × Riyadh Season = تنس = 2026-12-26 17:43 = 
 260 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 17:50 = 
 305 11089 V 3598 = FE ED AD 98 DC 0A 03 E9 = Egypt Premier League - Round 13 = Arabsat ( 30.5E ) = 4:2:0 = Unname = طلائع الجيش × سيراميكا كليوباترا = الدوري المصري الممتاز = 2026-12-29 16:56 = 
 130 11083 H 9700 = FF 46 D1 16 22 8E 05 B5 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = SCL Tigers × Ilves Tampere = Spengler Cup Davos = 2026-12-29 16:49 = 
@@ -50,6 +49,6 @@
 216 11578 H 4999 = FE ED 28 13 12 20 26 58 = Botola Feminine = ( 21.6E ) = 4:2:0 = MRC006A Main | 4:2:0 =  = الدوري المغربي = 2026-12-28 17:22 = 
 160 11642 H 30000 = E6 4F 01 36 A3 6B 83 91 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam = Eutelsat 16D ( 16E ) = 4:2:2 = SAU-033 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
 0 11140 H 30000 = 99 18 6B 1C AB 75 F8 18 = 📡🎾فید مسابقات جهانی تنیس Six Kings Slam =  = 4:2:2 = SAU-032 MAIN =  = مسابقات جهانی تنیس Six Kings Slam = 2026-12-28 17:25 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 17:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 17:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 17:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 17:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 17:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 17:06 = 
