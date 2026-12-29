@@ -4,9 +4,9 @@
 160 12597 V 5000 = 13 57 AB 15 CD 24 68 59 = VII. Lázár Bence Memorial Gala 2026, Kecskemét = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = SZEGED × DVTK = غير مصنف = 2026-12-29 19:01 = 
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-29 18:47 = 
 160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = Abo Saeid Satellite said: = Eutelsat 16D ( 16E ) = 4:2:0 = E397 EUT MAIN =  = غير مصنف = 2026-12-29 18:31 = 
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2026-12-29 18:26 = 
 130 11083 H 9700 = FF 46 D1 16 22 8E 05 B5 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = SCL Tigers × Ilves Tampere = Spengler Cup Davos = 2026-12-29 18:19 = 
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 17:47 = 
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-29 17:35 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 17:09 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 17:08 = 
 260 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 = العین × عجمان = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 16:47 = 
@@ -46,7 +46,6 @@
 160 12638 V 7200 = 13 57 AB 15 CD 24 68 59 = 16E = Eutelsat 16D ( 16E ) = HD = CHL-CZE-PAR-BER = Érsekújvár × Nagytapolcsány = 1.LIGA SLOVAKIA = 2026-12-28 18:57 = 
 1005 4106 H 7200 = NO KEY = 17th GLOBE SOCCER Awards 2026 in Dubai on 28 December at Atlantis The Palm, celebrating global football excellence. = AsiaSat 5 ( 100.5E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-28 18:47 = 
 160 12595 H 9599 = NO KEY = 16E = Eutelsat 16D ( 16E ) = HD = ITA451 =  = غير مصنف = 2026-12-28 18:40 = 
-130 11591 H 7119 = A0 A0 4E 8E E4 DD CC 8D = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - PREM RUGBY - Harlequins v Northampton = Harlequin FC × Northampton Saints = رجبي = 2026-12-28 18:28 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:26 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:26 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:31 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:31 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:31 = 
