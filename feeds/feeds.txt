@@ -23,6 +23,7 @@
 130 11187 V 9875 = D0 41 2D 3E B8 CB CD 50 = Verdeoro said: = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main =  = كأس العالم = 2026-12-28 20:30 = 
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
 260 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Badr 4/5/6/7 ( 26E ) = hd | 4:2:0 = JEDDAH ENCODER 1 =  = دوري روشن السعودي = 2026-12-29 18:38 = 
+130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup = 2026-12-29 18:37 = 
 260 11089 V 3598 = FE ED AD 98 DC 0A 03 E9 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Unname =  = غير مصنف = 2026-12-29 18:26 = 
 260 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-29 17:50 = 
 305 11089 V 3598 = FE ED AD 98 DC 0A 03 E9 = Egypt Premier League - Round 13 = Arabsat ( 30.5E ) = 4:2:0 = Unname = طلائع الجيش × سيراميكا كليوباترا = الدوري المصري الممتاز = 2026-12-29 16:56 = 
@@ -44,7 +45,6 @@
 160 12597 V 4938 = 20 10 20 50 25 20 26 6B = 16E = Eutelsat 16D ( 16E ) = HD = MNE-001 main | Harmonic =  = ADMIRAL BET ABA LEAGUE = 2026-12-28 19:02 = 
 160 12638 V 7200 = 13 57 AB 15 CD 24 68 59 = 16E = Eutelsat 16D ( 16E ) = HD = CHL-CZE-PAR-BER = Érsekújvár × Nagytapolcsány = 1.LIGA SLOVAKIA = 2026-12-28 18:57 = 
 1005 4106 H 7200 = NO KEY = 17th GLOBE SOCCER Awards 2026 in Dubai on 28 December at Atlantis The Palm, celebrating global football excellence. = AsiaSat 5 ( 100.5E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-28 18:47 = 
-160 12595 H 9599 = NO KEY = 16E = Eutelsat 16D ( 16E ) = HD = ITA451 =  = غير مصنف = 2026-12-28 18:40 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:36 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:36 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:36 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-29 18:41 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-29 18:41 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-29 18:41 = 
