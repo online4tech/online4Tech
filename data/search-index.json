@@ -5830,6 +5830,14 @@
     "type": "Page"
   },
   {
+    "title": "Apod v1.1 — صورة اليوم الفلكية",
+    "description": "مكتبة بلجنات Enigma2 من Online4Tech — روابط البلجنات ومصادرها الأصلية.",
+    "url": "https://online4tech.github.io/online4Tech/plugins.html#latest-plugins",
+    "category": "معلومات",
+    "brand": "Online4Tech",
+    "type": "Page"
+  },
+  {
     "title": "Arabic Savior",
     "description": "تحميل وتثبيت Arabic Savior لأجهزة Enigma2.",
     "url": "https://online4tech.github.io/online4Tech/downloads/plugin/arabic-savior/index.html",
