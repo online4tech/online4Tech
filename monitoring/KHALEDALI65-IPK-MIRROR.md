@@ -1,7 +1,7 @@
 # تقرير نقل حزم IPK إلى Online4Tech
 
-- الحزم الجديدة في هذه الجولة: 0
-- إجمالي الحزم المنشورة: 174
+- الحزم الجديدة في هذه الجولة: 1
+- إجمالي الحزم المنشورة: 175
 - الملفات المرفوضة في هذه الجولة: 2
 
 > تم فحص بنية IPK وقراءة Package وVersion وArchitecture. هذا فحص بيانات وليس مراجعة أمنية للكود الداخلي؛ راجع التوافق قبل التثبيت.
@@ -182,6 +182,7 @@
 | enigma2-plugin-softcams-ncam | V16.0-r0 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-catalog-assets/4bca4ad834fc-enigma2-plugin-softcams-ncam_V16.0-r0_all.ipk) |
 | enigma2-plugin-extensions-eliesatpanel | 1.67 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/c0116f87b68a-eliesatpanel.ipk) |
 | enigma2-plugin-extensions-addon | v1.0 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/f67b4c31b396-addon_manager.ipk) |
+| enigma2-plugin-extensions-thamerpanel | 2.1.0 | all | [تحميل](https://github.com/online4tech/online4Tech/releases/download/online4tech-ipk/d82000515606-thamerpanel.ipk) |
 
 ## ملفات مرفوضة
 - KhaledAli65/Slot / e2m3u2bouquet.ipk: ليس IPK/ar
