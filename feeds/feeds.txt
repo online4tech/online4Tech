@@ -1,6 +1,7 @@
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup = 2026-12-29 19:41 = 
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup = 2026-12-29 19:41 = 
 130 11058 H 7199 = 84 42 D5 9B 18 54 AE 1A = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = Hapoel-MaccabiBUL006 Back = Hapoel Tel-Aviv × Maccabi Tel Aviv = Euroleague = 2026-12-29 19:21 = 
+1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-30 10:32 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-30 02:19 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
 130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 16:41 = 
@@ -9,7 +10,6 @@
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
-1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = Service-1 = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = أخبار/يوروفيجن = 2026-12-30 09:02 = 
 130 11598 H 7119 = F2 45 BC F3 23 74 AA 41 = English Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Southampton v = Southampton × وست هام يونايتد = English Championship = 2026-12-29 21:40 = 
 130 11608 H 7199 = 1B DA B6 AB 6C FF CB 36 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 671 (A) MAIN = Gas Sales Bluenergy Piacenza × Valsa Group Modena = كرة طائرة = 2026-12-29 21:22 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-29 21:17 = 
@@ -41,6 +41,6 @@
 260 11131 V 8800 = 95 67 1A 16 49 87 79 49 = AbuHaya said: = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-29 11:50 = 
 130 11074 V 9874 = E3 FB 9A 78 2D 5F D7 63 = Audi FIS Alpine Ski World Cup 2026/27 = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 DIRTY BACK UP 128C1 =  = كأس العالم = 2026-12-29 11:47 = 
 260 11138 V 4400 = 87 51 C2 9A 34 22 44 9A = 📡⚽️فید لیگ برتر امارات متحده عربی🇦🇪 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 = العین × عجمان = الدوري الإيراني الممتاز = 2026-12-29 16:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 09:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 09:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 09:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 09:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 09:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 09:36 = 
