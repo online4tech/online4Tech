@@ -1,10 +1,10 @@
+255 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 = Al-Ain × عجمان = UAE Pro League = 2026-12-30 13:45 = 
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup = 2026-12-29 19:41 = 
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup = 2026-12-29 19:41 = 
 130 11058 H 7199 = 84 42 D5 9B 18 54 AE 1A = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = Hapoel-MaccabiBUL006 Back = Hapoel Tel-Aviv × Maccabi Tel Aviv = Euroleague = 2026-12-29 19:21 = 
 260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = AbuHaya said: = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-30 14:38 = 
 130 11685 H 7199 = A5 25 A2 6C 45 20 26 8B = VRT - Jumping Mechelen MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = VRT - Jumping Mechelen MAIN = VRT × Jumping Mechelen MAIN = فروسية = 2026-12-30 14:36 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
-255 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 = Al-Ain × عجمان = UAE Pro League = 2026-12-30 12:34 = 
 255 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Emirates Longines League – Show Jumping Competition = Badr 5/7/8 ( 25.5E ) = 4:2:0 = UAE-072-M =  = Emirates Longines League = 2026-12-30 12:14 = 
 1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-30 10:32 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-30 02:19 = 
@@ -40,7 +40,6 @@
 160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = : E397 EUT BKP (Service Provider) = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-29 15:59 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 15:39 = 
 70 11577 H 4798 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = WAAR EN01 | WAAR TV =  = الدوري الإنجليزي الممتاز = 2026-12-29 15:05 = 
-260 11138 V 4400 = 87 51 C2 9A 34 22 44 9A = 📡⚽️فید لیگ برتر امارات متحده عربی🇦🇪 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 = العین × عجمان = الدوري الإيراني الممتاز = 2026-12-29 16:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 13:41 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 13:41 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 13:41 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 13:46 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 13:46 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 13:46 = 
