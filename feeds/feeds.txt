@@ -13,6 +13,7 @@
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
 400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 14:42 = 
+305 11091 V 7000 = 74 10 AE 32 DF BC FA 95 = Egyptian Second Division A = Arabsat ( 30.5E ) = 4:2:0 = BDR 1 (3.6 = Ismailia Electricity Club × El Sekka Al Hadid SC = Egyptian Second Division A = 2026-12-30 14:16 = 
 260 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 14:04 = 
 255 11128 V 4400 = 51 27 88 00 97 34 76 41 = 25.5E = ( 25.5E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 13:47 = 
 216 11005 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAU-0165 = Hajer × Al Saqer = Saudi Arabia Division 1 = 2026-12-30 13:46 = 
@@ -30,7 +31,7 @@
 160 12508 H 4936 = 6D 60 0B D8 40 02 78 BA = BKT EuroCup = Eutelsat 16D ( 16E ) = 4:2:0 = MNE-001 main = KK Budućnost VOLI × Dolomiti Energia Trento = BKT EuroCup = 2026-12-29 19:23 = 
 192 11211 V 14400 = 21 D4 11 06 A5 CB 96 06 = bissmaster said: = Astra 1N/1P ( 19.2E ) = HD = ZDF DSNG2 D563 Zug A =  = أخبار/يوروفيجن = 2026-12-29 19:22 = 
 130 11061 V 7199 = 13 11 AA CE CC 20 23 0F = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = Kosner Baskonia × Valencia Basket = Euroleague = 2026-12-29 19:16 = 
-260 12632 V 3600 = FE ED AD 98 DC 0A 03 E9 = EGY023_Main (Service Provider) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) =  = كرة قدم مصرية = 2026-12-29 19:11 = 
+260 12632 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egypt Premier League - Round 13 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main (Service Provider) = زد × سموحة = الدوري المصري الممتاز = 2026-12-29 19:11 = 
 160 12604 H 4800 = NO KEY = Super Cup women's basketball = Eutelsat 16D ( 16E ) = 4:2:0 = LBF_ITALIAN_SUPER_CUP =  = Super Cup women's basketball = 2026-12-29 19:04 = 
 160 10973 V 9601 = NO KEY = krzyś1 said: = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Krynica = Semifinal Match: GKS Tychy × ECB Zagłębie Sosnowiec = Ice Hockey: Polish Cup = 2026-12-29 18:50 = 
 160 12597 V 5000 = 13 57 AB 15 CD 24 68 59 = VII. Lázár Bence Memorial Gala 2026, Kecskemét = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = SZEGED × DVTK = غير مصنف = 2026-12-29 17:31 = 
@@ -39,6 +40,6 @@
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 16:17 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 15:39 = 
 70 11577 H 4798 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = WAAR EN01 | WAAR TV =  = الدوري الإنجليزي الممتاز = 2026-12-29 15:05 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 14:16 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 14:16 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 14:16 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 14:21 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 14:21 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 14:21 = 
