@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -10,9 +10,9 @@
   ],
   "plugins_found": 131,
   "valid_repositories": 18,
-  "plugins_added": 1,
-  "plugins_updated": 17,
-  "duplicates_skipped": 6,
+  "plugins_added": 0,
+  "plugins_updated": 18,
+  "duplicates_skipped": 8,
   "failed_sources": [
     {
       "source": "ahmadarjan1/enigmaplay-repo",
@@ -75,14 +75,11 @@
       "error": "GitHub API HTTP 404: /repos/emilnabil/download-plugins/tree/main/skins-for-dreambox"
     }
   ],
-  "added": [
-    "fbc-channelspeedchange"
-  ],
+  "added": [],
   "updated": [
     "ajpanel",
     "mystreamer",
     "arabicsavior",
-    "footonsat",
     "raedquicksignal",
     "xtreamity",
     "weather-plugin",
@@ -95,7 +92,9 @@
     "ipaudio",
     "enigma2-plugin-blurayplayer",
     "enigma2-m3u-server",
-    "3rdparty-plugins-python3"
+    "3rdparty-plugins-python3",
+    "fbc-channelspeedchange",
+    "footonsat"
   ],
   "catalog_total": 88,
   "limits": {
