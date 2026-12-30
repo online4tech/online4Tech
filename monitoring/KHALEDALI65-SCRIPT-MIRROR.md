@@ -1,8 +1,8 @@
 # تقرير نقل سكريبتات وأوامر Telnet إلى Online4Tech
 
-- الملفات الجديدة المنقولة في هذه الجولة: 0
+- الملفات الجديدة المنقولة في هذه الجولة: 1
 - الملفات المرفوضة: 0
-- إجمالي الملفات في الفهرس: 353
+- إجمالي الملفات في الفهرس: 354
 
 > تم نقل الملفات النصية فقط. لم يتم تشغيل أي سكريبت. كل عنصر يظل للمراجعة اليدوية قبل إتاحته كأمر تثبيت أو تحديث.
 
@@ -142,6 +142,7 @@
 | KhaledAli65/Channels | PANEL-SkyBlue.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a7789b5de838-Channels-PANEL-SkyBlue.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-SmartAddon.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/40988c235c48-Channels-PANEL-SmartAddon.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-Team_nitro.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/a6752309c856-Channels-PANEL-Team_nitro.sh) | مراجعة يدوية مطلوبة |
+| KhaledAli65/Channels | PANEL-ThamerPanel.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/19d45aa1861b-Channels-PANEL-ThamerPanel.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | PANEL-ZoomPanel.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/8b5b3798e8fa-Channels-PANEL-ZoomPanel.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | picon_SNP_lite.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/c2a33a847628-Channels-picon_SNP_lite.sh) | مراجعة يدوية مطلوبة |
 | KhaledAli65/Channels | picon_sync_fast.sh | [فتح الملف](https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/efc35ad4427c-Channels-picon_sync_fast.sh) | مراجعة يدوية مطلوبة |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:36:51Z",
+  "generatedAt": "2026-12-30T09:22:03Z",
   "policy": "manual review only; never execute automatically",
   "files": [
     {
@@ -3530,6 +3530,16 @@
       "digest": "sha256:cd461cb7bfe973e895f2ef673a87687f476009d154518898e8cc343599d3a416",
       "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/cd461cb7bfe9-Channels-PLUGIN-Epg_Mizouh.sh",
       "mirroredAt": "2026-12-28T09:50:59Z",
+      "reviewStatus": "manual_review_never_execute"
+    },
+    {
+      "sourceUrl": "https://github.com/KhaledAli65/Channels/releases/download/Panelscript/PANEL-ThamerPanel.sh",
+      "repository": "KhaledAli65/Channels",
+      "sourceAssetName": "PANEL-ThamerPanel.sh",
+      "size": 150,
+      "digest": "sha256:19d45aa1861b4d50cc125f91e72a3c6f67846f93a99807ee16b839eaa100caac",
+      "downloadUrl": "https://github.com/online4tech/online4Tech/releases/download/online4tech-telnet-scripts/19d45aa1861b-Channels-PANEL-ThamerPanel.sh",
+      "mirroredAt": "2026-12-30T09:22:03Z",
       "reviewStatus": "manual_review_never_execute"
     }
   ]
