@@ -1,10 +1,12 @@
-130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = M 21-A = Türk Telekom B.K. × London Lions = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 20:01 = 
+130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 20:44 = 
+130 11591 H 7199 = D1 23 0E 02 99 FF EB 83 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-30 20:21 = 
+305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:35 = 
+305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
 216 11588 H 5000 = FE ED 30 15 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) = 4:2:0 = CW:FE ED 30 15 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
-130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:17 = 
-305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:10 = 
-305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:09 = 
-130 11591 H 7199 = NO KEY = CW: D1 23 OE 02 99 FF EB 83 = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390b =  = رياضات شتوية = 2026-12-30 19:04 = 
+130 11202 V 7199 = 75 FE A2 15 A0 4E 85 73 = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA340 SKY BK = Virtus Bologna × EA7 Emporio Armani Milano = Euroleague = 2026-12-30 20:52 = 
+160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = Eutelsa 16D @ ( 16.0E ) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-30 20:48 = 
+160 12562 H 4937 = 24 53 BA 31 CF 71 23 63 = New Year’s Eve Countdown (New Year’s celebrations). = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 20:37 = 
 70 11162 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = ABA LEAGUE 2 = 2026-12-30 19:01 = 
 216 11580 H 5000 = FE ED 30 1B 12 20 26 58 = WS Temar = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-30 18:42 = 
 260 12629 V 7500 = BF FA 75 1E 31 AC DB B8 = Fatwa and the Nation-State = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU (Nefertari - 2) =  = غير مصنف = 2026-12-30 18:11 = 
@@ -17,19 +19,15 @@
 1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-30 10:32 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-30 02:19 = 
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup, = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup, = 2026-12-29 19:41 = 
+130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup, = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup, = 2026-12-29 19:41 = 
 130 11058 H 7200 = 84 42 D5 9B 18 54 AE 1A = 📡🏀فید Euroleague BKT بسکتبال اروپا🇪🇺 = HotBird 13F/13G ( 13E ) = 4:2:2 = Hapoel-MaccabiBUL006 Main = هاپوئِل🇮🇱 × 🇮🇱ماکابی = Euroleague BKT بسکتبال اروپا🇪🇺 = 2026-12-29 19:21 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
-130 12679 H 7199 = 30 12 20 62 26 AB CD 9E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = B 191 DGI =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 19:55 = 
-160 12562 H 4798 = 24 53 BA 31 CF 71 23 63 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 19:51 = 
-130 11666 H 7199 = CC 7A DF 25 5F AA 01 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 19:24 = 
-130 11202 V 7199 = 75 FE A2 15 A0 4E 85 73 = ITA340 SKY BK = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA340 SKY BK =  = كرة سلة = 2026-12-30 19:22 = 
-160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = Eutelsa 16D @ ( 16.0E ) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-30 19:18 = 
-160 12562 H 4937 = 24 53 BA 31 CF 71 23 63 = New Year’s Eve Countdown (New Year’s celebrations). = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 19:07 = 
+420 11162 H 4937 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 20:17 = 
+130 10839 H 7199 = 12 30 20 62 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × Panevėžio Lietkabelis = BKT EuroCup = 2026-12-30 19:31 = 
 260 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 19:06 = 
 260 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-SNG01-E1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 19:05 = 
 160 10973 V 9601 = NO KEY = krzyś1 said: = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Krynica = Semifinal Match: GKS Tychy × ECB Zagłębie Sosnowiec = Ice Hockey: Polish Cup = 2026-12-30 19:04 = 
-130 12689 H 7199 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 18:47 = 
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = UAE065B =  = دوري روشن السعودي = 2026-12-30 17:20 = 
 260 11143 V 4400 = 95 41 C1 97 56 55 76 21 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Bckp =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 17:00 = 
 216 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = UAE065B = Al Adalah × Al Zulfi = Saudi Arabia Division 1 = 2026-12-30 15:50 = 
@@ -47,6 +45,6 @@
 1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = Championship, Round 24, Southampton vs West Ham United = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_14_SDI (SES) = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 20:08 = 
 160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = OKTAGON 100 = Eutelsat 16D ( 16E ) = 4:2:0 = D366_RTL_DIGI_Path1 = Jotko × Muradov = فنون قتالية MMA = 2026-12-29 19:58 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:36 = 
