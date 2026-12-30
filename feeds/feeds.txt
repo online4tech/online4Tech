@@ -9,7 +9,6 @@
 1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-30 10:32 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-30 02:19 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
-130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 16:41 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
 260 11091 V 7000 = 74 10 AE 32 DF BC FA 95 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  = غير مصنف = 2026-12-30 15:46 = 
@@ -40,8 +39,9 @@
 130 11083 H 9700 = FF 46 D1 16 22 8E 05 B5 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = SCL Tigers × Ilves Tampere = Spengler Cup Davos = 2026-12-29 16:49 = 
 305 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Talaba = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-29 16:20 = 
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 16:17 = 
+130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 15:48 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 15:39 = 
 70 11577 H 4798 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = WAAR EN01 | WAAR TV =  = الدوري الإنجليزي الممتاز = 2026-12-29 15:05 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 14:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 14:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 14:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 14:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 14:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 14:56 = 
