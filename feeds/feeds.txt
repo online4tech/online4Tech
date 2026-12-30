@@ -1,7 +1,7 @@
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = M 21-A = Türk Telekom B.K. × London Lions = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 20:01 = 
 216 11588 H 5000 = FE ED 30 15 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) = 4:2:0 = CW:FE ED 30 15 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
-130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = YSM-012 MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN =  = كرة سلة = 2026-12-30 19:17 = 
+130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:17 = 
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:10 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:09 = 
 130 11591 H 7199 = NO KEY = CW: D1 23 OE 02 99 FF EB 83 = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390b =  = رياضات شتوية = 2026-12-30 19:04 = 
@@ -23,6 +23,7 @@
 130 12679 H 7199 = 30 12 20 62 26 AB CD 9E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = B 191 DGI =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 19:55 = 
 160 12562 H 4798 = 24 53 BA 31 CF 71 23 63 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 19:51 = 
 130 11666 H 7199 = CC 7A DF 25 5F AA 01 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E 110.5°E) = 2026-12-30 19:24 = 
+130 11202 V 7199 = 75 FE A2 15 A0 4E 85 73 = ITA340 SKY BK = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA340 SKY BK =  = كرة سلة = 2026-12-30 19:22 = 
 160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = Eutelsa 16D @ ( 16.0E ) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-30 19:18 = 
 160 12562 H 4937 = 24 53 BA 31 CF 71 23 63 = New Year’s Eve Countdown (New Year’s celebrations). = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 19:07 = 
 260 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC1 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 19:06 = 
@@ -46,9 +47,7 @@
 1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = Championship, Round 24, Southampton vs West Ham United = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_14_SDI (SES) = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 20:08 = 
 160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = OKTAGON 100 = Eutelsat 16D ( 16E ) = 4:2:0 = D366_RTL_DIGI_Path1 = Jotko × Muradov = فنون قتالية MMA = 2026-12-29 19:58 = 
 100 11306 V 7199 = BC 20 26 02 12 29 CB 06 = Liga Portugal 2 = Eutelsat 10B ( 10E ) = 4:2:0 = E 095 MAIN = Penafiel × Amarante FC = الدوري البرتغالي الدرجة الثانية = 2026-12-29 19:29 = 
-130 11590 H 7120 = 88 22 CE 78 33 42 19 8E = English Championship - Matchday 24 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Wrexham v Blackburn = Wrexham × Blackburn Rovers = تشامبيونشيب إنجلترا = 2026-12-29 19:25 = 
-192 11211 V 14400 = 21 D4 11 06 A5 CB 96 06 = bissmaster said: = Astra 1N/1P ( 19.2E ) = HD = ZDF DSNG2 D563 Zug A =  = أخبار/يوروفيجن = 2026-12-29 19:22 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:26 = 
