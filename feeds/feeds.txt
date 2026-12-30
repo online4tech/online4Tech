@@ -15,8 +15,9 @@
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = AFC Champions League Elite = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = النصر السعودي × الوصل = دوري أبطال آسيا للنخبة = 2026-12-27 18:08 = 
 400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 14:42 = 
 260 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 14:04 = 
+255 11128 V 4400 = 51 27 88 00 97 34 76 41 = 25.5E = ( 25.5E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 13:47 = 
+216 11005 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAU-0165 = Hajer × Al Saqer = Saudi Arabia Division 1 = 2026-12-30 13:46 = 
 260 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M =  = غير مصنف = 2026-12-30 13:44 = 
-255 11128 V 4400 = 51 27 88 00 97 34 76 41 = 25.5E = ( 25.5E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 13:12 = 
 130 10802 H 9600 = NO KEY = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = F32/1/PMU =  = غير مصنف = 2026-12-30 12:03 = 
 130 11598 H 7119 = F2 45 BC F3 23 74 AA 41 = English Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Southampton v = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 21:40 = 
 130 11608 H 7199 = 1B DA B6 AB 6C FF CB 36 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 671 (A) MAIN = Gas Sales Bluenergy Piacenza × Valsa Group Modena = كرة طائرة = 2026-12-29 21:22 = 
@@ -37,9 +38,8 @@
 130 11083 H 9700 = FF 46 D1 16 22 8E 05 B5 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = SCL Tigers × Ilves Tampere = Spengler Cup Davos = 2026-12-29 16:49 = 
 305 11601 H 3500 = A1 19 DF 99 BC CD FA 83 = Talaba = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 =  = كرة قدم الشرق الأوسط = 2026-12-29 16:20 = 
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 16:17 = 
-160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = : E397 EUT BKP (Service Provider) = Eutelsat 16D ( 16E ) = 4:2:2 =  =  = غير مصنف = 2026-12-29 15:59 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 15:39 = 
 70 11577 H 4798 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = WAAR EN01 | WAAR TV =  = الدوري الإنجليزي الممتاز = 2026-12-29 15:05 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 13:46 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 13:46 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 13:46 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 13:51 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 13:51 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 13:51 = 
