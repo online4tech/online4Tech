@@ -3,7 +3,7 @@
 130 11591 H 7199 = D1 23 0E 02 99 FF EB 83 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-30 20:21 = 
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:35 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
-216 11588 H 5000 = FE ED 30 15 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) = 4:2:0 = CW:FE ED 30 15 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
+216 11588 H 5000 = FE ED 30 1B 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) =  = CW:FE ED 30 1B 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 =  = HC 19 Humenné × HK Žiar nad Hronom = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-30 21:42 = 
 160 12597 V 5000 = 13 57 AB 15 CD 24 68 59 = VII. Lázár Bence Memorial Gala 2026, Kecskemét = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = SZEGED × DVTK = كرة يد = 2026-12-30 21:31 = 
@@ -14,7 +14,7 @@
 130 11202 V 7199 = 75 FE A2 15 A0 4E 85 73 = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA340 SKY BK = Virtus Bologna × EA7 Emporio Armani Milano = Euroleague = 2026-12-30 20:52 = 
 160 12562 H 4937 = 24 53 BA 31 CF 71 23 63 = New Year’s Eve Countdown (New Year’s celebrations). = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  = غير مصنف = 2026-12-30 20:37 = 
 70 11162 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = ABA LEAGUE 2 = 2026-12-30 19:01 = 
-216 11580 H 5000 = FE ED 30 1B 12 20 26 58 = WS Temar = ( 21.6E ) = 4:2:0 =  =  = كرة قدم مغربية = 2026-12-30 18:42 = 
+216 11580 H 5000 = FE ED 30 1B 12 20 26 58 = RS Berkane vs Fath Union Sport = ( 21.6E ) = 4:2:0 =  = RS Berkane × Fath Union Sport = كرة قدم مغربية = 2026-12-30 18:42 = 
 260 12629 V 7500 = BF FA 75 1E 31 AC DB B8 = Fatwa and the Nation-State = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU (Nefertari - 2) =  = غير مصنف = 2026-12-30 18:11 = 
 130 11062 V 9874 = FF AD D1 7D 00 6E 83 F1 = FIS Ski Jumping World Cup, Garmisch = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2026-12-30 17:46 = 
 260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = AbuHaya said: = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-30 14:38 = 
@@ -50,6 +50,6 @@
 130 11608 H 7199 = 1B DA B6 AB 6C FF CB 36 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 671 (A) MAIN = Gas Sales Bluenergy Piacenza × Valsa Group Modena = كرة طائرة = 2026-12-29 21:22 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 21:16 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 21:16 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 21:16 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 21:21 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 21:21 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 21:21 = 
