@@ -11,6 +11,9 @@
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-29 14:42 = 
 70 11123 V 7200 = 21 57 51 C9 07 CD C5 99 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = RAI ITA 887 A =  = رياضات شتوية = 2026-12-28 16:18 = 
+260 11143 V 4400 = 95 41 C1 97 56 55 76 21 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Bckp =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 17:00 = 
+260 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG1_IQB =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 16:27 = 
+260 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC3 =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-30 16:26 = 
 260 11091 V 7000 = 74 10 AE 32 DF BC FA 95 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  = غير مصنف = 2026-12-30 15:46 = 
 255 11143 V 4400 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-02 Bckp = Al Jazira × Bani Yas = UAE Pro League = 2026-12-30 15:30 = 
 400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  = غير مصنف = 2026-12-30 15:17 = 
@@ -43,6 +46,6 @@
 130 11589 H 7199 = E9 9F FB 83 AD 12 29 E8 = Biathlon World Team Challenge (Biathlon auf Schalke) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-29 16:17 = 
 130 11187 V 9873 = 99 0A AC 4F 9C B5 96 E7 = Sui-067 Oberstdorf Main (In Aria X) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Oberstdorf Main (In Aria X) =  = كأس العالم = 2026-12-29 15:48 = 
 216 11645 V 1600 = F4 E3 9C 73 A2 33 16 EB = 21.6E = ( 21.6E ) =  = service-11 =  = أخبار/يوروفيجن = 2026-12-29 15:39 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 15:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 15:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 15:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 15:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 15:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 15:36 = 
