@@ -46,8 +46,7 @@
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = : POL 076 (Harmonic) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = غير مصنف = 2026-12-29 20:35 = 
 1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = Championship, Round 24, Southampton vs West Ham United = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_14_SDI (SES) = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 20:08 = 
 160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = OKTAGON 100 = Eutelsat 16D ( 16E ) = 4:2:0 = D366_RTL_DIGI_Path1 = Jotko × Muradov = فنون قتالية MMA = 2026-12-29 19:58 = 
-100 11306 V 7199 = BC 20 26 02 12 29 CB 06 = Liga Portugal 2 = Eutelsat 10B ( 10E ) = 4:2:0 = E 095 MAIN = Penafiel × Amarante FC = الدوري البرتغالي الدرجة الثانية = 2026-12-29 19:29 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:26 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:26 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 19:31 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 19:31 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 19:31 = 
