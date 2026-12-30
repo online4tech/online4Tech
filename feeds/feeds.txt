@@ -1,6 +1,7 @@
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN = JL Bourg Basket × BV Chemnitz 99 = BKT EuroCup = 2026-12-29 19:41 = 
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A = Türk Telekom B.K. × London Lions = BKT EuroCup = 2026-12-29 19:41 = 
 130 11058 H 7199 = 84 42 D5 9B 18 54 AE 1A = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = Hapoel-MaccabiBUL006 Back = Hapoel Tel-Aviv × Maccabi Tel Aviv = Euroleague = 2026-12-29 19:21 = 
+160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 255 11137 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-UAE-01 = Al-Ain × عجمان = UAE Pro League = 2026-12-30 12:34 = 
 255 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Emirates Longines League – Show Jumping Competition = Badr 5/7/8 ( 25.5E ) = 4:2:0 = UAE-072-M =  = Emirates Longines League = 2026-12-30 12:14 = 
 1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = 2026-12-30 10:32 = 
@@ -14,7 +15,6 @@
 130 10802 H 9600 = NO KEY = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = F32/1/PMU =  = غير مصنف = 2026-12-30 12:03 = 
 130 11598 H 7119 = F2 45 BC F3 23 74 AA 41 = English Championship = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Southampton v = Southampton × وست هام يونايتد = تشامبيونشيب إنجلترا = 2026-12-29 21:40 = 
 130 11608 H 7199 = 1B DA B6 AB 6C FF CB 36 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 671 (A) MAIN = Gas Sales Bluenergy Piacenza × Valsa Group Modena = كرة طائرة = 2026-12-29 21:22 = 
-160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-29 21:17 = 
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = POL-056 ENC 2 = Eutelsat 16D ( 16E ) = 4:2:0 = POL-056 ENC 2 =  = مناسبات دينية = 2026-12-29 20:35 = 
 130 10839 H 7199 = 12 29 20 5B 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Rostock-Tortona =  = BKT EuroCup = 2026-12-29 20:25 = 
 0 12656 V 7200 = E1 2A BB C6 64 78 C1 9D = EuroCup - Round 12 =  =  = PAOK VS BAHCESEHIR GREEK = PAOK × Bahcesehir College Istanbul = EuroCup = 2026-12-29 20:08 = 
@@ -38,6 +38,6 @@
 255 11129 V 8800 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:2 = UAE074-M = United × Khor Fakkan = UAE Pro League = 2026-12-29 13:19 = 
 260 12629 V 7500 = F3 DB AD 86 CB AD FB 73 = 26.0E = Badr 4/5/6/7 ( 26E ) =  =  =  = غير مصنف = 2026-12-29 13:15 = 
 260 11138 V 4400 = 87 51 C2 9A 34 22 44 9A = 📡⚽️فید لیگ برتر امارات متحده عربی🇦🇪 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-UAE-01 = العین × عجمان = الدوري الإيراني الممتاز = 2026-12-29 16:34 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 12:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 12:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 12:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-30 12:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-30 12:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-30 12:56 = 
