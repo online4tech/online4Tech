@@ -11,9 +11,10 @@
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 255 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Emirates Longines League – Show Jumping Competition = Badr 5/7/8 ( 25.5E ) = 4:2:0 = UAE-072-M =  = Emirates Longines League = 2026-12-30 12:14 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
+130 11189 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = E-296 MAIN (Alamiya) =  = غير مصنف = 2026-12-31 12:12 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 / NIM LD3 ENC 10 (Associated Press) =  = غير مصنف = 2026-12-31 07:51 = 
 160 11189 H 7199 = AA AA 30 84 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main = Lusitânia Lourosa × União de Leiria = الدوري البرتغالي الدرجة الثانية = 2026-12-30 22:18 = 
-130 11693 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) =  = غير مصنف = 2026-12-30 21:33 = 
+130 11693 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) = EPL: Man U × سندرلاند = غير مصنف = 2026-12-30 21:33 = 
 130 11061 V 7199 = C1 24 C9 AE 22 C6 56 3E = Liga Endesa (Spanish Basketball League – ACB) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = UCAM Murcia × Joventut Badalona = Liga Endesa (Spanish Basketball League = 2026-12-30 21:12 = 
 70 11048 V 7199 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = ITA209 Sassari | Service Provider =  = غير مصنف = 2026-12-30 20:59 = 
 70 11038 V 7200 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = ITA 560 CASTELSANDRO | Livesat =  = غير مصنف = 2026-12-30 20:58 = 
@@ -40,6 +41,6 @@
 130 11685 H 7199 = A5 25 A2 6C 45 20 26 8B = VRT - Jumping Mechelen MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = VRT - Jumping Mechelen MAIN = VRT × Jumping Mechelen MAIN = فروسية = 2026-12-30 13:06 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 12:11 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 12:11 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 12:11 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 12:16 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 12:16 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 12:16 = 
