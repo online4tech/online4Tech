@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T11:32:45.293Z",
-  "pluginsScanned": 88,
-  "imagesDownloaded": 92,
+  "generatedAt": "2026-12-31T11:55:42.575Z",
+  "pluginsScanned": 89,
+  "imagesDownloaded": 95,
   "imagesUpdated": 0,
   "placeholdersGenerated": 0,
-  "totalStoredImages": 129,
-  "repositoryImagesStored": 129,
+  "totalStoredImages": 133,
+  "repositoryImagesStored": 133,
   "placeholderAssetsStored": 0,
   "missingImages": [
     {
@@ -389,6 +389,11 @@
       "plugin": "fbc-channelspeedchange",
       "repository": "empyfi/FBC-ChannelSpeedChange",
       "reason": "No approved logo/icon file found"
+    },
+    {
+      "plugin": "enigma2-madoe21-feed",
+      "repository": "madoe21/enigma2-madoe21-feed",
+      "reason": "No approved logo/icon file found"
     }
   ],
   "failedRepositories": [
@@ -403,6 +408,6 @@
       "error": "GitHub API 404 https://api.github.com/repos/digiteng/xtra"
     }
   ],
-  "cachedRepositories": 6,
+  "cachedRepositories": 7,
   "catalogChanged": true
 }
