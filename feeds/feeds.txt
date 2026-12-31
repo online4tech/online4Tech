@@ -19,6 +19,7 @@
 70 11162 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = ABA LEAGUE 2 = 2026-12-30 19:01 = 
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
+160 11162 H 7199 = C2 A5 C1 28 34 58 A1 2D = San Silvestre Vallecana (New Year's Eve Race) = Eutelsat 16D ( 16E ) = 4:2:0 = E-447 MAIN =  = دراجات = 2026-12-31 18:11 = 
 130 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = New Year's Eve in New York City – December 31, 2026 = HotBird 13F/13G ( 13E ) = 4:2:2 = NYC AUT34 BU =  = غير مصنف = 2026-12-31 17:55 = 
 3592 11466 V 12892 = NO KEY = 0.8W = ( 0.8W ) = HD = PhillBerlin | MTI =  = حفلات = 2026-12-31 17:24 = 
 70 11040 V 7200 = NO KEY = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 560 CASTELSARDO =  = حفلات = 2026-12-31 16:59 = 
@@ -46,6 +47,6 @@
 160 10973 V 9601 = NO KEY = krzyś1 said: = Eutelsat 16D ( 16E ) = 4:2:0 = POL49 EN1 Krynica = Semifinal Match: GKS Tychy × ECB Zagłębie Sosnowiec = Ice Hockey: Polish Cup = 2026-12-30 19:04 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 18:06 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 18:06 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 18:06 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 18:11 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 18:11 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 18:11 = 
