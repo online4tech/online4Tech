@@ -18,6 +18,7 @@
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
+3520 12535 V 7200 = NO KEY = 8.0°W = ( 8W ) = 4:2:0 = ita 493 A =  = حفلات = 2026-12-31 16:49 = 
 130 11089 V 7199 = FF AD D1 7D 00 6E 83 F1 = SUI 066 MAIN 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = رياضات شتوية = 2026-12-31 16:39 = 
 260 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  = غير مصنف = 2026-12-31 15:56 = 
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A =  = دوري روشن السعودي = 2026-12-31 15:26 = 
@@ -31,7 +32,6 @@
 70 11048 V 7199 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = ITA209 Sassari | Service Provider =  = غير مصنف = 2026-12-30 20:59 = 
 70 11038 V 7200 = NO KEY = 7E = Eutelsat 7C ( 7E ) = HD = ITA 560 CASTELSANDRO | Livesat =  = غير مصنف = 2026-12-30 20:58 = 
 130 11599 H 7199 = D3 A2 3F B4 56 81 FE D5 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA = ITAS Trentino × Rana Verona = كرة طائرة = 2026-12-30 20:58 = 
-3520 12535 V 7200 = NO KEY = 8W = ( 8W ) = HD = ita 493 A | ITA 493A =  = غير مصنف = 2026-12-30 20:46 = 
 160 10985 V 9601 = 20 26 AA F0 12 DA 30 1C = Thank you @Mo_ha = Eutelsat 16D ( 16E ) = 4:2:2 = pol-053_enc2 = Taizé prayer vigil from Łódź × religious program = مناسبات دينية = 2026-12-30 20:32 = 
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Live Broadcasting Line 1 = Eutelsat 16D ( 16E ) = 4:2:0 =  = HC 19 Humenné × HK Žiar nad Hronom = غير مصنف = 2026-12-30 20:12 = 
 160 12597 V 5000 = 13 57 AB 15 CD 24 68 59 = VII. Lázár Bence Memorial Gala 2026, Kecskemét = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = SZEGED × DVTK = كرة يد = 2026-12-30 20:01 = 
@@ -45,6 +45,6 @@
 216 11580 H 5000 = FE ED 30 1B 12 20 26 58 = RS Berkane vs Fath Union Sport = ( 21.6E ) = 4:2:0 =  = RS Berkane × Fath Union Sport = كرة قدم مغربية = 2026-12-30 17:12 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 16:46 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 16:46 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 16:46 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 16:51 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 16:51 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 16:51 = 
