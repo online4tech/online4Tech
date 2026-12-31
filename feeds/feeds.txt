@@ -23,6 +23,7 @@
 216 11588 H 5000 = FE ED 30 1B 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) =  = CW:FE ED 30 1B 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
 130 11591 H 7199 = D1 23 0E 02 99 FF EB 83 = Biathlon World Team Challenge (Biathlon auf Schalke). = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-30 19:04 = 
 70 11162 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = ABA LEAGUE 2 = 2026-12-30 19:01 = 
+192 11574 V 7198 = NO KEY = D202 E1 = Astra 1N/1P ( 19.2E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 21:28 = 
 160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = UAE074 - 1 = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 21:22 = 
 3592 11490 V 7200 = NO KEY = Edinburgh's Hogmanay 2026 = Thor 5/6/7 & Intelsat 10-02 at 0.8°W = 4:2:0 = Slot 3 Input 1A =  = غير مصنف = 2026-12-31 21:20 = 
 400 11593 V 14400 = D2 80 31 83 12 20 26 58 = Concert feed = Express AM7 ( 40E ) = 4:2:2 = D280 Service A =  = غير مصنف = 2026-12-31 21:12 = 
@@ -55,6 +56,6 @@
 130 11693 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) = EPL: Man U × سندرلاند = غير مصنف = 2026-12-30 21:33 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:26 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:26 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:31 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:31 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:31 = 
