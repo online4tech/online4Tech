@@ -2,6 +2,7 @@
 130 11202 V 4936 = 15 16 AC D7 DA A2 B2 2E = Hot Bird 13B/13C/13E (13.0E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ANA =  = غير مصنف = 2026-12-31 23:17 = 
 160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = New Year's Eve 2027 Celebrations = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 22:52 = 
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
+130 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:2 = NYC AUT34 BU =  = غير مصنف = 2026-12-31 23:26 = 
 130 11185 V 7199 = 16 42 AB 03 DC A5 B4 35 = New Year’s Eve celebrations = HotBird 13F/13G ( 13E ) = 4:2:0 = ANA-1 =  = غير مصنف = 2026-12-31 23:12 = 
 390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG 1 ROU 13 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 22:13 = 
 1005 4190 V 9875 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi11_GNVE =  = غير مصنف = 2026-12-31 21:29 = 
@@ -10,7 +11,6 @@
 130 11617 H 7199 = E4 9F 6C EF 2C 16 3C 7E = New Year’s Eve Celebration 2027 – “Yeah 27 = HotBird 13F/13G ( 13E ) = 4:2:0 = D171-1 =  = غير مصنف = 2026-12-31 20:20 = 
 160 12545 H 7199 = 20 26 FC 42 30 12 29 6B = LALIGA EA SPORTS FC FUTURES – Semi-Finals = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 59 = Juventus FC × Real Madrid CF = الدوري الإسباني = 2026-12-31 20:09 = 
 160 11162 H 7199 = C2 A5 C1 28 34 58 A1 2D = San Silvestre Vallecana (New Year's Eve Race) = Eutelsat 16D ( 16E ) = 4:2:0 = E-447 MAIN =  = دراجات = 2026-12-31 19:41 = 
-130 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:2 = NYC AUT34 BU =  = غير مصنف = 2026-12-31 19:25 = 
 130 10839 V 7199 = 12 34 56 9C 78 91 23 2C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C2 =  = غير مصنف = 2026-12-31 19:19 = 
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-31 18:11 = 
 130 11089 V 7199 = FF AD D1 7D 00 6E 83 F1 = SUI 066 MAIN 1 = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  = رياضات شتوية = 2026-12-31 18:09 = 
@@ -59,6 +59,6 @@
 0 11186 V 7200 = 16 42 AB 03 DC A5 B4 35 = 📡🎄فید مراسم سال نو میلادی مصر🇪🇬 =  = 4:2:0 = ANA-1 =  = غير مصنف = 2026-12-31 22:08 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 23:26 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 23:26 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 23:26 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 23:31 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 23:31 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 23:31 = 
