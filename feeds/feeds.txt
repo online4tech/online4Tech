@@ -2,6 +2,7 @@
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:35 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
+130 11063 V 9875 = 43 B7 F1 EB 25 50 E2 57 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2026-12-31 11:43 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2026-12-31 00:11 = 
 130 11058 H 7199 = 14 36 1C 66 51 ED C0 FE = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN = Paris Basketball × KK Crvena Zvezda Meridianbet = Euroleague = 2026-12-30 19:47 = 
 216 11588 H 5000 = FE ED 30 1B 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) =  = CW:FE ED 30 1B 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
@@ -10,7 +11,6 @@
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 255 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Emirates Longines League – Show Jumping Competition = Badr 5/7/8 ( 25.5E ) = 4:2:0 = UAE-072-M =  = Emirates Longines League = 2026-12-30 12:14 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
-130 11063 V 9875 = 43 B7 F1 EB 25 50 E2 57 = Sui-067 Garmish_MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2026-12-31 10:13 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 / NIM LD3 ENC 10 (Associated Press) =  = غير مصنف = 2026-12-31 07:51 = 
 160 11189 H 7199 = AA AA 30 84 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main = Lusitânia Lourosa × União de Leiria = الدوري البرتغالي الدرجة الثانية = 2026-12-30 22:18 = 
 130 11693 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) =  = غير مصنف = 2026-12-30 21:33 = 
@@ -41,6 +41,6 @@
 130 10802 H 9600 = NO KEY = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 = F32/1/PMU =  = غير مصنف = 2026-12-30 12:03 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 10:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 10:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 10:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 10:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 10:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 10:36 = 
