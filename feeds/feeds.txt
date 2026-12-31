@@ -22,6 +22,7 @@
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 19 11596 H 3500 = C2 19 DF BA BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = BulgariaSat 1 ( 1.9E ) = hd =  =  = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues Cups) = 2026-12-31 19:41 = 
+20 12645 V 4998 = NO KEY = BEL119 = Astra 2E/2F/2G (28.2 E) = 4:2:2 =  =  = غير مصنف = 2026-12-31 19:25 = 
 255 11154 V 7540 = 87 51 C2 9A 34 22 44 9A = Sheikh Zayed Festival – Al Wathba, Abu Dhabi, UAE. = Badr 7/8 & Es'hail2 @ ( 25.5E ) = 4:2:0 = Service-1 = Sheikh Zayed Festival × Al Wathba, Abu Dhabi, UAE. = حفلات = 2026-12-31 19:09 = 
 70 11127 V 14400 = B6 FE 12 C6 07 CD 8E 62 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 497 B =  = حفلات = 2026-12-31 19:08 = 
 70 11148 V 9600 = 9E F5 14 A7 07 CD 8F 63 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 654 B =  = حفلات = 2026-12-31 19:05 = 
@@ -49,8 +50,7 @@
 160 12554 H 7199 = BC 20 26 02 12 30 CB 0D = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN = Feirense × Tondela = الدوري البرتغالي الدرجة الثانية = 2026-12-30 19:38 = 
 70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = Start 20.20 = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = quarter-final match: Aluron CMC Warta Zawiercie × Asseco Resovia Rzeszów = Men’s Volleyball: TAURON Polish Cup = 2026-12-30 19:37 = 
 130 10839 H 7199 = 12 30 20 62 26 EC CE E0 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Ulm = Ratiopharm Ulm × Panevėžio Lietkabelis = BKT EuroCup = 2026-12-30 19:31 = 
-130 11202 V 7199 = 75 FE A2 15 A0 4E 85 73 = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA340 SKY BK = Virtus Bologna × EA7 Emporio Armani Milano = Euroleague = 2026-12-30 19:22 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 19:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 19:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 19:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 19:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 19:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 19:26 = 
