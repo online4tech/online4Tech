@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "schemaVersion": 4,
   "categories": [
     "Developer Tools",
@@ -50,7 +50,7 @@
         "githubRelease": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-channels-1.3.1"
       },
       "featured": true,
-      "thumbnail": "images/plugins/online4tech-channels/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "screenshots": [
         "images/plugins/online4tech-channels/screenshot-1.webp",
         "images/plugins/online4tech-channels/screenshot-2.webp",
@@ -91,7 +91,7 @@
           "command": "wget -q --no-check-certificate https://raw.githubusercontent.com/online4tech/online4Tech/main/downloads/install-channels.sh -O - | /bin/sh"
         }
       ],
-      "icon": "images/plugins/online4tech-channels/icon.webp",
+      "icon": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "logoFound": true,
       "officialWebsite": "",
       "githubStars": 1
@@ -123,9 +123,9 @@
         "githubRelease": "https://github.com/online4tech/online4Tech/releases/tag/online4tech-channels-1.4.1"
       },
       "featured": false,
-      "icon": "images/plugins/skybluescan/icon.webp",
+      "icon": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "logoFound": true,
-      "thumbnail": "images/plugins/skybluescan/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "screenshots": [
         "images/plugins/skybluescan/screenshot-1.webp",
         "images/plugins/skybluescan/screenshot-2.webp",
@@ -215,7 +215,7 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/AMAJamry/AJPanel",
         "githubRelease": ""
@@ -230,10 +230,6 @@
       "downloadUrl": "https://github.com/AMAJamry/AJPanel",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -349,6 +345,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -374,10 +374,10 @@
         "raedquicksignal"
       ],
       "features": [],
-      "githubStars": 13,
+      "githubStars": 12,
       "githubForks": 0,
       "lastUpdated": "2026-04-23T15:08:07Z",
-      "popularityScore": 6.352,
+      "popularityScore": 6.2,
       "telnetCommands": [
         {
           "label": "AJPanel — المصدر الرسمي",
@@ -414,7 +414,7 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/popking159/MyStreamer",
         "githubRelease": ""
@@ -437,6 +437,10 @@
         },
         {
           "date": "2026-12-30",
+          "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
           "action": "plugin-updated"
         }
       ],
@@ -466,7 +470,7 @@
       "githubStars": 2,
       "githubForks": 0,
       "lastUpdated": "2026-12-27T14:38:19Z",
-      "popularityScore": 4.19
+      "popularityScore": 4.186
     },
     {
       "id": "subssupportpro",
@@ -495,7 +499,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "images/plugins/subssupportpro/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/src/seekers/Justsubtitles/logo.png",
       "screenshots": [],
       "downloadUrl": "https://github.com/popking159/SubsSupportPro",
       "tutorialUrl": "",
@@ -529,7 +533,7 @@
           "command": "wget https://github.com/popking159/SubsSupportPro/raw/refs/heads/main/myinstaller.sh -O - | /bin/sh"
         }
       ],
-      "icon": "images/plugins/subssupportpro/icon.webp",
+      "icon": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/src/seekers/Justsubtitles/logo.png",
       "logoFound": true,
       "officialWebsite": ""
     },
@@ -624,7 +628,7 @@
         "githubRelease": "https://github.com/popking159/ipaudio/releases/tag/IPAudio"
       },
       "featured": false,
-      "thumbnail": "images/plugins/ipaudio-pro/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/popking159/ipaudio/main/source/logo.png",
       "screenshots": [
         "images/plugins/ipaudio-pro/screenshot-1.webp",
         "images/plugins/ipaudio-pro/screenshot-2.webp",
@@ -666,7 +670,7 @@
           "command": "opkg install https://github.com/popking159/ipaudio/releases/download/IPAudio/enigma2-plugin-extensions-ipaudio_8.11_all.ipk"
         }
       ],
-      "icon": "images/plugins/ipaudio-pro/icon.webp",
+      "icon": "https://raw.githubusercontent.com/popking159/ipaudio/main/source/logo.png",
       "githubStars": 1,
       "logoFound": true,
       "officialWebsite": "",
@@ -751,15 +755,15 @@
       "supportedImages": [
         "Enigma2"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/fairbird/ArabicSavior",
         "githubRelease": ""
       },
       "featured": true,
-      "icon": "images/plugins/arabicsavior/icon.webp",
+      "icon": "https://raw.githubusercontent.com/fairbird/ArabicSavior/main/usr/lib/enigma2/python/Plugins/Extensions/ArabicSavior/icon.png",
       "logoFound": true,
-      "thumbnail": "images/plugins/arabicsavior/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/fairbird/ArabicSavior/main/usr/lib/enigma2/python/Plugins/Extensions/ArabicSavior/icon.png",
       "screenshots": [
         "images/plugins/arabicsavior/screenshot-1.webp",
         "images/plugins/arabicsavior/screenshot-2.webp"
@@ -767,10 +771,6 @@
       "downloadUrl": "https://github.com/fairbird/ArabicSavior",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -886,6 +886,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -911,10 +915,10 @@
         "raedquicksignal"
       ],
       "features": [],
-      "githubStars": 3,
+      "githubStars": 4,
       "githubForks": 3,
       "lastUpdated": "2026-12-20T12:15:17Z",
-      "popularityScore": 6.819,
+      "popularityScore": 7.261,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -1130,7 +1134,7 @@
       "supportedImages": [
         "Enigma2"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/fairbird/FootOnsat",
         "githubRelease": ""
@@ -1148,10 +1152,6 @@
       "downloadUrl": "https://github.com/fairbird/FootOnsat",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -1266,6 +1266,10 @@
         },
         {
           "date": "2026-12-30",
+          "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
           "action": "plugin-updated"
         }
       ],
@@ -1296,7 +1300,7 @@
       "features": [],
       "githubStars": 1,
       "githubForks": 4,
-      "lastUpdated": "2026-12-29T22:43:01Z",
+      "lastUpdated": "2026-12-30T12:05:42Z",
       "popularityScore": 5.8,
       "telnetCommands": [
         {
@@ -1324,7 +1328,7 @@
       "supportedImages": [
         "Enigma2"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/fairbird/RaedQuickSignal",
         "githubRelease": ""
@@ -1340,10 +1344,6 @@
       "downloadUrl": "https://github.com/fairbird/RaedQuickSignal",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -1459,6 +1459,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1487,7 +1491,7 @@
       "githubStars": 5,
       "githubForks": 4,
       "lastUpdated": "2026-12-16T18:44:01Z",
-      "popularityScore": 7.95,
+      "popularityScore": 7.946,
       "telnetCommands": [
         {
           "label": "تحديث المستودعات",
@@ -1764,23 +1768,19 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/kiddac/XStreamity",
         "githubRelease": "https://github.com/kiddac/XStreamity/releases/tag/5.76-20261208"
       },
       "featured": true,
-      "icon": "images/plugins/xtreamity/icon.webp",
+      "icon": "https://raw.githubusercontent.com/kiddac/XStreamity/master/XStreamity/usr/lib/enigma2/python/Plugins/Extensions/XStreamity/skins/fhd/common/logo.png",
       "logoFound": true,
-      "thumbnail": "images/plugins/xtreamity/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/kiddac/XStreamity/master/XStreamity/usr/lib/enigma2/python/Plugins/Extensions/XStreamity/skins/fhd/common/logo.png",
       "screenshots": [],
       "downloadUrl": "https://github.com/kiddac/XStreamity/releases/tag/5.76-20261208",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -1896,6 +1896,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1923,8 +1927,8 @@
       "features": [],
       "githubStars": 59,
       "githubForks": 32,
-      "lastUpdated": "2026-12-27T22:57:14Z",
-      "popularityScore": 15.426,
+      "lastUpdated": "2026-12-30T11:05:08Z",
+      "popularityScore": 15.433,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -1959,7 +1963,7 @@
         "githubRelease": ""
       },
       "featured": true,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/epg-import/screenshot-1.webp",
         "images/plugins/epg-import/screenshot-2.webp",
@@ -1988,8 +1992,8 @@
         "seriesplugin"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2019,7 +2023,7 @@
         "Enigma2",
         "OpenATV"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/ciefp/CiefpTMDBSearch",
         "githubRelease": ""
@@ -2041,10 +2045,6 @@
       "downloadUrl": "https://github.com/ciefp/CiefpTMDBSearch",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -2160,6 +2160,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2190,7 +2194,7 @@
       "githubStars": 2,
       "githubForks": 0,
       "lastUpdated": "2026-11-20T20:23:56Z",
-      "popularityScore": 4.053,
+      "popularityScore": 4.049,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع GitHub",
@@ -2225,7 +2229,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/autotimer/screenshot-1.webp",
         "images/plugins/autotimer/screenshot-2.webp",
@@ -2254,8 +2258,8 @@
         "seriesplugin"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2291,7 +2295,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/seriesplugin/screenshot-1.webp",
         "images/plugins/seriesplugin/screenshot-2.webp",
@@ -2320,8 +2324,8 @@
         "autotimer"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2358,7 +2362,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/dreamexplorer/screenshot-1.webp",
         "images/plugins/dreamexplorer/screenshot-2.webp",
@@ -2386,8 +2390,8 @@
         "filecommander"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2423,7 +2427,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/filecommander/screenshot-1.webp",
         "images/plugins/filecommander/screenshot-2.webp",
@@ -2451,8 +2455,8 @@
         "dreamexplorer"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2488,7 +2492,7 @@
         "githubRelease": ""
       },
       "featured": false,
-      "thumbnail": "",
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/youtube/screenshot-1.webp",
         "images/plugins/youtube/screenshot-2.webp",
@@ -2518,8 +2522,8 @@
         "mediaportal"
       ],
       "features": [],
-      "icon": "",
-      "logoFound": false,
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
       "officialWebsite": "",
       "telnetCommands": [
         {
@@ -2549,15 +2553,15 @@
         "Enigma2",
         "OpenATV"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/OpenPLi/enigma2-plugins",
         "githubRelease": ""
       },
       "featured": true,
-      "icon": "",
-      "logoFound": false,
-      "thumbnail": "",
+      "icon": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
+      "logoFound": true,
+      "thumbnail": "https://raw.githubusercontent.com/OpenPLi/enigma2-plugins/python3/dyndns/src/icon.png",
       "screenshots": [
         "images/plugins/weather-plugin/screenshot-1.webp",
         "images/plugins/weather-plugin/screenshot-2.webp",
@@ -2566,10 +2570,6 @@
       "downloadUrl": "https://github.com/OpenPLi/enigma2-plugins",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -2685,6 +2685,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2710,7 +2714,7 @@
       "githubStars": 32,
       "githubForks": 99,
       "lastUpdated": "2026-12-27T18:55:06Z",
-      "popularityScore": 15.893,
+      "popularityScore": 15.89,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2739,7 +2743,7 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/E2OpenPlugins/e2openplugin-OpenWebif",
         "githubRelease": ""
@@ -2754,10 +2758,6 @@
       "downloadUrl": "https://github.com/E2OpenPlugins/e2openplugin-OpenWebif",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -2872,6 +2872,10 @@
         },
         {
           "date": "2026-12-30",
+          "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
           "action": "plugin-updated"
         }
       ],
@@ -2909,7 +2913,7 @@
       "githubStars": 216,
       "githubForks": 221,
       "lastUpdated": "2026-05-15T15:54:29Z",
-      "popularityScore": 20.019,
+      "popularityScore": 20.016,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -3067,7 +3071,7 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/tarekzoka/ajpanel",
         "githubRelease": ""
@@ -3082,10 +3086,6 @@
       "downloadUrl": "https://github.com/tarekzoka/ajpanel",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -3201,6 +3201,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -3224,8 +3228,8 @@
       "features": [],
       "githubStars": 1,
       "githubForks": 0,
-      "lastUpdated": "2026-12-28T22:42:44Z",
-      "popularityScore": 3.383,
+      "lastUpdated": "2026-12-30T22:57:51Z",
+      "popularityScore": 3.386,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4040,23 +4044,19 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/popking159/ssupport",
         "githubRelease": ""
       },
       "featured": false,
-      "icon": "images/plugins/ssupport/icon.webp",
+      "icon": "https://raw.githubusercontent.com/popking159/ssupport/main/src/seekers/Elsubtitle/logo.png",
       "logoFound": true,
-      "thumbnail": "images/plugins/ssupport/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/popking159/ssupport/main/src/seekers/Elsubtitle/logo.png",
       "screenshots": [],
       "downloadUrl": "https://github.com/popking159/ssupport",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -4172,6 +4172,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4196,7 +4200,7 @@
       "githubStars": 2,
       "githubForks": 2,
       "lastUpdated": "2026-06-05T20:10:27Z",
-      "popularityScore": 5.078,
+      "popularityScore": 5.075,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4225,7 +4229,7 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/biko-73/xstreamity",
         "githubRelease": ""
@@ -4238,10 +4242,6 @@
       "downloadUrl": "https://github.com/biko-73/xstreamity",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -4357,6 +4357,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4381,7 +4385,7 @@
       "githubStars": 12,
       "githubForks": 4,
       "lastUpdated": "2026-09-16T15:28:50Z",
-      "popularityScore": 9.159,
+      "popularityScore": 9.155,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4526,23 +4530,19 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/emilnabil/ipaudiopro",
         "githubRelease": ""
       },
       "featured": false,
-      "icon": "images/plugins/ipaudio/icon.webp",
+      "icon": "https://raw.githubusercontent.com/emilnabil/ipaudiopro/main/logo.png",
       "logoFound": true,
-      "thumbnail": "images/plugins/ipaudio/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/emilnabil/ipaudiopro/main/logo.png",
       "screenshots": [],
       "downloadUrl": "https://github.com/emilnabil/ipaudiopro",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -4658,6 +4658,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4682,7 +4686,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-11-18T20:45:27Z",
-      "popularityScore": 1.848,
+      "popularityScore": 1.844,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4941,25 +4945,21 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/Taapat/enigma2-plugin-blurayplayer",
         "githubRelease": ""
       },
       "featured": true,
-      "icon": "images/plugins/enigma2-plugin-blurayplayer/icon.webp",
+      "icon": "https://raw.githubusercontent.com/Taapat/enigma2-plugin-blurayplayer/master/src/icon.png",
       "logoFound": true,
-      "thumbnail": "images/plugins/enigma2-plugin-blurayplayer/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Taapat/enigma2-plugin-blurayplayer/master/src/icon.png",
       "screenshots": [
         "images/plugins/enigma2-plugin-blurayplayer/screenshot-1.webp"
       ],
       "downloadUrl": "https://github.com/Taapat/enigma2-plugin-blurayplayer",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -5075,6 +5075,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -5095,7 +5099,7 @@
       "githubStars": 3,
       "githubForks": 5,
       "lastUpdated": "2025-07-10T13:07:00Z",
-      "popularityScore": 5.471
+      "popularityScore": 5.468
     },
     {
       "id": "o4t-4158",
@@ -8567,7 +8571,7 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/emilnabil/download-plugins",
         "githubRelease": ""
@@ -8580,10 +8584,6 @@
       "downloadUrl": "https://github.com/emilnabil/download-plugins",
       "tutorialUrl": "",
       "changelog": [
-        {
-          "date": "2026-11-30",
-          "action": "plugin-updated"
-        },
         {
           "date": "2026-12-01",
           "action": "plugin-updated"
@@ -8699,6 +8699,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8725,7 +8729,7 @@
       "githubStars": 1,
       "githubForks": 0,
       "lastUpdated": "2026-12-23T18:54:13Z",
-      "popularityScore": 3.364
+      "popularityScore": 3.36
     },
     {
       "id": "boxpirates-cammanager",
@@ -8753,9 +8757,9 @@
         "githubRelease": ""
       },
       "featured": false,
-      "icon": "images/plugins/boxpirates-cammanager/icon.webp",
+      "icon": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "logoFound": true,
-      "thumbnail": "images/plugins/boxpirates-cammanager/thumbnail.webp",
+      "thumbnail": "https://raw.githubusercontent.com/online4tech/online4Tech/main/images/plugins/arabicsavior/icon.webp",
       "screenshots": [
         "images/plugins/boxpirates-cammanager/screenshot-1.webp",
         "images/plugins/boxpirates-cammanager/screenshot-2.webp",
@@ -8828,7 +8832,7 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/flamingspaz/enigma2-m3u-server",
         "githubRelease": "https://github.com/flamingspaz/enigma2-m3u-server/releases/tag/v1.8.0"
@@ -8888,6 +8892,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8908,7 +8916,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-06-21T22:34:18Z",
-      "popularityScore": 1.293
+      "popularityScore": 1.289
     },
     {
       "id": "3rdparty-plugins-python3",
@@ -8930,7 +8938,7 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/oe-alliance/3rdparty-plugins-python3",
         "githubRelease": ""
@@ -8978,6 +8986,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8998,7 +9010,7 @@
       "githubStars": 0,
       "githubForks": 2,
       "lastUpdated": "2026-08-23T18:40:12Z",
-      "popularityScore": 3.174
+      "popularityScore": 3.17
     },
     {
       "id": "fbc-channelspeedchange",
@@ -9020,7 +9032,7 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/empyfi/FBC-ChannelSpeedChange",
         "githubRelease": "https://github.com/empyfi/FBC-ChannelSpeedChange/releases/tag/v0.6.7"
@@ -9043,6 +9055,10 @@
         {
           "date": "2026-12-30",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2026-12-31",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -9063,7 +9079,65 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-08-31T11:10:10Z",
-      "popularityScore": 1.556
+      "popularityScore": 1.552
+    },
+    {
+      "id": "enigma2-madoe21-feed",
+      "name": "enigma2-madoe21-feed",
+      "slug": "enigma2-madoe21-feed",
+      "description": "This project automatically downloads the latest release version of all Enigma2 plugins from GitHub and serves them as an opkg feed via GitHub Pages.",
+      "version": "v1.1.1",
+      "releaseDate": "2026-07-12T15:58:54Z",
+      "author": "madoe21",
+      "category": "Utilities",
+      "platform": "Enigma2",
+      "supportedDevices": [
+        "VU+",
+        "Dreambox",
+        "Other Enigma2"
+      ],
+      "supportedImages": [
+        "Enigma2",
+        "OpenATV",
+        "OpenPLi"
+      ],
+      "rating": 0.0,
+      "downloads": {
+        "repository": "https://github.com/madoe21/enigma2-madoe21-feed",
+        "githubRelease": "https://github.com/madoe21/enigma2-madoe21-feed/releases/tag/v1.1.1"
+      },
+      "featured": false,
+      "icon": "",
+      "logoFound": false,
+      "thumbnail": "",
+      "screenshots": [],
+      "downloadUrl": "https://github.com/madoe21/enigma2-madoe21-feed/releases/tag/v1.1.1",
+      "tutorialUrl": "",
+      "changelog": [
+        {
+          "date": "2026-12-31",
+          "action": "plugin-added"
+        }
+      ],
+      "tags": [
+        "Enigma2",
+        "Plugin",
+        "enigma2-madoe21-feed"
+      ],
+      "arabicDescription": "This project automatically downloads the latest release version of all Enigma2 plugins from GitHub and serves them as an opkg feed via GitHub Pages.",
+      "latest": true,
+      "downloadsCount": 143,
+      "installationMethod": "راجع README وإصدارات المستودع وتأكد من توافق المعمارية وصورة Enigma2 قبل التثبيت.",
+      "requirements": "جهاز يعمل بنظام Enigma2؛ راجع README للمتطلبات الخاصة.",
+      "youtubeVideo": "",
+      "githubUrl": "https://github.com/madoe21/enigma2-madoe21-feed",
+      "officialWebsite": "",
+      "relatedPlugins": [],
+      "features": [],
+      "githubStars": 0,
+      "githubForks": 0,
+      "lastUpdated": "2026-09-20T15:28:34Z",
+      "popularityScore": 1.626
     }
   ]
 }

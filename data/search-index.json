@@ -1108,6 +1108,15 @@
     "status": "v1.8.0"
   },
   {
+    "title": "enigma2-madoe21-feed",
+    "description": "This project automatically downloads the latest release version of all Enigma2 plugins from GitHub and serves them as an opkg feed via GitHub Pages.",
+    "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-madoe21-feed.html",
+    "category": "إضافات",
+    "brand": "Enigma2",
+    "type": "Plugin",
+    "status": "v1.1.1"
+  },
+  {
     "title": "enigma2-plugin-blurayplayer",
     "description": "Enigma2 plugin to play Blu-ray videos",
     "url": "https://online4tech.github.io/online4Tech/plugins/enigma2-plugin-blurayplayer.html",

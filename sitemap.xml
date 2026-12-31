@@ -113,4 +113,5 @@
   <url><loc>https://online4tech.github.io/online4Tech/plugins/enigma2-m3u-server.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://online4tech.github.io/online4Tech/plugins/3rdparty-plugins-python3.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://online4tech.github.io/online4Tech/plugins/fbc-channelspeedchange.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://online4tech.github.io/online4Tech/plugins/enigma2-madoe21-feed.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
