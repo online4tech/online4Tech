@@ -3,6 +3,8 @@
 130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:37 = 
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-30 19:35 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
+160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = : GVA_Fi07 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = GVA_Fi07 (EUROVISION SA) = 2026-12-31 17:59 = 
+70 11124 V 9600 = 33 9B A9 77 07 CD C1 95 = New Year Concert from Teatro La Fenice - Venice = Eutelsat 7C ( 7E ) =  =  = New Year Concert from Teatro La Fenice × Venice = حفلات = 2026-12-31 17:26 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 70 11141 V 7198 = 3D 8F D0 9C 07 CD E1 B5 = ITA 889A = Eutelsat 7C ( 7E ) = 4:2:0 =  =  = ألعاب قوى = 2026-12-31 15:33 = 
 130 11083 H 9700 = FF 46 D1 16 23 1E 05 46 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] =  = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = 2026-12-31 14:20 = 
@@ -16,9 +18,7 @@
 255 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-BACK UP = Shabab Al Ahli Dubai × Ittihad Kalba = UAE Pro League = 2026-12-30 13:45 = 
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
-160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = : GVA_Fi07 (EUROVISION SA) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = GVA_Fi07 (EUROVISION SA) = 2026-12-31 16:29 = 
 260 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  = غير مصنف = 2026-12-31 15:56 = 
-70 11124 V 9600 = 33 9B A9 77 07 CD C1 95 = New Year Concert from Teatro La Fenice - Venice = Eutelsat 7C ( 7E ) =  =  = New Year Concert from Teatro La Fenice × Venice = حفلات = 2026-12-31 15:56 = 
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A =  = دوري روشن السعودي = 2026-12-31 15:26 = 
 130 11209 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = TUR-041 MAIN (Alamiya) =  = غير مصنف = 2026-12-31 14:11 = 
 1005 4133 H 7500 = NO KEY = New Year 2026 from Sydney, Australia = AsiaSat 5 ( 100.5E ) = 4:2:0 = World Feed Main =  = غير مصنف = 2026-12-31 12:43 = 
@@ -45,6 +45,6 @@
 260 12629 V 7500 = BF FA 75 1E 31 AC DB B8 = Fatwa and the Nation-State = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU (Nefertari - 2) =  = غير مصنف = 2026-12-30 16:41 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 16:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 16:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 16:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 16:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 16:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 16:36 = 
