@@ -55,6 +55,6 @@
 130 11599 H 7199 = D3 A2 3F B4 56 81 FE D5 = Coppa Italia Superlega = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA = ITAS Trentino × Rana Verona = كرة طائرة = 2026-12-30 20:58 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 20:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 20:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 20:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 20:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 20:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 20:56 = 
