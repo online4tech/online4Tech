@@ -1,9 +1,9 @@
 260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 = بيراميدز × البنك الأهلي = Egypt Cup = 2026-12-31 15:55 = 
+160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = New Year's Eve 2027 Celebrations = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 22:52 = 
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-31 18:11 = 
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
 130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:37 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
-160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = New Year's Eve 2027 Celebrations = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 22:52 = 
 390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG 1 ROU 13 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 22:13 = 
 1005 4190 V 9875 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi11_GNVE =  = غير مصنف = 2026-12-31 21:29 = 
 160 12546 H 7200 = 20 26 FC 42 30 12 28 6A = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 60 =  = كرة قدم إسبانية = 2026-12-31 21:06 = 
@@ -59,6 +59,6 @@
 160 11189 H 7199 = AA AA 30 84 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main = Lusitânia Lourosa × União de Leiria = الدوري البرتغالي الدرجة الثانية = 2026-12-30 22:18 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:51 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:51 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:51 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:56 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:56 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:56 = 
