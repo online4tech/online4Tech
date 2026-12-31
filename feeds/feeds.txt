@@ -47,6 +47,6 @@
 255 11143 V 4400 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-02 Bckp = Al Jazira × Bani Yas = UAE Pro League = 2026-12-30 15:30 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 14:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 14:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 14:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 15:01 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 15:01 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 15:01 = 
