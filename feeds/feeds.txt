@@ -11,6 +11,7 @@
 160 11124 H 7199 = FF AA 53 FC CD 20 27 14 = International Handball Friendly Match = Eutelsat 16D ( 16E ) = 4:2:0 = MediaLink CRO-023/1 = Italy × Croatia = كرة يد = 2026-12-30 12:53 = 
 255 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Emirates Longines League – Show Jumping Competition = Badr 5/7/8 ( 25.5E ) = 4:2:0 = UAE-072-M =  = Emirates Longines League = 2026-12-30 12:14 = 
 305 11176 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Arabsat ( 30.5E ) = 4:2:0 = JEDDAH ENCODER 1 = Al Wehda × Jeddah SC = Saudi Arabia Division 1 = 2026-12-29 18:55 = 
+130 11083 H 9700 = FF 46 D1 16 23 1E 05 46 = Hot Bird 13B/13C/13E ( 13.0E ) = HotBird 13F/13G ( 13E ) = 4:2:0 = [] =  = غير مصنف = 2026-12-31 12:50 = 
 1005 3866 H 7200 = 20 26 AB F1 CD 12 13 F2 = ENC1 = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC1 =  = أخبار/يوروفيجن = 2026-12-31 12:46 = 
 1005 4133 H 7500 = NO KEY = New Year 2026 from Sydney, Australia = AsiaSat 5 ( 100.5E ) = 4:2:0 = World Feed Main =  = غير مصنف = 2026-12-31 12:43 = 
 130 11189 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = E-296 MAIN (Alamiya) =  = غير مصنف = 2026-12-31 12:12 = 
@@ -43,6 +44,6 @@
 130 11685 H 7199 = A5 25 A2 6C 45 20 26 8B = VRT - Jumping Mechelen MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = VRT - Jumping Mechelen MAIN = VRT × Jumping Mechelen MAIN = فروسية = 2026-12-30 13:06 = 
 40 11213 V 7199 = 75 FE A2 15 A0 4E 85 73 = بسکتبال یورو لیگ = ( 4E ) = 4:2:0 = ITA340 BK = Virtus Bologna × EA7 Emporio Armani Milano = بسکتبال یورو لیگ = 2026-12-30 19:36 = 
 0 11580 H 5000 = FE ED 30 1B 12 20 26 58 = FEED =  = 4:2:0 =  =  = غير مصنف = 2026-12-30 19:15 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 12:46 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 12:46 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 12:46 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 12:51 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 12:51 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 12:51 = 
