@@ -3,7 +3,8 @@
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
 130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:37 = 
 305 11601 H 3500 = B1 19 DF A9 BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-SNG01-E1 = Newroz SC × Erbil SC = Iraq Stars League = 2026-12-30 19:35 = 
-390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG 1 ROU 13 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 21:46 = 
+160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 22:52 = 
+390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG 1 ROU 13 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 22:13 = 
 1005 4190 V 9875 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi11_GNVE =  = غير مصنف = 2026-12-31 21:29 = 
 160 12546 H 7200 = 20 26 FC 42 30 12 28 6A = 16E = Eutelsat 16D ( 16E ) = 4:2:0 = OVERON 60 =  = كرة قدم إسبانية = 2026-12-31 21:06 = 
 70 11102 V 7200 = 15 58 35 A2 71 42 63 16 = New Years BISS Encrypt Feeds CKU Band Thread = Eutelsat 7C ( 7E ) = 4.2.0 = POL-058_ch1 =  = غير مصنف = 2026-12-31 20:27 = 
@@ -23,11 +24,10 @@
 216 11588 H 5000 = FE ED 30 1B 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) =  = CW:FE ED 30 1B 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
 130 11591 H 7199 = D1 23 0E 02 99 FF EB 83 = Biathlon World Team Challenge (Biathlon auf Schalke). = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  = رياضات شتوية = 2026-12-30 19:04 = 
 70 11162 H 4937 = 20 10 20 50 25 20 26 6B = 7E = Eutelsat 7C ( 7E ) = HD = YSM-021 | SLM =  = ABA LEAGUE 2 = 2026-12-30 19:01 = 
+420 10991 H 2499 = 61 DA 83 BE E3 56 2C 65 = Turkish Feeds: SNG MEDYA except sports feeds (Türksat 2A3A4A @ 42°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 22:21 = 
 192 11574 V 7198 = NO KEY = D202 E1 = Astra 1N/1P ( 19.2E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 21:28 = 
-160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = UAE074 - 1 = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  = غير مصنف = 2026-12-31 21:22 = 
 3592 11490 V 7200 = NO KEY = Edinburgh's Hogmanay 2026 = Thor 5/6/7 & Intelsat 10-02 at 0.8°W = 4:2:0 = Slot 3 Input 1A =  = غير مصنف = 2026-12-31 21:20 = 
 400 11593 V 14400 = D2 80 31 83 12 20 26 58 = Concert feed = Express AM7 ( 40E ) = 4:2:2 = D280 Service A =  = غير مصنف = 2026-12-31 21:12 = 
-160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD | 4:2:2 =  =  = غير مصنف = 2026-12-31 20:58 = 
 310 10991 H 2499 = 61 DA 83 BE E3 56 2C 65 = ANKARA FEED = Turksat-5A (31.0 E) = 4:2:0 =  =  = غير مصنف = 2026-12-31 20:51 = 
 70 10999 H 7200 = NO KEY = La Grande Soirée du 31 de Paris 2026 = Eutelsat 7C ( 7E ) = 4:2:0 = OER/F563/1/ETOILE SECOURS =  = غير مصنف = 2026-12-31 20:46 = 
 260 11154 V 7540 = 87 51 C2 9A 34 22 44 9A = Concert feed = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Service-1 =  = غير مصنف = 2026-12-31 20:39 = 
@@ -43,6 +43,7 @@
 255 11154 V 7540 = 87 51 C2 9A 34 22 44 9A = Sheikh Zayed Festival – Al Wathba, Abu Dhabi, UAE. = Badr 7/8 & Es'hail2 @ ( 25.5E ) = 4:2:0 = Service-1 = Sheikh Zayed Festival × Al Wathba, Abu Dhabi, UAE. = حفلات = 2026-12-31 19:09 = 
 70 11127 V 14400 = B6 FE 12 C6 07 CD 8E 62 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 497 B =  = حفلات = 2026-12-31 19:08 = 
 70 11148 V 9600 = 9E F5 14 A7 07 CD 8F 63 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 654 B =  = حفلات = 2026-12-31 19:05 = 
+160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = New Years BISS Encrypt Feeds CKU Band Thread = Eutelsat 16D ( 16E ) = 4:2:0 | HD | 4:2:2 =  =  = غير مصنف = 2026-12-31 17:59 = 
 3592 11466 V 12892 = NO KEY = 0.8W = ( 0.8W ) = HD = PhillBerlin | MTI =  = حفلات = 2026-12-31 17:24 = 
 70 11040 V 7200 = NO KEY = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 560 CASTELSARDO =  = حفلات = 2026-12-31 16:59 = 
 3520 12535 V 7200 = NO KEY = 8.0°W = ( 8W ) = 4:2:0 = ita 493 A =  = حفلات = 2026-12-31 16:49 = 
@@ -53,9 +54,8 @@
 130 11189 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = E-296 MAIN (Alamiya) =  = غير مصنف = 2026-12-31 12:12 = 
 160 11012 V 4600 = NO KEY = 16E = Eutelsat 16D ( 16E ) =  = NIM LD3 ENC 09 / NIM LD3 ENC 10 (Associated Press) =  = غير مصنف = 2026-12-31 07:51 = 
 160 11189 H 7199 = AA AA 30 84 12 BB BB 88 = Liga Portugal 2 = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main = Lusitânia Lourosa × União de Leiria = الدوري البرتغالي الدرجة الثانية = 2026-12-30 22:18 = 
-130 11693 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) = EPL: Man U × سندرلاند = غير مصنف = 2026-12-30 21:33 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2026-12-31 21:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2026-12-31 21:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2026-12-31 21:36 = 
