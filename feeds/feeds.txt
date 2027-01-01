@@ -13,6 +13,7 @@
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
 260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 = بيراميدز × البنك الأهلي = Egypt Cup = 2026-12-31 15:32 = 
 130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:17 = 
+3590 10967 V 9876 = FE ED A0 8B 1B 89 27 CB = 1.0°W = ( 1W ) = 4:2:0 = 2Sat HOL89 Main =  = حفلات = 2027-01-01 20:11 = 
 130 10821 V 7198 = NO KEY = Hot Bird 13B/13C/13E (13.0 E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:29 = 
 130 11094 H 3673 = NO KEY = Hot Bird 13B/13C/13E (13.0 E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:22 = 
 0 11464 V 7200 = D0 A4 76 EA 95 C1 DD 33 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4:2:0 | HD = unnamed =  = غير مصنف = 2027-01-01 15:49 = 
@@ -28,12 +29,11 @@
 310 10991 H 2499 = 61 DA 83 BE E3 56 2C 65 = ANKARA FEED = Turksat-5A (31.0 E) = 4:2:0 =  =  = غير مصنف = 2026-12-31 20:51 = 
 70 10999 H 7200 = NO KEY = La Grande Soirée du 31 de Paris 2026 = Eutelsat 7C ( 7E ) = 4:2:0 = OER/F563/1/ETOILE SECOURS =  = غير مصنف = 2026-12-31 20:46 = 
 390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG 1 ROU 13 = Hellas Sat 4 ( 39E ) = 4:2:0 =  =  = غير مصنف = 2026-12-31 20:43 = 
-160 10985 V 9601 = 20 26 AA F0 12 DA 30 1C = Thank you @Mo_ha = Eutelsat 16D ( 16E ) = 4:2:2 = pol-053_enc2 = Taizé prayer vigil from Łódź × religious program = مناسبات دينية = 2026-12-31 20:11 = 
 100 3905 H 3750 = 28 BC B3 97 75 13 33 BB = 📡⚽️فید لیگ روشن عربستان سعودی🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = النصر × الهلال = لیگ روشن عربستان سعودی🇸🇦 = 2027-01-01 18:27 = 
 130 11599 H 7120 = BA C3 99 16 90 DE 22 90 = 📡⚽️فید لیگ EFL Championship انگلیس🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Wrexham v Bolton = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 20:11 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 20:11 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 20:11 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 20:16 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 20:16 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 20:16 = 
