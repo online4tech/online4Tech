@@ -1,9 +1,9 @@
 130 11628 H 7119 = 64 F6 09 63 DE 32 74 84 = England League Two = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Accrington Stanley v Shrewsbury = شروزبری تاون × آکرینگتون استنلی = England League Two = 2027-01-01 18:39 = 
 260 12629 V 3600 = AE DD CB 56 DB 16 02 F3 = Egyptian League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2) | H264 | 25FPS | 4:2:0​CW : AE = 🌟الاهلی × پیتروجت = Egyptian League = 2027-01-01 17:43 = 
 130 11063 V 9875 = EC 97 6A ED 3D 97 1A EE = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2027-01-01 17:32 = 
+130 11590 H 7119 = 19 9A 56 09 7A 9F ED 06 = Championship, Round 25, Burnley vs Sheffield United = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Burnley v Sheffield Utd = بيرنلي × Sheffield United = تشامبيونشيب إنجلترا = 2027-01-01 20:38 = 
 420 10959 V 7500 = AB 6C 73 8A B3 C0 D1 44 = SNR 12,4 dB | -33 dBm = Türksat 3A/4A/5B/6A ( 42E ) =  =  = Körfez Basket × Bordo Bandırma (Basketbol Süper Ligi) = كرة سلة = 2027-01-01 19:09 = 
 1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (SES) = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 18:17 = 
-130 11590 H 7119 = 19 9A 56 09 7A 9F ED 06 = Championship, Round 25, Burnley vs Sheffield United = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Burnley v Sheffield Utd = بيرنلي × Sheffield United = تشامبيونشيب إنجلترا = 2027-01-01 19:16 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2027-01-01 18:39 = 
 130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  = غير مصنف = 2027-01-01 18:14 = 
 1005 3965 V 7119 = 64 F6 09 63 DE 32 74 84 = SKY BET LEAGUE TWO : Accrington Stanley VS Shrewsbury Town = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_12_SDI (SES) = SKY BET LEAGUE TWO : Accrington Stanley × Shrewsbury Town = كرة قدم بريطانية = 2027-01-01 17:32 = 
@@ -37,6 +37,6 @@
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 19:31 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 19:31 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 19:31 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 19:36 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 19:36 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 19:36 = 
