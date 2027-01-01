@@ -1,4 +1,3 @@
-260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 = بيراميدز × البنك الأهلي = Egypt Cup = 2026-12-31 15:32 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = TP: 11591 H 7120 = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 15:34 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = Darts Tournaments 10°E7°E1°W = 2027-01-01 15:07 = 
 130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = London New Year's Day Parade 2027 = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  = غير مصنف = 2027-01-01 14:33 = 
@@ -9,6 +8,7 @@
 305 11596 H 3500 = B2 19 DF AA BC CD FA 83 = Iraq Stars League = Arabsat ( 30.5E ) = 4:2:0 = ISH-ENC1 = Al-Quwa Al-Jawiya × Al Jolan SC = Iraq Stars League = 2026-12-31 18:11 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
+260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 = بيراميدز × البنك الأهلي = Egypt Cup = 2026-12-31 15:32 = 
 130 11058 H 7199 = 14 36 1C 66 51 ED C0 FE = Euroleague = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_MAIN = Paris Basketball × KK Crvena Zvezda Meridianbet = Euroleague = 2026-12-30 19:47 = 
 130 11676 H 7199 = D4 A9 C2 3F F7 E6 18 F5 = BKT EuroCup = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Hapoel Jerusalem BC × Le Mans Sarthe Basket = BKT EuroCup = 2026-12-30 19:17 = 
 216 11588 H 5000 = FE ED 30 1B 12 20 26 58 = Botola Pro Inwi J-8 = ( 21.6E ) =  = CW:FE ED 30 1B 12 20 26 58 = الوداد الرياضي × Ass FAR = الدوري المغربي = 2026-12-30 19:13 = 
@@ -49,6 +49,6 @@
 0 11186 V 7200 = 16 42 AB 03 DC A5 B4 35 = 📡🎄فید مراسم سال نو میلادی مصر🇪🇬 =  = 4:2:0 = ANA-1 =  = غير مصنف = 2026-12-31 22:08 = 
 160 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو = Eutelsat 16D ( 16E ) = 4:2:2 = NYC AUT34 main =  = غير مصنف = 2026-12-31 18:57 = 
 0 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = 📡🎄فید کنسرت فیلارمونیک سال نو =  = 4:2:2 = GVA_Fi07 =  = غير مصنف = 2026-12-31 18:57 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 15:11 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 15:11 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 15:11 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 15:16 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 15:16 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 15:16 = 
