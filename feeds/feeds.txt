@@ -34,12 +34,11 @@
 20 12645 V 4998 = NO KEY = BEL119 = Astra 2E/2F/2G (28.2 E) = 4:2:2 =  =  = غير مصنف = 2026-12-31 19:25 = 
 255 11154 V 7540 = 87 51 C2 9A 34 22 44 9A = Sheikh Zayed Festival – Al Wathba, Abu Dhabi, UAE. = Badr 7/8 & Es'hail2 @ ( 25.5E ) = 4:2:0 = Service-1 = Sheikh Zayed Festival × Al Wathba, Abu Dhabi, UAE. = حفلات = 2026-12-31 19:09 = 
 70 11127 V 14400 = B6 FE 12 C6 07 CD 8E 62 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 497 B =  = حفلات = 2026-12-31 19:08 = 
-70 11148 V 9600 = 9E F5 14 A7 07 CD 8F 63 = 7.0°E = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 654 B =  = حفلات = 2026-12-31 19:05 = 
 100 3905 H 3750 = 28 BC B3 97 75 13 33 BB = 📡⚽️فید لیگ روشن عربستان سعودی🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = النصر × الهلال = لیگ روشن عربستان سعودی🇸🇦 = 2027-01-01 18:27 = 
 130 11599 H 7120 = BA C3 99 16 90 DE 22 90 = 📡⚽️فید لیگ EFL Championship انگلیس🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Wrexham v Bolton = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 19:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 19:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 19:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-01 19:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-01 19:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-01 19:06 = 
