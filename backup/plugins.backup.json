@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "schemaVersion": 4,
   "categories": [
     "Developer Tools",
@@ -231,10 +231,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -349,6 +345,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -377,7 +377,7 @@
       "githubStars": 12,
       "githubForks": 0,
       "lastUpdated": "2026-04-23T15:08:07Z",
-      "popularityScore": 6.197,
+      "popularityScore": 6.193,
       "telnetCommands": [
         {
           "label": "AJPanel — المصدر الرسمي",
@@ -446,6 +446,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -459,7 +463,7 @@
       ],
       "arabicDescription": "يوفّر واجهة للوصول إلى مواقع عربية للأفلام والمسلسلات وبعض المحتوى الرياضي.",
       "latest": true,
-      "downloadsCount": 7,
+      "downloadsCount": 130,
       "installationMethod": "المستودع المسجّل غير متاح علنًا حاليًا، ولم أجد IPK موثّقًا؛ لم أضف أمر تثبيت تخمينيًا.",
       "requirements": "لا يوجد حاليًا رابط تثبيت موثوق تم التحقق منه لهذا الإدخال.",
       "youtubeVideo": "",
@@ -471,19 +475,19 @@
         "youtube"
       ],
       "features": [],
-      "githubStars": 2,
+      "githubStars": 3,
       "githubForks": 0,
-      "lastUpdated": "2027-01-01T09:58:02Z",
-      "popularityScore": 4.197
+      "lastUpdated": "2027-01-01T14:24:23Z",
+      "popularityScore": 4.773
     },
     {
       "id": "subssupportpro",
       "name": "SubsSupportPro",
       "slug": "subssupportpro",
-      "description": "أدوات دعم الترجمة وإدارة ملفات الترجمة أثناء تشغيل الوسائط.",
-      "version": "غير محدد",
-      "releaseDate": "",
-      "author": "مجتمع Enigma2",
+      "description": "SubsSupportPro — Complete Enigma2 Subtitle Suite (Downloader, DVB Player, Settings & Embedded SRT Editor) for OpenSource (Py2/Py3) & DreamOS/Merlin4 (HD/FHD/2K/4K).",
+      "version": "v2.2",
+      "releaseDate": "2027-01-01T11:36:54Z",
+      "author": "popking159",
       "category": "Media",
       "platform": "Enigma2",
       "supportedDevices": [
@@ -497,17 +501,24 @@
         "OpenATV",
         "OpenViX"
       ],
-      "rating": 0,
+      "rating": 0.0,
       "downloads": {
         "repository": "https://github.com/popking159/SubsSupportPro",
-        "githubRelease": ""
+        "githubRelease": "https://github.com/popking159/SubsSupportPro/releases/tag/v2.2"
       },
       "featured": false,
+      "icon": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/src/seekers/Justsubtitles/logo.png",
+      "logoFound": true,
       "thumbnail": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/src/seekers/Justsubtitles/logo.png",
       "screenshots": [],
-      "downloadUrl": "https://github.com/popking159/SubsSupportPro",
+      "downloadUrl": "https://github.com/popking159/SubsSupportPro/releases/tag/v2.2",
       "tutorialUrl": "",
-      "changelog": [],
+      "changelog": [
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
+        }
+      ],
       "tags": [
         "SubsSupport Pro",
         "Media",
@@ -515,15 +526,17 @@
         "بلجن",
         "إضافة",
         "subssupportpro",
-        "SubsSupportPro"
+        "SubsSupportPro",
+        "Plugin"
       ],
       "arabicDescription": "أدوات دعم الترجمة وإدارة ملفات الترجمة أثناء تشغيل الوسائط.",
-      "latest": false,
-      "downloadsCount": 0,
+      "latest": true,
+      "downloadsCount": 74,
       "installationMethod": "يوجد أمر تثبيت عبر Telnet/SSH موثّق من مستودع المطوّر أو مستودع صورة النظام. راجع توافق الصورة قبل التنفيذ.",
       "requirements": "يتطلب اتصال إنترنت ومستودع حزم مفعّلًا أو مصدر المطوّر المذكور. راجع توافق إصدار Enigma2 وPython قبل التثبيت.",
       "youtubeVideo": "",
       "githubUrl": "https://github.com/popking159/SubsSupportPro",
+      "officialWebsite": "",
       "relatedPlugins": [
         "ipaudio-pro",
         "alkuds-audio",
@@ -531,15 +544,16 @@
         "ultraaudio"
       ],
       "features": [],
+      "githubStars": 0,
+      "githubForks": 1,
+      "lastUpdated": "2027-01-01T11:41:09Z",
+      "popularityScore": 3.04,
       "telnetCommands": [
         {
           "label": "تثبيت SubsSupportPro",
           "command": "wget https://github.com/popking159/SubsSupportPro/raw/refs/heads/main/myinstaller.sh -O - | /bin/sh"
         }
-      ],
-      "icon": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/src/seekers/Justsubtitles/logo.png",
-      "logoFound": true,
-      "officialWebsite": ""
+      ]
     },
     {
       "id": "picons",
@@ -776,10 +790,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -894,6 +904,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -922,7 +936,7 @@
       "githubStars": 4,
       "githubForks": 3,
       "lastUpdated": "2026-12-20T12:15:17Z",
-      "popularityScore": 7.258,
+      "popularityScore": 7.254,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -1157,10 +1171,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -1275,6 +1285,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1305,7 +1319,7 @@
       "githubStars": 1,
       "githubForks": 4,
       "lastUpdated": "2026-12-31T23:21:37Z",
-      "popularityScore": 5.8,
+      "popularityScore": 5.797,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع المطوّر",
@@ -1349,10 +1363,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -1467,6 +1477,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1495,7 +1509,7 @@
       "githubStars": 5,
       "githubForks": 4,
       "lastUpdated": "2026-12-16T18:44:01Z",
-      "popularityScore": 7.942,
+      "popularityScore": 7.938,
       "telnetCommands": [
         {
           "label": "تحديث المستودعات",
@@ -1786,10 +1800,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -1904,6 +1914,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -1931,8 +1945,8 @@
       "features": [],
       "githubStars": 60,
       "githubForks": 32,
-      "lastUpdated": "2026-12-30T11:05:08Z",
-      "popularityScore": 15.463,
+      "lastUpdated": "2027-01-01T13:39:19Z",
+      "popularityScore": 15.467,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2050,10 +2064,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -2168,6 +2178,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2198,7 +2212,7 @@
       "githubStars": 2,
       "githubForks": 0,
       "lastUpdated": "2026-11-20T20:23:56Z",
-      "popularityScore": 4.045,
+      "popularityScore": 4.042,
       "telnetCommands": [
         {
           "label": "تثبيت من مستودع GitHub",
@@ -2575,10 +2589,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -2693,6 +2703,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2718,7 +2732,7 @@
       "githubStars": 32,
       "githubForks": 99,
       "lastUpdated": "2026-12-27T18:55:06Z",
-      "popularityScore": 15.886,
+      "popularityScore": 15.882,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -2763,10 +2777,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -2881,6 +2891,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -2917,7 +2931,7 @@
       "githubStars": 216,
       "githubForks": 221,
       "lastUpdated": "2026-05-15T15:54:29Z",
-      "popularityScore": 20.012,
+      "popularityScore": 20.008,
       "telnetCommands": [
         {
           "label": "التثبيت من مستودع صورة النظام",
@@ -3091,10 +3105,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -3209,6 +3219,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -3233,7 +3247,7 @@
       "githubStars": 1,
       "githubForks": 0,
       "lastUpdated": "2026-12-31T23:18:42Z",
-      "popularityScore": 3.386,
+      "popularityScore": 3.383,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4062,10 +4076,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -4180,6 +4190,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4204,7 +4218,7 @@
       "githubStars": 2,
       "githubForks": 2,
       "lastUpdated": "2026-06-05T20:10:27Z",
-      "popularityScore": 5.071,
+      "popularityScore": 5.067,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4247,10 +4261,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -4365,6 +4375,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4389,7 +4403,7 @@
       "githubStars": 12,
       "githubForks": 4,
       "lastUpdated": "2026-09-16T15:28:50Z",
-      "popularityScore": 9.151,
+      "popularityScore": 9.148,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4548,10 +4562,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -4666,6 +4676,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -4690,7 +4704,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-11-18T20:45:27Z",
-      "popularityScore": 1.841,
+      "popularityScore": 1.837,
       "telnetCommands": [
         {
           "label": "Quick Install",
@@ -4949,7 +4963,7 @@
         "OpenATV",
         "OpenPLi"
       ],
-      "rating": 0.0,
+      "rating": 0,
       "downloads": {
         "repository": "https://github.com/Taapat/enigma2-plugin-blurayplayer",
         "githubRelease": ""
@@ -8589,10 +8603,6 @@
       "tutorialUrl": "",
       "changelog": [
         {
-          "date": "2026-12-03",
-          "action": "plugin-updated"
-        },
-        {
           "date": "2026-12-04",
           "action": "plugin-updated"
         },
@@ -8707,6 +8717,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8733,7 +8747,7 @@
       "githubStars": 1,
       "githubForks": 0,
       "lastUpdated": "2026-12-23T18:54:13Z",
-      "popularityScore": 3.357
+      "popularityScore": 3.353
     },
     {
       "id": "boxpirates-cammanager",
@@ -8904,6 +8918,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -8913,7 +8931,7 @@
       ],
       "arabicDescription": "M3U / XMLEPG server for Enigma2 / Openwebif",
       "latest": true,
-      "downloadsCount": 7,
+      "downloadsCount": 8,
       "installationMethod": "راجع README وإصدارات المستودع وتأكد من توافق المعمارية وصورة Enigma2 قبل التثبيت.",
       "requirements": "جهاز يعمل بنظام Enigma2؛ راجع README للمتطلبات الخاصة.",
       "youtubeVideo": "",
@@ -8924,7 +8942,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-06-21T22:34:18Z",
-      "popularityScore": 1.285
+      "popularityScore": 1.281
     },
     {
       "id": "3rdparty-plugins-python3",
@@ -9002,6 +9020,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -9022,7 +9044,7 @@
       "githubStars": 0,
       "githubForks": 2,
       "lastUpdated": "2026-08-23T18:40:12Z",
-      "popularityScore": 3.166
+      "popularityScore": 3.163
     },
     {
       "id": "fbc-channelspeedchange",
@@ -9075,6 +9097,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -9095,7 +9121,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-08-31T11:10:10Z",
-      "popularityScore": 1.548
+      "popularityScore": 1.544
     },
     {
       "id": "enigma2-madoe21-feed",
@@ -9142,6 +9168,10 @@
         {
           "date": "2027-01-01",
           "action": "plugin-updated"
+        },
+        {
+          "date": "2027-01-02",
+          "action": "plugin-updated"
         }
       ],
       "tags": [
@@ -9162,7 +9192,7 @@
       "githubStars": 0,
       "githubForks": 0,
       "lastUpdated": "2026-09-20T15:28:34Z",
-      "popularityScore": 1.622
+      "popularityScore": 1.619
     }
   ]
 }
