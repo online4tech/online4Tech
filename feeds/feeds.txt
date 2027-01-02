@@ -9,6 +9,7 @@
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 160 12631 V 7200 = NO KEY = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Eutelsat 16D ( 16E ) = 4.2.0 =  =  = غير مصنف = 2027-01-02 17:00 = 
 400 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Express AM7 ( 40E ) = 4:2:2 = SLQ-008 Main =  = غير مصنف = 2027-01-02 16:47 = 
+100 11247 H 7199 = 1E 83 F2 93 CA 53 9D BA = United Rugby Championship = Eutelsat 10B ( 10E ) = 4:2:0 = URC = Zebre Rugby × Glasgow Warriors = United Rugby Championship = 2027-01-02 16:04 = 
 160 11173 H 4936 = 51 B5 7C 82 66 63 42 0B = MTVA SNG HUNGARY = Eutelsat 16D ( 16E ) = 4:2:0 =  =  = غير مصنف = 2027-01-02 15:57 = 
 130 12530 H 14400 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_MENA_02 =  = غير مصنف = 2027-01-02 15:57 = 
 192 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = 19.2°E = Astra 1N/1P ( 19.2E ) = 4:2:2 = SLQ-008 Main =  = رياضات شتوية = 2027-01-02 15:17 = 
@@ -23,12 +24,11 @@
 130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = Mo_ha said: = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  = غير مصنف = 2027-01-01 16:44 = 
 130 10821 V 7198 = NO KEY = Hot Bird 13B/13C/13E (13.0 E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:29 = 
 130 11094 H 3673 = NO KEY = Hot Bird 13B/13C/13E (13.0 E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:22 = 
-1005 3965 V 7119 = 64 F6 09 63 DE 32 74 84 = SKY BET LEAGUE TWO : Accrington Stanley VS Shrewsbury Town = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_12_SDI (SES) = SKY BET LEAGUE TWO : Accrington Stanley × Shrewsbury Town = كرة قدم بريطانية = 2027-01-01 16:02 = 
 100 3905 H 3750 = 28 BC B3 97 75 13 33 BB = 📡⚽️فید لیگ روشن عربستان سعودی🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = النصر × الهلال = لیگ روشن عربستان سعودی🇸🇦 = 2027-01-01 18:27 = 
 130 11599 H 7120 = BA C3 99 16 90 DE 22 90 = 📡⚽️فید لیگ EFL Championship انگلیس🏴󠁧󠁢󠁥󠁮󠁧󠁿 = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Wrexham v Bolton = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 16:01 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 16:01 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 16:01 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 16:06 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 16:06 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 16:06 = 
