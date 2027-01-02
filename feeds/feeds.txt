@@ -1,4 +1,4 @@
-1005 3840 H 30000 = CD 6D 2B 65 2C E4 21 31 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = ليفانتي × فالنسيا = الدوري الإسباني = 2027-01-02 10:52 = 
+1005 3840 H 30000 = CD 6D 2B 65 2C E4 21 31 = TP : 3840 H 30000 = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = ليفانتي × فالنسيا = الدوري الإسباني = 2027-01-02 10:58 = 
 130 11590 H 7119 = 19 9A 56 09 7A 9F ED 06 = Championship, Round 25, Burnley vs Sheffield United = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Burnley v Sheffield Utd = بيرنلي × Sheffield United = تشامبيونشيب إنجلترا = 2027-01-01 20:49 = 
 130 11628 H 7119 = 64 F6 09 63 DE 32 74 84 = England League Two = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Accrington Stanley v Shrewsbury = شروزبری تاون × آکرینگتون استنلی = England League Two = 2027-01-01 17:09 = 
 130 11063 V 9875 = EC 97 6A ED 3D 97 1A EE = Sui-067 Garmish_MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2027-01-01 17:08 = 
@@ -7,7 +7,6 @@
 1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (SES) = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 305 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Fréq: 11091 - V - 7501 = Arabsat ( 30.5E ) = 4:2:0 = EGY023_Main = الزمالك × إنبي = Egypt Cup = 2026-12-31 15:33 = 
-260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Fréq: 12626 - V - 3600 = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2 = بيراميدز × البنك الأهلي = Egypt Cup = 2026-12-31 15:32 = 
 130 11599 H 7119 = 01 CC 76 43 6E D1 BB FA = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - Prem Rugby - Gloucester v Bristol = Gloucester Rugby × Bristol Bears = رجبي = 2027-01-01 21:22 = 
 3590 10967 V 9876 = FE ED A0 8B 1B 89 27 CB = 1.0°W = ( 1W ) = 4:2:0 = 2Sat HOL89 Main =  = حفلات = 2027-01-01 20:11 = 
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = World Darts Championship 2026/27 - Dec 11-03 Jan (Alexandra Palace, London) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  = World Darts Championship 2026/27 = 2027-01-01 17:09 = 
@@ -24,6 +23,6 @@
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 10:56 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 10:56 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 10:56 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 11:01 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 11:01 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 11:01 = 
