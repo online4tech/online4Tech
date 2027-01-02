@@ -24,6 +24,6 @@
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 11:41 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 11:41 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 11:41 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 11:46 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 11:46 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 11:46 = 
