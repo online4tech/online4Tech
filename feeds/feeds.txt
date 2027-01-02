@@ -8,8 +8,6 @@
 1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (SES) = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 192 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = 19.2°E = Astra 1N/1P ( 19.2E ) = 4:2:2 = SLQ-008 Main =  = رياضات شتوية = 2027-01-02 15:17 = 
-255 11128 V 4400 = 51 27 88 00 97 34 76 41 = AbuHaya said: = ( 25.5E ) =  = Cubic073-A =  = كرة قدم الشرق الأوسط = 2027-01-02 15:08 = 
-255 11143 V 4400 = 95 41 C1 97 56 55 76 21 = UAE Pro League = Badr 5/7/8 ( 25.5E ) = 4:2:0 = JMP-02 Bckp = Al Jazira × Bani Yas = UAE Pro League = 2027-01-02 15:08 = 
 130 11067 V 14400 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = TUR-041 MAIN (Alamiya) =  = غير مصنف = 2027-01-02 14:24 = 
 0 11464 V 7200 = 91 88 B9 D2 0B 5B DD 43 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4:2:0 | HD = unnamed =  = غير مصنف = 2027-01-02 13:29 = 
 130 11091 H 7200 = NO KEY = 13.0°E = HotBird 13F/13G ( 13E ) = 4:2:2 = Service_MENA_01 =  = غير مصنف = 2027-01-02 13:14 = 
@@ -27,6 +25,6 @@
 0 11600 H 7200 = BA C3 99 16 90 DE 22 90 = EFL: WREXHAM VS BOLTON =  =  = Pitch - EFL - WREXHAM = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:53 = 
 130 10848 V 7198 = 12 34 56 9C 78 91 23 2C = Hot Bird 13.0E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  = غير مصنف = 2027-01-01 16:48 = 
 130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = Millwall vs Wolverhampton Wanderers = HotBird 13F/13G ( 13E ) = 4:2:0 = PITCH - EFL - Milwall v Wolverhampton = Millwall × Wolverhampton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:13 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 15:21 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 15:21 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 15:21 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 15:26 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 15:26 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 15:26 = 
