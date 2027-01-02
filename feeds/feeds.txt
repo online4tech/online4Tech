@@ -4,6 +4,7 @@
 130 11628 H 7119 = 64 F6 09 63 DE 32 74 84 = England League Two = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - EFL - Accrington Stanley v Shrewsbury = شروزبری تاون × آکرینگتون استنلی = England League Two = 2027-01-01 17:09 = 
 130 11063 V 9875 = EC 97 6A ED 3D 97 1A EE = Sui-067 Garmish_MAIN = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN =  = كأس العالم = 2027-01-01 17:08 = 
 260 12629 V 3600 = AE DD CB 56 DB 16 02 F3 = Egyptian League = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ERTU(Nefertari -2) | H264 | 25FPS | 4:2:0​CW : AE = 🌟الاهلی × پیتروجت = Egyptian League = 2027-01-01 16:44 = 
+130 12583 V 7199 = 20 26 AB F1 CD 20 27 14 = AdmiralBet ABA League = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = KK Zadar × Spartak Subotica = AdmiralBet ABA League = 2027-01-02 18:26 = 
 192 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = 19.2°E = Astra 1N/1P ( 19.2E ) = 4:2:2 = SLQ-008 Main =  = رياضات شتوية = 2027-01-02 18:24 = 
 160 12698 V 10000 = 44 79 29 E6 38 61 71 0A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = SD | HD | 4:2:0 = UKI-1937 P1 SD =  = غير مصنف = 2027-01-02 17:42 = 
 100 10728 V 7199 = A7 6F 8C A2 3B D1 E4 F0 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN =  = غير مصنف = 2027-01-02 17:39 = 
@@ -14,7 +15,6 @@
 1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = Albahraniy said: = AsiaSat 5 ( 100.5E ) = 4:2:0 = BT_SES_10_SDI (SES) = Wrexham × Bolton Wanderers = تشامبيونشيب إنجلترا = 2027-01-01 16:58 = 
 216 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Division 1 = Eutelsat 21B @ ( 21.6E ) = 4:2:0 = SAY-045B = Al-Okhdood × Al Orobah = Saudi Arabia Division 1 = 2026-12-31 15:34 = 
 282 12627 H 4285 = 65 63 BF 87 25 7C 89 2A = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:0 =  =  = غير مصنف = 2027-01-02 17:48 = 
-130 12583 V 7199 = 20 26 AB F1 CD 20 27 14 = AdmiralBet ABA League = HotBird 13F/13G ( 13E ) = 4:2:0 = Medialink CRO-024/1 = KK Zadar × Spartak Subotica = AdmiralBet ABA League = 2027-01-02 16:56 = 
 400 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Express AM7 ( 40E ) = 4:2:2 = SLQ-008 Main =  = غير مصنف = 2027-01-02 16:47 = 
 130 12678 H 7200 = NO KEY = 13E = HotBird 13F/13G ( 13E ) =  = P6 FEED1 M (SES) =  = غير مصنف = 2027-01-02 16:44 = 
 160 12631 V 7200 = NO KEY = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4.2.0 =  =  = غير مصنف = 2027-01-02 16:41 = 
@@ -29,6 +29,6 @@
 130 11599 H 7119 = 01 CC 76 43 6E D1 BB FA = Prem Rugby = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - Prem Rugby - Gloucester v Bristol = Gloucester Rugby × Bristol Bears = رجبي = 2027-01-01 21:22 = 
 3590 10967 V 9876 = FE ED A0 8B 1B 89 27 CB = 1.0°W = ( 1W ) = 4:2:0 = 2Sat HOL89 Main =  = حفلات = 2027-01-01 20:11 = 
 100 3905 H 3750 = 28 BC B3 97 75 13 33 BB = 📡⚽️فید لیگ روشن عربستان سعودی🇸🇦 = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 5 = النصر × الهلال = لیگ روشن عربستان سعودی🇸🇦 = 2027-01-01 18:27 = 
-100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 17:36 = 
-70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 17:36 = 
-70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 17:36 = 
+100 12741 V 6666 = EB F8 03 E6 C8 77 C7 06 = BeiN_MK_1 = Eutelsat 10B ( 10E ) =  = BeiN_MK_1 =  = غير مصنف = 2027-01-02 17:41 = 
+70 11011 V 7200 = AB A7 76 C8 17 17 2A 58 = IMG A EU = Eutelsat 7C ( 7E ) =  = IMG A EU =  = غير مصنف = 2027-01-02 17:41 = 
+70 12735 V 7200 = 12 3C AA F8 14 22 A3 D9 = ENC-1 = Eutelsat 7C ( 7E ) =  = ENC-1 =  = غير مصنف = 2027-01-02 17:41 = 
