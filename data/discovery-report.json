@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sources": [
     "\"Enigma2 plugin\" in:name,description,readme",
     "\"OpenATV plugin\" in:name,description,readme",
@@ -8,11 +8,11 @@
     "\"Vu+ plugin\" in:name,description,readme",
     "\"E2 plugin\" in:name,description,readme"
   ],
-  "plugins_found": 131,
+  "plugins_found": 130,
   "valid_repositories": 19,
   "plugins_added": 0,
   "plugins_updated": 19,
-  "duplicates_skipped": 10,
+  "duplicates_skipped": 8,
   "failed_sources": [
     {
       "source": "ahmadarjan1/enigmaplay-repo",
@@ -78,7 +78,10 @@
   "added": [],
   "updated": [
     "ajpanel",
+    "mystreamer",
+    "subssupportpro",
     "arabicsavior",
+    "footonsat",
     "raedquicksignal",
     "xtreamity",
     "weather-plugin",
@@ -89,13 +92,10 @@
     "ssupport",
     "xstreamity",
     "ipaudio",
-    "enigma2-plugin-blurayplayer",
     "enigma2-m3u-server",
     "3rdparty-plugins-python3",
     "fbc-channelspeedchange",
-    "enigma2-madoe21-feed",
-    "footonsat",
-    "mystreamer"
+    "enigma2-madoe21-feed"
   ],
   "catalog_total": 89,
   "limits": {
